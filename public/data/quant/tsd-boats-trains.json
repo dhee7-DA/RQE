@@ -1,0 +1,1430 @@
+{
+  "chapterId": "tsd-boats-trains",
+  "mcqs": [
+    {
+      "id": "tsd-t1-q1",
+      "typeId": "tsd-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 40 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "46 km/h",
+        "48 km/h",
+        "50 km/h",
+        "52 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 40 × 60) / (40 + 60) = 48 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q2",
+      "typeId": "tsd-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 30 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "38 km/h",
+        "40 km/h",
+        "42 km/h",
+        "44 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 30 × 60) / (30 + 60) = 40 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q3",
+      "typeId": "tsd-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 20 km/h and returns at 30 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "22 km/h",
+        "24 km/h",
+        "26 km/h",
+        "28 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 20 × 30) / (20 + 30) = 24 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q4",
+      "typeId": "tsd-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 60 km/h and returns at 90 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "70 km/h",
+        "72 km/h",
+        "74 km/h",
+        "76 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 60 × 90) / (60 + 90) = 72 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q5",
+      "typeId": "tsd-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 50 km/h and returns at 75 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "58 km/h",
+        "60 km/h",
+        "62 km/h",
+        "64 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 50 × 75) / (50 + 75) = 60 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q6",
+      "typeId": "tsd-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 40 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "46 km/h",
+        "48 km/h",
+        "50 km/h",
+        "52 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 40 × 60) / (40 + 60) = 48 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q7",
+      "typeId": "tsd-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 30 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "38 km/h",
+        "40 km/h",
+        "42 km/h",
+        "44 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 30 × 60) / (30 + 60) = 40 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q8",
+      "typeId": "tsd-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 20 km/h and returns at 30 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "22 km/h",
+        "24 km/h",
+        "26 km/h",
+        "28 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 20 × 30) / (20 + 30) = 24 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q9",
+      "typeId": "tsd-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 60 km/h and returns at 90 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "70 km/h",
+        "72 km/h",
+        "74 km/h",
+        "76 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 60 × 90) / (60 + 90) = 72 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q10",
+      "typeId": "tsd-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 50 km/h and returns at 75 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "58 km/h",
+        "60 km/h",
+        "62 km/h",
+        "64 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 50 × 75) / (50 + 75) = 60 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q11",
+      "typeId": "tsd-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 40 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "46 km/h",
+        "48 km/h",
+        "50 km/h",
+        "52 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 40 × 60) / (40 + 60) = 48 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q12",
+      "typeId": "tsd-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 30 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "38 km/h",
+        "40 km/h",
+        "42 km/h",
+        "44 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 30 × 60) / (30 + 60) = 40 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q13",
+      "typeId": "tsd-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 20 km/h and returns at 30 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "22 km/h",
+        "24 km/h",
+        "26 km/h",
+        "28 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 20 × 30) / (20 + 30) = 24 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q14",
+      "typeId": "tsd-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 60 km/h and returns at 90 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "70 km/h",
+        "72 km/h",
+        "74 km/h",
+        "76 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 60 × 90) / (60 + 90) = 72 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q15",
+      "typeId": "tsd-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 50 km/h and returns at 75 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "58 km/h",
+        "60 km/h",
+        "62 km/h",
+        "64 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 50 × 75) / (50 + 75) = 60 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q16",
+      "typeId": "tsd-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 40 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "46 km/h",
+        "48 km/h",
+        "50 km/h",
+        "52 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 40 × 60) / (40 + 60) = 48 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q17",
+      "typeId": "tsd-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 30 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "38 km/h",
+        "40 km/h",
+        "42 km/h",
+        "44 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 30 × 60) / (30 + 60) = 40 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q18",
+      "typeId": "tsd-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 20 km/h and returns at 30 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "22 km/h",
+        "24 km/h",
+        "26 km/h",
+        "28 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 20 × 30) / (20 + 30) = 24 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q19",
+      "typeId": "tsd-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 60 km/h and returns at 90 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "70 km/h",
+        "72 km/h",
+        "74 km/h",
+        "76 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 60 × 90) / (60 + 90) = 72 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q20",
+      "typeId": "tsd-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 50 km/h and returns at 75 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "58 km/h",
+        "60 km/h",
+        "62 km/h",
+        "64 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 50 × 75) / (50 + 75) = 60 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q21",
+      "typeId": "tsd-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 40 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "46 km/h",
+        "48 km/h",
+        "50 km/h",
+        "52 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 40 × 60) / (40 + 60) = 48 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q22",
+      "typeId": "tsd-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 30 km/h and returns at 60 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "38 km/h",
+        "40 km/h",
+        "42 km/h",
+        "44 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 30 × 60) / (30 + 60) = 40 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q23",
+      "typeId": "tsd-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 20 km/h and returns at 30 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "22 km/h",
+        "24 km/h",
+        "26 km/h",
+        "28 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 20 × 30) / (20 + 30) = 24 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q24",
+      "typeId": "tsd-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 60 km/h and returns at 90 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "70 km/h",
+        "72 km/h",
+        "74 km/h",
+        "76 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 60 × 90) / (60 + 90) = 72 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t1-q25",
+      "typeId": "tsd-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A car travels from X to Y at 50 km/h and returns at 75 km/h."
+      ],
+      "questionPrompt": "Find the average speed for the entire journey:",
+      "options": [
+        "58 km/h",
+        "60 km/h",
+        "62 km/h",
+        "64 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Average speed = 2uv / (u + v) = (2 × 50 × 75) / (50 + 75) = 60 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q1",
+      "typeId": "tsd-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 100m long train runs at 36 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "8 s",
+        "10 s",
+        "12 s",
+        "14 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 36 × 5/18 = 10 m/s. Time = 100 / 10 = 10 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q2",
+      "typeId": "tsd-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 165m long train runs at 54 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "9 s",
+        "11 s",
+        "13 s",
+        "15 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 54 × 5/18 = 15 m/s. Time = 165 / 15 = 11 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q3",
+      "typeId": "tsd-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 240m long train runs at 72 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "10 s",
+        "12 s",
+        "14 s",
+        "16 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 72 × 5/18 = 20 m/s. Time = 240 / 20 = 12 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q4",
+      "typeId": "tsd-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 325m long train runs at 90 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "11 s",
+        "13 s",
+        "15 s",
+        "17 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 90 × 5/18 = 25 m/s. Time = 325 / 25 = 13 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q5",
+      "typeId": "tsd-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 420m long train runs at 108 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "12 s",
+        "14 s",
+        "16 s",
+        "18 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 108 × 5/18 = 30 m/s. Time = 420 / 30 = 14 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q6",
+      "typeId": "tsd-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 150m long train runs at 36 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "13 s",
+        "15 s",
+        "17 s",
+        "19 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 36 × 5/18 = 10 m/s. Time = 150 / 10 = 15 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q7",
+      "typeId": "tsd-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 150m long train runs at 54 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "8 s",
+        "10 s",
+        "12 s",
+        "14 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 54 × 5/18 = 15 m/s. Time = 150 / 15 = 10 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q8",
+      "typeId": "tsd-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 220m long train runs at 72 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "9 s",
+        "11 s",
+        "13 s",
+        "15 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 72 × 5/18 = 20 m/s. Time = 220 / 20 = 11 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q9",
+      "typeId": "tsd-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 300m long train runs at 90 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "10 s",
+        "12 s",
+        "14 s",
+        "16 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 90 × 5/18 = 25 m/s. Time = 300 / 25 = 12 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q10",
+      "typeId": "tsd-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 390m long train runs at 108 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "11 s",
+        "13 s",
+        "15 s",
+        "17 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 108 × 5/18 = 30 m/s. Time = 390 / 30 = 13 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q11",
+      "typeId": "tsd-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 140m long train runs at 36 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "12 s",
+        "14 s",
+        "16 s",
+        "18 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 36 × 5/18 = 10 m/s. Time = 140 / 10 = 14 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q12",
+      "typeId": "tsd-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 225m long train runs at 54 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "13 s",
+        "15 s",
+        "17 s",
+        "19 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 54 × 5/18 = 15 m/s. Time = 225 / 15 = 15 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q13",
+      "typeId": "tsd-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 200m long train runs at 72 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "8 s",
+        "10 s",
+        "12 s",
+        "14 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 72 × 5/18 = 20 m/s. Time = 200 / 20 = 10 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q14",
+      "typeId": "tsd-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 275m long train runs at 90 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "9 s",
+        "11 s",
+        "13 s",
+        "15 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 90 × 5/18 = 25 m/s. Time = 275 / 25 = 11 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q15",
+      "typeId": "tsd-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 360m long train runs at 108 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "10 s",
+        "12 s",
+        "14 s",
+        "16 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 108 × 5/18 = 30 m/s. Time = 360 / 30 = 12 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q16",
+      "typeId": "tsd-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 130m long train runs at 36 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "11 s",
+        "13 s",
+        "15 s",
+        "17 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 36 × 5/18 = 10 m/s. Time = 130 / 10 = 13 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q17",
+      "typeId": "tsd-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 210m long train runs at 54 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "12 s",
+        "14 s",
+        "16 s",
+        "18 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 54 × 5/18 = 15 m/s. Time = 210 / 15 = 14 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q18",
+      "typeId": "tsd-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 300m long train runs at 72 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "13 s",
+        "15 s",
+        "17 s",
+        "19 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 72 × 5/18 = 20 m/s. Time = 300 / 20 = 15 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q19",
+      "typeId": "tsd-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 250m long train runs at 90 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "8 s",
+        "10 s",
+        "12 s",
+        "14 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 90 × 5/18 = 25 m/s. Time = 250 / 25 = 10 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q20",
+      "typeId": "tsd-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 330m long train runs at 108 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "9 s",
+        "11 s",
+        "13 s",
+        "15 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 108 × 5/18 = 30 m/s. Time = 330 / 30 = 11 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q21",
+      "typeId": "tsd-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 120m long train runs at 36 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "10 s",
+        "12 s",
+        "14 s",
+        "16 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 36 × 5/18 = 10 m/s. Time = 120 / 10 = 12 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q22",
+      "typeId": "tsd-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 195m long train runs at 54 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "11 s",
+        "13 s",
+        "15 s",
+        "17 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 54 × 5/18 = 15 m/s. Time = 195 / 15 = 13 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q23",
+      "typeId": "tsd-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 280m long train runs at 72 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "12 s",
+        "14 s",
+        "16 s",
+        "18 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 72 × 5/18 = 20 m/s. Time = 280 / 20 = 14 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q24",
+      "typeId": "tsd-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 375m long train runs at 90 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "13 s",
+        "15 s",
+        "17 s",
+        "19 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 90 × 5/18 = 25 m/s. Time = 375 / 25 = 15 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t2-q25",
+      "typeId": "tsd-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 300m long train runs at 108 km/h."
+      ],
+      "questionPrompt": "How long does it take to cross a stationary pole?",
+      "options": [
+        "8 s",
+        "10 s",
+        "12 s",
+        "14 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Speed = 108 × 5/18 = 30 m/s. Time = 300 / 30 = 10 s.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q1",
+      "typeId": "tsd-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 16 km/h and upstream is 10 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "2 km/h",
+        "3 km/h",
+        "4 km/h",
+        "5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (16 − 10) / 2 = 3 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q2",
+      "typeId": "tsd-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 17 km/h and upstream is 11 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "2 km/h",
+        "3 km/h",
+        "4 km/h",
+        "5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (17 − 11) / 2 = 3 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q3",
+      "typeId": "tsd-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 18 km/h and upstream is 12 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "2 km/h",
+        "3 km/h",
+        "4 km/h",
+        "5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (18 − 12) / 2 = 3 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q4",
+      "typeId": "tsd-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 19 km/h and upstream is 13 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "2 km/h",
+        "3 km/h",
+        "4 km/h",
+        "5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (19 − 13) / 2 = 3 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q5",
+      "typeId": "tsd-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 20 km/h and upstream is 14 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "2 km/h",
+        "3 km/h",
+        "4 km/h",
+        "5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (20 − 14) / 2 = 3 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q6",
+      "typeId": "tsd-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 21 km/h and upstream is 10 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "4.5 km/h",
+        "5.5 km/h",
+        "6.5 km/h",
+        "7.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (21 − 10) / 2 = 5.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q7",
+      "typeId": "tsd-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 22 km/h and upstream is 11 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "4.5 km/h",
+        "5.5 km/h",
+        "6.5 km/h",
+        "7.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (22 − 11) / 2 = 5.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q8",
+      "typeId": "tsd-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 23 km/h and upstream is 12 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "4.5 km/h",
+        "5.5 km/h",
+        "6.5 km/h",
+        "7.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (23 − 12) / 2 = 5.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q9",
+      "typeId": "tsd-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 24 km/h and upstream is 13 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "4.5 km/h",
+        "5.5 km/h",
+        "6.5 km/h",
+        "7.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (24 − 13) / 2 = 5.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q10",
+      "typeId": "tsd-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 25 km/h and upstream is 14 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "4.5 km/h",
+        "5.5 km/h",
+        "6.5 km/h",
+        "7.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (25 − 14) / 2 = 5.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q11",
+      "typeId": "tsd-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 26 km/h and upstream is 10 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "7 km/h",
+        "8 km/h",
+        "9 km/h",
+        "10 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (26 − 10) / 2 = 8 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q12",
+      "typeId": "tsd-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 27 km/h and upstream is 11 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "7 km/h",
+        "8 km/h",
+        "9 km/h",
+        "10 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (27 − 11) / 2 = 8 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q13",
+      "typeId": "tsd-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 28 km/h and upstream is 12 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "7 km/h",
+        "8 km/h",
+        "9 km/h",
+        "10 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (28 − 12) / 2 = 8 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q14",
+      "typeId": "tsd-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 29 km/h and upstream is 13 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "7 km/h",
+        "8 km/h",
+        "9 km/h",
+        "10 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (29 − 13) / 2 = 8 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q15",
+      "typeId": "tsd-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 30 km/h and upstream is 14 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "7 km/h",
+        "8 km/h",
+        "9 km/h",
+        "10 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (30 − 14) / 2 = 8 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q16",
+      "typeId": "tsd-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 31 km/h and upstream is 10 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "9.5 km/h",
+        "10.5 km/h",
+        "11.5 km/h",
+        "12.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (31 − 10) / 2 = 10.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q17",
+      "typeId": "tsd-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 32 km/h and upstream is 11 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "9.5 km/h",
+        "10.5 km/h",
+        "11.5 km/h",
+        "12.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (32 − 11) / 2 = 10.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q18",
+      "typeId": "tsd-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 33 km/h and upstream is 12 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "9.5 km/h",
+        "10.5 km/h",
+        "11.5 km/h",
+        "12.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (33 − 12) / 2 = 10.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q19",
+      "typeId": "tsd-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 34 km/h and upstream is 13 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "9.5 km/h",
+        "10.5 km/h",
+        "11.5 km/h",
+        "12.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (34 − 13) / 2 = 10.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q20",
+      "typeId": "tsd-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 35 km/h and upstream is 14 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "9.5 km/h",
+        "10.5 km/h",
+        "11.5 km/h",
+        "12.5 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (35 − 14) / 2 = 10.5 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q21",
+      "typeId": "tsd-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 36 km/h and upstream is 10 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "12 km/h",
+        "13 km/h",
+        "14 km/h",
+        "15 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (36 − 10) / 2 = 13 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q22",
+      "typeId": "tsd-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 37 km/h and upstream is 11 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "12 km/h",
+        "13 km/h",
+        "14 km/h",
+        "15 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (37 − 11) / 2 = 13 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q23",
+      "typeId": "tsd-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 38 km/h and upstream is 12 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "12 km/h",
+        "13 km/h",
+        "14 km/h",
+        "15 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (38 − 12) / 2 = 13 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q24",
+      "typeId": "tsd-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 39 km/h and upstream is 13 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "12 km/h",
+        "13 km/h",
+        "14 km/h",
+        "15 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (39 − 13) / 2 = 13 km/h.",
+      "svgKind": "quant-tsd"
+    },
+    {
+      "id": "tsd-t3-q25",
+      "typeId": "tsd-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A boat's speed downstream is 40 km/h and upstream is 14 km/h."
+      ],
+      "questionPrompt": "Find the speed of the stream:",
+      "options": [
+        "12 km/h",
+        "13 km/h",
+        "14 km/h",
+        "15 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stream speed = (Downstream − Upstream) / 2 = (40 − 14) / 2 = 13 km/h.",
+      "svgKind": "quant-tsd"
+    }
+  ]
+}

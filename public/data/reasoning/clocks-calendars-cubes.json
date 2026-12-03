@@ -1,0 +1,1430 @@
+{
+  "chapterId": "clocks-calendars-cubes",
+  "mcqs": [
+    {
+      "id": "ccc-t1-q1",
+      "typeId": "ccc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 1:10."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "20°",
+        "25°",
+        "30°",
+        "35°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(1) − 5.5(10)| = |30 − 55| = 25°. Smaller angle = 25°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q2",
+      "typeId": "ccc-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 2:20."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "45°",
+        "50°",
+        "55°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(2) − 5.5(20)| = |60 − 110| = 50°. Smaller angle = 50°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q3",
+      "typeId": "ccc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 3:30."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "70°",
+        "75°",
+        "80°",
+        "85°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(3) − 5.5(30)| = |90 − 165| = 75°. Smaller angle = 75°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q4",
+      "typeId": "ccc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 4:40."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "95°",
+        "100°",
+        "105°",
+        "110°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(4) − 5.5(40)| = |120 − 220| = 100°. Smaller angle = 100°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q5",
+      "typeId": "ccc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 5:10."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "90°",
+        "95°",
+        "100°",
+        "105°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(5) − 5.5(10)| = |150 − 55| = 95°. Smaller angle = 95°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q6",
+      "typeId": "ccc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 6:20."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "65°",
+        "70°",
+        "75°",
+        "80°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(6) − 5.5(20)| = |180 − 110| = 70°. Smaller angle = 70°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q7",
+      "typeId": "ccc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 7:30."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "40°",
+        "45°",
+        "50°",
+        "55°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(7) − 5.5(30)| = |210 − 165| = 45°. Smaller angle = 45°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q8",
+      "typeId": "ccc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 8:40."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "15°",
+        "20°",
+        "25°",
+        "30°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(8) − 5.5(40)| = |240 − 220| = 20°. Smaller angle = 20°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q9",
+      "typeId": "ccc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 9:10."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "140°",
+        "145°",
+        "150°",
+        "155°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(9) − 5.5(10)| = |270 − 55| = 215°. Smaller angle = 145°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q10",
+      "typeId": "ccc-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 10:20."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "165°",
+        "170°",
+        "175°",
+        "180°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(10) − 5.5(20)| = |300 − 110| = 190°. Smaller angle = 170°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q11",
+      "typeId": "ccc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 11:30."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "160°",
+        "165°",
+        "170°",
+        "175°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(11) − 5.5(30)| = |330 − 165| = 165°. Smaller angle = 165°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q12",
+      "typeId": "ccc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 1:40."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "165°",
+        "170°",
+        "175°",
+        "180°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(1) − 5.5(40)| = |30 − 220| = 190°. Smaller angle = 170°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q13",
+      "typeId": "ccc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 2:10."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "0°",
+        "5°",
+        "10°",
+        "15°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(2) − 5.5(10)| = |60 − 55| = 5°. Smaller angle = 5°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q14",
+      "typeId": "ccc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 3:20."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "15°",
+        "20°",
+        "25°",
+        "30°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(3) − 5.5(20)| = |90 − 110| = 20°. Smaller angle = 20°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q15",
+      "typeId": "ccc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 4:30."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "40°",
+        "45°",
+        "50°",
+        "55°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(4) − 5.5(30)| = |120 − 165| = 45°. Smaller angle = 45°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q16",
+      "typeId": "ccc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 5:40."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "65°",
+        "70°",
+        "75°",
+        "80°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(5) − 5.5(40)| = |150 − 220| = 70°. Smaller angle = 70°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q17",
+      "typeId": "ccc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 6:10."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "120°",
+        "125°",
+        "130°",
+        "135°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(6) − 5.5(10)| = |180 − 55| = 125°. Smaller angle = 125°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q18",
+      "typeId": "ccc-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 7:20."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "95°",
+        "100°",
+        "105°",
+        "110°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(7) − 5.5(20)| = |210 − 110| = 100°. Smaller angle = 100°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q19",
+      "typeId": "ccc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 8:30."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "70°",
+        "75°",
+        "80°",
+        "85°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(8) − 5.5(30)| = |240 − 165| = 75°. Smaller angle = 75°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q20",
+      "typeId": "ccc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 9:40."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "45°",
+        "50°",
+        "55°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(9) − 5.5(40)| = |270 − 220| = 50°. Smaller angle = 50°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q21",
+      "typeId": "ccc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 10:10."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "110°",
+        "115°",
+        "120°",
+        "125°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(10) − 5.5(10)| = |300 − 55| = 245°. Smaller angle = 115°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q22",
+      "typeId": "ccc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 11:20."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "135°",
+        "140°",
+        "145°",
+        "150°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(11) − 5.5(20)| = |330 − 110| = 220°. Smaller angle = 140°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q23",
+      "typeId": "ccc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 1:30."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "130°",
+        "135°",
+        "140°",
+        "145°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(1) − 5.5(30)| = |30 − 165| = 135°. Smaller angle = 135°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q24",
+      "typeId": "ccc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 2:40."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "155°",
+        "160°",
+        "165°",
+        "170°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(2) − 5.5(40)| = |60 − 220| = 160°. Smaller angle = 160°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t1-q25",
+      "typeId": "ccc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the smaller angle between the hour and minute hands at 3:10."
+      ],
+      "questionPrompt": "Select the correct angle:",
+      "options": [
+        "30°",
+        "35°",
+        "40°",
+        "45°"
+      ],
+      "correctIndex": 1,
+      "explanation": "|30(3) − 5.5(10)| = |90 − 55| = 35°. Smaller angle = 35°.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q1",
+      "typeId": "ccc-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a leap year is Sunday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Sunday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A leap year has 2 odd days, so Sunday + 2 = Tuesday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q2",
+      "typeId": "ccc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Monday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Monday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Monday + 1 = Tuesday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q3",
+      "typeId": "ccc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Tuesday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Tuesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Tuesday + 1 = Wednesday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q4",
+      "typeId": "ccc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Wednesday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Wednesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Wednesday + 1 = Thursday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q5",
+      "typeId": "ccc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a leap year is Thursday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Thursday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A leap year has 2 odd days, so Thursday + 2 = Saturday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q6",
+      "typeId": "ccc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Friday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Friday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Friday + 1 = Saturday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q7",
+      "typeId": "ccc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Saturday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Saturday + 1 = Sunday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q8",
+      "typeId": "ccc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Sunday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Sunday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Sunday + 1 = Monday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q9",
+      "typeId": "ccc-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a leap year is Monday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Monday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A leap year has 2 odd days, so Monday + 2 = Wednesday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q10",
+      "typeId": "ccc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Tuesday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Tuesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Tuesday + 1 = Wednesday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q11",
+      "typeId": "ccc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Wednesday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Wednesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Wednesday + 1 = Thursday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q12",
+      "typeId": "ccc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Thursday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Thursday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Thursday + 1 = Friday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q13",
+      "typeId": "ccc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a leap year is Friday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Friday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A leap year has 2 odd days, so Friday + 2 = Sunday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q14",
+      "typeId": "ccc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Saturday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Saturday + 1 = Sunday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q15",
+      "typeId": "ccc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Sunday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Sunday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Sunday + 1 = Monday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q16",
+      "typeId": "ccc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Monday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Monday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Monday + 1 = Tuesday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q17",
+      "typeId": "ccc-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a leap year is Tuesday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Tuesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A leap year has 2 odd days, so Tuesday + 2 = Thursday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q18",
+      "typeId": "ccc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Wednesday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Wednesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Wednesday + 1 = Thursday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q19",
+      "typeId": "ccc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Thursday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Thursday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Thursday + 1 = Friday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q20",
+      "typeId": "ccc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Friday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Friday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Friday + 1 = Saturday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q21",
+      "typeId": "ccc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a leap year is Saturday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A leap year has 2 odd days, so Saturday + 2 = Monday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q22",
+      "typeId": "ccc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Sunday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Sunday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Sunday + 1 = Monday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q23",
+      "typeId": "ccc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Monday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Monday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Monday + 1 = Tuesday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q24",
+      "typeId": "ccc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a non-leap year is Tuesday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Tuesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A non-leap year has 1 odd day, so Tuesday + 1 = Wednesday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t2-q25",
+      "typeId": "ccc-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If 1st Jan of a leap year is Wednesday, what day is 1st Jan of the next year?"
+      ],
+      "questionPrompt": "Select the day:",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Wednesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "A leap year has 2 odd days, so Wednesday + 2 = Friday.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q1",
+      "typeId": "ccc-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3×3 painted cube is cut into 27 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "-1",
+        "1",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=3: 0-face = (n−2)³ = 1, 1-face = 6(n−2)² = 6, 2-face = 12(n−2) = 12.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q2",
+      "typeId": "ccc-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4×4 painted cube is cut into 64 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 1 face painted?",
+      "options": [
+        "22",
+        "24",
+        "26",
+        "28"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=4: 0-face = (n−2)³ = 8, 1-face = 6(n−2)² = 24, 2-face = 12(n−2) = 24.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q3",
+      "typeId": "ccc-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5×5 painted cube is cut into 125 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 2 faces painted?",
+      "options": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=5: 0-face = (n−2)³ = 27, 1-face = 6(n−2)² = 54, 2-face = 12(n−2) = 36.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q4",
+      "typeId": "ccc-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 6×6×6 painted cube is cut into 216 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "62",
+        "64",
+        "66",
+        "68"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=6: 0-face = (n−2)³ = 64, 1-face = 6(n−2)² = 96, 2-face = 12(n−2) = 48.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q5",
+      "typeId": "ccc-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 7×7×7 painted cube is cut into 343 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 1 face painted?",
+      "options": [
+        "148",
+        "150",
+        "152",
+        "154"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=7: 0-face = (n−2)³ = 125, 1-face = 6(n−2)² = 150, 2-face = 12(n−2) = 60.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q6",
+      "typeId": "ccc-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3×3 painted cube is cut into 27 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 2 faces painted?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=3: 0-face = (n−2)³ = 1, 1-face = 6(n−2)² = 6, 2-face = 12(n−2) = 12.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q7",
+      "typeId": "ccc-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4×4 painted cube is cut into 64 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=4: 0-face = (n−2)³ = 8, 1-face = 6(n−2)² = 24, 2-face = 12(n−2) = 24.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q8",
+      "typeId": "ccc-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5×5 painted cube is cut into 125 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 1 face painted?",
+      "options": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=5: 0-face = (n−2)³ = 27, 1-face = 6(n−2)² = 54, 2-face = 12(n−2) = 36.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q9",
+      "typeId": "ccc-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 6×6×6 painted cube is cut into 216 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 2 faces painted?",
+      "options": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=6: 0-face = (n−2)³ = 64, 1-face = 6(n−2)² = 96, 2-face = 12(n−2) = 48.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q10",
+      "typeId": "ccc-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 7×7×7 painted cube is cut into 343 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "123",
+        "125",
+        "127",
+        "129"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=7: 0-face = (n−2)³ = 125, 1-face = 6(n−2)² = 150, 2-face = 12(n−2) = 60.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q11",
+      "typeId": "ccc-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3×3 painted cube is cut into 27 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 1 face painted?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=3: 0-face = (n−2)³ = 1, 1-face = 6(n−2)² = 6, 2-face = 12(n−2) = 12.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q12",
+      "typeId": "ccc-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4×4 painted cube is cut into 64 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 2 faces painted?",
+      "options": [
+        "22",
+        "24",
+        "26",
+        "28"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=4: 0-face = (n−2)³ = 8, 1-face = 6(n−2)² = 24, 2-face = 12(n−2) = 24.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q13",
+      "typeId": "ccc-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5×5 painted cube is cut into 125 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "25",
+        "27",
+        "29",
+        "31"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=5: 0-face = (n−2)³ = 27, 1-face = 6(n−2)² = 54, 2-face = 12(n−2) = 36.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q14",
+      "typeId": "ccc-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 6×6×6 painted cube is cut into 216 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 1 face painted?",
+      "options": [
+        "94",
+        "96",
+        "98",
+        "100"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=6: 0-face = (n−2)³ = 64, 1-face = 6(n−2)² = 96, 2-face = 12(n−2) = 48.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q15",
+      "typeId": "ccc-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 7×7×7 painted cube is cut into 343 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 2 faces painted?",
+      "options": [
+        "58",
+        "60",
+        "62",
+        "64"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=7: 0-face = (n−2)³ = 125, 1-face = 6(n−2)² = 150, 2-face = 12(n−2) = 60.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q16",
+      "typeId": "ccc-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3×3 painted cube is cut into 27 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "-1",
+        "1",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=3: 0-face = (n−2)³ = 1, 1-face = 6(n−2)² = 6, 2-face = 12(n−2) = 12.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q17",
+      "typeId": "ccc-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4×4 painted cube is cut into 64 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 1 face painted?",
+      "options": [
+        "22",
+        "24",
+        "26",
+        "28"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=4: 0-face = (n−2)³ = 8, 1-face = 6(n−2)² = 24, 2-face = 12(n−2) = 24.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q18",
+      "typeId": "ccc-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5×5 painted cube is cut into 125 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 2 faces painted?",
+      "options": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=5: 0-face = (n−2)³ = 27, 1-face = 6(n−2)² = 54, 2-face = 12(n−2) = 36.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q19",
+      "typeId": "ccc-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 6×6×6 painted cube is cut into 216 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "62",
+        "64",
+        "66",
+        "68"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=6: 0-face = (n−2)³ = 64, 1-face = 6(n−2)² = 96, 2-face = 12(n−2) = 48.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q20",
+      "typeId": "ccc-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 7×7×7 painted cube is cut into 343 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 1 face painted?",
+      "options": [
+        "148",
+        "150",
+        "152",
+        "154"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=7: 0-face = (n−2)³ = 125, 1-face = 6(n−2)² = 150, 2-face = 12(n−2) = 60.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q21",
+      "typeId": "ccc-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3×3 painted cube is cut into 27 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 2 faces painted?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=3: 0-face = (n−2)³ = 1, 1-face = 6(n−2)² = 6, 2-face = 12(n−2) = 12.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q22",
+      "typeId": "ccc-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4×4 painted cube is cut into 64 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=4: 0-face = (n−2)³ = 8, 1-face = 6(n−2)² = 24, 2-face = 12(n−2) = 24.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q23",
+      "typeId": "ccc-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5×5 painted cube is cut into 125 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 1 face painted?",
+      "options": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=5: 0-face = (n−2)³ = 27, 1-face = 6(n−2)² = 54, 2-face = 12(n−2) = 36.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q24",
+      "typeId": "ccc-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 6×6×6 painted cube is cut into 216 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have exactly 2 faces painted?",
+      "options": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=6: 0-face = (n−2)³ = 64, 1-face = 6(n−2)² = 96, 2-face = 12(n−2) = 48.",
+      "svgKind": "clock-cube"
+    },
+    {
+      "id": "ccc-t3-q25",
+      "typeId": "ccc-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 7×7×7 painted cube is cut into 343 unit cubes."
+      ],
+      "questionPrompt": "How many unit cubes have 0 faces painted?",
+      "options": [
+        "123",
+        "125",
+        "127",
+        "129"
+      ],
+      "correctIndex": 1,
+      "explanation": "For n=7: 0-face = (n−2)³ = 125, 1-face = 6(n−2)² = 150, 2-face = 12(n−2) = 60.",
+      "svgKind": "clock-cube"
+    }
+  ]
+}

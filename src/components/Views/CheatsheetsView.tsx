@@ -1,0 +1,171 @@
+import React, { useState } from 'react';
+import { FileSpreadsheet } from 'lucide-react';
+import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
+
+export const CheatsheetsView: React.FC = () => {
+  const [tab, setTab] = useState<'reasoning' | 'quant' | 'english'>('quant');
+
+  return (
+    <div className="space-y-6">
+      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
+        <div className="flex items-center gap-2 text-[11px] font-mono uppercase text-[var(--accent)]">
+          <FileSpreadsheet className="w-3.5 h-3.5" />
+          <span>High-Yield Reference &amp; Visual Blueprints</span>
+        </div>
+        <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
+          RQE Master Cheatsheets
+        </h1>
+        <SlidingSegmentedControl
+          layoutGroupId="cheatsheet-tab"
+          value={tab}
+          onChange={setTab}
+          options={[
+            { id: 'reasoning', label: 'Reasoning (R)' },
+            { id: 'quant', label: 'Quantitative (Q)' },
+            { id: 'english', label: 'English (E)' },
+          ]}
+        />
+      </div>
+
+      {tab === 'quant' && (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              Fraction ↔ Percentage Ladder (1/2 to 1/16)
+            </h2>
+            <div className="grid grid-cols-3 gap-2 font-mono text-xs">
+              {[
+                ['1/2', '50%'], ['1/3', '33.33%'], ['1/4', '25%'],
+                ['1/5', '20%'], ['1/6', '16.67%'], ['1/7', '14.28%'],
+                ['1/8', '12.5%'], ['1/9', '11.11%'], ['1/10', '10%'],
+                ['1/11', '9.09%'], ['1/12', '8.33%'], ['1/15', '6.67%'],
+                ['1/16', '6.25%'], ['3/8', '37.5%'], ['5/8', '62.5%'],
+              ].map(([f, p]) => (
+                <div key={f} className="p-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex justify-between">
+                  <span className="text-[var(--accent)] font-bold">{f}</span>
+                  <span className="text-[var(--text-primary)]">{p}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              Squares (11²–25²) &amp; Cubes (1³–12³)
+            </h2>
+            <div className="grid grid-cols-2 gap-2 font-mono text-xs">
+              <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1 text-[var(--text-secondary)]">
+                <div className="text-[10px] uppercase text-[var(--accent)] font-bold">Squares</div>
+                <div>11²=121 · 12²=144 · 13²=169</div>
+                <div>14²=196 · 15²=225 · 16²=256</div>
+                <div>17²=289 · 18²=324 · 19²=361</div>
+                <div>21²=441 · 23²=529 · 25²=625</div>
+              </div>
+              <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1 text-[var(--text-secondary)]">
+                <div className="text-[10px] uppercase text-[var(--accent)] font-bold">Cubes</div>
+                <div>2³=8 · 3³=27 · 4³=64</div>
+                <div>5³=125 · 6³=216 · 7³=343</div>
+                <div>8³=512 · 9³=729 · 10³=1000</div>
+                <div>11³=1331 · 12³=1728</div>
+              </div>
+            </div>
+          </div>
+
+          <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              Arithmetic, Algebra &amp; Mensuration Formulas
+            </h2>
+            <ul className="space-y-2 text-xs font-mono text-[var(--text-secondary)]">
+              <li>• CP / MP = (100 − D%) / (100 + P%)</li>
+              <li>• 2-Year CI − SI = P(R/100)² | 3-Year = P(R/100)²(3 + R/100)</li>
+              <li>• Avg Speed (equal dist) = 2uv / (u + v) | km/h × 5/18 = m/s</li>
+              <li>• x + 1/x = k ⇒ x² + 1/x² = k² − 2, x³ + 1/x³ = k³ − 3k</li>
+              <li>• Polygon Exterior = 360°/n | Diagonals = n(n − 3)/2</li>
+              <li>• Cylinder = πr²h | Cone = ⅓πr²h | Sphere = ⁴⁄₃πr³</li>
+            </ul>
+          </div>
+
+          <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              Geometry &amp; DI Quick Visual
+            </h2>
+            <SubjectConceptSVG svgKind="quant-geo" title="Geometry & DI Quick Reference" />
+          </div>
+        </div>
+      )}
+
+      {tab === 'reasoning' && (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              Syllogism 100-50 &amp; Either-Or Cheat Table
+            </h2>
+            <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed font-mono">
+              <li>• All A are B = (100, 50) | Some A are B = (50, 50)</li>
+              <li>• No A is B = (100, 100) | Some A not B = (50, 100)</li>
+              <li>• Only a few A are B = Some A are B + Some A are NOT B</li>
+              <li>• Only A are B = All B are A (B locked exclusively to A)</li>
+              <li>• Valid Either-Or: (Some + No) OR (All + Some Not same order)</li>
+              <li>• INVALID Either-Or: All + No (Always Neither!)</li>
+            </ul>
+          </div>
+
+          <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              Clocks, Calendars, Cubes &amp; EJOTY
+            </h2>
+            <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed font-mono">
+              <li>• Clock Angle: θ = |30H − 5.5M| (Mirror: 11:60 − T)</li>
+              <li>• Century Odd Days: 100→5, 200→3, 300→1, 400→0</li>
+              <li>• Painted Cube (n×n×n): 3-face=8, 2-face=12(n−2), 1-face=6(n−2)², 0-face=(n−2)³</li>
+              <li>• EJOTY = 5, 10, 15, 20, 25 | Opposite Pair Sum = 27</li>
+              <li>• Inequalities: Strict (&gt;) &gt; Inclusive (≥) &gt; Equal (=)</li>
+            </ul>
+          </div>
+
+          <SubjectConceptSVG svgKind="syl-type-4" title="Only a Few & Only Blueprint" />
+          <SubjectConceptSVG svgKind="seating-circular" title="Seating & Circular Rules" />
+        </div>
+      )}
+
+      {tab === 'english' && (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              Top 10 High-Frequency Grammar Rules
+            </h2>
+            <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed">
+              <li>1. <strong>One of the + Plural Noun + Singular Verb</strong>.</li>
+              <li>2. <strong>As well as / Along with</strong> → Verb agrees with 1st Subject.</li>
+              <li>3. <strong>Neither...nor / Either...or</strong> → Verb agrees with Nearest Subject.</li>
+              <li>4. <strong>No sooner ... than</strong>; <strong>Hardly / Scarcely ... when</strong>.</li>
+              <li>5. <strong>Senior / Junior / Prefer</strong> always take <strong>to</strong> (never than).</li>
+              <li>6. <strong>Lest</strong> is always followed by <strong>should</strong> (never "not").</li>
+              <li>7. <strong>A number of</strong> = Plural verb; <strong>The number of</strong> = Singular verb.</li>
+              <li>8. <strong>Type 3 Conditional</strong>: If + had + V3 ⇒ would have + V3.</li>
+              <li>9. <strong>Dangling Modifier</strong>: Doer of opening "-ing" phrase must touch the comma.</li>
+              <li>10. <strong>Drop Redundancies</strong>: return back, repeat again, revert back, cousin brother.</li>
+            </ul>
+          </div>
+
+          <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              Confusables, Roots &amp; Legal Maxims
+            </h2>
+            <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed font-mono">
+              <li>• Affect (Verb: influence) vs Effect (Noun: result)</li>
+              <li>• Disinterested (Impartial) vs Uninterested (Bored)</li>
+              <li>• Elicit (Draw out) vs Illicit (Illegal)</li>
+              <li>• Bona fide (Good faith) vs Mala fide (Bad faith)</li>
+              <li>• De facto (In fact) vs De jure (By law)</li>
+              <li>• Prima facie (At first sight) | Ultra vires (Beyond powers)</li>
+              <li>• Roots: Bene=Good, Mal=Bad, Chron=Time, Loq=Speak, Omni=All</li>
+            </ul>
+            <SubjectConceptSVG svgKind="english-pj" title="Para-Jumble & RC Structure" />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};

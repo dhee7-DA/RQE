@@ -1,0 +1,1430 @@
+{
+  "chapterId": "si-ci",
+  "mcqs": [
+    {
+      "id": "sici-t1-q1",
+      "typeId": "sici-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 4 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "22.5%",
+        "25%",
+        "27.5%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/4 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q2",
+      "typeId": "sici-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 3 times itself in 5 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "37.5%",
+        "40%",
+        "42.5%",
+        "45%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(2)/5 = 40%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q3",
+      "typeId": "sici-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 4 times itself in 8 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "35%",
+        "37.5%",
+        "40%",
+        "42.5%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(3)/8 = 37.5%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q4",
+      "typeId": "sici-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 10 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "7.5%",
+        "10%",
+        "12.5%",
+        "15%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/10 = 10%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q5",
+      "typeId": "sici-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 3 times itself in 20 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "7.5%",
+        "10%",
+        "12.5%",
+        "15%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(2)/20 = 10%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q6",
+      "typeId": "sici-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 4 times itself in 4 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "72.5%",
+        "75%",
+        "77.5%",
+        "80%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(3)/4 = 75%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q7",
+      "typeId": "sici-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 5 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "17.5%",
+        "20%",
+        "22.5%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/5 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q8",
+      "typeId": "sici-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 3 times itself in 8 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "22.5%",
+        "25%",
+        "27.5%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(2)/8 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q9",
+      "typeId": "sici-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 4 times itself in 10 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "27.5%",
+        "30%",
+        "32.5%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(3)/10 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q10",
+      "typeId": "sici-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 20 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "2.5%",
+        "5%",
+        "7.5%",
+        "10%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/20 = 5%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q11",
+      "typeId": "sici-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 3 times itself in 4 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "47.5%",
+        "50%",
+        "52.5%",
+        "55%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(2)/4 = 50%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q12",
+      "typeId": "sici-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 4 times itself in 5 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "57.5%",
+        "60%",
+        "62.5%",
+        "65%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(3)/5 = 60%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q13",
+      "typeId": "sici-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 8 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "10%",
+        "12.5%",
+        "15%",
+        "17.5%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/8 = 12.5%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q14",
+      "typeId": "sici-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 3 times itself in 10 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "17.5%",
+        "20%",
+        "22.5%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(2)/10 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q15",
+      "typeId": "sici-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 4 times itself in 20 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "12.5%",
+        "15%",
+        "17.5%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(3)/20 = 15%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q16",
+      "typeId": "sici-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 4 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "22.5%",
+        "25%",
+        "27.5%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/4 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q17",
+      "typeId": "sici-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 3 times itself in 5 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "37.5%",
+        "40%",
+        "42.5%",
+        "45%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(2)/5 = 40%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q18",
+      "typeId": "sici-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 4 times itself in 8 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "35%",
+        "37.5%",
+        "40%",
+        "42.5%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(3)/8 = 37.5%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q19",
+      "typeId": "sici-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 10 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "7.5%",
+        "10%",
+        "12.5%",
+        "15%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/10 = 10%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q20",
+      "typeId": "sici-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 3 times itself in 20 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "7.5%",
+        "10%",
+        "12.5%",
+        "15%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(2)/20 = 10%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q21",
+      "typeId": "sici-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 4 times itself in 4 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "72.5%",
+        "75%",
+        "77.5%",
+        "80%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(3)/4 = 75%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q22",
+      "typeId": "sici-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 5 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "17.5%",
+        "20%",
+        "22.5%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/5 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q23",
+      "typeId": "sici-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 3 times itself in 8 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "22.5%",
+        "25%",
+        "27.5%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(2)/8 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q24",
+      "typeId": "sici-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 4 times itself in 10 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "27.5%",
+        "30%",
+        "32.5%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(3)/10 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t1-q25",
+      "typeId": "sici-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A sum becomes 2 times itself in 20 years at Simple Interest."
+      ],
+      "questionPrompt": "Find the annual rate of interest:",
+      "options": [
+        "2.5%",
+        "5%",
+        "7.5%",
+        "10%"
+      ],
+      "correctIndex": 1,
+      "explanation": "R = 100(n − 1)/T = 100(1)/20 = 5%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q1",
+      "typeId": "sici-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 5% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "9.25%",
+        "10.25%",
+        "11.25%",
+        "12.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 10 + 0.25 = 10.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q2",
+      "typeId": "sici-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 10% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "20%",
+        "21%",
+        "22%",
+        "23%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 20 + 1 = 21%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q3",
+      "typeId": "sici-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 12% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "24.44%",
+        "25.44%",
+        "26.44%",
+        "27.44%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 24 + 1.44 = 25.44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q4",
+      "typeId": "sici-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 15% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "31.25%",
+        "32.25%",
+        "33.25%",
+        "34.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 30 + 2.25 = 32.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q5",
+      "typeId": "sici-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 20% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "43%",
+        "44%",
+        "45%",
+        "46%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 40 + 4 = 44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q6",
+      "typeId": "sici-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 5% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "9.25%",
+        "10.25%",
+        "11.25%",
+        "12.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 10 + 0.25 = 10.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q7",
+      "typeId": "sici-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 10% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "20%",
+        "21%",
+        "22%",
+        "23%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 20 + 1 = 21%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q8",
+      "typeId": "sici-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 12% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "24.44%",
+        "25.44%",
+        "26.44%",
+        "27.44%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 24 + 1.44 = 25.44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q9",
+      "typeId": "sici-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 15% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "31.25%",
+        "32.25%",
+        "33.25%",
+        "34.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 30 + 2.25 = 32.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q10",
+      "typeId": "sici-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 20% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "43%",
+        "44%",
+        "45%",
+        "46%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 40 + 4 = 44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q11",
+      "typeId": "sici-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 5% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "9.25%",
+        "10.25%",
+        "11.25%",
+        "12.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 10 + 0.25 = 10.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q12",
+      "typeId": "sici-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 10% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "20%",
+        "21%",
+        "22%",
+        "23%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 20 + 1 = 21%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q13",
+      "typeId": "sici-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 12% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "24.44%",
+        "25.44%",
+        "26.44%",
+        "27.44%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 24 + 1.44 = 25.44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q14",
+      "typeId": "sici-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 15% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "31.25%",
+        "32.25%",
+        "33.25%",
+        "34.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 30 + 2.25 = 32.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q15",
+      "typeId": "sici-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 20% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "43%",
+        "44%",
+        "45%",
+        "46%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 40 + 4 = 44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q16",
+      "typeId": "sici-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 5% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "9.25%",
+        "10.25%",
+        "11.25%",
+        "12.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 10 + 0.25 = 10.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q17",
+      "typeId": "sici-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 10% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "20%",
+        "21%",
+        "22%",
+        "23%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 20 + 1 = 21%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q18",
+      "typeId": "sici-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 12% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "24.44%",
+        "25.44%",
+        "26.44%",
+        "27.44%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 24 + 1.44 = 25.44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q19",
+      "typeId": "sici-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 15% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "31.25%",
+        "32.25%",
+        "33.25%",
+        "34.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 30 + 2.25 = 32.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q20",
+      "typeId": "sici-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 20% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "43%",
+        "44%",
+        "45%",
+        "46%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 40 + 4 = 44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q21",
+      "typeId": "sici-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 5% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "9.25%",
+        "10.25%",
+        "11.25%",
+        "12.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 10 + 0.25 = 10.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q22",
+      "typeId": "sici-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 10% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "20%",
+        "21%",
+        "22%",
+        "23%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 20 + 1 = 21%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q23",
+      "typeId": "sici-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 12% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "24.44%",
+        "25.44%",
+        "26.44%",
+        "27.44%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 24 + 1.44 = 25.44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q24",
+      "typeId": "sici-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 15% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "31.25%",
+        "32.25%",
+        "33.25%",
+        "34.25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 30 + 2.25 = 32.25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t2-q25",
+      "typeId": "sici-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the effective 2-year Compound Interest rate at 20% per annum compounded annually."
+      ],
+      "questionPrompt": "Select the effective rate %:",
+      "options": [
+        "43%",
+        "44%",
+        "45%",
+        "46%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effective 2-yr CI% = 2r + r²/100 = 40 + 4 = 44%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q1",
+      "typeId": "sici-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹5000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹25",
+        "₹50",
+        "₹75",
+        "₹100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 5000 × (10/100)² = ₹50.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q2",
+      "typeId": "sici-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹10000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹75",
+        "₹100",
+        "₹125",
+        "₹150"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 10000 × (10/100)² = ₹100.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q3",
+      "typeId": "sici-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹15000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹125",
+        "₹150",
+        "₹175",
+        "₹200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 15000 × (10/100)² = ₹150.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q4",
+      "typeId": "sici-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹20000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹175",
+        "₹200",
+        "₹225",
+        "₹250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 20000 × (10/100)² = ₹200.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q5",
+      "typeId": "sici-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹25000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹225",
+        "₹250",
+        "₹275",
+        "₹300"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 25000 × (10/100)² = ₹250.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q6",
+      "typeId": "sici-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹5000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹25",
+        "₹50",
+        "₹75",
+        "₹100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 5000 × (10/100)² = ₹50.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q7",
+      "typeId": "sici-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹10000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹75",
+        "₹100",
+        "₹125",
+        "₹150"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 10000 × (10/100)² = ₹100.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q8",
+      "typeId": "sici-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹15000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹125",
+        "₹150",
+        "₹175",
+        "₹200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 15000 × (10/100)² = ₹150.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q9",
+      "typeId": "sici-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹20000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹175",
+        "₹200",
+        "₹225",
+        "₹250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 20000 × (10/100)² = ₹200.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q10",
+      "typeId": "sici-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹25000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹225",
+        "₹250",
+        "₹275",
+        "₹300"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 25000 × (10/100)² = ₹250.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q11",
+      "typeId": "sici-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹5000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹25",
+        "₹50",
+        "₹75",
+        "₹100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 5000 × (10/100)² = ₹50.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q12",
+      "typeId": "sici-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹10000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹75",
+        "₹100",
+        "₹125",
+        "₹150"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 10000 × (10/100)² = ₹100.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q13",
+      "typeId": "sici-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹15000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹125",
+        "₹150",
+        "₹175",
+        "₹200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 15000 × (10/100)² = ₹150.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q14",
+      "typeId": "sici-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹20000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹175",
+        "₹200",
+        "₹225",
+        "₹250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 20000 × (10/100)² = ₹200.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q15",
+      "typeId": "sici-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹25000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹225",
+        "₹250",
+        "₹275",
+        "₹300"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 25000 × (10/100)² = ₹250.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q16",
+      "typeId": "sici-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹5000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹25",
+        "₹50",
+        "₹75",
+        "₹100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 5000 × (10/100)² = ₹50.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q17",
+      "typeId": "sici-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹10000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹75",
+        "₹100",
+        "₹125",
+        "₹150"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 10000 × (10/100)² = ₹100.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q18",
+      "typeId": "sici-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹15000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹125",
+        "₹150",
+        "₹175",
+        "₹200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 15000 × (10/100)² = ₹150.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q19",
+      "typeId": "sici-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹20000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹175",
+        "₹200",
+        "₹225",
+        "₹250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 20000 × (10/100)² = ₹200.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q20",
+      "typeId": "sici-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹25000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹225",
+        "₹250",
+        "₹275",
+        "₹300"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 25000 × (10/100)² = ₹250.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q21",
+      "typeId": "sici-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹5000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹25",
+        "₹50",
+        "₹75",
+        "₹100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 5000 × (10/100)² = ₹50.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q22",
+      "typeId": "sici-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹10000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹75",
+        "₹100",
+        "₹125",
+        "₹150"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 10000 × (10/100)² = ₹100.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q23",
+      "typeId": "sici-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹15000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹125",
+        "₹150",
+        "₹175",
+        "₹200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 15000 × (10/100)² = ₹150.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q24",
+      "typeId": "sici-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹20000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹175",
+        "₹200",
+        "₹225",
+        "₹250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 20000 × (10/100)² = ₹200.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "sici-t3-q25",
+      "typeId": "sici-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the difference between CI and SI on ₹25000 at 10% p.a. for 2 years."
+      ],
+      "questionPrompt": "Select the difference (in ₹):",
+      "options": [
+        "₹225",
+        "₹250",
+        "₹275",
+        "₹300"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diff₂ = P(R/100)² = 25000 × (10/100)² = ₹250.",
+      "svgKind": "quant-bar"
+    }
+  ]
+}

@@ -1,0 +1,1430 @@
+{
+  "chapterId": "data-interpretation",
+  "mcqs": [
+    {
+      "id": "di-t1-q1",
+      "typeId": "di-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹200 Cr in 2024 to ₹220 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(220 − 200) / 200] × 100 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q2",
+      "typeId": "di-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹250 Cr in 2024 to ₹288 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(288 − 250) / 250] × 100 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q3",
+      "typeId": "di-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹300 Cr in 2024 to ₹360 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(360 − 300) / 300] × 100 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q4",
+      "typeId": "di-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹350 Cr in 2024 to ₹438 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(438 − 350) / 350] × 100 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q5",
+      "typeId": "di-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹400 Cr in 2024 to ₹440 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(440 − 400) / 400] × 100 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q6",
+      "typeId": "di-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹200 Cr in 2024 to ₹230 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(230 − 200) / 200] × 100 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q7",
+      "typeId": "di-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹250 Cr in 2024 to ₹300 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(300 − 250) / 250] × 100 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q8",
+      "typeId": "di-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹300 Cr in 2024 to ₹375 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(375 − 300) / 300] × 100 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q9",
+      "typeId": "di-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹350 Cr in 2024 to ₹385 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(385 − 350) / 350] × 100 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q10",
+      "typeId": "di-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹400 Cr in 2024 to ₹460 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(460 − 400) / 400] × 100 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q11",
+      "typeId": "di-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹200 Cr in 2024 to ₹240 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(240 − 200) / 200] × 100 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q12",
+      "typeId": "di-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹250 Cr in 2024 to ₹313 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(313 − 250) / 250] × 100 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q13",
+      "typeId": "di-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹300 Cr in 2024 to ₹330 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(330 − 300) / 300] × 100 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q14",
+      "typeId": "di-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹350 Cr in 2024 to ₹402 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(402 − 350) / 350] × 100 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q15",
+      "typeId": "di-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹400 Cr in 2024 to ₹480 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(480 − 400) / 400] × 100 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q16",
+      "typeId": "di-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹200 Cr in 2024 to ₹250 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(250 − 200) / 200] × 100 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q17",
+      "typeId": "di-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹250 Cr in 2024 to ₹275 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(275 − 250) / 250] × 100 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q18",
+      "typeId": "di-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹300 Cr in 2024 to ₹345 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(345 − 300) / 300] × 100 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q19",
+      "typeId": "di-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹350 Cr in 2024 to ₹420 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(420 − 350) / 350] × 100 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q20",
+      "typeId": "di-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹400 Cr in 2024 to ₹500 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(500 − 400) / 400] × 100 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q21",
+      "typeId": "di-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹200 Cr in 2024 to ₹220 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(220 − 200) / 200] × 100 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q22",
+      "typeId": "di-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹250 Cr in 2024 to ₹288 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(288 − 250) / 250] × 100 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q23",
+      "typeId": "di-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹300 Cr in 2024 to ₹360 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(360 − 300) / 300] × 100 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q24",
+      "typeId": "di-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹350 Cr in 2024 to ₹438 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(438 − 350) / 350] × 100 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t1-q25",
+      "typeId": "di-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Company revenue grew from ₹400 Cr in 2024 to ₹440 Cr in 2025."
+      ],
+      "questionPrompt": "Find the percentage growth:",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% Growth = [(440 − 400) / 400] × 100 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q1",
+      "typeId": "di-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 36°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (36° / 360°) × 100 = 36 / 3.6 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q2",
+      "typeId": "di-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 54°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (54° / 360°) × 100 = 54 / 3.6 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q3",
+      "typeId": "di-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 72°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (72° / 360°) × 100 = 72 / 3.6 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q4",
+      "typeId": "di-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 90°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (90° / 360°) × 100 = 90 / 3.6 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q5",
+      "typeId": "di-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 108°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (108° / 360°) × 100 = 108 / 3.6 = 30%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q6",
+      "typeId": "di-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 144°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (144° / 360°) × 100 = 144 / 3.6 = 40%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q7",
+      "typeId": "di-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 36°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (36° / 360°) × 100 = 36 / 3.6 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q8",
+      "typeId": "di-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 54°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (54° / 360°) × 100 = 54 / 3.6 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q9",
+      "typeId": "di-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 72°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (72° / 360°) × 100 = 72 / 3.6 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q10",
+      "typeId": "di-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 90°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (90° / 360°) × 100 = 90 / 3.6 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q11",
+      "typeId": "di-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 108°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (108° / 360°) × 100 = 108 / 3.6 = 30%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q12",
+      "typeId": "di-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 144°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (144° / 360°) × 100 = 144 / 3.6 = 40%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q13",
+      "typeId": "di-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 36°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (36° / 360°) × 100 = 36 / 3.6 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q14",
+      "typeId": "di-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 54°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (54° / 360°) × 100 = 54 / 3.6 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q15",
+      "typeId": "di-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 72°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (72° / 360°) × 100 = 72 / 3.6 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q16",
+      "typeId": "di-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 90°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (90° / 360°) × 100 = 90 / 3.6 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q17",
+      "typeId": "di-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 108°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (108° / 360°) × 100 = 108 / 3.6 = 30%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q18",
+      "typeId": "di-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 144°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (144° / 360°) × 100 = 144 / 3.6 = 40%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q19",
+      "typeId": "di-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 36°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (36° / 360°) × 100 = 36 / 3.6 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q20",
+      "typeId": "di-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 54°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (54° / 360°) × 100 = 54 / 3.6 = 15%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q21",
+      "typeId": "di-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 72°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (72° / 360°) × 100 = 72 / 3.6 = 20%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q22",
+      "typeId": "di-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 90°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (90° / 360°) × 100 = 90 / 3.6 = 25%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q23",
+      "typeId": "di-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 108°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (108° / 360°) × 100 = 108 / 3.6 = 30%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q24",
+      "typeId": "di-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 144°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (144° / 360°) × 100 = 144 / 3.6 = 40%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t2-q25",
+      "typeId": "di-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a pie chart, the central angle for Education is 36°."
+      ],
+      "questionPrompt": "What percentage of total budget does Education represent?",
+      "options": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "% = (36° / 360°) × 100 = 36 / 3.6 = 10%.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q1",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 400 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "140",
+        "160",
+        "180",
+        "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 240 (50% = 120), Girls = 160 (25% = 40). Total = 160.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q2",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 500 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "180",
+        "200",
+        "220",
+        "240"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 300 (50% = 150), Girls = 200 (25% = 50). Total = 200.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q3",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 600 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "220",
+        "240",
+        "260",
+        "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 360 (50% = 180), Girls = 240 (25% = 60). Total = 240.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q4",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 700 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "260",
+        "280",
+        "300",
+        "320"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 420 (50% = 210), Girls = 280 (25% = 70). Total = 280.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q5",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 400 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "140",
+        "160",
+        "180",
+        "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 240 (50% = 120), Girls = 160 (25% = 40). Total = 160.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q6",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 500 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "180",
+        "200",
+        "220",
+        "240"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 300 (50% = 150), Girls = 200 (25% = 50). Total = 200.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q7",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 600 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "220",
+        "240",
+        "260",
+        "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 360 (50% = 180), Girls = 240 (25% = 60). Total = 240.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q8",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 700 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "260",
+        "280",
+        "300",
+        "320"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 420 (50% = 210), Girls = 280 (25% = 70). Total = 280.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q9",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 400 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "140",
+        "160",
+        "180",
+        "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 240 (50% = 120), Girls = 160 (25% = 40). Total = 160.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q10",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 500 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "180",
+        "200",
+        "220",
+        "240"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 300 (50% = 150), Girls = 200 (25% = 50). Total = 200.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q11",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 600 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "220",
+        "240",
+        "260",
+        "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 360 (50% = 180), Girls = 240 (25% = 60). Total = 240.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q12",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 700 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "260",
+        "280",
+        "300",
+        "320"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 420 (50% = 210), Girls = 280 (25% = 70). Total = 280.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q13",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 400 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "140",
+        "160",
+        "180",
+        "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 240 (50% = 120), Girls = 160 (25% = 40). Total = 160.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q14",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 500 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "180",
+        "200",
+        "220",
+        "240"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 300 (50% = 150), Girls = 200 (25% = 50). Total = 200.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q15",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 600 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "220",
+        "240",
+        "260",
+        "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 360 (50% = 180), Girls = 240 (25% = 60). Total = 240.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q16",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 700 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "260",
+        "280",
+        "300",
+        "320"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 420 (50% = 210), Girls = 280 (25% = 70). Total = 280.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q17",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 400 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "140",
+        "160",
+        "180",
+        "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 240 (50% = 120), Girls = 160 (25% = 40). Total = 160.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q18",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 500 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "180",
+        "200",
+        "220",
+        "240"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 300 (50% = 150), Girls = 200 (25% = 50). Total = 200.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q19",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 600 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "220",
+        "240",
+        "260",
+        "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 360 (50% = 180), Girls = 240 (25% = 60). Total = 240.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q20",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 700 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "260",
+        "280",
+        "300",
+        "320"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 420 (50% = 210), Girls = 280 (25% = 70). Total = 280.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q21",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 400 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "140",
+        "160",
+        "180",
+        "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 240 (50% = 120), Girls = 160 (25% = 40). Total = 160.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q22",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 500 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "180",
+        "200",
+        "220",
+        "240"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 300 (50% = 150), Girls = 200 (25% = 50). Total = 200.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q23",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 600 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "220",
+        "240",
+        "260",
+        "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 360 (50% = 180), Girls = 240 (25% = 60). Total = 240.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q24",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 700 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "260",
+        "280",
+        "300",
+        "320"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 420 (50% = 210), Girls = 280 (25% = 70). Total = 280.",
+      "svgKind": "quant-di"
+    },
+    {
+      "id": "di-t3-q25",
+      "typeId": "di-type-3",
+      "examTag": "CLAT QT / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Caselet: Of 400 students, 60% are boys. 50% of boys and 25% of girls play chess."
+      ],
+      "questionPrompt": "How many total students play chess?",
+      "options": [
+        "140",
+        "160",
+        "180",
+        "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boys = 240 (50% = 120), Girls = 160 (25% = 40). Total = 160.",
+      "svgKind": "quant-di"
+    }
+  ]
+}

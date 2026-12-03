@@ -1,0 +1,1430 @@
+{
+  "chapterId": "sva-tenses-modifiers",
+  "mcqs": [
+    {
+      "id": "sva-t1-q1",
+      "typeId": "sva-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q2",
+      "typeId": "sva-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q3",
+      "typeId": "sva-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q4",
+      "typeId": "sva-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q5",
+      "typeId": "sva-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q6",
+      "typeId": "sva-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q7",
+      "typeId": "sva-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q8",
+      "typeId": "sva-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q9",
+      "typeId": "sva-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q10",
+      "typeId": "sva-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q11",
+      "typeId": "sva-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q12",
+      "typeId": "sva-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q13",
+      "typeId": "sva-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q14",
+      "typeId": "sva-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q15",
+      "typeId": "sva-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q16",
+      "typeId": "sva-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q17",
+      "typeId": "sva-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q18",
+      "typeId": "sva-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q19",
+      "typeId": "sva-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q20",
+      "typeId": "sva-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q21",
+      "typeId": "sva-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q22",
+      "typeId": "sva-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q23",
+      "typeId": "sva-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q24",
+      "typeId": "sva-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The number of applicants _____ risen sharply this year.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"The number of\" is always singular ⇒ \"has\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t1-q25",
+      "typeId": "sva-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"The manager, as well as the clerks, _____ attending the briefing.\""
+      ],
+      "questionPrompt": "Choose the correct verb:",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"as well as\" agrees with the 1st subject (\"The manager\" = singular) ⇒ \"is\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q1",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q2",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q3",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q4",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q5",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q6",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q7",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q8",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q9",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q10",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q11",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q12",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q13",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q14",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q15",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q16",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q17",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q18",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q19",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q20",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q21",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q22",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q23",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q24",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t2-q25",
+      "typeId": "sva-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"If she had left ten minutes earlier, she _____ the flight.\""
+      ],
+      "questionPrompt": "Complete the Type 3 conditional:",
+      "options": [
+        "would have caught",
+        "will catch",
+        "would catch",
+        "caught"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + had + V3 ⇒ would have + V3 (\"would have caught\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q1",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q2",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q3",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q4",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q5",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q6",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q7",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q8",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q9",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q10",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q11",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q12",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q13",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q14",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q15",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q16",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q17",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q18",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q19",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q20",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q21",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q22",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q23",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q24",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "sva-t3-q25",
+      "typeId": "sva-type-3",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Fix the dangling modifier: \"Walking through the museum, the ancient sculptures amazed us.\""
+      ],
+      "questionPrompt": "Select the error-free revision:",
+      "options": [
+        "Walking through the museum, we were amazed by the ancient sculptures.",
+        "Walking through the museum, the sculptures amazed.",
+        "Amazed, the museum walked through us.",
+        "No correction needed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The doer of \"Walking\" (\"we\") must appear immediately after the comma.",
+      "svgKind": "english-grammar"
+    }
+  ]
+}

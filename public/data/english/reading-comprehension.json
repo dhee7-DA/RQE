@@ -1,0 +1,1430 @@
+{
+  "chapterId": "reading-comprehension",
+  "mcqs": [
+    {
+      "id": "rc-t1-q1",
+      "typeId": "rc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored wide highways for urban transit. However, recent evidence shows pedestrian lanes and metro rail can cut emissions and boost local commerce.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older wide highways with newer pedestrian lanes and metro rail that cut emissions and boost local commerce",
+        "To argue that wide highways have zero drawbacks",
+        "To list historical dates unrelated to urban transit",
+        "To claim pedestrian lanes and metro rail are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from wide highways to pedestrian lanes and metro rail as a better way to cut emissions and boost local commerce.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q2",
+      "typeId": "rc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored printed-only archives for public libraries. However, recent evidence shows digital learning hubs can bridge the rural literacy gap.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older printed-only archives with newer digital learning hubs that bridge the rural literacy gap",
+        "To argue that printed-only archives have zero drawbacks",
+        "To list historical dates unrelated to public libraries",
+        "To claim digital learning hubs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from printed-only archives to digital learning hubs as a better way to bridge the rural literacy gap.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q3",
+      "typeId": "rc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored routine over-prescription for antibiotics. However, recent evidence shows targeted stewardship programs can slow antimicrobial resistance.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older routine over-prescription with newer targeted stewardship programs that slow antimicrobial resistance",
+        "To argue that routine over-prescription have zero drawbacks",
+        "To list historical dates unrelated to antibiotics",
+        "To claim targeted stewardship programs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from routine over-prescription to targeted stewardship programs as a better way to slow antimicrobial resistance.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q4",
+      "typeId": "rc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored coastal concrete walls for mangrove forests. However, recent evidence shows natural mangrove restoration can absorb storm surges sustainably.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older coastal concrete walls with newer natural mangrove restoration that absorb storm surges sustainably",
+        "To argue that coastal concrete walls have zero drawbacks",
+        "To list historical dates unrelated to mangrove forests",
+        "To claim natural mangrove restoration are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from coastal concrete walls to natural mangrove restoration as a better way to absorb storm surges sustainably.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q5",
+      "typeId": "rc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored centralized coal plants for microgrids. However, recent evidence shows decentralized solar microgrids can deliver reliable village electricity.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older centralized coal plants with newer decentralized solar microgrids that deliver reliable village electricity",
+        "To argue that centralized coal plants have zero drawbacks",
+        "To list historical dates unrelated to microgrids",
+        "To claim decentralized solar microgrids are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from centralized coal plants to decentralized solar microgrids as a better way to deliver reliable village electricity.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q6",
+      "typeId": "rc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored wide highways for urban transit. However, recent evidence shows pedestrian lanes and metro rail can cut emissions and boost local commerce.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older wide highways with newer pedestrian lanes and metro rail that cut emissions and boost local commerce",
+        "To argue that wide highways have zero drawbacks",
+        "To list historical dates unrelated to urban transit",
+        "To claim pedestrian lanes and metro rail are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from wide highways to pedestrian lanes and metro rail as a better way to cut emissions and boost local commerce.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q7",
+      "typeId": "rc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored printed-only archives for public libraries. However, recent evidence shows digital learning hubs can bridge the rural literacy gap.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older printed-only archives with newer digital learning hubs that bridge the rural literacy gap",
+        "To argue that printed-only archives have zero drawbacks",
+        "To list historical dates unrelated to public libraries",
+        "To claim digital learning hubs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from printed-only archives to digital learning hubs as a better way to bridge the rural literacy gap.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q8",
+      "typeId": "rc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored routine over-prescription for antibiotics. However, recent evidence shows targeted stewardship programs can slow antimicrobial resistance.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older routine over-prescription with newer targeted stewardship programs that slow antimicrobial resistance",
+        "To argue that routine over-prescription have zero drawbacks",
+        "To list historical dates unrelated to antibiotics",
+        "To claim targeted stewardship programs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from routine over-prescription to targeted stewardship programs as a better way to slow antimicrobial resistance.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q9",
+      "typeId": "rc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored coastal concrete walls for mangrove forests. However, recent evidence shows natural mangrove restoration can absorb storm surges sustainably.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older coastal concrete walls with newer natural mangrove restoration that absorb storm surges sustainably",
+        "To argue that coastal concrete walls have zero drawbacks",
+        "To list historical dates unrelated to mangrove forests",
+        "To claim natural mangrove restoration are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from coastal concrete walls to natural mangrove restoration as a better way to absorb storm surges sustainably.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q10",
+      "typeId": "rc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored centralized coal plants for microgrids. However, recent evidence shows decentralized solar microgrids can deliver reliable village electricity.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older centralized coal plants with newer decentralized solar microgrids that deliver reliable village electricity",
+        "To argue that centralized coal plants have zero drawbacks",
+        "To list historical dates unrelated to microgrids",
+        "To claim decentralized solar microgrids are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from centralized coal plants to decentralized solar microgrids as a better way to deliver reliable village electricity.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q11",
+      "typeId": "rc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored wide highways for urban transit. However, recent evidence shows pedestrian lanes and metro rail can cut emissions and boost local commerce.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older wide highways with newer pedestrian lanes and metro rail that cut emissions and boost local commerce",
+        "To argue that wide highways have zero drawbacks",
+        "To list historical dates unrelated to urban transit",
+        "To claim pedestrian lanes and metro rail are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from wide highways to pedestrian lanes and metro rail as a better way to cut emissions and boost local commerce.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q12",
+      "typeId": "rc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored printed-only archives for public libraries. However, recent evidence shows digital learning hubs can bridge the rural literacy gap.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older printed-only archives with newer digital learning hubs that bridge the rural literacy gap",
+        "To argue that printed-only archives have zero drawbacks",
+        "To list historical dates unrelated to public libraries",
+        "To claim digital learning hubs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from printed-only archives to digital learning hubs as a better way to bridge the rural literacy gap.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q13",
+      "typeId": "rc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored routine over-prescription for antibiotics. However, recent evidence shows targeted stewardship programs can slow antimicrobial resistance.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older routine over-prescription with newer targeted stewardship programs that slow antimicrobial resistance",
+        "To argue that routine over-prescription have zero drawbacks",
+        "To list historical dates unrelated to antibiotics",
+        "To claim targeted stewardship programs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from routine over-prescription to targeted stewardship programs as a better way to slow antimicrobial resistance.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q14",
+      "typeId": "rc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored coastal concrete walls for mangrove forests. However, recent evidence shows natural mangrove restoration can absorb storm surges sustainably.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older coastal concrete walls with newer natural mangrove restoration that absorb storm surges sustainably",
+        "To argue that coastal concrete walls have zero drawbacks",
+        "To list historical dates unrelated to mangrove forests",
+        "To claim natural mangrove restoration are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from coastal concrete walls to natural mangrove restoration as a better way to absorb storm surges sustainably.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q15",
+      "typeId": "rc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored centralized coal plants for microgrids. However, recent evidence shows decentralized solar microgrids can deliver reliable village electricity.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older centralized coal plants with newer decentralized solar microgrids that deliver reliable village electricity",
+        "To argue that centralized coal plants have zero drawbacks",
+        "To list historical dates unrelated to microgrids",
+        "To claim decentralized solar microgrids are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from centralized coal plants to decentralized solar microgrids as a better way to deliver reliable village electricity.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q16",
+      "typeId": "rc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored wide highways for urban transit. However, recent evidence shows pedestrian lanes and metro rail can cut emissions and boost local commerce.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older wide highways with newer pedestrian lanes and metro rail that cut emissions and boost local commerce",
+        "To argue that wide highways have zero drawbacks",
+        "To list historical dates unrelated to urban transit",
+        "To claim pedestrian lanes and metro rail are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from wide highways to pedestrian lanes and metro rail as a better way to cut emissions and boost local commerce.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q17",
+      "typeId": "rc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored printed-only archives for public libraries. However, recent evidence shows digital learning hubs can bridge the rural literacy gap.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older printed-only archives with newer digital learning hubs that bridge the rural literacy gap",
+        "To argue that printed-only archives have zero drawbacks",
+        "To list historical dates unrelated to public libraries",
+        "To claim digital learning hubs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from printed-only archives to digital learning hubs as a better way to bridge the rural literacy gap.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q18",
+      "typeId": "rc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored routine over-prescription for antibiotics. However, recent evidence shows targeted stewardship programs can slow antimicrobial resistance.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older routine over-prescription with newer targeted stewardship programs that slow antimicrobial resistance",
+        "To argue that routine over-prescription have zero drawbacks",
+        "To list historical dates unrelated to antibiotics",
+        "To claim targeted stewardship programs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from routine over-prescription to targeted stewardship programs as a better way to slow antimicrobial resistance.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q19",
+      "typeId": "rc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored coastal concrete walls for mangrove forests. However, recent evidence shows natural mangrove restoration can absorb storm surges sustainably.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older coastal concrete walls with newer natural mangrove restoration that absorb storm surges sustainably",
+        "To argue that coastal concrete walls have zero drawbacks",
+        "To list historical dates unrelated to mangrove forests",
+        "To claim natural mangrove restoration are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from coastal concrete walls to natural mangrove restoration as a better way to absorb storm surges sustainably.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q20",
+      "typeId": "rc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored centralized coal plants for microgrids. However, recent evidence shows decentralized solar microgrids can deliver reliable village electricity.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older centralized coal plants with newer decentralized solar microgrids that deliver reliable village electricity",
+        "To argue that centralized coal plants have zero drawbacks",
+        "To list historical dates unrelated to microgrids",
+        "To claim decentralized solar microgrids are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from centralized coal plants to decentralized solar microgrids as a better way to deliver reliable village electricity.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q21",
+      "typeId": "rc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored wide highways for urban transit. However, recent evidence shows pedestrian lanes and metro rail can cut emissions and boost local commerce.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older wide highways with newer pedestrian lanes and metro rail that cut emissions and boost local commerce",
+        "To argue that wide highways have zero drawbacks",
+        "To list historical dates unrelated to urban transit",
+        "To claim pedestrian lanes and metro rail are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from wide highways to pedestrian lanes and metro rail as a better way to cut emissions and boost local commerce.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q22",
+      "typeId": "rc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored printed-only archives for public libraries. However, recent evidence shows digital learning hubs can bridge the rural literacy gap.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older printed-only archives with newer digital learning hubs that bridge the rural literacy gap",
+        "To argue that printed-only archives have zero drawbacks",
+        "To list historical dates unrelated to public libraries",
+        "To claim digital learning hubs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from printed-only archives to digital learning hubs as a better way to bridge the rural literacy gap.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q23",
+      "typeId": "rc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored routine over-prescription for antibiotics. However, recent evidence shows targeted stewardship programs can slow antimicrobial resistance.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older routine over-prescription with newer targeted stewardship programs that slow antimicrobial resistance",
+        "To argue that routine over-prescription have zero drawbacks",
+        "To list historical dates unrelated to antibiotics",
+        "To claim targeted stewardship programs are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from routine over-prescription to targeted stewardship programs as a better way to slow antimicrobial resistance.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q24",
+      "typeId": "rc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored coastal concrete walls for mangrove forests. However, recent evidence shows natural mangrove restoration can absorb storm surges sustainably.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older coastal concrete walls with newer natural mangrove restoration that absorb storm surges sustainably",
+        "To argue that coastal concrete walls have zero drawbacks",
+        "To list historical dates unrelated to mangrove forests",
+        "To claim natural mangrove restoration are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from coastal concrete walls to natural mangrove restoration as a better way to absorb storm surges sustainably.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t1-q25",
+      "typeId": "rc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Passage: \"Historically, planners favored centralized coal plants for microgrids. However, recent evidence shows decentralized solar microgrids can deliver reliable village electricity.\""
+      ],
+      "questionPrompt": "What is the primary purpose of this passage?",
+      "options": [
+        "To contrast older centralized coal plants with newer decentralized solar microgrids that deliver reliable village electricity",
+        "To argue that centralized coal plants have zero drawbacks",
+        "To list historical dates unrelated to microgrids",
+        "To claim decentralized solar microgrids are impossible to fund"
+      ],
+      "correctIndex": 0,
+      "explanation": "The contrast pivot \"However\" shifts from centralized coal plants to decentralized solar microgrids as a better way to deliver reliable village electricity.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q1",
+      "typeId": "rc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although pedestrian lanes and metro rail help cut emissions and boost local commerce, without community training, maintenance of urban transit often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of pedestrian lanes and metro rail alone is insufficient for long-term urban transit success without training.",
+        "pedestrian lanes and metro rail always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained urban transit."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q2",
+      "typeId": "rc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although digital learning hubs help bridge the rural literacy gap, without community training, maintenance of public libraries often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of digital learning hubs alone is insufficient for long-term public libraries success without training.",
+        "digital learning hubs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q3",
+      "typeId": "rc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although targeted stewardship programs help slow antimicrobial resistance, without community training, maintenance of antibiotics often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of targeted stewardship programs alone is insufficient for long-term antibiotics success without training.",
+        "targeted stewardship programs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained antibiotics."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q4",
+      "typeId": "rc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although natural mangrove restoration help absorb storm surges sustainably, without community training, maintenance of mangrove forests often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of natural mangrove restoration alone is insufficient for long-term mangrove forests success without training.",
+        "natural mangrove restoration always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained mangrove forests."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q5",
+      "typeId": "rc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although decentralized solar microgrids help deliver reliable village electricity, without community training, maintenance of microgrids often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of decentralized solar microgrids alone is insufficient for long-term microgrids success without training.",
+        "decentralized solar microgrids always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained microgrids."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q6",
+      "typeId": "rc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although pedestrian lanes and metro rail help cut emissions and boost local commerce, without community training, maintenance of urban transit often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of pedestrian lanes and metro rail alone is insufficient for long-term urban transit success without training.",
+        "pedestrian lanes and metro rail always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained urban transit."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q7",
+      "typeId": "rc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although digital learning hubs help bridge the rural literacy gap, without community training, maintenance of public libraries often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of digital learning hubs alone is insufficient for long-term public libraries success without training.",
+        "digital learning hubs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q8",
+      "typeId": "rc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although targeted stewardship programs help slow antimicrobial resistance, without community training, maintenance of antibiotics often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of targeted stewardship programs alone is insufficient for long-term antibiotics success without training.",
+        "targeted stewardship programs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained antibiotics."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q9",
+      "typeId": "rc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although natural mangrove restoration help absorb storm surges sustainably, without community training, maintenance of mangrove forests often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of natural mangrove restoration alone is insufficient for long-term mangrove forests success without training.",
+        "natural mangrove restoration always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained mangrove forests."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q10",
+      "typeId": "rc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although decentralized solar microgrids help deliver reliable village electricity, without community training, maintenance of microgrids often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of decentralized solar microgrids alone is insufficient for long-term microgrids success without training.",
+        "decentralized solar microgrids always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained microgrids."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q11",
+      "typeId": "rc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although pedestrian lanes and metro rail help cut emissions and boost local commerce, without community training, maintenance of urban transit often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of pedestrian lanes and metro rail alone is insufficient for long-term urban transit success without training.",
+        "pedestrian lanes and metro rail always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained urban transit."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q12",
+      "typeId": "rc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although digital learning hubs help bridge the rural literacy gap, without community training, maintenance of public libraries often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of digital learning hubs alone is insufficient for long-term public libraries success without training.",
+        "digital learning hubs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q13",
+      "typeId": "rc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although targeted stewardship programs help slow antimicrobial resistance, without community training, maintenance of antibiotics often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of targeted stewardship programs alone is insufficient for long-term antibiotics success without training.",
+        "targeted stewardship programs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained antibiotics."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q14",
+      "typeId": "rc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although natural mangrove restoration help absorb storm surges sustainably, without community training, maintenance of mangrove forests often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of natural mangrove restoration alone is insufficient for long-term mangrove forests success without training.",
+        "natural mangrove restoration always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained mangrove forests."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q15",
+      "typeId": "rc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although decentralized solar microgrids help deliver reliable village electricity, without community training, maintenance of microgrids often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of decentralized solar microgrids alone is insufficient for long-term microgrids success without training.",
+        "decentralized solar microgrids always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained microgrids."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q16",
+      "typeId": "rc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although pedestrian lanes and metro rail help cut emissions and boost local commerce, without community training, maintenance of urban transit often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of pedestrian lanes and metro rail alone is insufficient for long-term urban transit success without training.",
+        "pedestrian lanes and metro rail always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained urban transit."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q17",
+      "typeId": "rc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although digital learning hubs help bridge the rural literacy gap, without community training, maintenance of public libraries often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of digital learning hubs alone is insufficient for long-term public libraries success without training.",
+        "digital learning hubs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q18",
+      "typeId": "rc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although targeted stewardship programs help slow antimicrobial resistance, without community training, maintenance of antibiotics often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of targeted stewardship programs alone is insufficient for long-term antibiotics success without training.",
+        "targeted stewardship programs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained antibiotics."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q19",
+      "typeId": "rc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although natural mangrove restoration help absorb storm surges sustainably, without community training, maintenance of mangrove forests often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of natural mangrove restoration alone is insufficient for long-term mangrove forests success without training.",
+        "natural mangrove restoration always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained mangrove forests."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q20",
+      "typeId": "rc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although decentralized solar microgrids help deliver reliable village electricity, without community training, maintenance of microgrids often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of decentralized solar microgrids alone is insufficient for long-term microgrids success without training.",
+        "decentralized solar microgrids always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained microgrids."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q21",
+      "typeId": "rc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although pedestrian lanes and metro rail help cut emissions and boost local commerce, without community training, maintenance of urban transit often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of pedestrian lanes and metro rail alone is insufficient for long-term urban transit success without training.",
+        "pedestrian lanes and metro rail always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained urban transit."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q22",
+      "typeId": "rc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although digital learning hubs help bridge the rural literacy gap, without community training, maintenance of public libraries often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of digital learning hubs alone is insufficient for long-term public libraries success without training.",
+        "digital learning hubs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q23",
+      "typeId": "rc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although targeted stewardship programs help slow antimicrobial resistance, without community training, maintenance of antibiotics often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of targeted stewardship programs alone is insufficient for long-term antibiotics success without training.",
+        "targeted stewardship programs always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained antibiotics."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q24",
+      "typeId": "rc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although natural mangrove restoration help absorb storm surges sustainably, without community training, maintenance of mangrove forests often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of natural mangrove restoration alone is insufficient for long-term mangrove forests success without training.",
+        "natural mangrove restoration always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained mangrove forests."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t2-q25",
+      "typeId": "rc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Passage: \"Although decentralized solar microgrids help deliver reliable village electricity, without community training, maintenance of microgrids often stalls within two years.\""
+      ],
+      "questionPrompt": "Which inference is most logically supported?",
+      "options": [
+        "Technical deployment of decentralized solar microgrids alone is insufficient for long-term microgrids success without training.",
+        "decentralized solar microgrids always fail within two months.",
+        "Training guarantees 100% zero maintenance cost forever.",
+        "No community has ever maintained microgrids."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 is a direct 1-step deduction from \"without community training, maintenance stalls\"; the other options use unsupported extremes (\"always\", \"100%\", \"no community\").",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q1",
+      "typeId": "rc-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The results are promising, though funding gaps remain.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Pragmatic & Balanced",
+        "Furious",
+        "Sarcastic",
+        "Dogmatic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The results are promising, though funding gaps remain.\" directly reflect a Pragmatic & Balanced tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q2",
+      "typeId": "rc-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Ignoring basic safety data is reckless and indefensible.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Strongly Critical",
+        "Laudatory",
+        "Indifferent",
+        "Nostalgic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Ignoring basic safety data is reckless and indefensible.\" directly reflect a Strongly Critical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q3",
+      "typeId": "rc-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The researchers’ breakthrough sets a remarkable benchmark.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Laudatory / Appreciative",
+        "Cynical",
+        "Apathetic",
+        "Satirical"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The researchers’ breakthrough sets a remarkable benchmark.\" directly reflect a Laudatory / Appreciative tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q4",
+      "typeId": "rc-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Data from 40 districts shows a 12% rise in enrollment.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Objective & Analytical",
+        "Melancholic",
+        "Mocking",
+        "Alarmist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Data from 40 districts shows a 12% rise in enrollment.\" directly reflect a Objective & Analytical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q5",
+      "typeId": "rc-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Yet another committee was formed to study the committee’s report.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Satirical / Ironic",
+        "Reverent",
+        "Euphoric",
+        "Sanguine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Yet another committee was formed to study the committee’s report.\" directly reflect a Satirical / Ironic tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q6",
+      "typeId": "rc-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The results are promising, though funding gaps remain.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Pragmatic & Balanced",
+        "Furious",
+        "Sarcastic",
+        "Dogmatic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The results are promising, though funding gaps remain.\" directly reflect a Pragmatic & Balanced tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q7",
+      "typeId": "rc-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Ignoring basic safety data is reckless and indefensible.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Strongly Critical",
+        "Laudatory",
+        "Indifferent",
+        "Nostalgic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Ignoring basic safety data is reckless and indefensible.\" directly reflect a Strongly Critical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q8",
+      "typeId": "rc-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The researchers’ breakthrough sets a remarkable benchmark.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Laudatory / Appreciative",
+        "Cynical",
+        "Apathetic",
+        "Satirical"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The researchers’ breakthrough sets a remarkable benchmark.\" directly reflect a Laudatory / Appreciative tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q9",
+      "typeId": "rc-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Data from 40 districts shows a 12% rise in enrollment.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Objective & Analytical",
+        "Melancholic",
+        "Mocking",
+        "Alarmist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Data from 40 districts shows a 12% rise in enrollment.\" directly reflect a Objective & Analytical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q10",
+      "typeId": "rc-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Yet another committee was formed to study the committee’s report.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Satirical / Ironic",
+        "Reverent",
+        "Euphoric",
+        "Sanguine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Yet another committee was formed to study the committee’s report.\" directly reflect a Satirical / Ironic tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q11",
+      "typeId": "rc-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The results are promising, though funding gaps remain.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Pragmatic & Balanced",
+        "Furious",
+        "Sarcastic",
+        "Dogmatic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The results are promising, though funding gaps remain.\" directly reflect a Pragmatic & Balanced tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q12",
+      "typeId": "rc-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Ignoring basic safety data is reckless and indefensible.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Strongly Critical",
+        "Laudatory",
+        "Indifferent",
+        "Nostalgic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Ignoring basic safety data is reckless and indefensible.\" directly reflect a Strongly Critical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q13",
+      "typeId": "rc-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The researchers’ breakthrough sets a remarkable benchmark.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Laudatory / Appreciative",
+        "Cynical",
+        "Apathetic",
+        "Satirical"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The researchers’ breakthrough sets a remarkable benchmark.\" directly reflect a Laudatory / Appreciative tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q14",
+      "typeId": "rc-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Data from 40 districts shows a 12% rise in enrollment.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Objective & Analytical",
+        "Melancholic",
+        "Mocking",
+        "Alarmist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Data from 40 districts shows a 12% rise in enrollment.\" directly reflect a Objective & Analytical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q15",
+      "typeId": "rc-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Yet another committee was formed to study the committee’s report.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Satirical / Ironic",
+        "Reverent",
+        "Euphoric",
+        "Sanguine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Yet another committee was formed to study the committee’s report.\" directly reflect a Satirical / Ironic tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q16",
+      "typeId": "rc-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The results are promising, though funding gaps remain.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Pragmatic & Balanced",
+        "Furious",
+        "Sarcastic",
+        "Dogmatic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The results are promising, though funding gaps remain.\" directly reflect a Pragmatic & Balanced tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q17",
+      "typeId": "rc-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Ignoring basic safety data is reckless and indefensible.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Strongly Critical",
+        "Laudatory",
+        "Indifferent",
+        "Nostalgic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Ignoring basic safety data is reckless and indefensible.\" directly reflect a Strongly Critical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q18",
+      "typeId": "rc-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The researchers’ breakthrough sets a remarkable benchmark.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Laudatory / Appreciative",
+        "Cynical",
+        "Apathetic",
+        "Satirical"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The researchers’ breakthrough sets a remarkable benchmark.\" directly reflect a Laudatory / Appreciative tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q19",
+      "typeId": "rc-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Data from 40 districts shows a 12% rise in enrollment.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Objective & Analytical",
+        "Melancholic",
+        "Mocking",
+        "Alarmist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Data from 40 districts shows a 12% rise in enrollment.\" directly reflect a Objective & Analytical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q20",
+      "typeId": "rc-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Yet another committee was formed to study the committee’s report.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Satirical / Ironic",
+        "Reverent",
+        "Euphoric",
+        "Sanguine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Yet another committee was formed to study the committee’s report.\" directly reflect a Satirical / Ironic tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q21",
+      "typeId": "rc-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The results are promising, though funding gaps remain.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Pragmatic & Balanced",
+        "Furious",
+        "Sarcastic",
+        "Dogmatic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The results are promising, though funding gaps remain.\" directly reflect a Pragmatic & Balanced tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q22",
+      "typeId": "rc-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Ignoring basic safety data is reckless and indefensible.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Strongly Critical",
+        "Laudatory",
+        "Indifferent",
+        "Nostalgic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Ignoring basic safety data is reckless and indefensible.\" directly reflect a Strongly Critical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q23",
+      "typeId": "rc-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"The researchers’ breakthrough sets a remarkable benchmark.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Laudatory / Appreciative",
+        "Cynical",
+        "Apathetic",
+        "Satirical"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"The researchers’ breakthrough sets a remarkable benchmark.\" directly reflect a Laudatory / Appreciative tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q24",
+      "typeId": "rc-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Data from 40 districts shows a 12% rise in enrollment.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Objective & Analytical",
+        "Melancholic",
+        "Mocking",
+        "Alarmist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Data from 40 districts shows a 12% rise in enrollment.\" directly reflect a Objective & Analytical tone.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "rc-t3-q25",
+      "typeId": "rc-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Excerpt: \"Yet another committee was formed to study the committee’s report.\""
+      ],
+      "questionPrompt": "Which best describes the author’s tone?",
+      "options": [
+        "Satirical / Ironic",
+        "Reverent",
+        "Euphoric",
+        "Sanguine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Word choice and balance in \"Yet another committee was formed to study the committee’s report.\" directly reflect a Satirical / Ironic tone.",
+      "svgKind": "english-rc"
+    }
+  ]
+}

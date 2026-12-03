@@ -1,0 +1,1505 @@
+{
+  "chapterId": "seating-arrangement",
+  "mcqs": [
+    {
+      "id": "seat-t1-q1",
+      "typeId": "seat-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "5 persons (A, B, C, D, E) sit in a single row facing North.",
+        "A sits 2nd from the left end."
+      ],
+      "questionPrompt": "What is A's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 5 persons facing North, Right position = Total − Left + 1 = 5 − 2 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q2",
+      "typeId": "seat-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 persons (A, B, C, D, E, F) sit in a single row facing North.",
+        "B sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is B's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 6 persons facing North, Right position = Total − Left + 1 = 6 − 3 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q3",
+      "typeId": "seat-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "7 persons (A, B, C, D, E, F, G) sit in a single row facing North.",
+        "C sits 4th from the left end."
+      ],
+      "questionPrompt": "What is C's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 7 persons facing North, Right position = Total − Left + 1 = 7 − 4 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q4",
+      "typeId": "seat-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "8 persons (A, B, C, D, E, F, G, H) sit in a single row facing North.",
+        "D sits 5th from the left end."
+      ],
+      "questionPrompt": "What is D's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 8 persons facing North, Right position = Total − Left + 1 = 8 − 5 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q5",
+      "typeId": "seat-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "5 persons (A, B, C, D, E) sit in a single row facing North.",
+        "E sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is E's position from the right end?",
+      "options": [
+        "2th from right",
+        "3th from right",
+        "4th from right",
+        "5th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 5 persons facing North, Right position = Total − Left + 1 = 5 − 3 + 1 = 3.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q6",
+      "typeId": "seat-type-1",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "6 persons (A, B, C, D, E, F) sit in a single row facing North.",
+        "F sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is F's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 6 persons facing North, Right position = Total − Left + 1 = 6 − 3 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q7",
+      "typeId": "seat-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "7 persons (A, B, C, D, E, F, G) sit in a single row facing North.",
+        "G sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is G's position from the right end?",
+      "options": [
+        "4th from right",
+        "5th from right",
+        "6th from right",
+        "7th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 7 persons facing North, Right position = Total − Left + 1 = 7 − 3 + 1 = 5.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q8",
+      "typeId": "seat-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons (A, B, C, D, E, F, G, H) sit in a single row facing North.",
+        "H sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is H's position from the right end?",
+      "options": [
+        "5th from right",
+        "6th from right",
+        "7th from right",
+        "8th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 8 persons facing North, Right position = Total − Left + 1 = 8 − 3 + 1 = 6.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q9",
+      "typeId": "seat-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "5 persons (A, B, C, D, E) sit in a single row facing North.",
+        "D sits 4th from the left end."
+      ],
+      "questionPrompt": "What is D's position from the right end?",
+      "options": [
+        "1th from right",
+        "2th from right",
+        "3th from right",
+        "4th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 5 persons facing North, Right position = Total − Left + 1 = 5 − 4 + 1 = 2.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q10",
+      "typeId": "seat-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "6 persons (A, B, C, D, E, F) sit in a single row facing North.",
+        "D sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is D's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 6 persons facing North, Right position = Total − Left + 1 = 6 − 3 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q11",
+      "typeId": "seat-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "7 persons (A, B, C, D, E, F, G) sit in a single row facing North.",
+        "D sits 2nd from the left end."
+      ],
+      "questionPrompt": "What is D's position from the right end?",
+      "options": [
+        "5th from right",
+        "6th from right",
+        "7th from right",
+        "8th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 7 persons facing North, Right position = Total − Left + 1 = 7 − 2 + 1 = 6.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q12",
+      "typeId": "seat-type-1",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "8 persons (A, B, C, D, E, F, G, H) sit in a single row facing North.",
+        "D sits 7th from the left end."
+      ],
+      "questionPrompt": "What is D's position from the right end?",
+      "options": [
+        "1th from right",
+        "2th from right",
+        "3th from right",
+        "4th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 8 persons facing North, Right position = Total − Left + 1 = 8 − 7 + 1 = 2.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q13",
+      "typeId": "seat-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "5 persons (A, B, C, D, E) sit in a single row facing North.",
+        "C sits 2nd from the left end."
+      ],
+      "questionPrompt": "What is C's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 5 persons facing North, Right position = Total − Left + 1 = 5 − 2 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q14",
+      "typeId": "seat-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 persons (A, B, C, D, E, F) sit in a single row facing North.",
+        "B sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is B's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 6 persons facing North, Right position = Total − Left + 1 = 6 − 3 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q15",
+      "typeId": "seat-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "7 persons (A, B, C, D, E, F, G) sit in a single row facing North.",
+        "A sits 6th from the left end."
+      ],
+      "questionPrompt": "What is A's position from the right end?",
+      "options": [
+        "1th from right",
+        "2th from right",
+        "3th from right",
+        "4th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 7 persons facing North, Right position = Total − Left + 1 = 7 − 6 + 1 = 2.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q16",
+      "typeId": "seat-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "8 persons (A, B, C, D, E, F, G, H) sit in a single row facing North.",
+        "H sits 5th from the left end."
+      ],
+      "questionPrompt": "What is H's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 8 persons facing North, Right position = Total − Left + 1 = 8 − 5 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q17",
+      "typeId": "seat-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "5 persons (A, B, C, D, E) sit in a single row facing North.",
+        "B sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is B's position from the right end?",
+      "options": [
+        "2th from right",
+        "3th from right",
+        "4th from right",
+        "5th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 5 persons facing North, Right position = Total − Left + 1 = 5 − 3 + 1 = 3.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q18",
+      "typeId": "seat-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "6 persons (A, B, C, D, E, F) sit in a single row facing North.",
+        "F sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is F's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 6 persons facing North, Right position = Total − Left + 1 = 6 − 3 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q19",
+      "typeId": "seat-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "7 persons (A, B, C, D, E, F, G) sit in a single row facing North.",
+        "E sits 5th from the left end."
+      ],
+      "questionPrompt": "What is E's position from the right end?",
+      "options": [
+        "2th from right",
+        "3th from right",
+        "4th from right",
+        "5th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 7 persons facing North, Right position = Total − Left + 1 = 7 − 5 + 1 = 3.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q20",
+      "typeId": "seat-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons (A, B, C, D, E, F, G, H) sit in a single row facing North.",
+        "D sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is D's position from the right end?",
+      "options": [
+        "5th from right",
+        "6th from right",
+        "7th from right",
+        "8th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 8 persons facing North, Right position = Total − Left + 1 = 8 − 3 + 1 = 6.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q21",
+      "typeId": "seat-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "5 persons (A, B, C, D, E) sit in a single row facing North.",
+        "A sits 4th from the left end."
+      ],
+      "questionPrompt": "What is A's position from the right end?",
+      "options": [
+        "1th from right",
+        "2th from right",
+        "3th from right",
+        "4th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 5 persons facing North, Right position = Total − Left + 1 = 5 − 4 + 1 = 2.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q22",
+      "typeId": "seat-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "6 persons (A, B, C, D, E, F) sit in a single row facing North.",
+        "D sits 3rd from the left end."
+      ],
+      "questionPrompt": "What is D's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 6 persons facing North, Right position = Total − Left + 1 = 6 − 3 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q23",
+      "typeId": "seat-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "7 persons (A, B, C, D, E, F, G) sit in a single row facing North.",
+        "B sits 4th from the left end."
+      ],
+      "questionPrompt": "What is B's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 7 persons facing North, Right position = Total − Left + 1 = 7 − 4 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q24",
+      "typeId": "seat-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "8 persons (A, B, C, D, E, F, G, H) sit in a single row facing North.",
+        "H sits 7th from the left end."
+      ],
+      "questionPrompt": "What is H's position from the right end?",
+      "options": [
+        "1th from right",
+        "2th from right",
+        "3th from right",
+        "4th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 8 persons facing North, Right position = Total − Left + 1 = 8 − 7 + 1 = 2.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t1-q25",
+      "typeId": "seat-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "5 persons (A, B, C, D, E) sit in a single row facing North.",
+        "E sits 2nd from the left end."
+      ],
+      "questionPrompt": "What is E's position from the right end?",
+      "options": [
+        "3th from right",
+        "4th from right",
+        "5th from right",
+        "6th from right"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a row of 5 persons facing North, Right position = Total − Left + 1 = 5 − 2 + 1 = 4.",
+      "svgKind": "seating-linear"
+    },
+    {
+      "id": "seat-t2-q1",
+      "typeId": "seat-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "A is at 12 o'clock; B is immediate left (clockwise) and H is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to A?",
+      "options": [
+        "E",
+        "B",
+        "H",
+        "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: E.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q2",
+      "typeId": "seat-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "B is at 12 o'clock; C is immediate left (clockwise) and A is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of B (facing center)?",
+      "options": [
+        "E",
+        "C",
+        "A",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is A.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q3",
+      "typeId": "seat-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "C is at 12 o'clock; D is immediate left (clockwise) and B is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to C?",
+      "options": [
+        "G",
+        "D",
+        "B",
+        "E"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: G.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q4",
+      "typeId": "seat-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "D is at 12 o'clock; E is immediate left (clockwise) and C is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of D (facing center)?",
+      "options": [
+        "A",
+        "E",
+        "C",
+        "F"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is C.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q5",
+      "typeId": "seat-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "E is at 12 o'clock; F is immediate left (clockwise) and D is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to E?",
+      "options": [
+        "A",
+        "F",
+        "D",
+        "G"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: A.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q6",
+      "typeId": "seat-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "F is at 12 o'clock; A is immediate left (clockwise) and E is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of F (facing center)?",
+      "options": [
+        "C",
+        "A",
+        "E",
+        "B"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is E.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q7",
+      "typeId": "seat-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "G is at 12 o'clock; H is immediate left (clockwise) and F is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to G?",
+      "options": [
+        "C",
+        "H",
+        "F",
+        "A"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: C.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q8",
+      "typeId": "seat-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "B is at 12 o'clock; C is immediate left (clockwise) and A is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of B (facing center)?",
+      "options": [
+        "E",
+        "C",
+        "A",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is A.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q9",
+      "typeId": "seat-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "A is at 12 o'clock; B is immediate left (clockwise) and H is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to A?",
+      "options": [
+        "E",
+        "B",
+        "H",
+        "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: E.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q10",
+      "typeId": "seat-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "D is at 12 o'clock; E is immediate left (clockwise) and C is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of D (facing center)?",
+      "options": [
+        "A",
+        "E",
+        "C",
+        "F"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is C.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q11",
+      "typeId": "seat-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "C is at 12 o'clock; D is immediate left (clockwise) and B is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to C?",
+      "options": [
+        "G",
+        "D",
+        "B",
+        "E"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: G.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q12",
+      "typeId": "seat-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "F is at 12 o'clock; A is immediate left (clockwise) and E is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of F (facing center)?",
+      "options": [
+        "C",
+        "A",
+        "E",
+        "B"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is E.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q13",
+      "typeId": "seat-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "E is at 12 o'clock; F is immediate left (clockwise) and D is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to E?",
+      "options": [
+        "A",
+        "F",
+        "D",
+        "G"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: A.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q14",
+      "typeId": "seat-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "B is at 12 o'clock; C is immediate left (clockwise) and A is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of B (facing center)?",
+      "options": [
+        "E",
+        "C",
+        "A",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is A.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q15",
+      "typeId": "seat-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "G is at 12 o'clock; H is immediate left (clockwise) and F is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to G?",
+      "options": [
+        "C",
+        "H",
+        "F",
+        "A"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: C.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q16",
+      "typeId": "seat-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "D is at 12 o'clock; E is immediate left (clockwise) and C is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of D (facing center)?",
+      "options": [
+        "A",
+        "E",
+        "C",
+        "F"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is C.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q17",
+      "typeId": "seat-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "A is at 12 o'clock; B is immediate left (clockwise) and H is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to A?",
+      "options": [
+        "E",
+        "B",
+        "H",
+        "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: E.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q18",
+      "typeId": "seat-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "F is at 12 o'clock; A is immediate left (clockwise) and E is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of F (facing center)?",
+      "options": [
+        "C",
+        "A",
+        "E",
+        "B"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is E.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q19",
+      "typeId": "seat-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "C is at 12 o'clock; D is immediate left (clockwise) and B is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to C?",
+      "options": [
+        "G",
+        "D",
+        "B",
+        "E"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: G.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q20",
+      "typeId": "seat-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "B is at 12 o'clock; C is immediate left (clockwise) and A is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of B (facing center)?",
+      "options": [
+        "E",
+        "C",
+        "A",
+        "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is A.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q21",
+      "typeId": "seat-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "E is at 12 o'clock; F is immediate left (clockwise) and D is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to E?",
+      "options": [
+        "A",
+        "F",
+        "D",
+        "G"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: A.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q22",
+      "typeId": "seat-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "D is at 12 o'clock; E is immediate left (clockwise) and C is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of D (facing center)?",
+      "options": [
+        "A",
+        "E",
+        "C",
+        "F"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is C.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q23",
+      "typeId": "seat-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "G is at 12 o'clock; H is immediate left (clockwise) and F is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to G?",
+      "options": [
+        "C",
+        "H",
+        "F",
+        "A"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: C.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q24",
+      "typeId": "seat-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 friends (A, B, C, D, E, F) sit around a circular table facing the center in clockwise order.",
+        "F is at 12 o'clock; A is immediate left (clockwise) and E is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits to the immediate right of F (facing center)?",
+      "options": [
+        "C",
+        "A",
+        "E",
+        "B"
+      ],
+      "correctIndex": 2,
+      "explanation": "Facing the center, immediate right is counter-clockwise, which is E.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t2-q25",
+      "typeId": "seat-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "8 friends (A, B, C, D, E, F, G, H) sit around a circular table facing the center in clockwise order.",
+        "A is at 12 o'clock; B is immediate left (clockwise) and H is immediate right (CCW)."
+      ],
+      "questionPrompt": "Who sits directly opposite to A?",
+      "options": [
+        "E",
+        "B",
+        "H",
+        "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 8-seat circle, the opposite seat is 4 positions away: E.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q1",
+      "typeId": "seat-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 1 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 1 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q2",
+      "typeId": "seat-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 2 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 2 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q3",
+      "typeId": "seat-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 3 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 3 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q4",
+      "typeId": "seat-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 4 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 4 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q5",
+      "typeId": "seat-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 1 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 1 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q6",
+      "typeId": "seat-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 2 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 2 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q7",
+      "typeId": "seat-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 3 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 3 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q8",
+      "typeId": "seat-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 4 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 4 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q9",
+      "typeId": "seat-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 1 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 1 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q10",
+      "typeId": "seat-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 2 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 2 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q11",
+      "typeId": "seat-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 3 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 3 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q12",
+      "typeId": "seat-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 4 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 4 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q13",
+      "typeId": "seat-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 1 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 1 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q14",
+      "typeId": "seat-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 2 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 2 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q15",
+      "typeId": "seat-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 3 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 3 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q16",
+      "typeId": "seat-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 4 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 4 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q17",
+      "typeId": "seat-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 1 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 1 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q18",
+      "typeId": "seat-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 2 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 2 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q19",
+      "typeId": "seat-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 3 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 3 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q20",
+      "typeId": "seat-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 4 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 4 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q21",
+      "typeId": "seat-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 1 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 1 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q22",
+      "typeId": "seat-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 2 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 2 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q23",
+      "typeId": "seat-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 3 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 3 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q24",
+      "typeId": "seat-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Middle side and Q sits 4 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 4 (even) seats from a Middle lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    },
+    {
+      "id": "seat-t3-q25",
+      "typeId": "seat-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 persons sit around a square table (4 at corners, 4 at middle of sides).",
+        "Person P sits at a Corner and Q sits 1 seats away."
+      ],
+      "questionPrompt": "Which type of seat does Q occupy?",
+      "options": [
+        "Corner",
+        "Middle of a side",
+        "Cannot be determined",
+        "Opposite center"
+      ],
+      "correctIndex": 1,
+      "explanation": "Corners and middle sides alternate around the 8-seat square. Moving 1 (odd) seats from a Corner lands on a Middle of a side.",
+      "svgKind": "seating-circular"
+    }
+  ]
+}

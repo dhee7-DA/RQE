@@ -1,0 +1,1655 @@
+{
+  "chapterId": "data-sufficiency",
+  "mcqs": [
+    {
+      "id": "ds-t1-q1",
+      "typeId": "ds-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q2",
+      "typeId": "ds-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: Who is tallest among P, Q, R?",
+        "I. P is taller than Q and R.",
+        "II. Q is taller than R."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q3",
+      "typeId": "ds-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: What is the code for \"sky\"?",
+        "I. \"blue sky\" = \"la ki\".",
+        "II. \"sky high\" = \"ki mo\"."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q4",
+      "typeId": "ds-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q5",
+      "typeId": "ds-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: Who is tallest among P, Q, R?",
+        "I. P is taller than Q and R.",
+        "II. Q is taller than R."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q6",
+      "typeId": "ds-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: What is the code for \"sky\"?",
+        "I. \"blue sky\" = \"la ki\".",
+        "II. \"sky high\" = \"ki mo\"."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q7",
+      "typeId": "ds-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q8",
+      "typeId": "ds-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: Who is tallest among P, Q, R?",
+        "I. P is taller than Q and R.",
+        "II. Q is taller than R."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q9",
+      "typeId": "ds-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: What is the code for \"sky\"?",
+        "I. \"blue sky\" = \"la ki\".",
+        "II. \"sky high\" = \"ki mo\"."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q10",
+      "typeId": "ds-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q11",
+      "typeId": "ds-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: Who is tallest among P, Q, R?",
+        "I. P is taller than Q and R.",
+        "II. Q is taller than R."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q12",
+      "typeId": "ds-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: What is the code for \"sky\"?",
+        "I. \"blue sky\" = \"la ki\".",
+        "II. \"sky high\" = \"ki mo\"."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q13",
+      "typeId": "ds-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q14",
+      "typeId": "ds-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: Who is tallest among P, Q, R?",
+        "I. P is taller than Q and R.",
+        "II. Q is taller than R."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q15",
+      "typeId": "ds-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: What is the code for \"sky\"?",
+        "I. \"blue sky\" = \"la ki\".",
+        "II. \"sky high\" = \"ki mo\"."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q16",
+      "typeId": "ds-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q17",
+      "typeId": "ds-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: Who is tallest among P, Q, R?",
+        "I. P is taller than Q and R.",
+        "II. Q is taller than R."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q18",
+      "typeId": "ds-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: What is the code for \"sky\"?",
+        "I. \"blue sky\" = \"la ki\".",
+        "II. \"sky high\" = \"ki mo\"."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q19",
+      "typeId": "ds-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q20",
+      "typeId": "ds-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: Who is tallest among P, Q, R?",
+        "I. P is taller than Q and R.",
+        "II. Q is taller than R."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q21",
+      "typeId": "ds-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: What is the code for \"sky\"?",
+        "I. \"blue sky\" = \"la ki\".",
+        "II. \"sky high\" = \"ki mo\"."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q22",
+      "typeId": "ds-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q23",
+      "typeId": "ds-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: Who is tallest among P, Q, R?",
+        "I. P is taller than Q and R.",
+        "II. Q is taller than R."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q24",
+      "typeId": "ds-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: What is the code for \"sky\"?",
+        "I. \"blue sky\" = \"la ki\".",
+        "II. \"sky high\" = \"ki mo\"."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t1-q25",
+      "typeId": "ds-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Question: On which day is the meeting?",
+        "I. After Tuesday and before Friday.",
+        "II. Not on Wednesday."
+      ],
+      "questionPrompt": "Is the data sufficient?",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q1",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q2",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q3",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q4",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q5",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q6",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q7",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q8",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q9",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q10",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q11",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q12",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q13",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q14",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q15",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q16",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q17",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q18",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q19",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q20",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q21",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q22",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q23",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q24",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t2-q25",
+      "typeId": "ds-type-2",
+      "examTag": "IBPS PO Mains",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Who sits 2nd to the right of A in a 4-person North-facing row?",
+        "I. A is at the extreme left.",
+        "II. B is immediate right of A.",
+        "III. C is immediate right of B."
+      ],
+      "questionPrompt": "Which statements are sufficient?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III together",
+        "I and III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q1",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q2",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q3",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q4",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q5",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q6",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q7",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q8",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q9",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q10",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q11",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q12",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q13",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q14",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q15",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q16",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q17",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q18",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q19",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q20",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q21",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q22",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q23",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q24",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    },
+    {
+      "id": "ds-t3-q25",
+      "typeId": "ds-type-3",
+      "examTag": "CAT / CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Question: Is X > 10?",
+        "I. X = 4.",
+        "II. X is an even integer."
+      ],
+      "questionPrompt": "Evaluate sufficiency:",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are sufficient",
+        "Either I alone or II alone is sufficient",
+        "Neither I nor II is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement I gives X = 4, which yields a definite \"NO\" to \"Is X > 10?\" — a definite NO is 100% sufficient!",
+      "svgKind": "ds-flow"
+    }
+  ]
+}

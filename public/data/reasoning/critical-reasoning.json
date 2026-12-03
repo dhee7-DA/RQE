@@ -1,0 +1,1455 @@
+{
+  "chapterId": "critical-reasoning",
+  "mcqs": [
+    {
+      "id": "cr-t1-q1",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing solar panels will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting solar panels.",
+        "All households will immediately switch to solar panels without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use solar panels."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q2",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing electric buses will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting electric buses.",
+        "All households will immediately switch to electric buses without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use electric buses."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q3",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing public libraries will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting public libraries.",
+        "All households will immediately switch to public libraries without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q4",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing organic farming will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting organic farming.",
+        "All households will immediately switch to organic farming without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use organic farming."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q5",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing coding bootcamps will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting coding bootcamps.",
+        "All households will immediately switch to coding bootcamps without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use coding bootcamps."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q6",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing solar panels will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting solar panels.",
+        "All households will immediately switch to solar panels without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use solar panels."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q7",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing electric buses will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting electric buses.",
+        "All households will immediately switch to electric buses without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use electric buses."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q8",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing public libraries will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting public libraries.",
+        "All households will immediately switch to public libraries without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q9",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing organic farming will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting organic farming.",
+        "All households will immediately switch to organic farming without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use organic farming."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q10",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing coding bootcamps will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting coding bootcamps.",
+        "All households will immediately switch to coding bootcamps without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use coding bootcamps."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q11",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing solar panels will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting solar panels.",
+        "All households will immediately switch to solar panels without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use solar panels."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q12",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing electric buses will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting electric buses.",
+        "All households will immediately switch to electric buses without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use electric buses."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q13",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing public libraries will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting public libraries.",
+        "All households will immediately switch to public libraries without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q14",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing organic farming will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting organic farming.",
+        "All households will immediately switch to organic farming without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use organic farming."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q15",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing coding bootcamps will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting coding bootcamps.",
+        "All households will immediately switch to coding bootcamps without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use coding bootcamps."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q16",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing solar panels will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting solar panels.",
+        "All households will immediately switch to solar panels without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use solar panels."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q17",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing electric buses will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting electric buses.",
+        "All households will immediately switch to electric buses without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use electric buses."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q18",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing public libraries will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting public libraries.",
+        "All households will immediately switch to public libraries without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q19",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing organic farming will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting organic farming.",
+        "All households will immediately switch to organic farming without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use organic farming."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q20",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing coding bootcamps will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting coding bootcamps.",
+        "All households will immediately switch to coding bootcamps without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use coding bootcamps."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q21",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing solar panels will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting solar panels.",
+        "All households will immediately switch to solar panels without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use solar panels."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q22",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing electric buses will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting electric buses.",
+        "All households will immediately switch to electric buses without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use electric buses."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q23",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing public libraries will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting public libraries.",
+        "All households will immediately switch to public libraries without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use public libraries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q24",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing organic farming will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting organic farming.",
+        "All households will immediately switch to organic farming without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use organic farming."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t1-q25",
+      "typeId": "cr-type-1",
+      "examTag": "CLAT / CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Statement: \"Subsidizing coding bootcamps will accelerate adoption among middle-income households.\""
+      ],
+      "questionPrompt": "Which assumption is implicit in this statement?",
+      "options": [
+        "Cost is currently a barrier preventing some middle-income households from adopting coding bootcamps.",
+        "All households will immediately switch to coding bootcamps without any other support.",
+        "Subsidies are the only policy tool available to governments.",
+        "High-income households never use coding bootcamps."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options (\"all\", \"only\", \"never\") fail.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q1",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in solar panels saw higher civic satisfaction; therefore, solar panels directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund solar panels.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how solar panels operate.",
+        "Maintenance costs of solar panels vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q2",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in electric buses saw higher civic satisfaction; therefore, electric buses directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund electric buses.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how electric buses operate.",
+        "Maintenance costs of electric buses vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q3",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in public libraries saw higher civic satisfaction; therefore, public libraries directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund public libraries.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how public libraries operate.",
+        "Maintenance costs of public libraries vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q4",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in organic farming saw higher civic satisfaction; therefore, organic farming directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund organic farming.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how organic farming operate.",
+        "Maintenance costs of organic farming vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q5",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in coding bootcamps saw higher civic satisfaction; therefore, coding bootcamps directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund coding bootcamps.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how coding bootcamps operate.",
+        "Maintenance costs of coding bootcamps vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q6",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in solar panels saw higher civic satisfaction; therefore, solar panels directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund solar panels.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how solar panels operate.",
+        "Maintenance costs of solar panels vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q7",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in electric buses saw higher civic satisfaction; therefore, electric buses directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund electric buses.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how electric buses operate.",
+        "Maintenance costs of electric buses vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q8",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in public libraries saw higher civic satisfaction; therefore, public libraries directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund public libraries.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how public libraries operate.",
+        "Maintenance costs of public libraries vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q9",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in organic farming saw higher civic satisfaction; therefore, organic farming directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund organic farming.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how organic farming operate.",
+        "Maintenance costs of organic farming vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q10",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in coding bootcamps saw higher civic satisfaction; therefore, coding bootcamps directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund coding bootcamps.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how coding bootcamps operate.",
+        "Maintenance costs of coding bootcamps vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q11",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in solar panels saw higher civic satisfaction; therefore, solar panels directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund solar panels.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how solar panels operate.",
+        "Maintenance costs of solar panels vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q12",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in electric buses saw higher civic satisfaction; therefore, electric buses directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund electric buses.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how electric buses operate.",
+        "Maintenance costs of electric buses vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q13",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in public libraries saw higher civic satisfaction; therefore, public libraries directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund public libraries.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how public libraries operate.",
+        "Maintenance costs of public libraries vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q14",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in organic farming saw higher civic satisfaction; therefore, organic farming directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund organic farming.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how organic farming operate.",
+        "Maintenance costs of organic farming vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q15",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in coding bootcamps saw higher civic satisfaction; therefore, coding bootcamps directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund coding bootcamps.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how coding bootcamps operate.",
+        "Maintenance costs of coding bootcamps vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q16",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in solar panels saw higher civic satisfaction; therefore, solar panels directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund solar panels.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how solar panels operate.",
+        "Maintenance costs of solar panels vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q17",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in electric buses saw higher civic satisfaction; therefore, electric buses directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund electric buses.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how electric buses operate.",
+        "Maintenance costs of electric buses vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q18",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in public libraries saw higher civic satisfaction; therefore, public libraries directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund public libraries.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how public libraries operate.",
+        "Maintenance costs of public libraries vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q19",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in organic farming saw higher civic satisfaction; therefore, organic farming directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund organic farming.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how organic farming operate.",
+        "Maintenance costs of organic farming vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q20",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in coding bootcamps saw higher civic satisfaction; therefore, coding bootcamps directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund coding bootcamps.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how coding bootcamps operate.",
+        "Maintenance costs of coding bootcamps vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q21",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in solar panels saw higher civic satisfaction; therefore, solar panels directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund solar panels.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how solar panels operate.",
+        "Maintenance costs of solar panels vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q22",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in electric buses saw higher civic satisfaction; therefore, electric buses directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund electric buses.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how electric buses operate.",
+        "Maintenance costs of electric buses vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q23",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in public libraries saw higher civic satisfaction; therefore, public libraries directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund public libraries.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how public libraries operate.",
+        "Maintenance costs of public libraries vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q24",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in organic farming saw higher civic satisfaction; therefore, organic farming directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund organic farming.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how organic farming operate.",
+        "Maintenance costs of organic farming vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t2-q25",
+      "typeId": "cr-type-2",
+      "examTag": "CAT / CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Argument: Districts that invested in coding bootcamps saw higher civic satisfaction; therefore, coding bootcamps directly caused higher satisfaction."
+      ],
+      "questionPrompt": "Which of the following most WEAKENS this causal claim?",
+      "options": [
+        "Districts with already high civic trust and budgets were the ones that chose to fund coding bootcamps.",
+        "Neighboring states have not yet reviewed the report.",
+        "Some residents are unaware of how coding bootcamps operate.",
+        "Maintenance costs of coding bootcamps vary by season."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q1",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q2",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q3",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q4",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q5",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q6",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q7",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q8",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q9",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q10",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q11",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q12",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q13",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q14",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q15",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q16",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q17",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q18",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q19",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q20",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q21",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q22",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q23",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q24",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    },
+    {
+      "id": "cr-t3-q25",
+      "typeId": "cr-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Should urban speed limits near schools be lowered to 25 km/h?",
+        "Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it."
+      ],
+      "questionPrompt": "Which argument is strong?",
+      "options": [
+        "Only Argument I is strong",
+        "Only Argument II is strong",
+        "Both are strong",
+        "Neither is strong"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).",
+      "svgKind": "critical-bridge"
+    }
+  ]
+}

@@ -1,0 +1,1455 @@
+{
+  "chapterId": "coding-decoding",
+  "mcqs": [
+    {
+      "id": "code-t1-q1",
+      "typeId": "code-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +1."
+      ],
+      "questionPrompt": "How will \"BRAIN\" be coded?",
+      "options": [
+        "CSBJO",
+        "DTCKP",
+        "BRAIN",
+        "AQZHM"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of BRAIN forward by +1 in the alphabet gives CSBJO.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q2",
+      "typeId": "code-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +2."
+      ],
+      "questionPrompt": "How will \"CLOUD\" be coded?",
+      "options": [
+        "ENQWF",
+        "FORXG",
+        "DMPVE",
+        "AJMSB"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of CLOUD forward by +2 in the alphabet gives ENQWF.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q3",
+      "typeId": "code-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +3."
+      ],
+      "questionPrompt": "How will \"TIGER\" be coded?",
+      "options": [
+        "WLJHU",
+        "XMKIV",
+        "VKIGT",
+        "QFDBO"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of TIGER forward by +3 in the alphabet gives WLJHU.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q4",
+      "typeId": "code-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +4."
+      ],
+      "questionPrompt": "How will \"PLANT\" be coded?",
+      "options": [
+        "TPERX",
+        "UQFSY",
+        "SODQW",
+        "LHWJP"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of PLANT forward by +4 in the alphabet gives TPERX.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q5",
+      "typeId": "code-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +5."
+      ],
+      "questionPrompt": "How will \"STONE\" be coded?",
+      "options": [
+        "XYTSJ",
+        "YZUTK",
+        "WXSRI",
+        "NOJIZ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of STONE forward by +5 in the alphabet gives XYTSJ.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q6",
+      "typeId": "code-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +1."
+      ],
+      "questionPrompt": "How will \"WATER\" be coded?",
+      "options": [
+        "XBUFS",
+        "YCVGT",
+        "WATER",
+        "VZSDQ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of WATER forward by +1 in the alphabet gives XBUFS.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q7",
+      "typeId": "code-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +2."
+      ],
+      "questionPrompt": "How will \"LIGHT\" be coded?",
+      "options": [
+        "NKIJV",
+        "OLJKW",
+        "MJHIU",
+        "JGEFR"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of LIGHT forward by +2 in the alphabet gives NKIJV.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q8",
+      "typeId": "code-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +3."
+      ],
+      "questionPrompt": "How will \"POWER\" be coded?",
+      "options": [
+        "SRZHU",
+        "TSAIV",
+        "RQYGT",
+        "MLTBO"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of POWER forward by +3 in the alphabet gives SRZHU.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q9",
+      "typeId": "code-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +4."
+      ],
+      "questionPrompt": "How will \"SOUND\" be coded?",
+      "options": [
+        "WSYRH",
+        "XTZSI",
+        "VRXQG",
+        "OKQJZ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of SOUND forward by +4 in the alphabet gives WSYRH.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q10",
+      "typeId": "code-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +5."
+      ],
+      "questionPrompt": "How will \"FRAME\" be coded?",
+      "options": [
+        "KWFRJ",
+        "LXGSK",
+        "JVEQI",
+        "AMVHZ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of FRAME forward by +5 in the alphabet gives KWFRJ.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q11",
+      "typeId": "code-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +1."
+      ],
+      "questionPrompt": "How will \"APPLE\" be coded?",
+      "options": [
+        "BQQMF",
+        "CRRNG",
+        "APPLE",
+        "ZOOKD"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of APPLE forward by +1 in the alphabet gives BQQMF.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q12",
+      "typeId": "code-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +2."
+      ],
+      "questionPrompt": "How will \"GRAPE\" be coded?",
+      "options": [
+        "ITCRG",
+        "JUDSH",
+        "HSBQF",
+        "EPYNC"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of GRAPE forward by +2 in the alphabet gives ITCRG.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q13",
+      "typeId": "code-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +3."
+      ],
+      "questionPrompt": "How will \"HEART\" be coded?",
+      "options": [
+        "KHDUW",
+        "LIEVX",
+        "JGCTV",
+        "EBXOQ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of HEART forward by +3 in the alphabet gives KHDUW.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q14",
+      "typeId": "code-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +4."
+      ],
+      "questionPrompt": "How will \"SMILE\" be coded?",
+      "options": [
+        "WQMPI",
+        "XRNQJ",
+        "VPLOH",
+        "OIEHA"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of SMILE forward by +4 in the alphabet gives WQMPI.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q15",
+      "typeId": "code-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +5."
+      ],
+      "questionPrompt": "How will \"TRAIN\" be coded?",
+      "options": [
+        "YWFNS",
+        "ZXGOT",
+        "XVEMR",
+        "OMVDI"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of TRAIN forward by +5 in the alphabet gives YWFNS.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q16",
+      "typeId": "code-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +1."
+      ],
+      "questionPrompt": "How will \"CLOCK\" be coded?",
+      "options": [
+        "DMPDL",
+        "ENQEM",
+        "CLOCK",
+        "BKNBJ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of CLOCK forward by +1 in the alphabet gives DMPDL.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q17",
+      "typeId": "code-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +2."
+      ],
+      "questionPrompt": "How will \"EARTH\" be coded?",
+      "options": [
+        "GCTVJ",
+        "HDUWK",
+        "FBSUI",
+        "CYPRF"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of EARTH forward by +2 in the alphabet gives GCTVJ.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q18",
+      "typeId": "code-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +3."
+      ],
+      "questionPrompt": "How will \"OCEAN\" be coded?",
+      "options": [
+        "RFHDQ",
+        "SGIER",
+        "QEGCP",
+        "LZBXK"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of OCEAN forward by +3 in the alphabet gives RFHDQ.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q19",
+      "typeId": "code-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +4."
+      ],
+      "questionPrompt": "How will \"RIVER\" be coded?",
+      "options": [
+        "VMZIV",
+        "WNAJW",
+        "ULYHU",
+        "NERAN"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of RIVER forward by +4 in the alphabet gives VMZIV.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q20",
+      "typeId": "code-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +5."
+      ],
+      "questionPrompt": "How will \"FIELD\" be coded?",
+      "options": [
+        "KNJQI",
+        "LOKRJ",
+        "JMIPH",
+        "ADZGY"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of FIELD forward by +5 in the alphabet gives KNJQI.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q21",
+      "typeId": "code-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +1."
+      ],
+      "questionPrompt": "How will \"METAL\" be coded?",
+      "options": [
+        "NFUBM",
+        "OGVCN",
+        "METAL",
+        "LDSZK"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of METAL forward by +1 in the alphabet gives NFUBM.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q22",
+      "typeId": "code-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +2."
+      ],
+      "questionPrompt": "How will \"GLASS\" be coded?",
+      "options": [
+        "INCUU",
+        "JODVV",
+        "HMBTT",
+        "EJYQQ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of GLASS forward by +2 in the alphabet gives INCUU.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q23",
+      "typeId": "code-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +3."
+      ],
+      "questionPrompt": "How will \"PAPER\" be coded?",
+      "options": [
+        "SDSHU",
+        "TETIV",
+        "RCRGT",
+        "MXMBO"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of PAPER forward by +3 in the alphabet gives SDSHU.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q24",
+      "typeId": "code-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a code language, every letter is shifted by +4."
+      ],
+      "questionPrompt": "How will \"CHAIR\" be coded?",
+      "options": [
+        "GLEMV",
+        "HMFNW",
+        "FKDLU",
+        "YDWEN"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of CHAIR forward by +4 in the alphabet gives GLEMV.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t1-q25",
+      "typeId": "code-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a code language, every letter is shifted by +5."
+      ],
+      "questionPrompt": "How will \"TABLE\" be coded?",
+      "options": [
+        "YFGQJ",
+        "ZGHRK",
+        "XEFPI",
+        "OVWGZ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shifting each letter of TABLE forward by +5 in the alphabet gives YFGQJ.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q1",
+      "typeId": "code-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"WATER\"?",
+      "options": [
+        "65",
+        "67",
+        "69",
+        "71"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of WATER (W=23 + A=1 + T=20 + E=5 + R=18) gives 67.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q2",
+      "typeId": "code-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"LIGHT\"?",
+      "options": [
+        "54",
+        "56",
+        "58",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of LIGHT (L=12 + I=9 + G=7 + H=8 + T=20) gives 56.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q3",
+      "typeId": "code-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"POWER\"?",
+      "options": [
+        "75",
+        "77",
+        "79",
+        "81"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of POWER (P=16 + O=15 + W=23 + E=5 + R=18) gives 77.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q4",
+      "typeId": "code-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"SOUND\"?",
+      "options": [
+        "71",
+        "73",
+        "75",
+        "77"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of SOUND (S=19 + O=15 + U=21 + N=14 + D=4) gives 73.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q5",
+      "typeId": "code-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"FRAME\"?",
+      "options": [
+        "41",
+        "43",
+        "45",
+        "47"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of FRAME (F=6 + R=18 + A=1 + M=13 + E=5) gives 43.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q6",
+      "typeId": "code-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"APPLE\"?",
+      "options": [
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of APPLE (A=1 + P=16 + P=16 + L=12 + E=5) gives 50.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q7",
+      "typeId": "code-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"GRAPE\"?",
+      "options": [
+        "45",
+        "47",
+        "49",
+        "51"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of GRAPE (G=7 + R=18 + A=1 + P=16 + E=5) gives 47.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q8",
+      "typeId": "code-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"HEART\"?",
+      "options": [
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of HEART (H=8 + E=5 + A=1 + R=18 + T=20) gives 52.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q9",
+      "typeId": "code-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"SMILE\"?",
+      "options": [
+        "56",
+        "58",
+        "60",
+        "62"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of SMILE (S=19 + M=13 + I=9 + L=12 + E=5) gives 58.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q10",
+      "typeId": "code-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"TRAIN\"?",
+      "options": [
+        "60",
+        "62",
+        "64",
+        "66"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of TRAIN (T=20 + R=18 + A=1 + I=9 + N=14) gives 62.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q11",
+      "typeId": "code-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"CLOCK\"?",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of CLOCK (C=3 + L=12 + O=15 + C=3 + K=11) gives 44.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q12",
+      "typeId": "code-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"EARTH\"?",
+      "options": [
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of EARTH (E=5 + A=1 + R=18 + T=20 + H=8) gives 52.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q13",
+      "typeId": "code-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"OCEAN\"?",
+      "options": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of OCEAN (O=15 + C=3 + E=5 + A=1 + N=14) gives 38.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q14",
+      "typeId": "code-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"RIVER\"?",
+      "options": [
+        "70",
+        "72",
+        "74",
+        "76"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of RIVER (R=18 + I=9 + V=22 + E=5 + R=18) gives 72.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q15",
+      "typeId": "code-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"FIELD\"?",
+      "options": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of FIELD (F=6 + I=9 + E=5 + L=12 + D=4) gives 36.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q16",
+      "typeId": "code-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"METAL\"?",
+      "options": [
+        "49",
+        "51",
+        "53",
+        "55"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of METAL (M=13 + E=5 + T=20 + A=1 + L=12) gives 51.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q17",
+      "typeId": "code-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"GLASS\"?",
+      "options": [
+        "56",
+        "58",
+        "60",
+        "62"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of GLASS (G=7 + L=12 + A=1 + S=19 + S=19) gives 58.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q18",
+      "typeId": "code-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"PAPER\"?",
+      "options": [
+        "54",
+        "56",
+        "58",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of PAPER (P=16 + A=1 + P=16 + E=5 + R=18) gives 56.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q19",
+      "typeId": "code-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"CHAIR\"?",
+      "options": [
+        "37",
+        "39",
+        "41",
+        "43"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of CHAIR (C=3 + H=8 + A=1 + I=9 + R=18) gives 39.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q20",
+      "typeId": "code-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"TABLE\"?",
+      "options": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of TABLE (T=20 + A=1 + B=2 + L=12 + E=5) gives 40.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q21",
+      "typeId": "code-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"BRAIN\"?",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of BRAIN (B=2 + R=18 + A=1 + I=9 + N=14) gives 44.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q22",
+      "typeId": "code-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"CLOUD\"?",
+      "options": [
+        "53",
+        "55",
+        "57",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of CLOUD (C=3 + L=12 + O=15 + U=21 + D=4) gives 55.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q23",
+      "typeId": "code-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"TIGER\"?",
+      "options": [
+        "57",
+        "59",
+        "61",
+        "63"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of TIGER (T=20 + I=9 + G=7 + E=5 + R=18) gives 59.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q24",
+      "typeId": "code-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"PLANT\"?",
+      "options": [
+        "61",
+        "63",
+        "65",
+        "67"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of PLANT (P=16 + L=12 + A=1 + N=14 + T=20) gives 63.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t2-q25",
+      "typeId": "code-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:"
+      ],
+      "questionPrompt": "What is the code for \"STONE\"?",
+      "options": [
+        "71",
+        "73",
+        "75",
+        "77"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summing the A=1..Z=26 positions of STONE (S=19 + T=20 + O=15 + N=14 + E=5) gives 73.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q1",
+      "typeId": "code-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"la ki mo\"",
+        "\"today is sunny\" = \"zu la pa\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "la",
+        "ki",
+        "mo",
+        "zu"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"la\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q2",
+      "typeId": "code-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ki mo zu\"",
+        "\"today is sunny\" = \"pa ki ri\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ki",
+        "mo",
+        "zu",
+        "pa"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ki\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q3",
+      "typeId": "code-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"mo zu pa\"",
+        "\"today is sunny\" = \"ri mo to\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "mo",
+        "zu",
+        "pa",
+        "ri"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"mo\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q4",
+      "typeId": "code-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"zu pa ri\"",
+        "\"today is sunny\" = \"to zu ne\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "zu",
+        "pa",
+        "ri",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"zu\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q5",
+      "typeId": "code-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"pa ri to\"",
+        "\"today is sunny\" = \"ne pa la\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "pa",
+        "ri",
+        "to",
+        "ne"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"pa\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q6",
+      "typeId": "code-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ri to ne\"",
+        "\"today is sunny\" = \"la ri ki\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ri",
+        "to",
+        "ne",
+        "la"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ri\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q7",
+      "typeId": "code-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"to ne la\"",
+        "\"today is sunny\" = \"ki to mo\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "to",
+        "ne",
+        "la",
+        "ki"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"to\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q8",
+      "typeId": "code-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ne la ki\"",
+        "\"today is sunny\" = \"mo ne zu\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ne",
+        "la",
+        "ki",
+        "mo"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ne\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q9",
+      "typeId": "code-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"la ki mo\"",
+        "\"today is sunny\" = \"zu la pa\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "la",
+        "ki",
+        "mo",
+        "zu"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"la\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q10",
+      "typeId": "code-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ki mo zu\"",
+        "\"today is sunny\" = \"pa ki ri\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ki",
+        "mo",
+        "zu",
+        "pa"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ki\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q11",
+      "typeId": "code-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"mo zu pa\"",
+        "\"today is sunny\" = \"ri mo to\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "mo",
+        "zu",
+        "pa",
+        "ri"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"mo\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q12",
+      "typeId": "code-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"zu pa ri\"",
+        "\"today is sunny\" = \"to zu ne\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "zu",
+        "pa",
+        "ri",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"zu\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q13",
+      "typeId": "code-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"pa ri to\"",
+        "\"today is sunny\" = \"ne pa la\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "pa",
+        "ri",
+        "to",
+        "ne"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"pa\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q14",
+      "typeId": "code-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ri to ne\"",
+        "\"today is sunny\" = \"la ri ki\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ri",
+        "to",
+        "ne",
+        "la"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ri\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q15",
+      "typeId": "code-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"to ne la\"",
+        "\"today is sunny\" = \"ki to mo\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "to",
+        "ne",
+        "la",
+        "ki"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"to\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q16",
+      "typeId": "code-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ne la ki\"",
+        "\"today is sunny\" = \"mo ne zu\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ne",
+        "la",
+        "ki",
+        "mo"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ne\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q17",
+      "typeId": "code-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"la ki mo\"",
+        "\"today is sunny\" = \"zu la pa\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "la",
+        "ki",
+        "mo",
+        "zu"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"la\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q18",
+      "typeId": "code-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ki mo zu\"",
+        "\"today is sunny\" = \"pa ki ri\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ki",
+        "mo",
+        "zu",
+        "pa"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ki\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q19",
+      "typeId": "code-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"mo zu pa\"",
+        "\"today is sunny\" = \"ri mo to\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "mo",
+        "zu",
+        "pa",
+        "ri"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"mo\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q20",
+      "typeId": "code-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"zu pa ri\"",
+        "\"today is sunny\" = \"to zu ne\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "zu",
+        "pa",
+        "ri",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"zu\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q21",
+      "typeId": "code-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"pa ri to\"",
+        "\"today is sunny\" = \"ne pa la\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "pa",
+        "ri",
+        "to",
+        "ne"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"pa\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q22",
+      "typeId": "code-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ri to ne\"",
+        "\"today is sunny\" = \"la ri ki\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ri",
+        "to",
+        "ne",
+        "la"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ri\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q23",
+      "typeId": "code-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"to ne la\"",
+        "\"today is sunny\" = \"ki to mo\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "to",
+        "ne",
+        "la",
+        "ki"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"to\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q24",
+      "typeId": "code-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"ne la ki\"",
+        "\"today is sunny\" = \"mo ne zu\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "ne",
+        "la",
+        "ki",
+        "mo"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"ne\" is the only common code.",
+      "svgKind": "coding-shift"
+    },
+    {
+      "id": "code-t3-q25",
+      "typeId": "code-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"bright sky today\" = \"la ki mo\"",
+        "\"today is sunny\" = \"zu la pa\""
+      ],
+      "questionPrompt": "What is the code for \"today\"?",
+      "options": [
+        "la",
+        "ki",
+        "mo",
+        "zu"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"today\" is the only common word across both sentences, and \"la\" is the only common code.",
+      "svgKind": "coding-shift"
+    }
+  ]
+}

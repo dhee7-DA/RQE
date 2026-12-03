@@ -1,0 +1,1430 @@
+{
+  "chapterId": "roots-one-word",
+  "mcqs": [
+    {
+      "id": "root-t1-q1",
+      "typeId": "root-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"BENEVOLENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Well-wishing / Kind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Bene (good) + Vol (wish) ⇒ Well-wishing / Kind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q2",
+      "typeId": "root-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"CHRONOLOGY\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Time-ordered sequence",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Chron (time) + Logy (study) ⇒ Time-ordered sequence.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q3",
+      "typeId": "root-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"OMNISCIENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "All-knowing",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Omni (all) + Sci (know) ⇒ All-knowing.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q4",
+      "typeId": "root-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"MISANTHROPE\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Hater of mankind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Mis (hate) + Anthrop (human) ⇒ Hater of mankind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q5",
+      "typeId": "root-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"LOQUACIOUS\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Talkative",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Loq (speak) ⇒ Talkative.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q6",
+      "typeId": "root-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"BENEVOLENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Well-wishing / Kind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Bene (good) + Vol (wish) ⇒ Well-wishing / Kind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q7",
+      "typeId": "root-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"CHRONOLOGY\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Time-ordered sequence",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Chron (time) + Logy (study) ⇒ Time-ordered sequence.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q8",
+      "typeId": "root-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"OMNISCIENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "All-knowing",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Omni (all) + Sci (know) ⇒ All-knowing.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q9",
+      "typeId": "root-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"MISANTHROPE\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Hater of mankind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Mis (hate) + Anthrop (human) ⇒ Hater of mankind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q10",
+      "typeId": "root-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"LOQUACIOUS\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Talkative",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Loq (speak) ⇒ Talkative.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q11",
+      "typeId": "root-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"BENEVOLENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Well-wishing / Kind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Bene (good) + Vol (wish) ⇒ Well-wishing / Kind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q12",
+      "typeId": "root-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"CHRONOLOGY\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Time-ordered sequence",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Chron (time) + Logy (study) ⇒ Time-ordered sequence.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q13",
+      "typeId": "root-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"OMNISCIENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "All-knowing",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Omni (all) + Sci (know) ⇒ All-knowing.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q14",
+      "typeId": "root-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"MISANTHROPE\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Hater of mankind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Mis (hate) + Anthrop (human) ⇒ Hater of mankind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q15",
+      "typeId": "root-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"LOQUACIOUS\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Talkative",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Loq (speak) ⇒ Talkative.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q16",
+      "typeId": "root-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"BENEVOLENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Well-wishing / Kind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Bene (good) + Vol (wish) ⇒ Well-wishing / Kind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q17",
+      "typeId": "root-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"CHRONOLOGY\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Time-ordered sequence",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Chron (time) + Logy (study) ⇒ Time-ordered sequence.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q18",
+      "typeId": "root-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"OMNISCIENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "All-knowing",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Omni (all) + Sci (know) ⇒ All-knowing.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q19",
+      "typeId": "root-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"MISANTHROPE\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Hater of mankind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Mis (hate) + Anthrop (human) ⇒ Hater of mankind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q20",
+      "typeId": "root-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"LOQUACIOUS\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Talkative",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Loq (speak) ⇒ Talkative.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q21",
+      "typeId": "root-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"BENEVOLENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Well-wishing / Kind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Bene (good) + Vol (wish) ⇒ Well-wishing / Kind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q22",
+      "typeId": "root-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"CHRONOLOGY\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Time-ordered sequence",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Chron (time) + Logy (study) ⇒ Time-ordered sequence.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q23",
+      "typeId": "root-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"OMNISCIENT\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "All-knowing",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Omni (all) + Sci (know) ⇒ All-knowing.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q24",
+      "typeId": "root-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"MISANTHROPE\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Hater of mankind",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Mis (hate) + Anthrop (human) ⇒ Hater of mankind.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t1-q25",
+      "typeId": "root-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Decode the root structure of \"LOQUACIOUS\"."
+      ],
+      "questionPrompt": "Select its exact meaning:",
+      "options": [
+        "Talkative",
+        "Fear of heights",
+        "Rule by elders",
+        "Short-lived"
+      ],
+      "correctIndex": 0,
+      "explanation": "Root breakdown: Loq (speak) ⇒ Talkative.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q1",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by the wealthy\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Plutocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by the wealthy = Plutocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q2",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by religious leaders\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Theocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by religious leaders = Theocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q3",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by a few powerful people\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Oligarchy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by a few powerful people = Oligarchy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q4",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Killing of a king\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Regicide",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Killing of a king = Regicide.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q5",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Lover of books\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Bibliophile",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lover of books = Bibliophile.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q6",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by the wealthy\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Plutocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by the wealthy = Plutocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q7",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by religious leaders\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Theocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by religious leaders = Theocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q8",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by a few powerful people\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Oligarchy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by a few powerful people = Oligarchy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q9",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Killing of a king\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Regicide",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Killing of a king = Regicide.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q10",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Lover of books\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Bibliophile",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lover of books = Bibliophile.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q11",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by the wealthy\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Plutocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by the wealthy = Plutocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q12",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by religious leaders\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Theocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by religious leaders = Theocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q13",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by a few powerful people\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Oligarchy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by a few powerful people = Oligarchy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q14",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Killing of a king\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Regicide",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Killing of a king = Regicide.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q15",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Lover of books\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Bibliophile",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lover of books = Bibliophile.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q16",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by the wealthy\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Plutocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by the wealthy = Plutocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q17",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by religious leaders\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Theocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by religious leaders = Theocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q18",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by a few powerful people\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Oligarchy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by a few powerful people = Oligarchy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q19",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Killing of a king\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Regicide",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Killing of a king = Regicide.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q20",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Lover of books\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Bibliophile",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lover of books = Bibliophile.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q21",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by the wealthy\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Plutocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by the wealthy = Plutocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q22",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by religious leaders\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Theocracy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by religious leaders = Theocracy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q23",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Government by a few powerful people\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Oligarchy",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Government by a few powerful people = Oligarchy.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q24",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Killing of a king\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Regicide",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Killing of a king = Regicide.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t2-q25",
+      "typeId": "root-type-2",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One-word term for: \"Lover of books\""
+      ],
+      "questionPrompt": "Select the matching term:",
+      "options": [
+        "Bibliophile",
+        "Autocracy",
+        "Democracy",
+        "Anarchy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lover of books = Bibliophile.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q1",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who never makes mistakes\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Infallible",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who never makes mistakes\" is defined as Infallible.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q2",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who is indifferent to pleasure or pain\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Stoic",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who is indifferent to pleasure or pain\" is defined as Stoic.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q3",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who helps others selflessly\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Altruist",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who helps others selflessly\" is defined as Altruist.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q4",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"That which cannot be avoided\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Inevitable",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That which cannot be avoided\" is defined as Inevitable.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q5",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"Open to more than one interpretation\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Ambiguous",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Open to more than one interpretation\" is defined as Ambiguous.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q6",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who never makes mistakes\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Infallible",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who never makes mistakes\" is defined as Infallible.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q7",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who is indifferent to pleasure or pain\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Stoic",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who is indifferent to pleasure or pain\" is defined as Stoic.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q8",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who helps others selflessly\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Altruist",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who helps others selflessly\" is defined as Altruist.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q9",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"That which cannot be avoided\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Inevitable",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That which cannot be avoided\" is defined as Inevitable.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q10",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"Open to more than one interpretation\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Ambiguous",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Open to more than one interpretation\" is defined as Ambiguous.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q11",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who never makes mistakes\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Infallible",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who never makes mistakes\" is defined as Infallible.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q12",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who is indifferent to pleasure or pain\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Stoic",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who is indifferent to pleasure or pain\" is defined as Stoic.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q13",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who helps others selflessly\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Altruist",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who helps others selflessly\" is defined as Altruist.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q14",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"That which cannot be avoided\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Inevitable",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That which cannot be avoided\" is defined as Inevitable.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q15",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"Open to more than one interpretation\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Ambiguous",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Open to more than one interpretation\" is defined as Ambiguous.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q16",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who never makes mistakes\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Infallible",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who never makes mistakes\" is defined as Infallible.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q17",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who is indifferent to pleasure or pain\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Stoic",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who is indifferent to pleasure or pain\" is defined as Stoic.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q18",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who helps others selflessly\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Altruist",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who helps others selflessly\" is defined as Altruist.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q19",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"That which cannot be avoided\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Inevitable",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That which cannot be avoided\" is defined as Inevitable.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q20",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"Open to more than one interpretation\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Ambiguous",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Open to more than one interpretation\" is defined as Ambiguous.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q21",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who never makes mistakes\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Infallible",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who never makes mistakes\" is defined as Infallible.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q22",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who is indifferent to pleasure or pain\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Stoic",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who is indifferent to pleasure or pain\" is defined as Stoic.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q23",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"One who helps others selflessly\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Altruist",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"One who helps others selflessly\" is defined as Altruist.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q24",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"That which cannot be avoided\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Inevitable",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"That which cannot be avoided\" is defined as Inevitable.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "root-t3-q25",
+      "typeId": "root-type-3",
+      "examTag": "SSC / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Substitute one word for: \"Open to more than one interpretation\""
+      ],
+      "questionPrompt": "Select the correct word:",
+      "options": [
+        "Ambiguous",
+        "Invincible",
+        "Ephemeral",
+        "Cynic"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Open to more than one interpretation\" is defined as Ambiguous.",
+      "svgKind": "english-vocab"
+    }
+  ]
+}

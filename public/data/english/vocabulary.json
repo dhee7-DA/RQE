@@ -1,0 +1,1430 @@
+{
+  "chapterId": "vocabulary",
+  "mcqs": [
+    {
+      "id": "voc-t1-q1",
+      "typeId": "voc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: EPHEMERAL"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Transient",
+        "Permanent",
+        "Eternal",
+        "Rigid"
+      ],
+      "correctIndex": 0,
+      "explanation": "EPHEMERAL means transient. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q2",
+      "typeId": "voc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: PRAGMATIC"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Practical",
+        "Dreamy",
+        "Reckless",
+        "Fanciful"
+      ],
+      "correctIndex": 0,
+      "explanation": "PRAGMATIC means practical. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q3",
+      "typeId": "voc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: UBIQUITOUS"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Omnipresent",
+        "Scarce",
+        "Hidden",
+        "Rare"
+      ],
+      "correctIndex": 0,
+      "explanation": "UBIQUITOUS means omnipresent. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q4",
+      "typeId": "voc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: MITIGATE"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Alleviate",
+        "Aggravate",
+        "Worsen",
+        "Amplify"
+      ],
+      "correctIndex": 0,
+      "explanation": "MITIGATE means alleviate. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q5",
+      "typeId": "voc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: CANDID"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Frank",
+        "Deceptive",
+        "Secretive",
+        "Guarded"
+      ],
+      "correctIndex": 0,
+      "explanation": "CANDID means frank. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q6",
+      "typeId": "voc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: EPHEMERAL"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Transient",
+        "Permanent",
+        "Eternal",
+        "Rigid"
+      ],
+      "correctIndex": 0,
+      "explanation": "EPHEMERAL means transient. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q7",
+      "typeId": "voc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: PRAGMATIC"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Practical",
+        "Dreamy",
+        "Reckless",
+        "Fanciful"
+      ],
+      "correctIndex": 0,
+      "explanation": "PRAGMATIC means practical. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q8",
+      "typeId": "voc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: UBIQUITOUS"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Omnipresent",
+        "Scarce",
+        "Hidden",
+        "Rare"
+      ],
+      "correctIndex": 0,
+      "explanation": "UBIQUITOUS means omnipresent. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q9",
+      "typeId": "voc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: MITIGATE"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Alleviate",
+        "Aggravate",
+        "Worsen",
+        "Amplify"
+      ],
+      "correctIndex": 0,
+      "explanation": "MITIGATE means alleviate. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q10",
+      "typeId": "voc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: CANDID"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Frank",
+        "Deceptive",
+        "Secretive",
+        "Guarded"
+      ],
+      "correctIndex": 0,
+      "explanation": "CANDID means frank. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q11",
+      "typeId": "voc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: EPHEMERAL"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Transient",
+        "Permanent",
+        "Eternal",
+        "Rigid"
+      ],
+      "correctIndex": 0,
+      "explanation": "EPHEMERAL means transient. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q12",
+      "typeId": "voc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: PRAGMATIC"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Practical",
+        "Dreamy",
+        "Reckless",
+        "Fanciful"
+      ],
+      "correctIndex": 0,
+      "explanation": "PRAGMATIC means practical. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q13",
+      "typeId": "voc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: UBIQUITOUS"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Omnipresent",
+        "Scarce",
+        "Hidden",
+        "Rare"
+      ],
+      "correctIndex": 0,
+      "explanation": "UBIQUITOUS means omnipresent. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q14",
+      "typeId": "voc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: MITIGATE"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Alleviate",
+        "Aggravate",
+        "Worsen",
+        "Amplify"
+      ],
+      "correctIndex": 0,
+      "explanation": "MITIGATE means alleviate. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q15",
+      "typeId": "voc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: CANDID"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Frank",
+        "Deceptive",
+        "Secretive",
+        "Guarded"
+      ],
+      "correctIndex": 0,
+      "explanation": "CANDID means frank. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q16",
+      "typeId": "voc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: EPHEMERAL"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Transient",
+        "Permanent",
+        "Eternal",
+        "Rigid"
+      ],
+      "correctIndex": 0,
+      "explanation": "EPHEMERAL means transient. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q17",
+      "typeId": "voc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: PRAGMATIC"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Practical",
+        "Dreamy",
+        "Reckless",
+        "Fanciful"
+      ],
+      "correctIndex": 0,
+      "explanation": "PRAGMATIC means practical. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q18",
+      "typeId": "voc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: UBIQUITOUS"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Omnipresent",
+        "Scarce",
+        "Hidden",
+        "Rare"
+      ],
+      "correctIndex": 0,
+      "explanation": "UBIQUITOUS means omnipresent. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q19",
+      "typeId": "voc-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: MITIGATE"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Alleviate",
+        "Aggravate",
+        "Worsen",
+        "Amplify"
+      ],
+      "correctIndex": 0,
+      "explanation": "MITIGATE means alleviate. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q20",
+      "typeId": "voc-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: CANDID"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Frank",
+        "Deceptive",
+        "Secretive",
+        "Guarded"
+      ],
+      "correctIndex": 0,
+      "explanation": "CANDID means frank. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q21",
+      "typeId": "voc-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: EPHEMERAL"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Transient",
+        "Permanent",
+        "Eternal",
+        "Rigid"
+      ],
+      "correctIndex": 0,
+      "explanation": "EPHEMERAL means transient. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q22",
+      "typeId": "voc-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: PRAGMATIC"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Practical",
+        "Dreamy",
+        "Reckless",
+        "Fanciful"
+      ],
+      "correctIndex": 0,
+      "explanation": "PRAGMATIC means practical. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q23",
+      "typeId": "voc-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: UBIQUITOUS"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Omnipresent",
+        "Scarce",
+        "Hidden",
+        "Rare"
+      ],
+      "correctIndex": 0,
+      "explanation": "UBIQUITOUS means omnipresent. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q24",
+      "typeId": "voc-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: MITIGATE"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Alleviate",
+        "Aggravate",
+        "Worsen",
+        "Amplify"
+      ],
+      "correctIndex": 0,
+      "explanation": "MITIGATE means alleviate. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t1-q25",
+      "typeId": "voc-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: CANDID"
+      ],
+      "questionPrompt": "Select the closest SYNONYM:",
+      "options": [
+        "Frank",
+        "Deceptive",
+        "Secretive",
+        "Guarded"
+      ],
+      "correctIndex": 0,
+      "explanation": "CANDID means frank. The other options are opposite in meaning.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q1",
+      "typeId": "voc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: BENEVOLENT"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Malevolent",
+        "Kind",
+        "Generous",
+        "Charitable"
+      ],
+      "correctIndex": 0,
+      "explanation": "BENEVOLENT means kind, so its antonym is malevolent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q2",
+      "typeId": "voc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: LUCID"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Obscure",
+        "Clear",
+        "Transparent",
+        "Pellucid"
+      ],
+      "correctIndex": 0,
+      "explanation": "LUCID means clear, so its antonym is obscure.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q3",
+      "typeId": "voc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: FRUGAL"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Extravagant",
+        "Thrifty",
+        "Economical",
+        "Prudent"
+      ],
+      "correctIndex": 0,
+      "explanation": "FRUGAL means thrifty, so its antonym is extravagant.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q4",
+      "typeId": "voc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: VERBOSE"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Concise",
+        "Wordy",
+        "Long-winded",
+        "Rambling"
+      ],
+      "correctIndex": 0,
+      "explanation": "VERBOSE means wordy, so its antonym is concise.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q5",
+      "typeId": "voc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: AUDACIOUS"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Timid",
+        "Bold",
+        "Fearless",
+        "Daring"
+      ],
+      "correctIndex": 0,
+      "explanation": "AUDACIOUS means bold, so its antonym is timid.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q6",
+      "typeId": "voc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: BENEVOLENT"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Malevolent",
+        "Kind",
+        "Generous",
+        "Charitable"
+      ],
+      "correctIndex": 0,
+      "explanation": "BENEVOLENT means kind, so its antonym is malevolent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q7",
+      "typeId": "voc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: LUCID"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Obscure",
+        "Clear",
+        "Transparent",
+        "Pellucid"
+      ],
+      "correctIndex": 0,
+      "explanation": "LUCID means clear, so its antonym is obscure.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q8",
+      "typeId": "voc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: FRUGAL"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Extravagant",
+        "Thrifty",
+        "Economical",
+        "Prudent"
+      ],
+      "correctIndex": 0,
+      "explanation": "FRUGAL means thrifty, so its antonym is extravagant.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q9",
+      "typeId": "voc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: VERBOSE"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Concise",
+        "Wordy",
+        "Long-winded",
+        "Rambling"
+      ],
+      "correctIndex": 0,
+      "explanation": "VERBOSE means wordy, so its antonym is concise.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q10",
+      "typeId": "voc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: AUDACIOUS"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Timid",
+        "Bold",
+        "Fearless",
+        "Daring"
+      ],
+      "correctIndex": 0,
+      "explanation": "AUDACIOUS means bold, so its antonym is timid.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q11",
+      "typeId": "voc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: BENEVOLENT"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Malevolent",
+        "Kind",
+        "Generous",
+        "Charitable"
+      ],
+      "correctIndex": 0,
+      "explanation": "BENEVOLENT means kind, so its antonym is malevolent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q12",
+      "typeId": "voc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: LUCID"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Obscure",
+        "Clear",
+        "Transparent",
+        "Pellucid"
+      ],
+      "correctIndex": 0,
+      "explanation": "LUCID means clear, so its antonym is obscure.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q13",
+      "typeId": "voc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: FRUGAL"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Extravagant",
+        "Thrifty",
+        "Economical",
+        "Prudent"
+      ],
+      "correctIndex": 0,
+      "explanation": "FRUGAL means thrifty, so its antonym is extravagant.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q14",
+      "typeId": "voc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: VERBOSE"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Concise",
+        "Wordy",
+        "Long-winded",
+        "Rambling"
+      ],
+      "correctIndex": 0,
+      "explanation": "VERBOSE means wordy, so its antonym is concise.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q15",
+      "typeId": "voc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: AUDACIOUS"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Timid",
+        "Bold",
+        "Fearless",
+        "Daring"
+      ],
+      "correctIndex": 0,
+      "explanation": "AUDACIOUS means bold, so its antonym is timid.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q16",
+      "typeId": "voc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: BENEVOLENT"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Malevolent",
+        "Kind",
+        "Generous",
+        "Charitable"
+      ],
+      "correctIndex": 0,
+      "explanation": "BENEVOLENT means kind, so its antonym is malevolent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q17",
+      "typeId": "voc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: LUCID"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Obscure",
+        "Clear",
+        "Transparent",
+        "Pellucid"
+      ],
+      "correctIndex": 0,
+      "explanation": "LUCID means clear, so its antonym is obscure.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q18",
+      "typeId": "voc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: FRUGAL"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Extravagant",
+        "Thrifty",
+        "Economical",
+        "Prudent"
+      ],
+      "correctIndex": 0,
+      "explanation": "FRUGAL means thrifty, so its antonym is extravagant.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q19",
+      "typeId": "voc-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: VERBOSE"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Concise",
+        "Wordy",
+        "Long-winded",
+        "Rambling"
+      ],
+      "correctIndex": 0,
+      "explanation": "VERBOSE means wordy, so its antonym is concise.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q20",
+      "typeId": "voc-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: AUDACIOUS"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Timid",
+        "Bold",
+        "Fearless",
+        "Daring"
+      ],
+      "correctIndex": 0,
+      "explanation": "AUDACIOUS means bold, so its antonym is timid.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q21",
+      "typeId": "voc-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: BENEVOLENT"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Malevolent",
+        "Kind",
+        "Generous",
+        "Charitable"
+      ],
+      "correctIndex": 0,
+      "explanation": "BENEVOLENT means kind, so its antonym is malevolent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q22",
+      "typeId": "voc-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: LUCID"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Obscure",
+        "Clear",
+        "Transparent",
+        "Pellucid"
+      ],
+      "correctIndex": 0,
+      "explanation": "LUCID means clear, so its antonym is obscure.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q23",
+      "typeId": "voc-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: FRUGAL"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Extravagant",
+        "Thrifty",
+        "Economical",
+        "Prudent"
+      ],
+      "correctIndex": 0,
+      "explanation": "FRUGAL means thrifty, so its antonym is extravagant.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q24",
+      "typeId": "voc-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: VERBOSE"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Concise",
+        "Wordy",
+        "Long-winded",
+        "Rambling"
+      ],
+      "correctIndex": 0,
+      "explanation": "VERBOSE means wordy, so its antonym is concise.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t2-q25",
+      "typeId": "voc-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Target Word: AUDACIOUS"
+      ],
+      "questionPrompt": "Select the exact ANTONYM:",
+      "options": [
+        "Timid",
+        "Bold",
+        "Fearless",
+        "Daring"
+      ],
+      "correctIndex": 0,
+      "explanation": "AUDACIOUS means bold, so its antonym is timid.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q1",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q2",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q3",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q4",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q5",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q6",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q7",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q8",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q9",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q10",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q11",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q12",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q13",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q14",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q15",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q16",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q17",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q18",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q19",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q20",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q21",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q22",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q23",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q24",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"An arbitrator must remain _____ when hearing both sides.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "disinterested",
+        "uninterested",
+        "biased",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"disinterested\" means impartial/unbiased; \"uninterested\" means bored.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "voc-t3-q25",
+      "typeId": "voc-type-3",
+      "examTag": "CLAT / CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"The new tax policy will _____ small businesses directly.\""
+      ],
+      "questionPrompt": "Select the contextually accurate word:",
+      "options": [
+        "affect",
+        "effect",
+        "afflict",
+        "infect"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"affect\" is the verb (influence); \"effect\" is the noun (result).",
+      "svgKind": "english-vocab"
+    }
+  ]
+}

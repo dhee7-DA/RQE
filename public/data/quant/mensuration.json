@@ -1,0 +1,1430 @@
+{
+  "chapterId": "mensuration",
+  "mcqs": [
+    {
+      "id": "men-t1-q1",
+      "typeId": "men-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 10 cm and 12 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "54 cm²",
+        "60 cm²",
+        "66 cm²",
+        "72 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 10 × 12 = 60 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q2",
+      "typeId": "men-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 12 cm and 14 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "78 cm²",
+        "84 cm²",
+        "90 cm²",
+        "96 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 12 × 14 = 84 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q3",
+      "typeId": "men-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 14 cm and 16 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "106 cm²",
+        "112 cm²",
+        "118 cm²",
+        "124 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 14 × 16 = 112 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q4",
+      "typeId": "men-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 16 cm and 18 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "138 cm²",
+        "144 cm²",
+        "150 cm²",
+        "156 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 16 × 18 = 144 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q5",
+      "typeId": "men-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 18 cm and 12 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "102 cm²",
+        "108 cm²",
+        "114 cm²",
+        "120 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 18 × 12 = 108 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q6",
+      "typeId": "men-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 10 cm and 14 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "64 cm²",
+        "70 cm²",
+        "76 cm²",
+        "82 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 10 × 14 = 70 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q7",
+      "typeId": "men-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 12 cm and 16 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "90 cm²",
+        "96 cm²",
+        "102 cm²",
+        "108 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 12 × 16 = 96 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q8",
+      "typeId": "men-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 14 cm and 18 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "120 cm²",
+        "126 cm²",
+        "132 cm²",
+        "138 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 14 × 18 = 126 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q9",
+      "typeId": "men-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 16 cm and 12 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "90 cm²",
+        "96 cm²",
+        "102 cm²",
+        "108 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 16 × 12 = 96 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q10",
+      "typeId": "men-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 18 cm and 14 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "120 cm²",
+        "126 cm²",
+        "132 cm²",
+        "138 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 18 × 14 = 126 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q11",
+      "typeId": "men-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 10 cm and 16 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "74 cm²",
+        "80 cm²",
+        "86 cm²",
+        "92 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 10 × 16 = 80 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q12",
+      "typeId": "men-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 12 cm and 18 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "102 cm²",
+        "108 cm²",
+        "114 cm²",
+        "120 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 12 × 18 = 108 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q13",
+      "typeId": "men-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 14 cm and 12 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "78 cm²",
+        "84 cm²",
+        "90 cm²",
+        "96 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 14 × 12 = 84 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q14",
+      "typeId": "men-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 16 cm and 14 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "106 cm²",
+        "112 cm²",
+        "118 cm²",
+        "124 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 16 × 14 = 112 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q15",
+      "typeId": "men-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 18 cm and 16 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "138 cm²",
+        "144 cm²",
+        "150 cm²",
+        "156 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 18 × 16 = 144 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q16",
+      "typeId": "men-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 10 cm and 18 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "84 cm²",
+        "90 cm²",
+        "96 cm²",
+        "102 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 10 × 18 = 90 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q17",
+      "typeId": "men-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 12 cm and 12 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "66 cm²",
+        "72 cm²",
+        "78 cm²",
+        "84 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 12 × 12 = 72 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q18",
+      "typeId": "men-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 14 cm and 14 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "92 cm²",
+        "98 cm²",
+        "104 cm²",
+        "110 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 14 × 14 = 98 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q19",
+      "typeId": "men-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 16 cm and 16 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "122 cm²",
+        "128 cm²",
+        "134 cm²",
+        "140 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 16 × 16 = 128 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q20",
+      "typeId": "men-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 18 cm and 18 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "156 cm²",
+        "162 cm²",
+        "168 cm²",
+        "174 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 18 × 18 = 162 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q21",
+      "typeId": "men-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 10 cm and 12 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "54 cm²",
+        "60 cm²",
+        "66 cm²",
+        "72 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 10 × 12 = 60 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q22",
+      "typeId": "men-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 12 cm and 14 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "78 cm²",
+        "84 cm²",
+        "90 cm²",
+        "96 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 12 × 14 = 84 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q23",
+      "typeId": "men-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 14 cm and 16 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "106 cm²",
+        "112 cm²",
+        "118 cm²",
+        "124 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 14 × 16 = 112 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q24",
+      "typeId": "men-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 16 cm and 18 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "138 cm²",
+        "144 cm²",
+        "150 cm²",
+        "156 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 16 × 18 = 144 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t1-q25",
+      "typeId": "men-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The diagonals of a rhombus measure 18 cm and 12 cm."
+      ],
+      "questionPrompt": "Find its area:",
+      "options": [
+        "102 cm²",
+        "108 cm²",
+        "114 cm²",
+        "120 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area of rhombus = ½ × d₁ × d₂ = ½ × 18 × 12 = 108 cm².",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q1",
+      "typeId": "men-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 5 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "616 cm³",
+        "770 cm³",
+        "924 cm³",
+        "1078 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 5 = 154 × 5 = 770 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q2",
+      "typeId": "men-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 6 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "770 cm³",
+        "924 cm³",
+        "1078 cm³",
+        "1232 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 6 = 154 × 6 = 924 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q3",
+      "typeId": "men-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 7 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "924 cm³",
+        "1078 cm³",
+        "1232 cm³",
+        "1386 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 7 = 154 × 7 = 1078 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q4",
+      "typeId": "men-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 8 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "1078 cm³",
+        "1232 cm³",
+        "1386 cm³",
+        "1540 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 8 = 154 × 8 = 1232 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q5",
+      "typeId": "men-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 9 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "1232 cm³",
+        "1386 cm³",
+        "1540 cm³",
+        "1694 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 9 = 154 × 9 = 1386 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q6",
+      "typeId": "men-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 10 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "1386 cm³",
+        "1540 cm³",
+        "1694 cm³",
+        "1848 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 10 = 154 × 10 = 1540 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q7",
+      "typeId": "men-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 11 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "1540 cm³",
+        "1694 cm³",
+        "1848 cm³",
+        "2002 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 11 = 154 × 11 = 1694 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q8",
+      "typeId": "men-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 12 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "1694 cm³",
+        "1848 cm³",
+        "2002 cm³",
+        "2156 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 12 = 154 × 12 = 1848 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q9",
+      "typeId": "men-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 13 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "1848 cm³",
+        "2002 cm³",
+        "2156 cm³",
+        "2310 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 13 = 154 × 13 = 2002 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q10",
+      "typeId": "men-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 14 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "2002 cm³",
+        "2156 cm³",
+        "2310 cm³",
+        "2464 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 14 = 154 × 14 = 2156 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q11",
+      "typeId": "men-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 15 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "2156 cm³",
+        "2310 cm³",
+        "2464 cm³",
+        "2618 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 15 = 154 × 15 = 2310 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q12",
+      "typeId": "men-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 16 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "2310 cm³",
+        "2464 cm³",
+        "2618 cm³",
+        "2772 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 16 = 154 × 16 = 2464 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q13",
+      "typeId": "men-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 17 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "2464 cm³",
+        "2618 cm³",
+        "2772 cm³",
+        "2926 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 17 = 154 × 17 = 2618 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q14",
+      "typeId": "men-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 18 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "2618 cm³",
+        "2772 cm³",
+        "2926 cm³",
+        "3080 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 18 = 154 × 18 = 2772 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q15",
+      "typeId": "men-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 19 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "2772 cm³",
+        "2926 cm³",
+        "3080 cm³",
+        "3234 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 19 = 154 × 19 = 2926 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q16",
+      "typeId": "men-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 20 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "2926 cm³",
+        "3080 cm³",
+        "3234 cm³",
+        "3388 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 20 = 154 × 20 = 3080 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q17",
+      "typeId": "men-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 21 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "3080 cm³",
+        "3234 cm³",
+        "3388 cm³",
+        "3542 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 21 = 154 × 21 = 3234 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q18",
+      "typeId": "men-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 22 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "3234 cm³",
+        "3388 cm³",
+        "3542 cm³",
+        "3696 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 22 = 154 × 22 = 3388 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q19",
+      "typeId": "men-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 23 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "3388 cm³",
+        "3542 cm³",
+        "3696 cm³",
+        "3850 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 23 = 154 × 23 = 3542 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q20",
+      "typeId": "men-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 24 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "3542 cm³",
+        "3696 cm³",
+        "3850 cm³",
+        "4004 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 24 = 154 × 24 = 3696 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q21",
+      "typeId": "men-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 25 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "3696 cm³",
+        "3850 cm³",
+        "4004 cm³",
+        "4158 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 25 = 154 × 25 = 3850 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q22",
+      "typeId": "men-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 26 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "3850 cm³",
+        "4004 cm³",
+        "4158 cm³",
+        "4312 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 26 = 154 × 26 = 4004 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q23",
+      "typeId": "men-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 27 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "4004 cm³",
+        "4158 cm³",
+        "4312 cm³",
+        "4466 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 27 = 154 × 27 = 4158 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q24",
+      "typeId": "men-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 28 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "4158 cm³",
+        "4312 cm³",
+        "4466 cm³",
+        "4620 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 28 = 154 × 28 = 4312 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t2-q25",
+      "typeId": "men-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A right circular cylinder has radius 7 cm and height 29 cm (π = 22/7)."
+      ],
+      "questionPrompt": "Find its volume:",
+      "options": [
+        "4312 cm³",
+        "4466 cm³",
+        "4620 cm³",
+        "4774 cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = πr²h = (22/7) × 7 × 7 × 29 = 154 × 29 = 4466 cm³.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q1",
+      "typeId": "men-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 4 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (4/2)³ = 2³ = 8.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q2",
+      "typeId": "men-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 6 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "23",
+        "27",
+        "31",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (6/2)³ = 3³ = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q3",
+      "typeId": "men-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 8 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "60",
+        "64",
+        "68",
+        "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (8/2)³ = 4³ = 64.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q4",
+      "typeId": "men-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 10 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "121",
+        "125",
+        "129",
+        "133"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (10/2)³ = 5³ = 125.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q5",
+      "typeId": "men-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 4 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (4/2)³ = 2³ = 8.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q6",
+      "typeId": "men-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 6 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "23",
+        "27",
+        "31",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (6/2)³ = 3³ = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q7",
+      "typeId": "men-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 8 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "60",
+        "64",
+        "68",
+        "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (8/2)³ = 4³ = 64.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q8",
+      "typeId": "men-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 10 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "121",
+        "125",
+        "129",
+        "133"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (10/2)³ = 5³ = 125.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q9",
+      "typeId": "men-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 4 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (4/2)³ = 2³ = 8.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q10",
+      "typeId": "men-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 6 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "23",
+        "27",
+        "31",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (6/2)³ = 3³ = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q11",
+      "typeId": "men-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 8 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "60",
+        "64",
+        "68",
+        "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (8/2)³ = 4³ = 64.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q12",
+      "typeId": "men-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 10 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "121",
+        "125",
+        "129",
+        "133"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (10/2)³ = 5³ = 125.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q13",
+      "typeId": "men-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 4 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (4/2)³ = 2³ = 8.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q14",
+      "typeId": "men-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 6 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "23",
+        "27",
+        "31",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (6/2)³ = 3³ = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q15",
+      "typeId": "men-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 8 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "60",
+        "64",
+        "68",
+        "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (8/2)³ = 4³ = 64.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q16",
+      "typeId": "men-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 10 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "121",
+        "125",
+        "129",
+        "133"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (10/2)³ = 5³ = 125.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q17",
+      "typeId": "men-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 4 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (4/2)³ = 2³ = 8.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q18",
+      "typeId": "men-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 6 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "23",
+        "27",
+        "31",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (6/2)³ = 3³ = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q19",
+      "typeId": "men-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 8 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "60",
+        "64",
+        "68",
+        "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (8/2)³ = 4³ = 64.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q20",
+      "typeId": "men-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 10 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "121",
+        "125",
+        "129",
+        "133"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (10/2)³ = 5³ = 125.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q21",
+      "typeId": "men-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 4 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (4/2)³ = 2³ = 8.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q22",
+      "typeId": "men-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 6 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "23",
+        "27",
+        "31",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (6/2)³ = 3³ = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q23",
+      "typeId": "men-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 8 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "60",
+        "64",
+        "68",
+        "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (8/2)³ = 4³ = 64.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q24",
+      "typeId": "men-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 10 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "121",
+        "125",
+        "129",
+        "133"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (10/2)³ = 5³ = 125.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "men-t3-q25",
+      "typeId": "men-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A solid sphere of radius 4 cm is melted to form identical small spheres of radius 2 cm."
+      ],
+      "questionPrompt": "How many small spheres are formed?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume is conserved: Count = (R/r)³ = (4/2)³ = 2³ = 8.",
+      "svgKind": "quant-geo"
+    }
+  ]
+}

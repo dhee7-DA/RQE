@@ -1,0 +1,1430 @@
+{
+  "chapterId": "idioms-phrases",
+  "mcqs": [
+    {
+      "id": "idm-t1-q1",
+      "typeId": "idm-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Burn the midnight oil\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Work or study late into the night",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Burn the midnight oil\" figuratively means: Work or study late into the night.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q2",
+      "typeId": "idm-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Spill the beans\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Reveal a secret accidentally",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Spill the beans\" figuratively means: Reveal a secret accidentally.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q3",
+      "typeId": "idm-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Bite the bullet\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Face a painful situation bravely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bite the bullet\" figuratively means: Face a painful situation bravely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q4",
+      "typeId": "idm-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Hit the nail on the head\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Be exactly right about something",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hit the nail on the head\" figuratively means: Be exactly right about something.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q5",
+      "typeId": "idm-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Once in a blue moon\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Very rarely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Once in a blue moon\" figuratively means: Very rarely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q6",
+      "typeId": "idm-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Burn the midnight oil\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Work or study late into the night",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Burn the midnight oil\" figuratively means: Work or study late into the night.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q7",
+      "typeId": "idm-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Spill the beans\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Reveal a secret accidentally",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Spill the beans\" figuratively means: Reveal a secret accidentally.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q8",
+      "typeId": "idm-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Bite the bullet\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Face a painful situation bravely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bite the bullet\" figuratively means: Face a painful situation bravely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q9",
+      "typeId": "idm-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Hit the nail on the head\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Be exactly right about something",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hit the nail on the head\" figuratively means: Be exactly right about something.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q10",
+      "typeId": "idm-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Once in a blue moon\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Very rarely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Once in a blue moon\" figuratively means: Very rarely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q11",
+      "typeId": "idm-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Burn the midnight oil\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Work or study late into the night",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Burn the midnight oil\" figuratively means: Work or study late into the night.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q12",
+      "typeId": "idm-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Spill the beans\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Reveal a secret accidentally",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Spill the beans\" figuratively means: Reveal a secret accidentally.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q13",
+      "typeId": "idm-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Bite the bullet\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Face a painful situation bravely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bite the bullet\" figuratively means: Face a painful situation bravely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q14",
+      "typeId": "idm-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Hit the nail on the head\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Be exactly right about something",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hit the nail on the head\" figuratively means: Be exactly right about something.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q15",
+      "typeId": "idm-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Once in a blue moon\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Very rarely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Once in a blue moon\" figuratively means: Very rarely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q16",
+      "typeId": "idm-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Burn the midnight oil\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Work or study late into the night",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Burn the midnight oil\" figuratively means: Work or study late into the night.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q17",
+      "typeId": "idm-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Spill the beans\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Reveal a secret accidentally",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Spill the beans\" figuratively means: Reveal a secret accidentally.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q18",
+      "typeId": "idm-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Bite the bullet\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Face a painful situation bravely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bite the bullet\" figuratively means: Face a painful situation bravely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q19",
+      "typeId": "idm-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Hit the nail on the head\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Be exactly right about something",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hit the nail on the head\" figuratively means: Be exactly right about something.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q20",
+      "typeId": "idm-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Once in a blue moon\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Very rarely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Once in a blue moon\" figuratively means: Very rarely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q21",
+      "typeId": "idm-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Burn the midnight oil\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Work or study late into the night",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Burn the midnight oil\" figuratively means: Work or study late into the night.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q22",
+      "typeId": "idm-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Spill the beans\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Reveal a secret accidentally",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Spill the beans\" figuratively means: Reveal a secret accidentally.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q23",
+      "typeId": "idm-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Bite the bullet\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Face a painful situation bravely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bite the bullet\" figuratively means: Face a painful situation bravely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q24",
+      "typeId": "idm-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Hit the nail on the head\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Be exactly right about something",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hit the nail on the head\" figuratively means: Be exactly right about something.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t1-q25",
+      "typeId": "idm-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Idiom: \"Once in a blue moon\""
+      ],
+      "questionPrompt": "Select its figurative meaning:",
+      "options": [
+        "Very rarely",
+        "Take a literal shortcut",
+        "Cancel everything",
+        "Ignore the obvious"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Once in a blue moon\" figuratively means: Very rarely.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q1",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The board decided to _____ the meeting until Monday."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q2",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Firefighters worked all night to _____ the blaze."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put out",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put out\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q3",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The concert was _____ due to the cyclone."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "called off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"called off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q4",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "She refused to _____ such rude behavior."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put up with",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put up with\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q5",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "After hours of debate, the opposing side finally _____."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "gave in",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"gave in\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q6",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The board decided to _____ the meeting until Monday."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q7",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Firefighters worked all night to _____ the blaze."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put out",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put out\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q8",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The concert was _____ due to the cyclone."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "called off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"called off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q9",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "She refused to _____ such rude behavior."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put up with",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put up with\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q10",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "After hours of debate, the opposing side finally _____."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "gave in",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"gave in\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q11",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The board decided to _____ the meeting until Monday."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q12",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Firefighters worked all night to _____ the blaze."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put out",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put out\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q13",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The concert was _____ due to the cyclone."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "called off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"called off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q14",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "She refused to _____ such rude behavior."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put up with",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put up with\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q15",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "After hours of debate, the opposing side finally _____."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "gave in",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"gave in\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q16",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The board decided to _____ the meeting until Monday."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q17",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Firefighters worked all night to _____ the blaze."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put out",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put out\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q18",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The concert was _____ due to the cyclone."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "called off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"called off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q19",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "She refused to _____ such rude behavior."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put up with",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put up with\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q20",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "After hours of debate, the opposing side finally _____."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "gave in",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"gave in\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q21",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The board decided to _____ the meeting until Monday."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q22",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Firefighters worked all night to _____ the blaze."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put out",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put out\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q23",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "The concert was _____ due to the cyclone."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "called off",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"called off\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q24",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "She refused to _____ such rude behavior."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "put up with",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"put up with\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t2-q25",
+      "typeId": "idm-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "After hours of debate, the opposing side finally _____."
+      ],
+      "questionPrompt": "Choose the correct phrasal verb:",
+      "options": [
+        "gave in",
+        "put on",
+        "call in",
+        "give away"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contextual phrasal verb fit: \"gave in\".",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q1",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Bona fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In good faith / Genuine",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bona fide\" means In good faith / Genuine.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q2",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Mala fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In bad faith / Fraudulent",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Mala fide\" means In bad faith / Fraudulent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q3",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Prima facie\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "At first sight / Based on initial impression",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Prima facie\" means At first sight / Based on initial impression.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q4",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ultra vires\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Beyond legal power or authority",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ultra vires\" means Beyond legal power or authority.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q5",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ad hoc\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Created for a specific, temporary purpose",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ad hoc\" means Created for a specific, temporary purpose.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q6",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Bona fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In good faith / Genuine",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bona fide\" means In good faith / Genuine.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q7",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Mala fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In bad faith / Fraudulent",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Mala fide\" means In bad faith / Fraudulent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q8",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Prima facie\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "At first sight / Based on initial impression",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Prima facie\" means At first sight / Based on initial impression.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q9",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ultra vires\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Beyond legal power or authority",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ultra vires\" means Beyond legal power or authority.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q10",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ad hoc\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Created for a specific, temporary purpose",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ad hoc\" means Created for a specific, temporary purpose.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q11",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Bona fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In good faith / Genuine",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bona fide\" means In good faith / Genuine.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q12",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Mala fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In bad faith / Fraudulent",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Mala fide\" means In bad faith / Fraudulent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q13",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Prima facie\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "At first sight / Based on initial impression",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Prima facie\" means At first sight / Based on initial impression.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q14",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ultra vires\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Beyond legal power or authority",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ultra vires\" means Beyond legal power or authority.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q15",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ad hoc\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Created for a specific, temporary purpose",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ad hoc\" means Created for a specific, temporary purpose.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q16",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Bona fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In good faith / Genuine",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bona fide\" means In good faith / Genuine.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q17",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Mala fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In bad faith / Fraudulent",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Mala fide\" means In bad faith / Fraudulent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q18",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Prima facie\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "At first sight / Based on initial impression",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Prima facie\" means At first sight / Based on initial impression.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q19",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ultra vires\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Beyond legal power or authority",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ultra vires\" means Beyond legal power or authority.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q20",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ad hoc\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Created for a specific, temporary purpose",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ad hoc\" means Created for a specific, temporary purpose.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q21",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Bona fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In good faith / Genuine",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Bona fide\" means In good faith / Genuine.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q22",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Mala fide\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "In bad faith / Fraudulent",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Mala fide\" means In bad faith / Fraudulent.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q23",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Prima facie\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "At first sight / Based on initial impression",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Prima facie\" means At first sight / Based on initial impression.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q24",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ultra vires\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Beyond legal power or authority",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ultra vires\" means Beyond legal power or authority.",
+      "svgKind": "english-vocab"
+    },
+    {
+      "id": "idm-t3-q25",
+      "typeId": "idm-type-3",
+      "examTag": "CLAT / Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Legal / Foreign Phrase: \"Ad hoc\""
+      ],
+      "questionPrompt": "Select the accurate meaning:",
+      "options": [
+        "Created for a specific, temporary purpose",
+        "Permanent rule",
+        "By mutual consent only",
+        "Without any witness"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Ad hoc\" means Created for a specific, temporary purpose.",
+      "svgKind": "english-vocab"
+    }
+  ]
+}

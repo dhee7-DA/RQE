@@ -1,0 +1,1430 @@
+{
+  "chapterId": "algebra",
+  "mcqs": [
+    {
+      "id": "alg-t1-q1",
+      "typeId": "alg-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 3:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 3² − 2 = 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q2",
+      "typeId": "alg-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 4:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 4² − 2 = 14.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q3",
+      "typeId": "alg-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 5:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 5² − 2 = 23.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q4",
+      "typeId": "alg-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 6:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 6² − 2 = 34.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q5",
+      "typeId": "alg-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 7:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "45",
+        "47",
+        "49",
+        "51"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 7² − 2 = 47.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q6",
+      "typeId": "alg-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 8:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "60",
+        "62",
+        "64",
+        "66"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 8² − 2 = 62.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q7",
+      "typeId": "alg-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 9:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "77",
+        "79",
+        "81",
+        "83"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 9² − 2 = 79.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q8",
+      "typeId": "alg-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 10:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "96",
+        "98",
+        "100",
+        "102"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 10² − 2 = 98.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q9",
+      "typeId": "alg-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 3:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 3² − 2 = 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q10",
+      "typeId": "alg-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 4:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 4² − 2 = 14.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q11",
+      "typeId": "alg-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 5:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 5² − 2 = 23.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q12",
+      "typeId": "alg-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 6:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 6² − 2 = 34.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q13",
+      "typeId": "alg-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 7:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "45",
+        "47",
+        "49",
+        "51"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 7² − 2 = 47.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q14",
+      "typeId": "alg-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 8:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "60",
+        "62",
+        "64",
+        "66"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 8² − 2 = 62.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q15",
+      "typeId": "alg-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 9:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "77",
+        "79",
+        "81",
+        "83"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 9² − 2 = 79.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q16",
+      "typeId": "alg-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 10:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "96",
+        "98",
+        "100",
+        "102"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 10² − 2 = 98.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q17",
+      "typeId": "alg-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 3:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 3² − 2 = 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q18",
+      "typeId": "alg-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 4:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 4² − 2 = 14.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q19",
+      "typeId": "alg-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 5:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 5² − 2 = 23.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q20",
+      "typeId": "alg-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 6:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 6² − 2 = 34.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q21",
+      "typeId": "alg-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 7:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "45",
+        "47",
+        "49",
+        "51"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 7² − 2 = 47.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q22",
+      "typeId": "alg-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 8:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "60",
+        "62",
+        "64",
+        "66"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 8² − 2 = 62.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q23",
+      "typeId": "alg-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 9:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "77",
+        "79",
+        "81",
+        "83"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 9² − 2 = 79.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q24",
+      "typeId": "alg-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 10:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "96",
+        "98",
+        "100",
+        "102"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 10² − 2 = 98.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t1-q25",
+      "typeId": "alg-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If x + 1/x = 3:"
+      ],
+      "questionPrompt": "Find the value of x² + 1/x²:",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = k² − 2 = 3² − 2 = 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q1",
+      "typeId": "alg-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 6x + 8 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "2 and 4",
+        "1 and 5",
+        "-2 and -4",
+        "2 and 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 6 = 2 + 4 and Product = 8 = 2 × 4 ⇒ roots are 2, 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q2",
+      "typeId": "alg-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 8x + 15 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "3 and 5",
+        "2 and 6",
+        "-3 and -5",
+        "3 and 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 8 = 3 + 5 and Product = 15 = 3 × 5 ⇒ roots are 3, 5.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q3",
+      "typeId": "alg-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 10x + 24 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "4 and 6",
+        "3 and 7",
+        "-4 and -6",
+        "4 and 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 10 = 4 + 6 and Product = 24 = 4 × 6 ⇒ roots are 4, 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q4",
+      "typeId": "alg-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 12x + 35 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "5 and 7",
+        "4 and 8",
+        "-5 and -7",
+        "5 and 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 12 = 5 + 7 and Product = 35 = 5 × 7 ⇒ roots are 5, 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q5",
+      "typeId": "alg-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 14x + 48 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "6 and 8",
+        "5 and 9",
+        "-6 and -8",
+        "6 and 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 14 = 6 + 8 and Product = 48 = 6 × 8 ⇒ roots are 6, 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q6",
+      "typeId": "alg-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 6x + 8 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "2 and 4",
+        "1 and 5",
+        "-2 and -4",
+        "2 and 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 6 = 2 + 4 and Product = 8 = 2 × 4 ⇒ roots are 2, 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q7",
+      "typeId": "alg-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 8x + 15 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "3 and 5",
+        "2 and 6",
+        "-3 and -5",
+        "3 and 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 8 = 3 + 5 and Product = 15 = 3 × 5 ⇒ roots are 3, 5.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q8",
+      "typeId": "alg-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 10x + 24 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "4 and 6",
+        "3 and 7",
+        "-4 and -6",
+        "4 and 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 10 = 4 + 6 and Product = 24 = 4 × 6 ⇒ roots are 4, 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q9",
+      "typeId": "alg-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 12x + 35 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "5 and 7",
+        "4 and 8",
+        "-5 and -7",
+        "5 and 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 12 = 5 + 7 and Product = 35 = 5 × 7 ⇒ roots are 5, 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q10",
+      "typeId": "alg-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 14x + 48 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "6 and 8",
+        "5 and 9",
+        "-6 and -8",
+        "6 and 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 14 = 6 + 8 and Product = 48 = 6 × 8 ⇒ roots are 6, 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q11",
+      "typeId": "alg-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 6x + 8 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "2 and 4",
+        "1 and 5",
+        "-2 and -4",
+        "2 and 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 6 = 2 + 4 and Product = 8 = 2 × 4 ⇒ roots are 2, 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q12",
+      "typeId": "alg-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 8x + 15 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "3 and 5",
+        "2 and 6",
+        "-3 and -5",
+        "3 and 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 8 = 3 + 5 and Product = 15 = 3 × 5 ⇒ roots are 3, 5.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q13",
+      "typeId": "alg-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 10x + 24 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "4 and 6",
+        "3 and 7",
+        "-4 and -6",
+        "4 and 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 10 = 4 + 6 and Product = 24 = 4 × 6 ⇒ roots are 4, 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q14",
+      "typeId": "alg-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 12x + 35 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "5 and 7",
+        "4 and 8",
+        "-5 and -7",
+        "5 and 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 12 = 5 + 7 and Product = 35 = 5 × 7 ⇒ roots are 5, 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q15",
+      "typeId": "alg-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 14x + 48 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "6 and 8",
+        "5 and 9",
+        "-6 and -8",
+        "6 and 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 14 = 6 + 8 and Product = 48 = 6 × 8 ⇒ roots are 6, 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q16",
+      "typeId": "alg-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 6x + 8 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "2 and 4",
+        "1 and 5",
+        "-2 and -4",
+        "2 and 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 6 = 2 + 4 and Product = 8 = 2 × 4 ⇒ roots are 2, 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q17",
+      "typeId": "alg-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 8x + 15 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "3 and 5",
+        "2 and 6",
+        "-3 and -5",
+        "3 and 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 8 = 3 + 5 and Product = 15 = 3 × 5 ⇒ roots are 3, 5.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q18",
+      "typeId": "alg-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 10x + 24 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "4 and 6",
+        "3 and 7",
+        "-4 and -6",
+        "4 and 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 10 = 4 + 6 and Product = 24 = 4 × 6 ⇒ roots are 4, 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q19",
+      "typeId": "alg-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 12x + 35 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "5 and 7",
+        "4 and 8",
+        "-5 and -7",
+        "5 and 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 12 = 5 + 7 and Product = 35 = 5 × 7 ⇒ roots are 5, 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q20",
+      "typeId": "alg-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 14x + 48 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "6 and 8",
+        "5 and 9",
+        "-6 and -8",
+        "6 and 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 14 = 6 + 8 and Product = 48 = 6 × 8 ⇒ roots are 6, 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q21",
+      "typeId": "alg-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 6x + 8 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "2 and 4",
+        "1 and 5",
+        "-2 and -4",
+        "2 and 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 6 = 2 + 4 and Product = 8 = 2 × 4 ⇒ roots are 2, 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q22",
+      "typeId": "alg-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 8x + 15 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "3 and 5",
+        "2 and 6",
+        "-3 and -5",
+        "3 and 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 8 = 3 + 5 and Product = 15 = 3 × 5 ⇒ roots are 3, 5.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q23",
+      "typeId": "alg-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 10x + 24 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "4 and 6",
+        "3 and 7",
+        "-4 and -6",
+        "4 and 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 10 = 4 + 6 and Product = 24 = 4 × 6 ⇒ roots are 4, 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q24",
+      "typeId": "alg-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 12x + 35 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "5 and 7",
+        "4 and 8",
+        "-5 and -7",
+        "5 and 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 12 = 5 + 7 and Product = 35 = 5 × 7 ⇒ roots are 5, 7.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t2-q25",
+      "typeId": "alg-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Solve the quadratic equation: x² − 14x + 48 = 0."
+      ],
+      "questionPrompt": "What are the roots?",
+      "options": [
+        "6 and 8",
+        "5 and 9",
+        "-6 and -8",
+        "6 and 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sum = 14 = 6 + 8 and Product = 48 = 6 × 8 ⇒ roots are 6, 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q1",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 4/x):",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 4/x ≥ 2√(4) = 2 × 2 = 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q2",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 9/x):",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 9/x ≥ 2√(9) = 2 × 3 = 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q3",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 16/x):",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 16/x ≥ 2√(16) = 2 × 4 = 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q4",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 25/x):",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 25/x ≥ 2√(25) = 2 × 5 = 10.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q5",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 36/x):",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 36/x ≥ 2√(36) = 2 × 6 = 12.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q6",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 49/x):",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 49/x ≥ 2√(49) = 2 × 7 = 14.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q7",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 4/x):",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 4/x ≥ 2√(4) = 2 × 2 = 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q8",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 9/x):",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 9/x ≥ 2√(9) = 2 × 3 = 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q9",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 16/x):",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 16/x ≥ 2√(16) = 2 × 4 = 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q10",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 25/x):",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 25/x ≥ 2√(25) = 2 × 5 = 10.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q11",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 36/x):",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 36/x ≥ 2√(36) = 2 × 6 = 12.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q12",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 49/x):",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 49/x ≥ 2√(49) = 2 × 7 = 14.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q13",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 4/x):",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 4/x ≥ 2√(4) = 2 × 2 = 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q14",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 9/x):",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 9/x ≥ 2√(9) = 2 × 3 = 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q15",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 16/x):",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 16/x ≥ 2√(16) = 2 × 4 = 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q16",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 25/x):",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 25/x ≥ 2√(25) = 2 × 5 = 10.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q17",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 36/x):",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 36/x ≥ 2√(36) = 2 × 6 = 12.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q18",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 49/x):",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 49/x ≥ 2√(49) = 2 × 7 = 14.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q19",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 4/x):",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 4/x ≥ 2√(4) = 2 × 2 = 4.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q20",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 9/x):",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 9/x ≥ 2√(9) = 2 × 3 = 6.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q21",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 16/x):",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 16/x ≥ 2√(16) = 2 × 4 = 8.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q22",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 25/x):",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 25/x ≥ 2√(25) = 2 × 5 = 10.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q23",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 36/x):",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 36/x ≥ 2√(36) = 2 × 6 = 12.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q24",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 49/x):",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 49/x ≥ 2√(49) = 2 × 7 = 14.",
+      "svgKind": "quant-algebra"
+    },
+    {
+      "id": "alg-t3-q25",
+      "typeId": "alg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "For any real x > 0:"
+      ],
+      "questionPrompt": "Find the minimum value of (x + 4/x):",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "By AM ≥ GM: x + 4/x ≥ 2√(4) = 2 × 2 = 4.",
+      "svgKind": "quant-algebra"
+    }
+  ]
+}

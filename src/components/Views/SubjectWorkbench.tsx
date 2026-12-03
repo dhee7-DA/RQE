@@ -1,0 +1,777 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { motion, AnimatePresence } from 'motion/react';
+import {
+  ArrowLeft,
+  ArrowDown,
+  Bookmark,
+  BookOpen,
+  Brain,
+  CheckCircle2,
+  ChevronDown,
+  ChevronRight,
+  Lightbulb,
+  Search,
+  Sparkles,
+  AlertTriangle,
+  XCircle,
+  RotateCcw,
+} from 'lucide-react';
+import { useTheme } from '../../context/ThemeContext';
+import type { ChapterMeta, ChapterPack, CurriculumMCQ } from '../../types/curriculum';
+import { SlidingSegmentedControl, EditorialHoverCard } from '../Common/EditorialMotionCards';
+import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
+import { recordStudySession } from '../../services/studyActivityService';
+import { recordMistake } from '../../services/mistakeVaultService';
+import { drawerRevealVariants } from '../../lib/motionTokens';
+
+interface SubjectWorkbenchProps {
+  pillarLabel: string;
+  heading: string;
+  chapters: ChapterMeta[];
+  categoryOptions: { id: string; label: string }[];
+}
+
+export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
+  pillarLabel,
+  heading,
+  chapters,
+  categoryOptions,
+}) => {
+  const { examTrack, bookmarkedTopics, toggleBookmark } = useTheme();
+  const [selectedChapterId, setSelectedChapterId] = useState<string | null>(null);
+  const [expandedChapters, setExpandedChapters] = useState<Record<string, boolean>>(() =>
+    chapters[0] ? { [chapters[0].id]: true } : {}
+  );
+  const [categoryFilter, setCategoryFilter] = useState<string>('all');
+  const [topicQuery, setTopicQuery] = useState<string>('');
+
+  const [activeTypeId, setActiveTypeId] = useState<string>('');
+  const [packs, setPacks] = useState<Record<string, ChapterPack>>({});
+  const [loadingPack, setLoadingPack] = useState<boolean>(false);
+  const [packError, setPackError] = useState<string | null>(null);
+
+  const [currentIdx, setCurrentIdx] = useState<number>(0);
+  const [answers, setAnswers] = useState<Record<string, number>>({});
+  const practiceRef = useRef<HTMLDivElement>(null);
+
+  const filteredChapters = useMemo(() => {
+    const q = topicQuery.trim().toLowerCase();
+    return chapters.filter((ch) => {
+      const matchesExam = examTrack === 'all' || ch.exams.includes(examTrack);
+      const matchesCat = categoryFilter === 'all' || ch.category === categoryFilter;
+      const matchesQuery =
+        !q ||
+        ch.title.toLowerCase().includes(q) ||
+        ch.questionTypesList.some((qt) => qt.toLowerCase().includes(q));
+      return matchesExam && matchesCat && matchesQuery;
+    });
+  }, [chapters, examTrack, categoryFilter, topicQuery]);
+
+  const selectedChapter = useMemo(
+    () => chapters.find((c) => c.id === selectedChapterId) || null,
+    [chapters, selectedChapterId]
+  );
+
+  const handleOpenChapter = (ch: ChapterMeta) => {
+    setSelectedChapterId(ch.id);
+    setActiveTypeId(ch.types[0]?.id || '');
+    setCurrentIdx(0);
+    setPackError(null);
+    if (!packs[ch.id]) {
+      setLoadingPack(true);
+      fetch(ch.packUrl)
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json() as Promise<ChapterPack>;
+        })
+        .then((data) => {
+          setPacks((prev) => ({ ...prev, [ch.id]: data }));
+          setLoadingPack(false);
+        })
+        .catch((err) => {
+          setPackError(err instanceof Error ? err.message : 'Failed to load question pack');
+          setLoadingPack(false);
+        });
+    }
+  };
+
+  const activeType = useMemo(() => {
+    if (!selectedChapter) return null;
+    return selectedChapter.types.find((t) => t.id === activeTypeId) || selectedChapter.types[0] || null;
+  }, [selectedChapter, activeTypeId]);
+
+  const typeMcqs: CurriculumMCQ[] = useMemo(() => {
+    if (!selectedChapter || !activeType) return [];
+    const pack = packs[selectedChapter.id];
+    if (!pack) return [];
+    return pack.mcqs.filter((m) => m.typeId === activeType.id);
+  }, [packs, selectedChapter, activeType]);
+
+  const currentMcq = typeMcqs[currentIdx];
+
+  useEffect(() => {
+    if (!selectedChapter || typeMcqs.length === 0) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      if (e.key === 'ArrowRight') {
+        setCurrentIdx((i) => Math.min(typeMcqs.length - 1, i + 1));
+      } else if (e.key === 'ArrowLeft') {
+        setCurrentIdx((i) => Math.max(0, i - 1));
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [selectedChapter, typeMcqs.length]);
+
+  const handleSelectOption = (mcq: CurriculumMCQ, optionIdx: number) => {
+    if (answers[mcq.id] !== undefined || !selectedChapter) return;
+    setAnswers((prev) => ({ ...prev, [mcq.id]: optionIdx }));
+    const isCorrect = optionIdx === mcq.correctIndex;
+    recordStudySession(1, 1, isCorrect ? 1 : 0, isCorrect ? 10 : 2);
+    if (!isCorrect) {
+      recordMistake({
+        id: mcq.id,
+        pillar: selectedChapter.pillar,
+        chapterTitle: selectedChapter.title,
+        examTag: mcq.examTag,
+        prompt: mcq.prompt,
+        chosenOption: mcq.options[optionIdx] || '',
+        correctOption: mcq.options[mcq.correctIndex] || '',
+        explanation: mcq.explanation,
+      });
+    }
+  };
+
+  const handleResetType = () => {
+    setAnswers((prev) => {
+      const next = { ...prev };
+      for (const m of typeMcqs) {
+        delete next[m.id];
+      }
+      return next;
+    });
+    setCurrentIdx(0);
+  };
+
+  const toggleAllChapters = (expand: boolean) => {
+    const next: Record<string, boolean> = {};
+    for (const ch of chapters) {
+      next[ch.id] = expand;
+    }
+    setExpandedChapters(next);
+  };
+
+  // =========================================================================
+  // DEEP-DIVE CHAPTER VIEW
+  // =========================================================================
+  if (selectedChapter && activeType) {
+    const typeAnsweredCount = typeMcqs.filter((m) => answers[m.id] !== undefined).length;
+    const typeCorrectCount = typeMcqs.filter((m) => answers[m.id] === m.correctIndex).length;
+    const progressPct = typeMcqs.length > 0 ? Math.round((typeAnsweredCount / typeMcqs.length) * 100) : 0;
+
+    return (
+      <div className="space-y-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={() => setSelectedChapterId(null)}
+            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono font-semibold text-[var(--text-primary)] btn-tactile cursor-pointer"
+          >
+            <ArrowLeft className="w-3.5 h-3.5" />
+            <span>All {chapters.length} Chapters</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => practiceRef.current?.scrollIntoView({ behavior: 'smooth' })}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold btn-tactile cursor-pointer shadow-sm"
+          >
+            <ArrowDown className="w-3.5 h-3.5" />
+            <span>Jump to 25-MCQ Practice</span>
+          </button>
+        </div>
+
+        <div className="p-5 sm:p-7 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+              Chapter {String(selectedChapter.number).padStart(2, '0')} · {selectedChapter.types.length} Question Types · {selectedChapter.types.length * 25} MCQs
+            </span>
+            <span className="text-xs font-mono text-[var(--text-muted)]">
+              CAT · CLAT · CUET · IBPS · SSC · CSAT · Judiciary
+            </span>
+          </div>
+          <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
+            {selectedChapter.title}
+          </h1>
+          <p className="text-xs sm:text-sm text-[var(--text-secondary)] max-w-3xl leading-relaxed">
+            {activeType.summary}
+          </p>
+        </div>
+
+        {/* Question Type Switcher */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+          {selectedChapter.types.map((t) => {
+            const active = t.id === activeType.id;
+            return (
+              <button
+                key={t.id}
+                type="button"
+                onClick={() => {
+                  setActiveTypeId(t.id);
+                  setCurrentIdx(0);
+                }}
+                className={`p-3.5 rounded-2xl text-left border transition-all btn-tactile cursor-pointer ${
+                  active
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] shadow-sm'
+                    : 'bg-[var(--bg-surface)] text-[var(--text-secondary)] border-[var(--border-subtle)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
+                }`}
+              >
+                <div className="text-[10px] font-mono opacity-80">Type {t.number} · {t.mcqCount} MCQs</div>
+                <div className="text-xs font-bold mt-1 leading-snug">{t.title}</div>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Concept + Visual SVG Blueprint */}
+        <motion.div
+          key={activeType.id}
+          variants={drawerRevealVariants}
+          initial="initial"
+          animate="animate"
+          className="space-y-5"
+        >
+          <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <BookOpen className="w-4 h-4 text-[var(--accent)]" />
+                <h2 className="text-base sm:text-lg font-bold text-[var(--text-primary)]">
+                  Type {activeType.number}: {activeType.title}
+                </h2>
+              </div>
+              <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--text-muted)]">
+                {activeType.examFrequency}
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+              <div className="lg:col-span-7 space-y-4">
+                <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+                  {activeType.theory.coreConcept}
+                </p>
+
+                <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2.5">
+                  <div className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+                    Core Rules, Formulas &amp; Logic
+                  </div>
+                  <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed">
+                    {activeType.theory.rules.map((r, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <span className="font-mono text-[var(--accent)] font-bold shrink-0">
+                          {i + 1}.
+                        </span>
+                        <span>{r}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 space-y-4">
+                <SubjectConceptSVG svgKind={activeType.svgKind} title={`Type ${activeType.number} Blueprint`} />
+
+                <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                  <div className="flex items-center gap-1.5 text-xs font-mono font-bold uppercase tracking-wider text-[var(--error-text)]">
+                    <AlertTriangle className="w-3.5 h-3.5" />
+                    <span>Common Exam Traps</span>
+                  </div>
+                  <ul className="space-y-1.5 text-xs text-[var(--text-secondary)] leading-relaxed">
+                    {activeType.theory.commonTraps.map((trap, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <span className="text-[var(--error-text)] font-bold shrink-0">•</span>
+                        <span>{trap}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Worked Examples */}
+          <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4">
+            <div className="flex items-center gap-2">
+              <Brain className="w-4 h-4 text-[var(--accent)]" />
+              <h3 className="text-base font-bold text-[var(--text-primary)]">
+                Worked Examples (Visual Diagram + Step-by-Step)
+              </h3>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              {activeType.workedExamples.map((ex, idx) => (
+                <div
+                  key={ex.id}
+                  className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-3.5"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-mono font-bold text-[var(--text-primary)]">
+                      Example {idx + 1}
+                    </span>
+                    <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--text-muted)]">
+                      {ex.examTag}
+                    </span>
+                  </div>
+
+                  <div className="space-y-1 text-xs font-mono text-[var(--text-primary)] bg-[var(--bg-surface)] p-3 rounded-xl border border-[var(--border-subtle)]">
+                    {ex.prompt.map((p, i) => (
+                      <div key={i}>{p}</div>
+                    ))}
+                    {ex.subPrompt && ex.subPrompt.length > 0 && (
+                      <div className="pt-1.5 space-y-0.5 text-[var(--text-secondary)]">
+                        {ex.subPrompt.map((sp, i) => (
+                          <div key={i}>{sp}</div>
+                        ))}
+                      </div>
+                    )}
+                    {ex.options && (
+                      <div className="pt-1.5 space-y-0.5 text-[11px] text-[var(--text-secondary)]">
+                        {ex.options.map((o, i) => (
+                          <div key={i}>{o}</div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+
+                  <SubjectConceptSVG
+                    svgKind={ex.svgKind || activeType.svgKind}
+                    statements={ex.svgKind === 'syl-statement' ? ex.prompt : undefined}
+                    prompt={ex.prompt}
+                    title="Example Visual"
+                  />
+
+                  <div className="text-xs font-bold text-[var(--success-text)]">
+                    Answer: {ex.correctAnswer}
+                  </div>
+
+                  <ol className="space-y-1.5 text-xs text-[var(--text-secondary)] leading-relaxed">
+                    {ex.stepByStep.map((step, i) => (
+                      <li key={i} className="flex items-start gap-2">
+                        <span className="font-mono text-[var(--accent)] shrink-0">
+                          Step {i + 1}:
+                        </span>
+                        <span>{step}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Tips & Tricks + Memory Hooks */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+              <div className="flex items-center gap-2 text-sm font-bold text-[var(--text-primary)]">
+                <Lightbulb className="w-4 h-4 text-[var(--accent)]" />
+                <span>Tips &amp; Speed Tricks</span>
+              </div>
+              <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed">
+                {activeType.tipsAndTricks.map((tip, i) => (
+                  <li key={i} className="flex items-start gap-2">
+                    <span className="font-mono text-[var(--accent)] font-bold shrink-0">→</span>
+                    <span>{tip}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
+              <div className="flex items-center gap-2 text-sm font-bold text-[var(--text-primary)]">
+                <Sparkles className="w-4 h-4 text-[var(--accent)]" />
+                <span>Memory Hooks</span>
+              </div>
+              <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed">
+                {activeType.memoryHooks.map((hook, i) => (
+                  <li key={i} className="flex items-start gap-2">
+                    <span className="font-mono text-[var(--accent)] font-bold shrink-0">#</span>
+                    <span>{hook}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </motion.div>
+
+        {/* 25-MCQ Practice Runner */}
+        <div
+          ref={practiceRef}
+          className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-5"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div className="text-[11px] font-mono uppercase text-[var(--accent)]">
+                Type {activeType.number} Practice Bank
+              </div>
+              <h3 className="text-lg font-bold text-[var(--text-primary)]">
+                25 Exam-Grade MCQs
+              </h3>
+            </div>
+
+            <div className="flex items-center gap-3">
+              <span className="text-xs font-mono text-[var(--text-secondary)] tabular-nums">
+                Score: <strong className="text-[var(--text-primary)]">{typeCorrectCount}</strong> /{' '}
+                {typeAnsweredCount} ({progressPct}%)
+              </span>
+              <button
+                type="button"
+                onClick={handleResetType}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <RotateCcw className="w-3.5 h-3.5" />
+                <span>Reset</span>
+              </button>
+            </div>
+          </div>
+
+          <div className="w-full h-1.5 rounded-full bg-[var(--bg-base)] overflow-hidden border border-[var(--border-subtle)]">
+            <div
+              className="h-full bg-[var(--accent)] transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
+
+          {typeMcqs.length > 0 && (
+            <div className="flex flex-wrap gap-1.5">
+              {typeMcqs.map((m, idx) => {
+                const chosen = answers[m.id];
+                const isCurrent = idx === currentIdx;
+                let cls =
+                  'bg-[var(--bg-base)] text-[var(--text-muted)] border-[var(--border-subtle)]';
+                if (chosen !== undefined) {
+                  cls =
+                    chosen === m.correctIndex
+                      ? 'bg-[var(--success-bg)] text-[var(--success-text)] border-[var(--success-border)]'
+                      : 'bg-[var(--error-bg)] text-[var(--error-text)] border-[var(--error-border)]';
+                }
+                return (
+                  <button
+                    key={m.id}
+                    type="button"
+                    onClick={() => setCurrentIdx(idx)}
+                    className={`w-8 h-8 rounded-lg text-xs font-mono font-bold border transition-all cursor-pointer tabular-nums ${cls} ${
+                      isCurrent ? 'ring-2 ring-[var(--accent)]' : ''
+                    }`}
+                  >
+                    {idx + 1}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
+          {loadingPack && (
+            <div className="p-8 text-center text-xs font-mono text-[var(--text-muted)]">
+              Loading chapter question pack...
+            </div>
+          )}
+
+          {packError && (
+            <div className="p-4 rounded-2xl bg-[var(--error-bg)] border border-[var(--error-border)] text-xs text-[var(--error-text)]">
+              Failed to load MCQs: {packError}
+            </div>
+          )}
+
+          {currentMcq && (
+            <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="text-xs font-mono font-bold text-[var(--accent)]">
+                  Question {currentIdx + 1} of {typeMcqs.length}
+                </span>
+                <div className="flex items-center gap-2">
+                  <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--text-muted)]">
+                    {currentMcq.examTag}
+                  </span>
+                  <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--text-secondary)]">
+                    {currentMcq.difficulty}
+                  </span>
+                </div>
+              </div>
+
+              <div className="p-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-1.5 font-mono text-xs sm:text-sm text-[var(--text-primary)]">
+                {currentMcq.prompt.map((st, i) => (
+                  <div key={i}>{st}</div>
+                ))}
+                {currentMcq.subPrompt && currentMcq.subPrompt.length > 0 && (
+                  <div className="pt-1.5 space-y-1 text-[var(--text-secondary)]">
+                    {currentMcq.subPrompt.map((sp, i) => (
+                      <div key={i}>{sp}</div>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              <div className="text-xs font-semibold text-[var(--text-secondary)]">
+                {currentMcq.questionPrompt}
+              </div>
+
+              <div className="space-y-2">
+                {currentMcq.options.map((opt, optIdx) => {
+                  const chosen = answers[currentMcq.id];
+                  const isAnswered = chosen !== undefined;
+                  const isSelected = chosen === optIdx;
+                  const isRight = optIdx === currentMcq.correctIndex;
+
+                  let style =
+                    'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--border-strong)]';
+                  if (isAnswered) {
+                    if (isRight) {
+                      style =
+                        'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-semibold';
+                    } else if (isSelected) {
+                      style =
+                        'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                    } else {
+                      style =
+                        'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-muted)] opacity-70';
+                    }
+                  }
+
+                  return (
+                    <button
+                      key={optIdx}
+                      type="button"
+                      disabled={isAnswered}
+                      onClick={() => handleSelectOption(currentMcq, optIdx)}
+                      className={`w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm flex items-center justify-between gap-3 transition-all ${
+                        !isAnswered ? 'cursor-pointer btn-tactile' : 'cursor-default'
+                      } ${style}`}
+                    >
+                      <span>{opt}</span>
+                      {isAnswered && isRight && <CheckCircle2 className="w-4 h-4 shrink-0" />}
+                      {isAnswered && isSelected && !isRight && (
+                        <XCircle className="w-4 h-4 shrink-0" />
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {answers[currentMcq.id] !== undefined && (
+                <motion.div
+                  initial={{ opacity: 0, y: 6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="grid grid-cols-1 md:grid-cols-12 gap-4 pt-1 items-start"
+                >
+                  <div className="md:col-span-5">
+                    <SubjectConceptSVG
+                      svgKind={currentMcq.svgKind || activeType.svgKind}
+                      statements={currentMcq.svgKind === 'syl-statement' ? currentMcq.prompt : undefined}
+                      prompt={currentMcq.prompt}
+                      title="Solution Visual"
+                    />
+                  </div>
+                  <div className="md:col-span-7 p-4 rounded-xl bg-[var(--bg-surface-elevated)] border border-[var(--border-strong)] space-y-2">
+                    <div className="text-xs font-mono font-bold text-[var(--accent)]">
+                      Step-by-Step Solution
+                    </div>
+                    <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+                      {currentMcq.explanation}
+                    </p>
+                  </div>
+                </motion.div>
+              )}
+
+              <div className="flex items-center justify-between pt-2">
+                <button
+                  type="button"
+                  disabled={currentIdx === 0}
+                  onClick={() => setCurrentIdx((i) => Math.max(0, i - 1))}
+                  className="px-3.5 py-2 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)] disabled:opacity-40 cursor-pointer"
+                >
+                  ← Previous
+                </button>
+                <button
+                  type="button"
+                  disabled={currentIdx >= typeMcqs.length - 1}
+                  onClick={() => setCurrentIdx((i) => Math.min(typeMcqs.length - 1, i + 1))}
+                  className="px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold disabled:opacity-40 cursor-pointer"
+                >
+                  Next →
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    );
+  }
+
+  // =========================================================================
+  // SYLLABUS INDEX VIEW
+  // =========================================================================
+  return (
+    <div className="space-y-6">
+      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div className="text-[11px] font-mono uppercase text-[var(--accent)]">
+              {pillarLabel}
+            </div>
+            <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
+              {heading}
+            </h1>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => toggleAllChapters(true)}
+              className="px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
+            >
+              Expand All
+            </button>
+            <button
+              type="button"
+              onClick={() => toggleAllChapters(false)}
+              className="px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
+            >
+              Collapse All
+            </button>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <SlidingSegmentedControl
+            layoutGroupId={`cat-filter-${pillarLabel}`}
+            value={categoryFilter}
+            onChange={setCategoryFilter}
+            options={[
+              { id: 'all', label: 'All Topics', count: chapters.length },
+              ...categoryOptions,
+            ]}
+          />
+
+          <div className="relative w-full sm:w-64">
+            <Search className="w-3.5 h-3.5 text-[var(--text-muted)] absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              value={topicQuery}
+              onChange={(e) => setTopicQuery(e.target.value)}
+              placeholder="Filter chapters or types..."
+              className="w-full h-9 pl-8 pr-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] focus:border-[var(--accent)] text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div className="space-y-3">
+        {filteredChapters.map((ch) => {
+          const isOpen = !!expandedChapters[ch.id];
+          const isSaved = bookmarkedTopics.includes(ch.id);
+          const totalMcqs = ch.types.length * 25;
+
+          return (
+            <EditorialHoverCard
+              key={ch.id}
+              className="rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]"
+            >
+              <div className="p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setExpandedChapters((prev) => ({ ...prev, [ch.id]: !prev[ch.id] }))
+                  }
+                  className="flex items-center gap-3 text-left flex-1 min-w-0 cursor-pointer"
+                >
+                  <span className="w-8 h-8 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-center font-mono text-xs font-black text-[var(--accent)] shrink-0">
+                    {String(ch.number).padStart(2, '0')}
+                  </span>
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="text-sm sm:text-base font-bold text-[var(--text-primary)] truncate">
+                        {ch.title}
+                      </span>
+                      <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--success-bg)] border border-[var(--success-border)] text-[var(--success-text)]">
+                        {totalMcqs} MCQs + SVGs
+                      </span>
+                    </div>
+                    <div className="text-[11px] font-mono text-[var(--text-muted)] mt-0.5">
+                      {ch.category} · {ch.questionTypesList.length} Question Types · Weightage:{' '}
+                      {ch.weightage}
+                    </div>
+                  </div>
+                </button>
+
+                <div className="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => toggleBookmark(ch.id)}
+                    aria-label="Bookmark chapter"
+                    className={`w-8 h-8 rounded-xl border flex items-center justify-center cursor-pointer ${
+                      isSaved
+                        ? 'border-[var(--accent)] bg-[var(--accent)]/15 text-[var(--accent)]'
+                        : 'border-[var(--border-subtle)] bg-[var(--bg-base)] text-[var(--text-muted)]'
+                    }`}
+                  >
+                    <Bookmark className="w-3.5 h-3.5" />
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => handleOpenChapter(ch)}
+                    className="px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold btn-tactile cursor-pointer"
+                  >
+                    Open Chapter →
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setExpandedChapters((prev) => ({ ...prev, [ch.id]: !prev[ch.id] }))
+                    }
+                    aria-label="Toggle question types"
+                    className="w-8 h-8 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-center text-[var(--text-secondary)] cursor-pointer"
+                  >
+                    {isOpen ? (
+                      <ChevronDown className="w-4 h-4" />
+                    ) : (
+                      <ChevronRight className="w-4 h-4" />
+                    )}
+                  </button>
+                </div>
+              </div>
+
+              <AnimatePresence>
+                {isOpen && (
+                  <motion.div
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    className="px-4 sm:px-5 pb-4 pt-2 border-t border-[var(--border-subtle)] space-y-2"
+                  >
+                    <div className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)]">
+                      All Possible Question Types Asked in Exams
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      {ch.questionTypesList.map((qt, i) => (
+                        <div
+                          key={i}
+                          className="px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs text-[var(--text-secondary)] flex items-center gap-2"
+                        >
+                          <span className="font-mono text-[var(--accent)] font-bold">
+                            T{i + 1}
+                          </span>
+                          <span>{qt}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </EditorialHoverCard>
+          );
+        })}
+      </div>
+    </div>
+  );
+};

@@ -1,0 +1,1430 @@
+{
+  "chapterId": "series-analogy",
+  "mcqs": [
+    {
+      "id": "ser-t1-q1",
+      "typeId": "ser-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 3, 5, 9, 15, 23, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "30",
+        "33",
+        "36",
+        "39"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +2: +2, +4, +6, +8, so next is +10 ⇒ 23 + 10 = 33.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q2",
+      "typeId": "ser-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 4, 7, 13, 22, 34, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "46",
+        "49",
+        "52",
+        "55"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +3: +3, +6, +9, +12, so next is +15 ⇒ 34 + 15 = 49.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q3",
+      "typeId": "ser-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 5, 9, 17, 29, 45, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "62",
+        "65",
+        "68",
+        "71"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +4: +4, +8, +12, +16, so next is +20 ⇒ 45 + 20 = 65.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q4",
+      "typeId": "ser-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 6, 11, 21, 36, 56, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "78",
+        "81",
+        "84",
+        "87"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +5: +5, +10, +15, +20, so next is +25 ⇒ 56 + 25 = 81.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q5",
+      "typeId": "ser-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 7, 9, 13, 19, 27, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "34",
+        "37",
+        "40",
+        "43"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +2: +2, +4, +6, +8, so next is +10 ⇒ 27 + 10 = 37.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q6",
+      "typeId": "ser-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 8, 11, 17, 26, 38, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "50",
+        "53",
+        "56",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +3: +3, +6, +9, +12, so next is +15 ⇒ 38 + 15 = 53.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q7",
+      "typeId": "ser-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 9, 13, 21, 33, 49, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "66",
+        "69",
+        "72",
+        "75"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +4: +4, +8, +12, +16, so next is +20 ⇒ 49 + 20 = 69.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q8",
+      "typeId": "ser-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 10, 15, 25, 40, 60, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "82",
+        "85",
+        "88",
+        "91"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +5: +5, +10, +15, +20, so next is +25 ⇒ 60 + 25 = 85.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q9",
+      "typeId": "ser-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 11, 13, 17, 23, 31, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "38",
+        "41",
+        "44",
+        "47"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +2: +2, +4, +6, +8, so next is +10 ⇒ 31 + 10 = 41.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q10",
+      "typeId": "ser-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 12, 15, 21, 30, 42, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "54",
+        "57",
+        "60",
+        "63"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +3: +3, +6, +9, +12, so next is +15 ⇒ 42 + 15 = 57.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q11",
+      "typeId": "ser-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 13, 17, 25, 37, 53, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "70",
+        "73",
+        "76",
+        "79"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +4: +4, +8, +12, +16, so next is +20 ⇒ 53 + 20 = 73.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q12",
+      "typeId": "ser-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 14, 19, 29, 44, 64, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "86",
+        "89",
+        "92",
+        "95"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +5: +5, +10, +15, +20, so next is +25 ⇒ 64 + 25 = 89.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q13",
+      "typeId": "ser-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 15, 17, 21, 27, 35, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "42",
+        "45",
+        "48",
+        "51"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +2: +2, +4, +6, +8, so next is +10 ⇒ 35 + 10 = 45.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q14",
+      "typeId": "ser-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 16, 19, 25, 34, 46, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "58",
+        "61",
+        "64",
+        "67"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +3: +3, +6, +9, +12, so next is +15 ⇒ 46 + 15 = 61.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q15",
+      "typeId": "ser-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 17, 21, 29, 41, 57, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "74",
+        "77",
+        "80",
+        "83"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +4: +4, +8, +12, +16, so next is +20 ⇒ 57 + 20 = 77.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q16",
+      "typeId": "ser-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 18, 23, 33, 48, 68, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "90",
+        "93",
+        "96",
+        "99"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +5: +5, +10, +15, +20, so next is +25 ⇒ 68 + 25 = 93.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q17",
+      "typeId": "ser-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 19, 21, 25, 31, 39, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "46",
+        "49",
+        "52",
+        "55"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +2: +2, +4, +6, +8, so next is +10 ⇒ 39 + 10 = 49.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q18",
+      "typeId": "ser-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 20, 23, 29, 38, 50, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "62",
+        "65",
+        "68",
+        "71"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +3: +3, +6, +9, +12, so next is +15 ⇒ 50 + 15 = 65.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q19",
+      "typeId": "ser-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 21, 25, 33, 45, 61, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "78",
+        "81",
+        "84",
+        "87"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +4: +4, +8, +12, +16, so next is +20 ⇒ 61 + 20 = 81.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q20",
+      "typeId": "ser-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 22, 27, 37, 52, 72, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "94",
+        "97",
+        "100",
+        "103"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +5: +5, +10, +15, +20, so next is +25 ⇒ 72 + 25 = 97.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q21",
+      "typeId": "ser-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 23, 25, 29, 35, 43, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "50",
+        "53",
+        "56",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +2: +2, +4, +6, +8, so next is +10 ⇒ 43 + 10 = 53.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q22",
+      "typeId": "ser-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 24, 27, 33, 42, 54, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "66",
+        "69",
+        "72",
+        "75"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +3: +3, +6, +9, +12, so next is +15 ⇒ 54 + 15 = 69.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q23",
+      "typeId": "ser-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 25, 29, 37, 49, 65, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "82",
+        "85",
+        "88",
+        "91"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +4: +4, +8, +12, +16, so next is +20 ⇒ 65 + 20 = 85.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q24",
+      "typeId": "ser-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 26, 31, 41, 56, 76, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "98",
+        "101",
+        "104",
+        "107"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +5: +5, +10, +15, +20, so next is +25 ⇒ 76 + 25 = 101.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t1-q25",
+      "typeId": "ser-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Series: 27, 29, 33, 39, 47, ?"
+      ],
+      "questionPrompt": "Find the missing term:",
+      "options": [
+        "54",
+        "57",
+        "60",
+        "63"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differences increase by +2: +2, +4, +6, +8, so next is +10 ⇒ 47 + 10 = 57.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q1",
+      "typeId": "ser-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: -1, 6, 25, 62, 123, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "210",
+        "214",
+        "218",
+        "222"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 2 starting at n=1. Next is 6³ − 2 = 214.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q2",
+      "typeId": "ser-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 7, 26, 63, 124, 215, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "338",
+        "342",
+        "346",
+        "350"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 1 starting at n=2. Next is 7³ − 1 = 342.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q3",
+      "typeId": "ser-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 27, 64, 125, 216, 343, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "508",
+        "512",
+        "516",
+        "520"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 0 starting at n=3. Next is 8³ + 0 = 512.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q4",
+      "typeId": "ser-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 65, 126, 217, 344, 513, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "726",
+        "730",
+        "734",
+        "738"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 1 starting at n=4. Next is 9³ + 1 = 730.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q5",
+      "typeId": "ser-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 3, 10, 29, 66, 127, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "214",
+        "218",
+        "222",
+        "226"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 2 starting at n=1. Next is 6³ + 2 = 218.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q6",
+      "typeId": "ser-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 6, 25, 62, 123, 214, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "337",
+        "341",
+        "345",
+        "349"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 2 starting at n=2. Next is 7³ − 2 = 341.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q7",
+      "typeId": "ser-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 26, 63, 124, 215, 342, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "507",
+        "511",
+        "515",
+        "519"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 1 starting at n=3. Next is 8³ − 1 = 511.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q8",
+      "typeId": "ser-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 64, 125, 216, 343, 512, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "725",
+        "729",
+        "733",
+        "737"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 0 starting at n=4. Next is 9³ + 0 = 729.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q9",
+      "typeId": "ser-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 2, 9, 28, 65, 126, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "213",
+        "217",
+        "221",
+        "225"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 1 starting at n=1. Next is 6³ + 1 = 217.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q10",
+      "typeId": "ser-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 10, 29, 66, 127, 218, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "341",
+        "345",
+        "349",
+        "353"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 2 starting at n=2. Next is 7³ + 2 = 345.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q11",
+      "typeId": "ser-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 25, 62, 123, 214, 341, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "506",
+        "510",
+        "514",
+        "518"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 2 starting at n=3. Next is 8³ − 2 = 510.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q12",
+      "typeId": "ser-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 63, 124, 215, 342, 511, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "724",
+        "728",
+        "732",
+        "736"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 1 starting at n=4. Next is 9³ − 1 = 728.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q13",
+      "typeId": "ser-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 1, 8, 27, 64, 125, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "212",
+        "216",
+        "220",
+        "224"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 0 starting at n=1. Next is 6³ + 0 = 216.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q14",
+      "typeId": "ser-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 9, 28, 65, 126, 217, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "340",
+        "344",
+        "348",
+        "352"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 1 starting at n=2. Next is 7³ + 1 = 344.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q15",
+      "typeId": "ser-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 29, 66, 127, 218, 345, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "510",
+        "514",
+        "518",
+        "522"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 2 starting at n=3. Next is 8³ + 2 = 514.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q16",
+      "typeId": "ser-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 62, 123, 214, 341, 510, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "723",
+        "727",
+        "731",
+        "735"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 2 starting at n=4. Next is 9³ − 2 = 727.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q17",
+      "typeId": "ser-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 0, 7, 26, 63, 124, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "211",
+        "215",
+        "219",
+        "223"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 1 starting at n=1. Next is 6³ − 1 = 215.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q18",
+      "typeId": "ser-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 8, 27, 64, 125, 216, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "339",
+        "343",
+        "347",
+        "351"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 0 starting at n=2. Next is 7³ + 0 = 343.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q19",
+      "typeId": "ser-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 28, 65, 126, 217, 344, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "509",
+        "513",
+        "517",
+        "521"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 1 starting at n=3. Next is 8³ + 1 = 513.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q20",
+      "typeId": "ser-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 66, 127, 218, 345, 514, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "727",
+        "731",
+        "735",
+        "739"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 2 starting at n=4. Next is 9³ + 2 = 731.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q21",
+      "typeId": "ser-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: -1, 6, 25, 62, 123, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "210",
+        "214",
+        "218",
+        "222"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 2 starting at n=1. Next is 6³ − 2 = 214.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q22",
+      "typeId": "ser-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 7, 26, 63, 124, 215, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "338",
+        "342",
+        "346",
+        "350"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ − 1 starting at n=2. Next is 7³ − 1 = 342.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q23",
+      "typeId": "ser-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 27, 64, 125, 216, 343, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "508",
+        "512",
+        "516",
+        "520"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 0 starting at n=3. Next is 8³ + 0 = 512.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q24",
+      "typeId": "ser-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 65, 126, 217, 344, 513, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "726",
+        "730",
+        "734",
+        "738"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 1 starting at n=4. Next is 9³ + 1 = 730.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t2-q25",
+      "typeId": "ser-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Series: 3, 10, 29, 66, 127, ?"
+      ],
+      "questionPrompt": "Find the missing number:",
+      "options": [
+        "214",
+        "218",
+        "222",
+        "226"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pattern is n³ + 2 starting at n=1. Next is 6³ + 2 = 218.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q1",
+      "typeId": "ser-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "5 : 30 :: 8 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "68",
+        "72",
+        "76",
+        "80"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 5 × 6 = 30, 8 × 9 = 72.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q2",
+      "typeId": "ser-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "6 : 42 :: 9 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "86",
+        "90",
+        "94",
+        "98"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 6 × 7 = 42, 9 × 10 = 90.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q3",
+      "typeId": "ser-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "7 : 56 :: 10 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "106",
+        "110",
+        "114",
+        "118"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 7 × 8 = 56, 10 × 11 = 110.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q4",
+      "typeId": "ser-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "8 : 72 :: 11 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "128",
+        "132",
+        "136",
+        "140"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 8 × 9 = 72, 11 × 12 = 132.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q5",
+      "typeId": "ser-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "9 : 90 :: 12 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "152",
+        "156",
+        "160",
+        "164"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 9 × 10 = 90, 12 × 13 = 156.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q6",
+      "typeId": "ser-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "10 : 110 :: 13 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "178",
+        "182",
+        "186",
+        "190"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 10 × 11 = 110, 13 × 14 = 182.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q7",
+      "typeId": "ser-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "11 : 132 :: 14 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "206",
+        "210",
+        "214",
+        "218"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 11 × 12 = 132, 14 × 15 = 210.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q8",
+      "typeId": "ser-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "12 : 156 :: 15 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "236",
+        "240",
+        "244",
+        "248"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 12 × 13 = 156, 15 × 16 = 240.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q9",
+      "typeId": "ser-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "13 : 182 :: 16 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "268",
+        "272",
+        "276",
+        "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 13 × 14 = 182, 16 × 17 = 272.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q10",
+      "typeId": "ser-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "14 : 210 :: 17 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "302",
+        "306",
+        "310",
+        "314"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 14 × 15 = 210, 17 × 18 = 306.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q11",
+      "typeId": "ser-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "15 : 240 :: 18 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "338",
+        "342",
+        "346",
+        "350"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 15 × 16 = 240, 18 × 19 = 342.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q12",
+      "typeId": "ser-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "16 : 272 :: 19 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "376",
+        "380",
+        "384",
+        "388"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 16 × 17 = 272, 19 × 20 = 380.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q13",
+      "typeId": "ser-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "17 : 306 :: 20 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "416",
+        "420",
+        "424",
+        "428"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 17 × 18 = 306, 20 × 21 = 420.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q14",
+      "typeId": "ser-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "18 : 342 :: 21 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "458",
+        "462",
+        "466",
+        "470"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 18 × 19 = 342, 21 × 22 = 462.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q15",
+      "typeId": "ser-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "19 : 380 :: 22 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "502",
+        "506",
+        "510",
+        "514"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 19 × 20 = 380, 22 × 23 = 506.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q16",
+      "typeId": "ser-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "20 : 420 :: 23 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "548",
+        "552",
+        "556",
+        "560"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 20 × 21 = 420, 23 × 24 = 552.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q17",
+      "typeId": "ser-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "21 : 462 :: 24 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "596",
+        "600",
+        "604",
+        "608"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 21 × 22 = 462, 24 × 25 = 600.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q18",
+      "typeId": "ser-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "22 : 506 :: 25 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "646",
+        "650",
+        "654",
+        "658"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 22 × 23 = 506, 25 × 26 = 650.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q19",
+      "typeId": "ser-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "23 : 552 :: 26 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "698",
+        "702",
+        "706",
+        "710"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 23 × 24 = 552, 26 × 27 = 702.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q20",
+      "typeId": "ser-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "24 : 600 :: 27 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "752",
+        "756",
+        "760",
+        "764"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 24 × 25 = 600, 27 × 28 = 756.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q21",
+      "typeId": "ser-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "25 : 650 :: 28 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "808",
+        "812",
+        "816",
+        "820"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 25 × 26 = 650, 28 × 29 = 812.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q22",
+      "typeId": "ser-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "26 : 702 :: 29 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "866",
+        "870",
+        "874",
+        "878"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 26 × 27 = 702, 29 × 30 = 870.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q23",
+      "typeId": "ser-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "27 : 756 :: 30 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "926",
+        "930",
+        "934",
+        "938"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 27 × 28 = 756, 30 × 31 = 930.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q24",
+      "typeId": "ser-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "28 : 812 :: 31 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "988",
+        "992",
+        "996",
+        "1000"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 28 × 29 = 812, 31 × 32 = 992.",
+      "svgKind": "series-diff"
+    },
+    {
+      "id": "ser-t3-q25",
+      "typeId": "ser-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "29 : 870 :: 32 : ?"
+      ],
+      "questionPrompt": "Select the number that completes the analogy:",
+      "options": [
+        "1052",
+        "1056",
+        "1060",
+        "1064"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rule is n : n(n + 1). Since 29 × 30 = 870, 32 × 33 = 1056.",
+      "svgKind": "series-diff"
+    }
+  ]
+}

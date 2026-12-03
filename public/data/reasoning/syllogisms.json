@@ -1,0 +1,3109 @@
+{
+  "chapterId": "syllogisms",
+  "mcqs": [
+    {
+      "id": "syl-t1-q1",
+      "typeId": "syl-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "All pens are books.",
+        "All books are tables."
+      ],
+      "subPrompt": [
+        "I. All pens are tables.",
+        "II. All tables are pens."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since pens ⊆ books ⊆ tables, every pens is definitely in tables (I is true). However, tables can be larger than pens, so \"All tables are pens\" is not definite (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q2",
+      "typeId": "syl-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "All roses are flowers.",
+        "Some flowers are trees."
+      ],
+      "subPrompt": [
+        "I. Some roses are trees.",
+        "II. Some flowers are roses."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "With minimum overlap, trees overlaps flowers outside roses, so I is false. Since all roses are inside flowers, \"Some flowers are roses\" is definitely true (II follows).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q3",
+      "typeId": "syl-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All cats are dogs.",
+        "No dogs is birds."
+      ],
+      "subPrompt": [
+        "I. No cats is birds.",
+        "II. Some dogs are not birds."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Because cats is completely inside dogs and dogs has zero overlap with birds, cats cannot touch birds (I is true). Also, \"No dogs is birds\" directly implies \"Some dogs are not birds\" (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q4",
+      "typeId": "syl-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Some rivers are lakes.",
+        "Some lakes are oceans."
+      ],
+      "subPrompt": [
+        "I. Some rivers are oceans.",
+        "II. All oceans are lakes."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two \"Some\" statements do not guarantee any overlap between rivers and oceans (I is false), nor that all oceans are inside lakes (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q5",
+      "typeId": "syl-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "All stars are planets.",
+        "No planets is moons.",
+        "Some moons are items."
+      ],
+      "subPrompt": [
+        "I. No stars is moons.",
+        "II. Some items are not planets."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "stars ⊆ planets and planets ∩ moons = ∅ gives \"No stars is moons\" (I is true). The items that are moons cannot be planets, so \"Some items are not planets\" is definitely true (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q6",
+      "typeId": "syl-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "All apples are mangoes.",
+        "All mangoes are bananas."
+      ],
+      "subPrompt": [
+        "I. All apples are bananas.",
+        "II. All bananas are apples."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since apples ⊆ mangoes ⊆ bananas, every apples is definitely in bananas (I is true). However, bananas can be larger than apples, so \"All bananas are apples\" is not definite (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q7",
+      "typeId": "syl-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "All chairs are sofas.",
+        "Some sofas are beds."
+      ],
+      "subPrompt": [
+        "I. Some chairs are beds.",
+        "II. Some sofas are chairs."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "With minimum overlap, beds overlaps sofas outside chairs, so I is false. Since all chairs are inside sofas, \"Some sofas are chairs\" is definitely true (II follows).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q8",
+      "typeId": "syl-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All cars are buses.",
+        "No buses is trains."
+      ],
+      "subPrompt": [
+        "I. No cars is trains.",
+        "II. Some buses are not trains."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Because cars is completely inside buses and buses has zero overlap with trains, cars cannot touch trains (I is true). Also, \"No buses is trains\" directly implies \"Some buses are not trains\" (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q9",
+      "typeId": "syl-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Some cups are plates.",
+        "Some plates are spoons."
+      ],
+      "subPrompt": [
+        "I. Some cups are spoons.",
+        "II. All spoons are plates."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two \"Some\" statements do not guarantee any overlap between cups and spoons (I is false), nor that all spoons are inside plates (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q10",
+      "typeId": "syl-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "All lions are tigers.",
+        "No tigers is bears.",
+        "Some bears are items."
+      ],
+      "subPrompt": [
+        "I. No lions is bears.",
+        "II. Some items are not tigers."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "lions ⊆ tigers and tigers ∩ bears = ∅ gives \"No lions is bears\" (I is true). The items that are bears cannot be tigers, so \"Some items are not tigers\" is definitely true (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q11",
+      "typeId": "syl-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "All keys are locks.",
+        "All locks are doors."
+      ],
+      "subPrompt": [
+        "I. All keys are doors.",
+        "II. All doors are keys."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since keys ⊆ locks ⊆ doors, every keys is definitely in doors (I is true). However, doors can be larger than keys, so \"All doors are keys\" is not definite (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q12",
+      "typeId": "syl-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "All rings are bangles.",
+        "Some bangles are chains."
+      ],
+      "subPrompt": [
+        "I. Some rings are chains.",
+        "II. Some bangles are rings."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "With minimum overlap, chains overlaps bangles outside rings, so I is false. Since all rings are inside bangles, \"Some bangles are rings\" is definitely true (II follows).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q13",
+      "typeId": "syl-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All clouds are rains.",
+        "No rains is storms."
+      ],
+      "subPrompt": [
+        "I. No clouds is storms.",
+        "II. Some rains are not storms."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Because clouds is completely inside rains and rains has zero overlap with storms, clouds cannot touch storms (I is true). Also, \"No rains is storms\" directly implies \"Some rains are not storms\" (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q14",
+      "typeId": "syl-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Some lamps are bulbs.",
+        "Some bulbs are lights."
+      ],
+      "subPrompt": [
+        "I. Some lamps are lights.",
+        "II. All lights are bulbs."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two \"Some\" statements do not guarantee any overlap between lamps and lights (I is false), nor that all lights are inside bulbs (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q15",
+      "typeId": "syl-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "All coins are notes.",
+        "No notes is wallets.",
+        "Some wallets are items."
+      ],
+      "subPrompt": [
+        "I. No coins is wallets.",
+        "II. Some items are not notes."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "coins ⊆ notes and notes ∩ wallets = ∅ gives \"No coins is wallets\" (I is true). The items that are wallets cannot be notes, so \"Some items are not notes\" is definitely true (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q16",
+      "typeId": "syl-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "All shirts are coats.",
+        "All coats are jackets."
+      ],
+      "subPrompt": [
+        "I. All shirts are jackets.",
+        "II. All jackets are shirts."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since shirts ⊆ coats ⊆ jackets, every shirts is definitely in jackets (I is true). However, jackets can be larger than shirts, so \"All jackets are shirts\" is not definite (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q17",
+      "typeId": "syl-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "All songs are poems.",
+        "Some poems are stories."
+      ],
+      "subPrompt": [
+        "I. Some songs are stories.",
+        "II. Some poems are songs."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "With minimum overlap, stories overlaps poems outside songs, so I is false. Since all songs are inside poems, \"Some poems are songs\" is definitely true (II follows).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q18",
+      "typeId": "syl-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All hills are mountains.",
+        "No mountains is valleys."
+      ],
+      "subPrompt": [
+        "I. No hills is valleys.",
+        "II. Some mountains are not valleys."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Because hills is completely inside mountains and mountains has zero overlap with valleys, hills cannot touch valleys (I is true). Also, \"No mountains is valleys\" directly implies \"Some mountains are not valleys\" (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q19",
+      "typeId": "syl-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Some boats are ships.",
+        "Some ships are yachts."
+      ],
+      "subPrompt": [
+        "I. Some boats are yachts.",
+        "II. All yachts are ships."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two \"Some\" statements do not guarantee any overlap between boats and yachts (I is false), nor that all yachts are inside ships (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q20",
+      "typeId": "syl-type-1",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "All breads are cakes.",
+        "No cakes is pastries.",
+        "Some pastries are items."
+      ],
+      "subPrompt": [
+        "I. No breads is pastries.",
+        "II. Some items are not cakes."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "breads ⊆ cakes and cakes ∩ pastries = ∅ gives \"No breads is pastries\" (I is true). The items that are pastries cannot be cakes, so \"Some items are not cakes\" is definitely true (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q21",
+      "typeId": "syl-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "All drums are flutes.",
+        "All flutes are guitars."
+      ],
+      "subPrompt": [
+        "I. All drums are guitars.",
+        "II. All guitars are drums."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since drums ⊆ flutes ⊆ guitars, every drums is definitely in guitars (I is true). However, guitars can be larger than drums, so \"All guitars are drums\" is not definite (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q22",
+      "typeId": "syl-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "All hawks are eagles.",
+        "Some eagles are falcons."
+      ],
+      "subPrompt": [
+        "I. Some hawks are falcons.",
+        "II. Some eagles are hawks."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "With minimum overlap, falcons overlaps eagles outside hawks, so I is false. Since all hawks are inside eagles, \"Some eagles are hawks\" is definitely true (II follows).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q23",
+      "typeId": "syl-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All stones are bricks.",
+        "No bricks is walls."
+      ],
+      "subPrompt": [
+        "I. No stones is walls.",
+        "II. Some bricks are not walls."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Because stones is completely inside bricks and bricks has zero overlap with walls, stones cannot touch walls (I is true). Also, \"No bricks is walls\" directly implies \"Some bricks are not walls\" (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q24",
+      "typeId": "syl-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Some pages are chapters.",
+        "Some chapters are novels."
+      ],
+      "subPrompt": [
+        "I. Some pages are novels.",
+        "II. All novels are chapters."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two \"Some\" statements do not guarantee any overlap between pages and novels (I is false), nor that all novels are inside chapters (II is false).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t1-q25",
+      "typeId": "syl-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "All gates are fences.",
+        "No fences is gardens.",
+        "Some gardens are items."
+      ],
+      "subPrompt": [
+        "I. No gates is gardens.",
+        "II. Some items are not fences."
+      ],
+      "questionPrompt": "Which of the given conclusions definitely follows?",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "gates ⊆ fences and fences ∩ gardens = ∅ gives \"No gates is gardens\" (I is true). The items that are gardens cannot be fences, so \"Some items are not fences\" is definitely true (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q1",
+      "typeId": "syl-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some pens are books.",
+        "Some books are tables."
+      ],
+      "subPrompt": [
+        "I. Some pens are tables.",
+        "II. No pens is tables."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually uncertain, share the same terms (pens, tables), and form a complementary \"Some + No\" pair. Hence, Either I or II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q2",
+      "typeId": "syl-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some roses are flowers.",
+        "Some flowers are trees."
+      ],
+      "subPrompt": [
+        "I. All roses are trees.",
+        "II. Some roses are not trees."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually false in the basic diagram, have identical subject-predicate order (roses, trees), and form a valid \"All + Some not\" complementary pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q3",
+      "typeId": "syl-type-2",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some cats are dogs.",
+        "Some dogs are birds."
+      ],
+      "subPrompt": [
+        "I. All cats are birds.",
+        "II. No cats is birds."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"All + No\" is NOT a complementary Either-Or pair! Both can be false simultaneously when only some cats are birds. Therefore, Neither I nor II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q4",
+      "typeId": "syl-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "No rivers is lakes.",
+        "Some lakes are oceans."
+      ],
+      "subPrompt": [
+        "I. Some oceans are rivers.",
+        "II. No oceans is rivers."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "We only know some oceans (those in lakes) are not rivers. The remaining oceans may or may not touch rivers. Thus both I and II are individually uncertain and form a \"Some + No\" Either-Or pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q5",
+      "typeId": "syl-type-2",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "All stars are planets.",
+        "No planets is moons."
+      ],
+      "subPrompt": [
+        "I. Some stars are moons.",
+        "II. No stars is moons."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trap check: Even though I and II look like \"Some + No\", II (\"No stars is moons\") is DEFINITELY TRUE from the statements! Either-Or requires BOTH to be individually uncertain. So Only II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q6",
+      "typeId": "syl-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some apples are mangoes.",
+        "Some mangoes are bananas."
+      ],
+      "subPrompt": [
+        "I. Some apples are bananas.",
+        "II. No apples is bananas."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually uncertain, share the same terms (apples, bananas), and form a complementary \"Some + No\" pair. Hence, Either I or II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q7",
+      "typeId": "syl-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some chairs are sofas.",
+        "Some sofas are beds."
+      ],
+      "subPrompt": [
+        "I. All chairs are beds.",
+        "II. Some chairs are not beds."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually false in the basic diagram, have identical subject-predicate order (chairs, beds), and form a valid \"All + Some not\" complementary pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q8",
+      "typeId": "syl-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some cars are buses.",
+        "Some buses are trains."
+      ],
+      "subPrompt": [
+        "I. All cars are trains.",
+        "II. No cars is trains."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"All + No\" is NOT a complementary Either-Or pair! Both can be false simultaneously when only some cars are trains. Therefore, Neither I nor II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q9",
+      "typeId": "syl-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "No cups is plates.",
+        "Some plates are spoons."
+      ],
+      "subPrompt": [
+        "I. Some spoons are cups.",
+        "II. No spoons is cups."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "We only know some spoons (those in plates) are not cups. The remaining spoons may or may not touch cups. Thus both I and II are individually uncertain and form a \"Some + No\" Either-Or pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q10",
+      "typeId": "syl-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "All lions are tigers.",
+        "No tigers is bears."
+      ],
+      "subPrompt": [
+        "I. Some lions are bears.",
+        "II. No lions is bears."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trap check: Even though I and II look like \"Some + No\", II (\"No lions is bears\") is DEFINITELY TRUE from the statements! Either-Or requires BOTH to be individually uncertain. So Only II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q11",
+      "typeId": "syl-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some keys are locks.",
+        "Some locks are doors."
+      ],
+      "subPrompt": [
+        "I. Some keys are doors.",
+        "II. No keys is doors."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually uncertain, share the same terms (keys, doors), and form a complementary \"Some + No\" pair. Hence, Either I or II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q12",
+      "typeId": "syl-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some rings are bangles.",
+        "Some bangles are chains."
+      ],
+      "subPrompt": [
+        "I. All rings are chains.",
+        "II. Some rings are not chains."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually false in the basic diagram, have identical subject-predicate order (rings, chains), and form a valid \"All + Some not\" complementary pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q13",
+      "typeId": "syl-type-2",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some clouds are rains.",
+        "Some rains are storms."
+      ],
+      "subPrompt": [
+        "I. All clouds are storms.",
+        "II. No clouds is storms."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"All + No\" is NOT a complementary Either-Or pair! Both can be false simultaneously when only some clouds are storms. Therefore, Neither I nor II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q14",
+      "typeId": "syl-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "No lamps is bulbs.",
+        "Some bulbs are lights."
+      ],
+      "subPrompt": [
+        "I. Some lights are lamps.",
+        "II. No lights is lamps."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "We only know some lights (those in bulbs) are not lamps. The remaining lights may or may not touch lamps. Thus both I and II are individually uncertain and form a \"Some + No\" Either-Or pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q15",
+      "typeId": "syl-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "All coins are notes.",
+        "No notes is wallets."
+      ],
+      "subPrompt": [
+        "I. Some coins are wallets.",
+        "II. No coins is wallets."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trap check: Even though I and II look like \"Some + No\", II (\"No coins is wallets\") is DEFINITELY TRUE from the statements! Either-Or requires BOTH to be individually uncertain. So Only II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q16",
+      "typeId": "syl-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some shirts are coats.",
+        "Some coats are jackets."
+      ],
+      "subPrompt": [
+        "I. Some shirts are jackets.",
+        "II. No shirts is jackets."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually uncertain, share the same terms (shirts, jackets), and form a complementary \"Some + No\" pair. Hence, Either I or II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q17",
+      "typeId": "syl-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some songs are poems.",
+        "Some poems are stories."
+      ],
+      "subPrompt": [
+        "I. All songs are stories.",
+        "II. Some songs are not stories."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually false in the basic diagram, have identical subject-predicate order (songs, stories), and form a valid \"All + Some not\" complementary pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q18",
+      "typeId": "syl-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some hills are mountains.",
+        "Some mountains are valleys."
+      ],
+      "subPrompt": [
+        "I. All hills are valleys.",
+        "II. No hills is valleys."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"All + No\" is NOT a complementary Either-Or pair! Both can be false simultaneously when only some hills are valleys. Therefore, Neither I nor II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q19",
+      "typeId": "syl-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "No boats is ships.",
+        "Some ships are yachts."
+      ],
+      "subPrompt": [
+        "I. Some yachts are boats.",
+        "II. No yachts is boats."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "We only know some yachts (those in ships) are not boats. The remaining yachts may or may not touch boats. Thus both I and II are individually uncertain and form a \"Some + No\" Either-Or pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q20",
+      "typeId": "syl-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "All breads are cakes.",
+        "No cakes is pastries."
+      ],
+      "subPrompt": [
+        "I. Some breads are pastries.",
+        "II. No breads is pastries."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trap check: Even though I and II look like \"Some + No\", II (\"No breads is pastries\") is DEFINITELY TRUE from the statements! Either-Or requires BOTH to be individually uncertain. So Only II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q21",
+      "typeId": "syl-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some drums are flutes.",
+        "Some flutes are guitars."
+      ],
+      "subPrompt": [
+        "I. Some drums are guitars.",
+        "II. No drums is guitars."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually uncertain, share the same terms (drums, guitars), and form a complementary \"Some + No\" pair. Hence, Either I or II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q22",
+      "typeId": "syl-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some hawks are eagles.",
+        "Some eagles are falcons."
+      ],
+      "subPrompt": [
+        "I. All hawks are falcons.",
+        "II. Some hawks are not falcons."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both I and II are individually false in the basic diagram, have identical subject-predicate order (hawks, falcons), and form a valid \"All + Some not\" complementary pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q23",
+      "typeId": "syl-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some stones are bricks.",
+        "Some bricks are walls."
+      ],
+      "subPrompt": [
+        "I. All stones are walls.",
+        "II. No stones is walls."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"All + No\" is NOT a complementary Either-Or pair! Both can be false simultaneously when only some stones are walls. Therefore, Neither I nor II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q24",
+      "typeId": "syl-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "No pages is chapters.",
+        "Some chapters are novels."
+      ],
+      "subPrompt": [
+        "I. Some novels are pages.",
+        "II. No novels is pages."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "explanation": "We only know some novels (those in chapters) are not pages. The remaining novels may or may not touch pages. Thus both I and II are individually uncertain and form a \"Some + No\" Either-Or pair.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t2-q25",
+      "typeId": "syl-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "All gates are fences.",
+        "No fences is gardens."
+      ],
+      "subPrompt": [
+        "I. Some gates are gardens.",
+        "II. No gates is gardens."
+      ],
+      "questionPrompt": "Evaluate for definite truth or complementary Either-Or:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trap check: Even though I and II look like \"Some + No\", II (\"No gates is gardens\") is DEFINITELY TRUE from the statements! Either-Or requires BOTH to be individually uncertain. So Only II follows.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q1",
+      "typeId": "syl-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some pens are books.",
+        "No books is tables."
+      ],
+      "subPrompt": [
+        "I. All pens being tables is a possibility.",
+        "II. All tables being pens is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "The pens that are books can never be tables, so \"All pens being tables\" is impossible (I is false). There is no restriction on tables going completely inside the non-books part of pens (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q2",
+      "typeId": "syl-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "All roses are flowers.",
+        "Some flowers are not trees."
+      ],
+      "subPrompt": [
+        "I. All roses being trees is a possibility.",
+        "II. All trees being roses is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Some flowers are not trees\" does not mean roses is outside trees; another part of flowers can be outside trees, allowing roses ⊆ trees (I is true) or trees ⊆ roses (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q3",
+      "typeId": "syl-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All cats are dogs.",
+        "All dogs are birds."
+      ],
+      "subPrompt": [
+        "I. All cats being birds is a possibility.",
+        "II. All birds being cats is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"All cats are birds\" is already 100% definitely true, and certainty kills possibility (I is false). Meanwhile, birds could equal cats in size, making \"All birds being cats\" possible (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q4",
+      "typeId": "syl-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some rivers are lakes.",
+        "No lakes is oceans."
+      ],
+      "subPrompt": [
+        "I. Some rivers can never be oceans.",
+        "II. No rivers is oceans is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The rivers that overlap lakes can never be oceans (I is true). Also, since we are not forced to overlap the rest of rivers with oceans, \"No rivers is oceans\" is a valid diagram (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q5",
+      "typeId": "syl-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "No stars is planets.",
+        "No planets is moons."
+      ],
+      "subPrompt": [
+        "I. All stars being moons is a possibility.",
+        "II. Some stars being moons is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "There is no negative restriction between stars and moons directly; both are merely separate from planets. Thus stars and moons can overlap partially or fully (Both I and II follow).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q6",
+      "typeId": "syl-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some apples are mangoes.",
+        "No mangoes is bananas."
+      ],
+      "subPrompt": [
+        "I. All apples being bananas is a possibility.",
+        "II. All bananas being apples is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "The apples that are mangoes can never be bananas, so \"All apples being bananas\" is impossible (I is false). There is no restriction on bananas going completely inside the non-mangoes part of apples (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q7",
+      "typeId": "syl-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "All chairs are sofas.",
+        "Some sofas are not beds."
+      ],
+      "subPrompt": [
+        "I. All chairs being beds is a possibility.",
+        "II. All beds being chairs is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Some sofas are not beds\" does not mean chairs is outside beds; another part of sofas can be outside beds, allowing chairs ⊆ beds (I is true) or beds ⊆ chairs (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q8",
+      "typeId": "syl-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All cars are buses.",
+        "All buses are trains."
+      ],
+      "subPrompt": [
+        "I. All cars being trains is a possibility.",
+        "II. All trains being cars is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"All cars are trains\" is already 100% definitely true, and certainty kills possibility (I is false). Meanwhile, trains could equal cars in size, making \"All trains being cars\" possible (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q9",
+      "typeId": "syl-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some cups are plates.",
+        "No plates is spoons."
+      ],
+      "subPrompt": [
+        "I. Some cups can never be spoons.",
+        "II. No cups is spoons is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The cups that overlap plates can never be spoons (I is true). Also, since we are not forced to overlap the rest of cups with spoons, \"No cups is spoons\" is a valid diagram (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q10",
+      "typeId": "syl-type-3",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "No lions is tigers.",
+        "No tigers is bears."
+      ],
+      "subPrompt": [
+        "I. All lions being bears is a possibility.",
+        "II. Some lions being bears is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "There is no negative restriction between lions and bears directly; both are merely separate from tigers. Thus lions and bears can overlap partially or fully (Both I and II follow).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q11",
+      "typeId": "syl-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some keys are locks.",
+        "No locks is doors."
+      ],
+      "subPrompt": [
+        "I. All keys being doors is a possibility.",
+        "II. All doors being keys is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "The keys that are locks can never be doors, so \"All keys being doors\" is impossible (I is false). There is no restriction on doors going completely inside the non-locks part of keys (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q12",
+      "typeId": "syl-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "All rings are bangles.",
+        "Some bangles are not chains."
+      ],
+      "subPrompt": [
+        "I. All rings being chains is a possibility.",
+        "II. All chains being rings is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Some bangles are not chains\" does not mean rings is outside chains; another part of bangles can be outside chains, allowing rings ⊆ chains (I is true) or chains ⊆ rings (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q13",
+      "typeId": "syl-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All clouds are rains.",
+        "All rains are storms."
+      ],
+      "subPrompt": [
+        "I. All clouds being storms is a possibility.",
+        "II. All storms being clouds is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"All clouds are storms\" is already 100% definitely true, and certainty kills possibility (I is false). Meanwhile, storms could equal clouds in size, making \"All storms being clouds\" possible (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q14",
+      "typeId": "syl-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some lamps are bulbs.",
+        "No bulbs is lights."
+      ],
+      "subPrompt": [
+        "I. Some lamps can never be lights.",
+        "II. No lamps is lights is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The lamps that overlap bulbs can never be lights (I is true). Also, since we are not forced to overlap the rest of lamps with lights, \"No lamps is lights\" is a valid diagram (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q15",
+      "typeId": "syl-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "No coins is notes.",
+        "No notes is wallets."
+      ],
+      "subPrompt": [
+        "I. All coins being wallets is a possibility.",
+        "II. Some coins being wallets is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "There is no negative restriction between coins and wallets directly; both are merely separate from notes. Thus coins and wallets can overlap partially or fully (Both I and II follow).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q16",
+      "typeId": "syl-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some shirts are coats.",
+        "No coats is jackets."
+      ],
+      "subPrompt": [
+        "I. All shirts being jackets is a possibility.",
+        "II. All jackets being shirts is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "The shirts that are coats can never be jackets, so \"All shirts being jackets\" is impossible (I is false). There is no restriction on jackets going completely inside the non-coats part of shirts (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q17",
+      "typeId": "syl-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "All songs are poems.",
+        "Some poems are not stories."
+      ],
+      "subPrompt": [
+        "I. All songs being stories is a possibility.",
+        "II. All stories being songs is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Some poems are not stories\" does not mean songs is outside stories; another part of poems can be outside stories, allowing songs ⊆ stories (I is true) or stories ⊆ songs (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q18",
+      "typeId": "syl-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All hills are mountains.",
+        "All mountains are valleys."
+      ],
+      "subPrompt": [
+        "I. All hills being valleys is a possibility.",
+        "II. All valleys being hills is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"All hills are valleys\" is already 100% definitely true, and certainty kills possibility (I is false). Meanwhile, valleys could equal hills in size, making \"All valleys being hills\" possible (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q19",
+      "typeId": "syl-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some boats are ships.",
+        "No ships is yachts."
+      ],
+      "subPrompt": [
+        "I. Some boats can never be yachts.",
+        "II. No boats is yachts is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The boats that overlap ships can never be yachts (I is true). Also, since we are not forced to overlap the rest of boats with yachts, \"No boats is yachts\" is a valid diagram (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q20",
+      "typeId": "syl-type-3",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "No breads is cakes.",
+        "No cakes is pastries."
+      ],
+      "subPrompt": [
+        "I. All breads being pastries is a possibility.",
+        "II. Some breads being pastries is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "There is no negative restriction between breads and pastries directly; both are merely separate from cakes. Thus breads and pastries can overlap partially or fully (Both I and II follow).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q21",
+      "typeId": "syl-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Some drums are flutes.",
+        "No flutes is guitars."
+      ],
+      "subPrompt": [
+        "I. All drums being guitars is a possibility.",
+        "II. All guitars being drums is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "The drums that are flutes can never be guitars, so \"All drums being guitars\" is impossible (I is false). There is no restriction on guitars going completely inside the non-flutes part of drums (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q22",
+      "typeId": "syl-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "All hawks are eagles.",
+        "Some eagles are not falcons."
+      ],
+      "subPrompt": [
+        "I. All hawks being falcons is a possibility.",
+        "II. All falcons being hawks is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Some eagles are not falcons\" does not mean hawks is outside falcons; another part of eagles can be outside falcons, allowing hawks ⊆ falcons (I is true) or falcons ⊆ hawks (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q23",
+      "typeId": "syl-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All stones are bricks.",
+        "All bricks are walls."
+      ],
+      "subPrompt": [
+        "I. All stones being walls is a possibility.",
+        "II. All walls being stones is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"All stones are walls\" is already 100% definitely true, and certainty kills possibility (I is false). Meanwhile, walls could equal stones in size, making \"All walls being stones\" possible (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q24",
+      "typeId": "syl-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Some pages are chapters.",
+        "No chapters is novels."
+      ],
+      "subPrompt": [
+        "I. Some pages can never be novels.",
+        "II. No pages is novels is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The pages that overlap chapters can never be novels (I is true). Also, since we are not forced to overlap the rest of pages with novels, \"No pages is novels\" is a valid diagram (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t3-q25",
+      "typeId": "syl-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "No gates is fences.",
+        "No fences is gardens."
+      ],
+      "subPrompt": [
+        "I. All gates being gardens is a possibility.",
+        "II. Some gates being gardens is a possibility."
+      ],
+      "questionPrompt": "Test each possibility and \"can never be\" conclusion:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "There is no negative restriction between gates and gardens directly; both are merely separate from fences. Thus gates and gardens can overlap partially or fully (Both I and II follow).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q1",
+      "typeId": "syl-type-4",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few pens are books.",
+        "All books are tables."
+      ],
+      "subPrompt": [
+        "I. All pens being books is a possibility.",
+        "II. All books being pens is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Only a few pens are books\" means Some pens are books AND Some pens are NOT books. Thus All pens can never be books (I is false), while All books can be inside pens (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q2",
+      "typeId": "syl-type-4",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only a few roses are flowers.",
+        "All flowers are trees."
+      ],
+      "subPrompt": [
+        "I. All roses being trees is a possibility.",
+        "II. Some roses are trees."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The roses that are flowers are inside trees, so \"Some roses are trees\" is definitely true (II). The roses outside flowers can still sit inside trees, so \"All roses being trees\" is possible (I).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q3",
+      "typeId": "syl-type-4",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only cats are dogs.",
+        "Some cats are birds."
+      ],
+      "subPrompt": [
+        "I. No dogs is birds.",
+        "II. Some birds being dogs is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Only cats are dogs\" locks dogs exclusively inside cats — dogs cannot touch any other element birds. Thus \"No dogs is birds\" is definitely true (I), and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q4",
+      "typeId": "syl-type-4",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few rivers are lakes.",
+        "Only a few lakes are oceans."
+      ],
+      "subPrompt": [
+        "I. Some rivers are not lakes.",
+        "II. All oceans being lakes is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Only a few rivers are lakes\" directly implies \"Some rivers are not lakes\" (I is true). From \"Only a few lakes are oceans\", All lakes cannot be oceans, but All oceans CAN be lakes (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q5",
+      "typeId": "syl-type-4",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few stars are planets.",
+        "No planets is moons."
+      ],
+      "subPrompt": [
+        "I. Some stars are not moons.",
+        "II. All stars being moons is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since some stars are planets and no planets is moons, those stars can never be moons. So I is definitely true and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q6",
+      "typeId": "syl-type-4",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few apples are mangoes.",
+        "All mangoes are bananas."
+      ],
+      "subPrompt": [
+        "I. All apples being mangoes is a possibility.",
+        "II. All mangoes being apples is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Only a few apples are mangoes\" means Some apples are mangoes AND Some apples are NOT mangoes. Thus All apples can never be mangoes (I is false), while All mangoes can be inside apples (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q7",
+      "typeId": "syl-type-4",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only a few chairs are sofas.",
+        "All sofas are beds."
+      ],
+      "subPrompt": [
+        "I. All chairs being beds is a possibility.",
+        "II. Some chairs are beds."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The chairs that are sofas are inside beds, so \"Some chairs are beds\" is definitely true (II). The chairs outside sofas can still sit inside beds, so \"All chairs being beds\" is possible (I).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q8",
+      "typeId": "syl-type-4",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only cars are buses.",
+        "Some cars are trains."
+      ],
+      "subPrompt": [
+        "I. No buses is trains.",
+        "II. Some trains being buses is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Only cars are buses\" locks buses exclusively inside cars — buses cannot touch any other element trains. Thus \"No buses is trains\" is definitely true (I), and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q9",
+      "typeId": "syl-type-4",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few cups are plates.",
+        "Only a few plates are spoons."
+      ],
+      "subPrompt": [
+        "I. Some cups are not plates.",
+        "II. All spoons being plates is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Only a few cups are plates\" directly implies \"Some cups are not plates\" (I is true). From \"Only a few plates are spoons\", All plates cannot be spoons, but All spoons CAN be plates (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q10",
+      "typeId": "syl-type-4",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few lions are tigers.",
+        "No tigers is bears."
+      ],
+      "subPrompt": [
+        "I. Some lions are not bears.",
+        "II. All lions being bears is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since some lions are tigers and no tigers is bears, those lions can never be bears. So I is definitely true and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q11",
+      "typeId": "syl-type-4",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few keys are locks.",
+        "All locks are doors."
+      ],
+      "subPrompt": [
+        "I. All keys being locks is a possibility.",
+        "II. All locks being keys is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Only a few keys are locks\" means Some keys are locks AND Some keys are NOT locks. Thus All keys can never be locks (I is false), while All locks can be inside keys (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q12",
+      "typeId": "syl-type-4",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only a few rings are bangles.",
+        "All bangles are chains."
+      ],
+      "subPrompt": [
+        "I. All rings being chains is a possibility.",
+        "II. Some rings are chains."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The rings that are bangles are inside chains, so \"Some rings are chains\" is definitely true (II). The rings outside bangles can still sit inside chains, so \"All rings being chains\" is possible (I).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q13",
+      "typeId": "syl-type-4",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only clouds are rains.",
+        "Some clouds are storms."
+      ],
+      "subPrompt": [
+        "I. No rains is storms.",
+        "II. Some storms being rains is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Only clouds are rains\" locks rains exclusively inside clouds — rains cannot touch any other element storms. Thus \"No rains is storms\" is definitely true (I), and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q14",
+      "typeId": "syl-type-4",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few lamps are bulbs.",
+        "Only a few bulbs are lights."
+      ],
+      "subPrompt": [
+        "I. Some lamps are not bulbs.",
+        "II. All lights being bulbs is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Only a few lamps are bulbs\" directly implies \"Some lamps are not bulbs\" (I is true). From \"Only a few bulbs are lights\", All bulbs cannot be lights, but All lights CAN be bulbs (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q15",
+      "typeId": "syl-type-4",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few coins are notes.",
+        "No notes is wallets."
+      ],
+      "subPrompt": [
+        "I. Some coins are not wallets.",
+        "II. All coins being wallets is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since some coins are notes and no notes is wallets, those coins can never be wallets. So I is definitely true and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q16",
+      "typeId": "syl-type-4",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few shirts are coats.",
+        "All coats are jackets."
+      ],
+      "subPrompt": [
+        "I. All shirts being coats is a possibility.",
+        "II. All coats being shirts is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Only a few shirts are coats\" means Some shirts are coats AND Some shirts are NOT coats. Thus All shirts can never be coats (I is false), while All coats can be inside shirts (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q17",
+      "typeId": "syl-type-4",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only a few songs are poems.",
+        "All poems are stories."
+      ],
+      "subPrompt": [
+        "I. All songs being stories is a possibility.",
+        "II. Some songs are stories."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The songs that are poems are inside stories, so \"Some songs are stories\" is definitely true (II). The songs outside poems can still sit inside stories, so \"All songs being stories\" is possible (I).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q18",
+      "typeId": "syl-type-4",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only hills are mountains.",
+        "Some hills are valleys."
+      ],
+      "subPrompt": [
+        "I. No mountains is valleys.",
+        "II. Some valleys being mountains is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Only hills are mountains\" locks mountains exclusively inside hills — mountains cannot touch any other element valleys. Thus \"No mountains is valleys\" is definitely true (I), and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q19",
+      "typeId": "syl-type-4",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few boats are ships.",
+        "Only a few ships are yachts."
+      ],
+      "subPrompt": [
+        "I. Some boats are not ships.",
+        "II. All yachts being ships is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Only a few boats are ships\" directly implies \"Some boats are not ships\" (I is true). From \"Only a few ships are yachts\", All ships cannot be yachts, but All yachts CAN be ships (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q20",
+      "typeId": "syl-type-4",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few breads are cakes.",
+        "No cakes is pastries."
+      ],
+      "subPrompt": [
+        "I. Some breads are not pastries.",
+        "II. All breads being pastries is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since some breads are cakes and no cakes is pastries, those breads can never be pastries. So I is definitely true and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q21",
+      "typeId": "syl-type-4",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few drums are flutes.",
+        "All flutes are guitars."
+      ],
+      "subPrompt": [
+        "I. All drums being flutes is a possibility.",
+        "II. All flutes being drums is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Only a few drums are flutes\" means Some drums are flutes AND Some drums are NOT flutes. Thus All drums can never be flutes (I is false), while All flutes can be inside drums (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q22",
+      "typeId": "syl-type-4",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only a few hawks are eagles.",
+        "All eagles are falcons."
+      ],
+      "subPrompt": [
+        "I. All hawks being falcons is a possibility.",
+        "II. Some hawks are falcons."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "The hawks that are eagles are inside falcons, so \"Some hawks are falcons\" is definitely true (II). The hawks outside eagles can still sit inside falcons, so \"All hawks being falcons\" is possible (I).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q23",
+      "typeId": "syl-type-4",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Only stones are bricks.",
+        "Some stones are walls."
+      ],
+      "subPrompt": [
+        "I. No bricks is walls.",
+        "II. Some walls being bricks is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Only stones are bricks\" locks bricks exclusively inside stones — bricks cannot touch any other element walls. Thus \"No bricks is walls\" is definitely true (I), and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q24",
+      "typeId": "syl-type-4",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few pages are chapters.",
+        "Only a few chapters are novels."
+      ],
+      "subPrompt": [
+        "I. Some pages are not chapters.",
+        "II. All novels being chapters is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "\"Only a few pages are chapters\" directly implies \"Some pages are not chapters\" (I is true). From \"Only a few chapters are novels\", All chapters cannot be novels, but All novels CAN be chapters (II is true).",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t4-q25",
+      "typeId": "syl-type-4",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Only a few gates are fences.",
+        "No fences is gardens."
+      ],
+      "subPrompt": [
+        "I. Some gates are not gardens.",
+        "II. All gates being gardens is a possibility."
+      ],
+      "questionPrompt": "Unpack \"Only a few\" / \"Only\" and evaluate conclusions:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since some gates are fences and no fences is gardens, those gates can never be gardens. So I is definitely true and II is impossible.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q1",
+      "typeId": "syl-type-5",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some pens are books.",
+        "Conclusion II: No pens is tables."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "All pens are books. No books is tables.",
+        "Some pens are books. Some books are tables.",
+        "All books are pens. No pens is tables.",
+        "Some pens are not books. All books are tables."
+      ],
+      "correctIndex": 0,
+      "explanation": "\"All pens are books\" yields \"Some pens are books\" (I), and combined with \"No books is tables\" forces \"No pens is tables\" (II). Other sets lack either the positive link or the negative barrier on all pens.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q2",
+      "typeId": "syl-type-5",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Roses @ flowers. Flowers $ trees."
+      ],
+      "subPrompt": [
+        "I. Roses $ trees.",
+        "II. Flowers # roses."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All roses are flowers\" and \"No flowers is trees\". Thus \"No roses is trees\" (Roses $ trees) is true, and \"Some flowers are roses\" (Flowers # roses) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q3",
+      "typeId": "syl-type-5",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some cats are dogs.",
+        "Conclusion II: No cats is birds."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "Some cats are dogs. Some dogs are birds.",
+        "All dogs are cats. No cats is birds.",
+        "All cats are dogs. No dogs is birds.",
+        "Some cats are not dogs. All dogs are birds."
+      ],
+      "correctIndex": 2,
+      "explanation": "\"All cats are dogs\" yields \"Some cats are dogs\" (I), and combined with \"No dogs is birds\" forces \"No cats is birds\" (II). Other sets lack either the positive link or the negative barrier on all cats.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q4",
+      "typeId": "syl-type-5",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Rivers @ lakes. Lakes $ oceans."
+      ],
+      "subPrompt": [
+        "I. Rivers $ oceans.",
+        "II. Lakes # rivers."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All rivers are lakes\" and \"No lakes is oceans\". Thus \"No rivers is oceans\" (Rivers $ oceans) is true, and \"Some lakes are rivers\" (Lakes # rivers) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q5",
+      "typeId": "syl-type-5",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some stars are planets.",
+        "Conclusion II: No stars is moons."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "All stars are planets. No planets is moons.",
+        "Some stars are planets. Some planets are moons.",
+        "All planets are stars. No stars is moons.",
+        "Some stars are not planets. All planets are moons."
+      ],
+      "correctIndex": 0,
+      "explanation": "\"All stars are planets\" yields \"Some stars are planets\" (I), and combined with \"No planets is moons\" forces \"No stars is moons\" (II). Other sets lack either the positive link or the negative barrier on all stars.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q6",
+      "typeId": "syl-type-5",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Apples @ mangoes. Mangoes $ bananas."
+      ],
+      "subPrompt": [
+        "I. Apples $ bananas.",
+        "II. Mangoes # apples."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All apples are mangoes\" and \"No mangoes is bananas\". Thus \"No apples is bananas\" (Apples $ bananas) is true, and \"Some mangoes are apples\" (Mangoes # apples) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q7",
+      "typeId": "syl-type-5",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some chairs are sofas.",
+        "Conclusion II: No chairs is beds."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "Some chairs are sofas. Some sofas are beds.",
+        "All sofas are chairs. No chairs is beds.",
+        "All chairs are sofas. No sofas is beds.",
+        "Some chairs are not sofas. All sofas are beds."
+      ],
+      "correctIndex": 2,
+      "explanation": "\"All chairs are sofas\" yields \"Some chairs are sofas\" (I), and combined with \"No sofas is beds\" forces \"No chairs is beds\" (II). Other sets lack either the positive link or the negative barrier on all chairs.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q8",
+      "typeId": "syl-type-5",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Cars @ buses. Buses $ trains."
+      ],
+      "subPrompt": [
+        "I. Cars $ trains.",
+        "II. Buses # cars."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All cars are buses\" and \"No buses is trains\". Thus \"No cars is trains\" (Cars $ trains) is true, and \"Some buses are cars\" (Buses # cars) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q9",
+      "typeId": "syl-type-5",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some cups are plates.",
+        "Conclusion II: No cups is spoons."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "All cups are plates. No plates is spoons.",
+        "Some cups are plates. Some plates are spoons.",
+        "All plates are cups. No cups is spoons.",
+        "Some cups are not plates. All plates are spoons."
+      ],
+      "correctIndex": 0,
+      "explanation": "\"All cups are plates\" yields \"Some cups are plates\" (I), and combined with \"No plates is spoons\" forces \"No cups is spoons\" (II). Other sets lack either the positive link or the negative barrier on all cups.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q10",
+      "typeId": "syl-type-5",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Lions @ tigers. Tigers $ bears."
+      ],
+      "subPrompt": [
+        "I. Lions $ bears.",
+        "II. Tigers # lions."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All lions are tigers\" and \"No tigers is bears\". Thus \"No lions is bears\" (Lions $ bears) is true, and \"Some tigers are lions\" (Tigers # lions) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q11",
+      "typeId": "syl-type-5",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some keys are locks.",
+        "Conclusion II: No keys is doors."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "Some keys are locks. Some locks are doors.",
+        "All locks are keys. No keys is doors.",
+        "All keys are locks. No locks is doors.",
+        "Some keys are not locks. All locks are doors."
+      ],
+      "correctIndex": 2,
+      "explanation": "\"All keys are locks\" yields \"Some keys are locks\" (I), and combined with \"No locks is doors\" forces \"No keys is doors\" (II). Other sets lack either the positive link or the negative barrier on all keys.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q12",
+      "typeId": "syl-type-5",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Rings @ bangles. Bangles $ chains."
+      ],
+      "subPrompt": [
+        "I. Rings $ chains.",
+        "II. Bangles # rings."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All rings are bangles\" and \"No bangles is chains\". Thus \"No rings is chains\" (Rings $ chains) is true, and \"Some bangles are rings\" (Bangles # rings) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q13",
+      "typeId": "syl-type-5",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some clouds are rains.",
+        "Conclusion II: No clouds is storms."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "All clouds are rains. No rains is storms.",
+        "Some clouds are rains. Some rains are storms.",
+        "All rains are clouds. No clouds is storms.",
+        "Some clouds are not rains. All rains are storms."
+      ],
+      "correctIndex": 0,
+      "explanation": "\"All clouds are rains\" yields \"Some clouds are rains\" (I), and combined with \"No rains is storms\" forces \"No clouds is storms\" (II). Other sets lack either the positive link or the negative barrier on all clouds.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q14",
+      "typeId": "syl-type-5",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Lamps @ bulbs. Bulbs $ lights."
+      ],
+      "subPrompt": [
+        "I. Lamps $ lights.",
+        "II. Bulbs # lamps."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All lamps are bulbs\" and \"No bulbs is lights\". Thus \"No lamps is lights\" (Lamps $ lights) is true, and \"Some bulbs are lamps\" (Bulbs # lamps) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q15",
+      "typeId": "syl-type-5",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some coins are notes.",
+        "Conclusion II: No coins is wallets."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "Some coins are notes. Some notes are wallets.",
+        "All notes are coins. No coins is wallets.",
+        "All coins are notes. No notes is wallets.",
+        "Some coins are not notes. All notes are wallets."
+      ],
+      "correctIndex": 2,
+      "explanation": "\"All coins are notes\" yields \"Some coins are notes\" (I), and combined with \"No notes is wallets\" forces \"No coins is wallets\" (II). Other sets lack either the positive link or the negative barrier on all coins.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q16",
+      "typeId": "syl-type-5",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Shirts @ coats. Coats $ jackets."
+      ],
+      "subPrompt": [
+        "I. Shirts $ jackets.",
+        "II. Coats # shirts."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All shirts are coats\" and \"No coats is jackets\". Thus \"No shirts is jackets\" (Shirts $ jackets) is true, and \"Some coats are shirts\" (Coats # shirts) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q17",
+      "typeId": "syl-type-5",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some songs are poems.",
+        "Conclusion II: No songs is stories."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "All songs are poems. No poems is stories.",
+        "Some songs are poems. Some poems are stories.",
+        "All poems are songs. No songs is stories.",
+        "Some songs are not poems. All poems are stories."
+      ],
+      "correctIndex": 0,
+      "explanation": "\"All songs are poems\" yields \"Some songs are poems\" (I), and combined with \"No poems is stories\" forces \"No songs is stories\" (II). Other sets lack either the positive link or the negative barrier on all songs.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q18",
+      "typeId": "syl-type-5",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Hills @ mountains. Mountains $ valleys."
+      ],
+      "subPrompt": [
+        "I. Hills $ valleys.",
+        "II. Mountains # hills."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All hills are mountains\" and \"No mountains is valleys\". Thus \"No hills is valleys\" (Hills $ valleys) is true, and \"Some mountains are hills\" (Mountains # hills) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q19",
+      "typeId": "syl-type-5",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some boats are ships.",
+        "Conclusion II: No boats is yachts."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "Some boats are ships. Some ships are yachts.",
+        "All ships are boats. No boats is yachts.",
+        "All boats are ships. No ships is yachts.",
+        "Some boats are not ships. All ships are yachts."
+      ],
+      "correctIndex": 2,
+      "explanation": "\"All boats are ships\" yields \"Some boats are ships\" (I), and combined with \"No ships is yachts\" forces \"No boats is yachts\" (II). Other sets lack either the positive link or the negative barrier on all boats.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q20",
+      "typeId": "syl-type-5",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Breads @ cakes. Cakes $ pastries."
+      ],
+      "subPrompt": [
+        "I. Breads $ pastries.",
+        "II. Cakes # breads."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All breads are cakes\" and \"No cakes is pastries\". Thus \"No breads is pastries\" (Breads $ pastries) is true, and \"Some cakes are breads\" (Cakes # breads) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q21",
+      "typeId": "syl-type-5",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some drums are flutes.",
+        "Conclusion II: No drums is guitars."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "All drums are flutes. No flutes is guitars.",
+        "Some drums are flutes. Some flutes are guitars.",
+        "All flutes are drums. No drums is guitars.",
+        "Some drums are not flutes. All flutes are guitars."
+      ],
+      "correctIndex": 0,
+      "explanation": "\"All drums are flutes\" yields \"Some drums are flutes\" (I), and combined with \"No flutes is guitars\" forces \"No drums is guitars\" (II). Other sets lack either the positive link or the negative barrier on all drums.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q22",
+      "typeId": "syl-type-5",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Hawks @ eagles. Eagles $ falcons."
+      ],
+      "subPrompt": [
+        "I. Hawks $ falcons.",
+        "II. Eagles # hawks."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All hawks are eagles\" and \"No eagles is falcons\". Thus \"No hawks is falcons\" (Hawks $ falcons) is true, and \"Some eagles are hawks\" (Eagles # hawks) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q23",
+      "typeId": "syl-type-5",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some stones are bricks.",
+        "Conclusion II: No stones is walls."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "Some stones are bricks. Some bricks are walls.",
+        "All bricks are stones. No stones is walls.",
+        "All stones are bricks. No bricks is walls.",
+        "Some stones are not bricks. All bricks are walls."
+      ],
+      "correctIndex": 2,
+      "explanation": "\"All stones are bricks\" yields \"Some stones are bricks\" (I), and combined with \"No bricks is walls\" forces \"No stones is walls\" (II). Other sets lack either the positive link or the negative barrier on all stones.",
+      "svgKind": "syl-type-5"
+    },
+    {
+      "id": "syl-t5-q24",
+      "typeId": "syl-type-5",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: X @ Y = All X are Y | X # Y = Some X are Y | X $ Y = No X is Y",
+        "Statements: Pages @ chapters. Chapters $ novels."
+      ],
+      "subPrompt": [
+        "I. Pages $ novels.",
+        "II. Chapters # pages."
+      ],
+      "questionPrompt": "Decode the symbols and identify which conclusions follow:",
+      "options": [
+        "Only Conclusion I follows",
+        "Only Conclusion II follows",
+        "Either Conclusion I or II follows",
+        "Neither Conclusion I nor II follows",
+        "Both Conclusions I and II follow"
+      ],
+      "correctIndex": 4,
+      "explanation": "Decoding: \"All pages are chapters\" and \"No chapters is novels\". Thus \"No pages is novels\" (Pages $ novels) is true, and \"Some chapters are pages\" (Chapters # pages) is also true. Both follow.",
+      "svgKind": "syl-statement"
+    },
+    {
+      "id": "syl-t5-q25",
+      "typeId": "syl-type-5",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Conclusion I: Some gates are fences.",
+        "Conclusion II: No gates is gardens."
+      ],
+      "subPrompt": [
+        "Find the statement set from which BOTH conclusions definitely follow:"
+      ],
+      "questionPrompt": "Select the matching statement set (Reverse Syllogism):",
+      "options": [
+        "All gates are fences. No fences is gardens.",
+        "Some gates are fences. Some fences are gardens.",
+        "All fences are gates. No gates is gardens.",
+        "Some gates are not fences. All fences are gardens."
+      ],
+      "correctIndex": 0,
+      "explanation": "\"All gates are fences\" yields \"Some gates are fences\" (I), and combined with \"No fences is gardens\" forces \"No gates is gardens\" (II). Other sets lack either the positive link or the negative barrier on all gates.",
+      "svgKind": "syl-type-5"
+    }
+  ]
+}

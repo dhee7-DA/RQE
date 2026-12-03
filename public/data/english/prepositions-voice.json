@@ -1,0 +1,1430 @@
+{
+  "chapterId": "prepositions-voice",
+  "mcqs": [
+    {
+      "id": "pv-t1-q1",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is senior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (senior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q2",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is junior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (junior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q3",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is preferable _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (preferable) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q4",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is superior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (superior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q5",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is prior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (prior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q6",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is senior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (senior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q7",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is junior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (junior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q8",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is preferable _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (preferable) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q9",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is superior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (superior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q10",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is prior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (prior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q11",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is senior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (senior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q12",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is junior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (junior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q13",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is preferable _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (preferable) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q14",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is superior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (superior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q15",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is prior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (prior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q16",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is senior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (senior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q17",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is junior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (junior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q18",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is preferable _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (preferable) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q19",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is superior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (superior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q20",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is prior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (prior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q21",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is senior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (senior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q22",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is junior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (junior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q23",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is preferable _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (preferable) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q24",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is superior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (superior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t1-q25",
+      "typeId": "pv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "\"This model is prior _____ the older version.\""
+      ],
+      "questionPrompt": "Select the correct preposition:",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latin comparatives (prior) always take \"to\", never \"than\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q1",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q2",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q3",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q4",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q5",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q6",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q7",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q8",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q9",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q10",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q11",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q12",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q13",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q14",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q15",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q16",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q17",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q18",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q19",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q20",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q21",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q22",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q23",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q24",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t2-q25",
+      "typeId": "pv-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Passive Voice: \"The chef is preparing dinner.\""
+      ],
+      "questionPrompt": "Select the correct passive form:",
+      "options": [
+        "Dinner is being prepared by the chef.",
+        "Dinner was prepared by the chef.",
+        "Dinner has been prepared by the chef.",
+        "Dinner is prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present Continuous (\"is preparing\") → \"is being + V3 (prepared)\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q1",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q2",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q3",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q4",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q5",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q6",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q7",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q8",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q9",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q10",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q11",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q12",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q13",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q14",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q15",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q16",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q17",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q18",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q19",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q20",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q21",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q22",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q23",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q24",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "pv-t3-q25",
+      "typeId": "pv-type-3",
+      "examTag": "SSC / CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Convert to Indirect Speech: He said, \"I will finish the report tomorrow.\""
+      ],
+      "questionPrompt": "Select the correct indirect form:",
+      "options": [
+        "He said that he would finish the report the next day.",
+        "He said that he will finish the report tomorrow.",
+        "He said that he finished the report yesterday.",
+        "He says that he would finish the report today."
+      ],
+      "correctIndex": 0,
+      "explanation": "will → would; tomorrow → the next day.",
+      "svgKind": "english-grammar"
+    }
+  ]
+}

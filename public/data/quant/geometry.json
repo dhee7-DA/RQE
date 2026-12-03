@@ -1,0 +1,1430 @@
+{
+  "chapterId": "geometry",
+  "mcqs": [
+    {
+      "id": "geo-t1-q1",
+      "typeId": "geo-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 2 : 3."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "4 : 9",
+        "2 : 3",
+        "4 : 6",
+        "8 : 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 2² : 3² = 4 : 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q2",
+      "typeId": "geo-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 3 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "9 : 25",
+        "3 : 5",
+        "6 : 10",
+        "27 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 3² : 5² = 9 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q3",
+      "typeId": "geo-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 4 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "16 : 25",
+        "4 : 5",
+        "8 : 10",
+        "64 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 4² : 5² = 16 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q4",
+      "typeId": "geo-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 5 : 7."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "25 : 49",
+        "5 : 7",
+        "10 : 14",
+        "125 : 343"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 5² : 7² = 25 : 49.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q5",
+      "typeId": "geo-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 2 : 3."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "4 : 9",
+        "2 : 3",
+        "4 : 6",
+        "8 : 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 2² : 3² = 4 : 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q6",
+      "typeId": "geo-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 3 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "9 : 25",
+        "3 : 5",
+        "6 : 10",
+        "27 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 3² : 5² = 9 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q7",
+      "typeId": "geo-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 4 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "16 : 25",
+        "4 : 5",
+        "8 : 10",
+        "64 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 4² : 5² = 16 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q8",
+      "typeId": "geo-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 5 : 7."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "25 : 49",
+        "5 : 7",
+        "10 : 14",
+        "125 : 343"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 5² : 7² = 25 : 49.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q9",
+      "typeId": "geo-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 2 : 3."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "4 : 9",
+        "2 : 3",
+        "4 : 6",
+        "8 : 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 2² : 3² = 4 : 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q10",
+      "typeId": "geo-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 3 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "9 : 25",
+        "3 : 5",
+        "6 : 10",
+        "27 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 3² : 5² = 9 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q11",
+      "typeId": "geo-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 4 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "16 : 25",
+        "4 : 5",
+        "8 : 10",
+        "64 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 4² : 5² = 16 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q12",
+      "typeId": "geo-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 5 : 7."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "25 : 49",
+        "5 : 7",
+        "10 : 14",
+        "125 : 343"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 5² : 7² = 25 : 49.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q13",
+      "typeId": "geo-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 2 : 3."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "4 : 9",
+        "2 : 3",
+        "4 : 6",
+        "8 : 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 2² : 3² = 4 : 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q14",
+      "typeId": "geo-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 3 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "9 : 25",
+        "3 : 5",
+        "6 : 10",
+        "27 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 3² : 5² = 9 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q15",
+      "typeId": "geo-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 4 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "16 : 25",
+        "4 : 5",
+        "8 : 10",
+        "64 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 4² : 5² = 16 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q16",
+      "typeId": "geo-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 5 : 7."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "25 : 49",
+        "5 : 7",
+        "10 : 14",
+        "125 : 343"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 5² : 7² = 25 : 49.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q17",
+      "typeId": "geo-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 2 : 3."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "4 : 9",
+        "2 : 3",
+        "4 : 6",
+        "8 : 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 2² : 3² = 4 : 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q18",
+      "typeId": "geo-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 3 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "9 : 25",
+        "3 : 5",
+        "6 : 10",
+        "27 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 3² : 5² = 9 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q19",
+      "typeId": "geo-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 4 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "16 : 25",
+        "4 : 5",
+        "8 : 10",
+        "64 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 4² : 5² = 16 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q20",
+      "typeId": "geo-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 5 : 7."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "25 : 49",
+        "5 : 7",
+        "10 : 14",
+        "125 : 343"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 5² : 7² = 25 : 49.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q21",
+      "typeId": "geo-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 2 : 3."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "4 : 9",
+        "2 : 3",
+        "4 : 6",
+        "8 : 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 2² : 3² = 4 : 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q22",
+      "typeId": "geo-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 3 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "9 : 25",
+        "3 : 5",
+        "6 : 10",
+        "27 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 3² : 5² = 9 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q23",
+      "typeId": "geo-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 4 : 5."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "16 : 25",
+        "4 : 5",
+        "8 : 10",
+        "64 : 125"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 4² : 5² = 16 : 25.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q24",
+      "typeId": "geo-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 5 : 7."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "25 : 49",
+        "5 : 7",
+        "10 : 14",
+        "125 : 343"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 5² : 7² = 25 : 49.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t1-q25",
+      "typeId": "geo-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Two similar triangles have corresponding sides in the ratio 2 : 3."
+      ],
+      "questionPrompt": "What is the ratio of their areas?",
+      "options": [
+        "4 : 9",
+        "2 : 3",
+        "4 : 6",
+        "8 : 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area ratio of similar triangles = (Side ratio)² = 2² : 3² = 4 : 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q1",
+      "typeId": "geo-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 50°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "125°",
+        "130°",
+        "135°",
+        "140°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 50 = 130°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q2",
+      "typeId": "geo-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 52°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "123°",
+        "128°",
+        "133°",
+        "138°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 52 = 128°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q3",
+      "typeId": "geo-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 54°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "121°",
+        "126°",
+        "131°",
+        "136°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 54 = 126°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q4",
+      "typeId": "geo-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 56°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "119°",
+        "124°",
+        "129°",
+        "134°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 56 = 124°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q5",
+      "typeId": "geo-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 58°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "117°",
+        "122°",
+        "127°",
+        "132°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 58 = 122°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q6",
+      "typeId": "geo-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 60°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "115°",
+        "120°",
+        "125°",
+        "130°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 60 = 120°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q7",
+      "typeId": "geo-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 62°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "113°",
+        "118°",
+        "123°",
+        "128°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 62 = 118°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q8",
+      "typeId": "geo-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 64°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "111°",
+        "116°",
+        "121°",
+        "126°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 64 = 116°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q9",
+      "typeId": "geo-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 66°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "109°",
+        "114°",
+        "119°",
+        "124°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 66 = 114°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q10",
+      "typeId": "geo-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 68°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "107°",
+        "112°",
+        "117°",
+        "122°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 68 = 112°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q11",
+      "typeId": "geo-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 70°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "105°",
+        "110°",
+        "115°",
+        "120°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 70 = 110°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q12",
+      "typeId": "geo-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 72°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "103°",
+        "108°",
+        "113°",
+        "118°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 72 = 108°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q13",
+      "typeId": "geo-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 74°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "101°",
+        "106°",
+        "111°",
+        "116°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 74 = 106°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q14",
+      "typeId": "geo-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 76°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "99°",
+        "104°",
+        "109°",
+        "114°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 76 = 104°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q15",
+      "typeId": "geo-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 78°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "97°",
+        "102°",
+        "107°",
+        "112°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 78 = 102°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q16",
+      "typeId": "geo-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 80°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "95°",
+        "100°",
+        "105°",
+        "110°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 80 = 100°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q17",
+      "typeId": "geo-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 82°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "93°",
+        "98°",
+        "103°",
+        "108°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 82 = 98°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q18",
+      "typeId": "geo-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 84°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "91°",
+        "96°",
+        "101°",
+        "106°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 84 = 96°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q19",
+      "typeId": "geo-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 86°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "89°",
+        "94°",
+        "99°",
+        "104°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 86 = 94°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q20",
+      "typeId": "geo-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 88°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "87°",
+        "92°",
+        "97°",
+        "102°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 88 = 92°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q21",
+      "typeId": "geo-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 90°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "85°",
+        "90°",
+        "95°",
+        "100°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 90 = 90°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q22",
+      "typeId": "geo-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 92°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "83°",
+        "88°",
+        "93°",
+        "98°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 92 = 88°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q23",
+      "typeId": "geo-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 94°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "81°",
+        "86°",
+        "91°",
+        "96°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 94 = 86°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q24",
+      "typeId": "geo-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 96°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "79°",
+        "84°",
+        "89°",
+        "94°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 96 = 84°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t2-q25",
+      "typeId": "geo-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "In a cyclic quadrilateral ABCD, ∠A = 98°."
+      ],
+      "questionPrompt": "Find ∠C:",
+      "options": [
+        "77°",
+        "82°",
+        "87°",
+        "92°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° ⇒ ∠C = 180 − 98 = 82°.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q1",
+      "typeId": "geo-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 5 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 5(2)/2 = 5.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q2",
+      "typeId": "geo-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 6 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 6(3)/2 = 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q3",
+      "typeId": "geo-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 7 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 7(4)/2 = 14.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q4",
+      "typeId": "geo-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 8 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 8(5)/2 = 20.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q5",
+      "typeId": "geo-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 9 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "25",
+        "27",
+        "29",
+        "31"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 9(6)/2 = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q6",
+      "typeId": "geo-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 10 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "33",
+        "35",
+        "37",
+        "39"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 10(7)/2 = 35.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q7",
+      "typeId": "geo-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 11 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 11(8)/2 = 44.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q8",
+      "typeId": "geo-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 12 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 12(9)/2 = 54.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q9",
+      "typeId": "geo-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 5 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 5(2)/2 = 5.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q10",
+      "typeId": "geo-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 6 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 6(3)/2 = 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q11",
+      "typeId": "geo-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 7 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 7(4)/2 = 14.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q12",
+      "typeId": "geo-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 8 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 8(5)/2 = 20.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q13",
+      "typeId": "geo-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 9 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "25",
+        "27",
+        "29",
+        "31"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 9(6)/2 = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q14",
+      "typeId": "geo-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 10 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "33",
+        "35",
+        "37",
+        "39"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 10(7)/2 = 35.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q15",
+      "typeId": "geo-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 11 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 11(8)/2 = 44.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q16",
+      "typeId": "geo-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 12 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 12(9)/2 = 54.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q17",
+      "typeId": "geo-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 5 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 5(2)/2 = 5.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q18",
+      "typeId": "geo-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 6 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 6(3)/2 = 9.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q19",
+      "typeId": "geo-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 7 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 7(4)/2 = 14.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q20",
+      "typeId": "geo-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 8 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 8(5)/2 = 20.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q21",
+      "typeId": "geo-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 9 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "25",
+        "27",
+        "29",
+        "31"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 9(6)/2 = 27.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q22",
+      "typeId": "geo-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 10 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "33",
+        "35",
+        "37",
+        "39"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 10(7)/2 = 35.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q23",
+      "typeId": "geo-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 11 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 11(8)/2 = 44.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q24",
+      "typeId": "geo-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 12 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 12(9)/2 = 54.",
+      "svgKind": "quant-geo"
+    },
+    {
+      "id": "geo-t3-q25",
+      "typeId": "geo-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Consider a regular polygon with 5 sides."
+      ],
+      "questionPrompt": "How many diagonals does it have?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagonals = n(n − 3)/2 = 5(2)/2 = 5.",
+      "svgKind": "quant-geo"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+import React, { useState } from 'react';
+import { Columns2, CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
+import { SPLIT_PANE_SETS } from '../../data/splitPaneSets';
+import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { recordStudySession } from '../../services/studyActivityService';
+import { recordMistake } from '../../services/mistakeVaultService';
+
+export const SplitPaneSetsView: React.FC = () => {
+  const [kindFilter, setKindFilter] = useState<'all' | 'rc-passage' | 'di-chart' | 'dilr-puzzle'>('all');
+  const [selectedSetId, setSelectedSetId] = useState(SPLIT_PANE_SETS[0].id);
+  const [answers, setAnswers] = useState<Record<string, number>>({});
+
+  const visibleSets =
+    kindFilter === 'all' ? SPLIT_PANE_SETS : SPLIT_PANE_SETS.filter((s) => s.kind === kindFilter);
+  const activeSet = visibleSets.find((s) => s.id === selectedSetId) || visibleSets[0] || SPLIT_PANE_SETS[0];
+
+  const handleAnswer = (qId: string, optIdx: number, correctIdx: number, qText: string, opts: string[], exp: string) => {
+    if (answers[qId] !== undefined) return;
+    setAnswers((prev) => ({ ...prev, [qId]: optIdx }));
+    const ok = optIdx === correctIdx;
+    recordStudySession(1, 1, ok ? 1 : 0, ok ? 10 : 2);
+    if (!ok) {
+      recordMistake({
+        id: qId,
+        pillar: activeSet.pillar,
+        chapterTitle: activeSet.title,
+        examTag: activeSet.examTag,
+        prompt: [qText],
+        chosenOption: opts[optIdx] || '',
+        correctOption: opts[correctIdx] || '',
+        explanation: exp,
+      });
+    }
+  };
+
+  const resetSet = () => {
+    setAnswers((prev) => {
+      const next = { ...prev };
+      for (const q of activeSet.questions) delete next[q.id];
+      return next;
+    });
+  };
+
+  const maxBar = activeSet.chartBars
+    ? Math.max(...activeSet.chartBars.map((b) => b.value), 1)
+    : 1;
+
+  return (
+    <div className="space-y-6">
+      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
+              <Columns2 className="w-3.5 h-3.5" />
+              <span>CAT · CLAT · IBPS Split-Screen Lab</span>
+            </div>
+            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
+              RC Passages, DI Charts &amp; DILR Sets
+            </h1>
+          </div>
+          <button
+            type="button"
+            onClick={resetSet}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
+          >
+            <RotateCcw className="w-3.5 h-3.5" /> Reset Set
+          </button>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-3">
+          <SlidingSegmentedControl
+            layoutGroupId="split-pane-kind"
+            value={kindFilter}
+            onChange={(k) => {
+              setKindFilter(k);
+              const first = k === 'all' ? SPLIT_PANE_SETS[0] : SPLIT_PANE_SETS.find((s) => s.kind === k);
+              if (first) setSelectedSetId(first.id);
+            }}
+            options={[
+              { id: 'all', label: 'All Sets', count: SPLIT_PANE_SETS.length },
+              { id: 'rc-passage', label: 'RC Passages' },
+              { id: 'di-chart', label: 'DI Charts' },
+              { id: 'dilr-puzzle', label: 'DILR Puzzles' },
+            ]}
+          />
+        </div>
+
+        <div className="flex flex-wrap gap-2">
+          {visibleSets.map((s) => {
+            const active = s.id === activeSet.id;
+            const solvedInSet = s.questions.filter((q) => answers[q.id] !== undefined).length;
+            return (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => setSelectedSetId(s.id)}
+                className={`px-3 py-2 rounded-xl border text-left text-xs transition-all cursor-pointer ${
+                  active
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                    : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)] hover:border-[var(--border-strong)]'
+                }`}
+              >
+                <div>{s.title}</div>
+                <div className="text-[10px] font-mono opacity-80">
+                  {s.examTag} · {solvedInSet}/{s.questions.length}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Split Pane: Sticky Left Stimulus + Right Linked Questions */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        {/* Left Stimulus Pane */}
+        <div className="lg:col-span-6 lg:sticky lg:top-20 p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="text-base sm:text-lg font-bold text-[var(--text-primary)]">
+              {activeSet.title}
+            </h2>
+            <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+              {activeSet.examTag}
+            </span>
+          </div>
+
+          {activeSet.paragraphs && (
+            <div className="space-y-3 text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed font-editorial">
+              {activeSet.paragraphs.map((p, idx) => (
+                <p key={idx}>{p}</p>
+              ))}
+            </div>
+          )}
+
+          {activeSet.chartBars && (
+            <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+              <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">
+                Interactive SVG Bar Chart ({activeSet.chartUnit})
+              </div>
+              <svg viewBox="0 0 360 160" className="w-full h-auto" role="img" aria-label={activeSet.title}>
+                <line x1="30" y1="130" x2="335" y2="130" stroke="var(--border-strong)" strokeWidth="1.5" />
+                {activeSet.chartBars.map((bar, i) => {
+                  const h = Math.round((bar.value / maxBar) * 95);
+                  const x = 52 + i * 74;
+                  return (
+                    <g key={bar.label} className="vector-node">
+                      <rect
+                        x={x}
+                        y={130 - h}
+                        width="42"
+                        height={h}
+                        rx="6"
+                        fill="var(--accent)"
+                        fillOpacity={0.22 + i * 0.14}
+                        stroke="var(--accent)"
+                        strokeWidth="1.6"
+                      />
+                      <text x={x + 21} y={123 - h} textAnchor="middle" fill="var(--text-primary)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">
+                        {bar.value}
+                      </text>
+                      <text x={x + 21} y="146" textAnchor="middle" fill="var(--text-muted)" fontSize="10" fontFamily="var(--font-code)">
+                        {bar.label}
+                      </text>
+                    </g>
+                  );
+                })}
+              </svg>
+            </div>
+          )}
+
+          {activeSet.tableHeaders && activeSet.tableRows && (
+            <div className="overflow-x-auto rounded-2xl border border-[var(--border-subtle)]">
+              <table className="w-full text-left text-xs font-mono">
+                <thead className="bg-[var(--bg-base)] text-[var(--text-muted)]">
+                  <tr>
+                    {activeSet.tableHeaders.map((h) => (
+                      <th key={h} className="px-3 py-2 border-b border-[var(--border-subtle)]">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[var(--border-subtle)]">
+                  {activeSet.tableRows.map((row, idx) => (
+                    <tr key={idx} className="bg-[var(--bg-surface)]">
+                      {row.map((cell, cIdx) => (
+                        <td key={cIdx} className="px-3 py-2 text-[var(--text-primary)]">
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </div>
+
+        {/* Right Linked Questions */}
+        <div className="lg:col-span-6 space-y-4">
+          {activeSet.questions.map((q, qIdx) => {
+            const chosen = answers[q.id];
+            const isAnswered = chosen !== undefined;
+            return (
+              <div
+                key={q.id}
+                className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3"
+              >
+                <div className="text-xs font-mono font-bold text-[var(--accent)]">
+                  Question {qIdx + 1} of {activeSet.questions.length}
+                </div>
+                <h3 className="text-sm font-bold text-[var(--text-primary)] leading-snug">
+                  {q.question}
+                </h3>
+
+                <div className="space-y-2">
+                  {q.options.map((opt, optIdx) => {
+                    const isRight = optIdx === q.correctIndex;
+                    const isSelected = chosen === optIdx;
+                    let cls =
+                      'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--border-strong)]';
+                    if (isAnswered) {
+                      if (isRight) cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-semibold';
+                      else if (isSelected) cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                      else cls = 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-muted)] opacity-70';
+                    }
+                    return (
+                      <button
+                        key={optIdx}
+                        type="button"
+                        disabled={isAnswered}
+                        onClick={() => handleAnswer(q.id, optIdx, q.correctIndex, q.question, q.options, q.explanation)}
+                        className={`w-full text-left px-3.5 py-2.5 rounded-xl border text-xs flex items-center justify-between gap-2 ${
+                          !isAnswered ? 'cursor-pointer' : 'cursor-default'
+                        } ${cls}`}
+                      >
+                        <span>{opt}</span>
+                        {isAnswered && isRight && <CheckCircle2 className="w-4 h-4 shrink-0" />}
+                        {isAnswered && isSelected && !isRight && <XCircle className="w-4 h-4 shrink-0" />}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {isAnswered && (
+                  <div className="p-3 rounded-xl bg-[var(--bg-surface-elevated)] border border-[var(--border-strong)] text-xs text-[var(--text-secondary)]">
+                    <strong className="text-[var(--accent)] font-mono">Solution: </strong>
+                    {q.explanation}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+};

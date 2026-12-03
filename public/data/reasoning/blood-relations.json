@@ -1,0 +1,1455 @@
+{
+  "chapterId": "blood-relations",
+  "mcqs": [
+    {
+      "id": "blood-t1-q1",
+      "typeId": "blood-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Arun said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Arun?",
+      "options": [
+        "Arun himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Arun himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q2",
+      "typeId": "blood-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pointing to a woman, Meera said, \"Her mother is the only daughter of my mother.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Meera?",
+      "options": [
+        "Daughter (or Meera's daughter)",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Daughter (or Meera's daughter).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q3",
+      "typeId": "blood-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a man, Kabir said, \"His father is the only son of my father.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Kabir?",
+      "options": [
+        "Son",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Son.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q4",
+      "typeId": "blood-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Neha said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Neha?",
+      "options": [
+        "Neha himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Neha himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q5",
+      "typeId": "blood-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pointing to a woman, Vikram said, \"Her mother is the only daughter of my mother.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Vikram?",
+      "options": [
+        "Daughter (or Vikram's daughter)",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Daughter (or Vikram's daughter).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q6",
+      "typeId": "blood-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a man, Priya said, \"His father is the only son of my father.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Priya?",
+      "options": [
+        "Son",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Son.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q7",
+      "typeId": "blood-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Arun said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Arun?",
+      "options": [
+        "Arun himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Arun himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q8",
+      "typeId": "blood-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pointing to a woman, Meera said, \"Her mother is the only daughter of my mother.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Meera?",
+      "options": [
+        "Daughter (or Meera's daughter)",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Daughter (or Meera's daughter).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q9",
+      "typeId": "blood-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a man, Kabir said, \"His father is the only son of my father.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Kabir?",
+      "options": [
+        "Son",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Son.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q10",
+      "typeId": "blood-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Neha said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Neha?",
+      "options": [
+        "Neha himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Neha himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q11",
+      "typeId": "blood-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pointing to a woman, Vikram said, \"Her mother is the only daughter of my mother.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Vikram?",
+      "options": [
+        "Daughter (or Vikram's daughter)",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Daughter (or Vikram's daughter).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q12",
+      "typeId": "blood-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a man, Priya said, \"His father is the only son of my father.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Priya?",
+      "options": [
+        "Son",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Son.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q13",
+      "typeId": "blood-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Arun said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Arun?",
+      "options": [
+        "Arun himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Arun himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q14",
+      "typeId": "blood-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pointing to a woman, Meera said, \"Her mother is the only daughter of my mother.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Meera?",
+      "options": [
+        "Daughter (or Meera's daughter)",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Daughter (or Meera's daughter).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q15",
+      "typeId": "blood-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a man, Kabir said, \"His father is the only son of my father.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Kabir?",
+      "options": [
+        "Son",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Son.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q16",
+      "typeId": "blood-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Neha said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Neha?",
+      "options": [
+        "Neha himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Neha himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q17",
+      "typeId": "blood-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pointing to a woman, Vikram said, \"Her mother is the only daughter of my mother.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Vikram?",
+      "options": [
+        "Daughter (or Vikram's daughter)",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Daughter (or Vikram's daughter).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q18",
+      "typeId": "blood-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a man, Priya said, \"His father is the only son of my father.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Priya?",
+      "options": [
+        "Son",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Son.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q19",
+      "typeId": "blood-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Arun said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Arun?",
+      "options": [
+        "Arun himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Arun himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q20",
+      "typeId": "blood-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pointing to a woman, Meera said, \"Her mother is the only daughter of my mother.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Meera?",
+      "options": [
+        "Daughter (or Meera's daughter)",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Daughter (or Meera's daughter).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q21",
+      "typeId": "blood-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a man, Kabir said, \"His father is the only son of my father.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Kabir?",
+      "options": [
+        "Son",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Son.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q22",
+      "typeId": "blood-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Neha said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Neha?",
+      "options": [
+        "Neha himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Neha himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q23",
+      "typeId": "blood-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pointing to a woman, Vikram said, \"Her mother is the only daughter of my mother.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Vikram?",
+      "options": [
+        "Daughter (or Vikram's daughter)",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Daughter (or Vikram's daughter).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q24",
+      "typeId": "blood-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a man, Priya said, \"His father is the only son of my father.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Priya?",
+      "options": [
+        "Son",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Son.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t1-q25",
+      "typeId": "blood-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Pointing to a boy, Arun said, \"He is the only son of my grandfather's only son.\""
+      ],
+      "questionPrompt": "How is the person in the photograph related to Arun?",
+      "options": [
+        "Arun himself / Brother",
+        "Uncle",
+        "Cousin",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from \"my\": resolve each \"of\" link step by step to get Arun himself / Brother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q1",
+      "typeId": "blood-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q2",
+      "typeId": "blood-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q3",
+      "typeId": "blood-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q4",
+      "typeId": "blood-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q5",
+      "typeId": "blood-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q6",
+      "typeId": "blood-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q7",
+      "typeId": "blood-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q8",
+      "typeId": "blood-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q9",
+      "typeId": "blood-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q10",
+      "typeId": "blood-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q11",
+      "typeId": "blood-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q12",
+      "typeId": "blood-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q13",
+      "typeId": "blood-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q14",
+      "typeId": "blood-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q15",
+      "typeId": "blood-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q16",
+      "typeId": "blood-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q17",
+      "typeId": "blood-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q18",
+      "typeId": "blood-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q19",
+      "typeId": "blood-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q20",
+      "typeId": "blood-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q21",
+      "typeId": "blood-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q22",
+      "typeId": "blood-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q23",
+      "typeId": "blood-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q24",
+      "typeId": "blood-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O."
+      ],
+      "questionPrompt": "How is M related to Q?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t2-q25",
+      "typeId": "blood-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "P is the father of Q. Q is the sister of R. R is married to S. T is the son of S."
+      ],
+      "questionPrompt": "How is P related to T?",
+      "options": [
+        "Maternal/Paternal Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q1",
+      "typeId": "blood-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q2",
+      "typeId": "blood-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q3",
+      "typeId": "blood-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q4",
+      "typeId": "blood-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q5",
+      "typeId": "blood-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q6",
+      "typeId": "blood-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q7",
+      "typeId": "blood-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q8",
+      "typeId": "blood-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q9",
+      "typeId": "blood-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q10",
+      "typeId": "blood-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q11",
+      "typeId": "blood-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q12",
+      "typeId": "blood-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q13",
+      "typeId": "blood-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q14",
+      "typeId": "blood-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q15",
+      "typeId": "blood-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q16",
+      "typeId": "blood-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q17",
+      "typeId": "blood-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q18",
+      "typeId": "blood-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q19",
+      "typeId": "blood-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q20",
+      "typeId": "blood-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q21",
+      "typeId": "blood-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q22",
+      "typeId": "blood-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q23",
+      "typeId": "blood-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q24",
+      "typeId": "blood-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P × Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.",
+      "svgKind": "blood-tree"
+    },
+    {
+      "id": "blood-t3-q25",
+      "typeId": "blood-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B",
+        "Expression: P + Q − R"
+      ],
+      "questionPrompt": "How is P related to R?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.",
+      "svgKind": "blood-tree"
+    }
+  ]
+}

@@ -1,0 +1,1455 @@
+{
+  "chapterId": "direction-sense",
+  "mcqs": [
+    {
+      "id": "dir-t1-q1",
+      "typeId": "dir-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 10m North, turns right and walks 5m East, then turns right and walks 10m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "3m East",
+        "5m East",
+        "7m East",
+        "9m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (10m) and South (10m) cancel out (Δy = 0). Net displacement = 5m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q2",
+      "typeId": "dir-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 11m North, turns right and walks 6m East, then turns right and walks 11m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "4m East",
+        "6m East",
+        "8m East",
+        "10m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (11m) and South (11m) cancel out (Δy = 0). Net displacement = 6m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q3",
+      "typeId": "dir-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 12m North, turns right and walks 7m East, then turns right and walks 12m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "5m East",
+        "7m East",
+        "9m East",
+        "11m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (12m) and South (12m) cancel out (Δy = 0). Net displacement = 7m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q4",
+      "typeId": "dir-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 13m North, turns right and walks 8m East, then turns right and walks 13m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "6m East",
+        "8m East",
+        "10m East",
+        "12m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (13m) and South (13m) cancel out (Δy = 0). Net displacement = 8m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q5",
+      "typeId": "dir-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 14m North, turns right and walks 9m East, then turns right and walks 14m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "7m East",
+        "9m East",
+        "11m East",
+        "13m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (14m) and South (14m) cancel out (Δy = 0). Net displacement = 9m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q6",
+      "typeId": "dir-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 15m North, turns right and walks 10m East, then turns right and walks 15m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "8m East",
+        "10m East",
+        "12m East",
+        "14m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (15m) and South (15m) cancel out (Δy = 0). Net displacement = 10m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q7",
+      "typeId": "dir-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 16m North, turns right and walks 11m East, then turns right and walks 16m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "9m East",
+        "11m East",
+        "13m East",
+        "15m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (16m) and South (16m) cancel out (Δy = 0). Net displacement = 11m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q8",
+      "typeId": "dir-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 17m North, turns right and walks 12m East, then turns right and walks 17m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "10m East",
+        "12m East",
+        "14m East",
+        "16m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (17m) and South (17m) cancel out (Δy = 0). Net displacement = 12m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q9",
+      "typeId": "dir-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 18m North, turns right and walks 5m East, then turns right and walks 18m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "3m East",
+        "5m East",
+        "7m East",
+        "9m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (18m) and South (18m) cancel out (Δy = 0). Net displacement = 5m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q10",
+      "typeId": "dir-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 19m North, turns right and walks 6m East, then turns right and walks 19m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "4m East",
+        "6m East",
+        "8m East",
+        "10m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (19m) and South (19m) cancel out (Δy = 0). Net displacement = 6m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q11",
+      "typeId": "dir-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 20m North, turns right and walks 7m East, then turns right and walks 20m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "5m East",
+        "7m East",
+        "9m East",
+        "11m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (20m) and South (20m) cancel out (Δy = 0). Net displacement = 7m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q12",
+      "typeId": "dir-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 21m North, turns right and walks 8m East, then turns right and walks 21m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "6m East",
+        "8m East",
+        "10m East",
+        "12m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (21m) and South (21m) cancel out (Δy = 0). Net displacement = 8m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q13",
+      "typeId": "dir-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 22m North, turns right and walks 9m East, then turns right and walks 22m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "7m East",
+        "9m East",
+        "11m East",
+        "13m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (22m) and South (22m) cancel out (Δy = 0). Net displacement = 9m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q14",
+      "typeId": "dir-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 23m North, turns right and walks 10m East, then turns right and walks 23m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "8m East",
+        "10m East",
+        "12m East",
+        "14m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (23m) and South (23m) cancel out (Δy = 0). Net displacement = 10m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q15",
+      "typeId": "dir-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 24m North, turns right and walks 11m East, then turns right and walks 24m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "9m East",
+        "11m East",
+        "13m East",
+        "15m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (24m) and South (24m) cancel out (Δy = 0). Net displacement = 11m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q16",
+      "typeId": "dir-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 25m North, turns right and walks 12m East, then turns right and walks 25m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "10m East",
+        "12m East",
+        "14m East",
+        "16m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (25m) and South (25m) cancel out (Δy = 0). Net displacement = 12m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q17",
+      "typeId": "dir-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 26m North, turns right and walks 5m East, then turns right and walks 26m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "3m East",
+        "5m East",
+        "7m East",
+        "9m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (26m) and South (26m) cancel out (Δy = 0). Net displacement = 5m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q18",
+      "typeId": "dir-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 27m North, turns right and walks 6m East, then turns right and walks 27m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "4m East",
+        "6m East",
+        "8m East",
+        "10m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (27m) and South (27m) cancel out (Δy = 0). Net displacement = 6m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q19",
+      "typeId": "dir-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 28m North, turns right and walks 7m East, then turns right and walks 28m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "5m East",
+        "7m East",
+        "9m East",
+        "11m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (28m) and South (28m) cancel out (Δy = 0). Net displacement = 7m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q20",
+      "typeId": "dir-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 29m North, turns right and walks 8m East, then turns right and walks 29m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "6m East",
+        "8m East",
+        "10m East",
+        "12m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (29m) and South (29m) cancel out (Δy = 0). Net displacement = 8m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q21",
+      "typeId": "dir-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 30m North, turns right and walks 9m East, then turns right and walks 30m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "7m East",
+        "9m East",
+        "11m East",
+        "13m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (30m) and South (30m) cancel out (Δy = 0). Net displacement = 9m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q22",
+      "typeId": "dir-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 31m North, turns right and walks 10m East, then turns right and walks 31m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "8m East",
+        "10m East",
+        "12m East",
+        "14m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (31m) and South (31m) cancel out (Δy = 0). Net displacement = 10m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q23",
+      "typeId": "dir-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 32m North, turns right and walks 11m East, then turns right and walks 32m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "9m East",
+        "11m East",
+        "13m East",
+        "15m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (32m) and South (32m) cancel out (Δy = 0). Net displacement = 11m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q24",
+      "typeId": "dir-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 33m North, turns right and walks 12m East, then turns right and walks 33m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "10m East",
+        "12m East",
+        "14m East",
+        "16m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (33m) and South (33m) cancel out (Δy = 0). Net displacement = 12m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t1-q25",
+      "typeId": "dir-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A person walks 34m North, turns right and walks 5m East, then turns right and walks 34m South."
+      ],
+      "questionPrompt": "How far and in which direction is the person from the starting point?",
+      "options": [
+        "3m East",
+        "5m East",
+        "7m East",
+        "9m East"
+      ],
+      "correctIndex": 1,
+      "explanation": "North (34m) and South (34m) cancel out (Δy = 0). Net displacement = 5m East.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q1",
+      "typeId": "dir-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 3 km North and then 4 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "3 km",
+        "5 km",
+        "7 km",
+        "9 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(3² + 4²) = √(9 + 16) = 5 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q2",
+      "typeId": "dir-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 5 km North and then 12 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "11 km",
+        "13 km",
+        "15 km",
+        "17 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(5² + 12²) = √(25 + 144) = 13 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q3",
+      "typeId": "dir-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 6 km North and then 8 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "8 km",
+        "10 km",
+        "12 km",
+        "14 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(6² + 8²) = √(36 + 64) = 10 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q4",
+      "typeId": "dir-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 8 km North and then 15 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "15 km",
+        "17 km",
+        "19 km",
+        "21 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(8² + 15²) = √(64 + 225) = 17 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q5",
+      "typeId": "dir-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 7 km North and then 24 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "23 km",
+        "25 km",
+        "27 km",
+        "29 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(7² + 24²) = √(49 + 576) = 25 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q6",
+      "typeId": "dir-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 9 km North and then 12 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "13 km",
+        "15 km",
+        "17 km",
+        "19 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(9² + 12²) = √(81 + 144) = 15 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q7",
+      "typeId": "dir-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 6 km North and then 8 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "8 km",
+        "10 km",
+        "12 km",
+        "14 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(6² + 8²) = √(36 + 64) = 10 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q8",
+      "typeId": "dir-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 10 km North and then 24 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "24 km",
+        "26 km",
+        "28 km",
+        "30 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(10² + 24²) = √(100 + 576) = 26 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q9",
+      "typeId": "dir-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 12 km North and then 16 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "18 km",
+        "20 km",
+        "22 km",
+        "24 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(12² + 16²) = √(144 + 256) = 20 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q10",
+      "typeId": "dir-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 16 km North and then 30 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "32 km",
+        "34 km",
+        "36 km",
+        "38 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(16² + 30²) = √(256 + 900) = 34 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q11",
+      "typeId": "dir-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 14 km North and then 48 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "48 km",
+        "50 km",
+        "52 km",
+        "54 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(14² + 48²) = √(196 + 2304) = 50 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q12",
+      "typeId": "dir-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 18 km North and then 24 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "28 km",
+        "30 km",
+        "32 km",
+        "34 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(18² + 24²) = √(324 + 576) = 30 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q13",
+      "typeId": "dir-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 9 km North and then 12 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "13 km",
+        "15 km",
+        "17 km",
+        "19 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(9² + 12²) = √(81 + 144) = 15 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q14",
+      "typeId": "dir-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 15 km North and then 36 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "37 km",
+        "39 km",
+        "41 km",
+        "43 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(15² + 36²) = √(225 + 1296) = 39 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q15",
+      "typeId": "dir-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 18 km North and then 24 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "28 km",
+        "30 km",
+        "32 km",
+        "34 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(18² + 24²) = √(324 + 576) = 30 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q16",
+      "typeId": "dir-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 24 km North and then 45 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "49 km",
+        "51 km",
+        "53 km",
+        "55 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(24² + 45²) = √(576 + 2025) = 51 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q17",
+      "typeId": "dir-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 21 km North and then 72 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "73 km",
+        "75 km",
+        "77 km",
+        "79 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(21² + 72²) = √(441 + 5184) = 75 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q18",
+      "typeId": "dir-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 27 km North and then 36 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "43 km",
+        "45 km",
+        "47 km",
+        "49 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(27² + 36²) = √(729 + 1296) = 45 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q19",
+      "typeId": "dir-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 12 km North and then 16 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "18 km",
+        "20 km",
+        "22 km",
+        "24 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(12² + 16²) = √(144 + 256) = 20 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q20",
+      "typeId": "dir-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 20 km North and then 48 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "50 km",
+        "52 km",
+        "54 km",
+        "56 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(20² + 48²) = √(400 + 2304) = 52 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q21",
+      "typeId": "dir-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 24 km North and then 32 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "38 km",
+        "40 km",
+        "42 km",
+        "44 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(24² + 32²) = √(576 + 1024) = 40 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q22",
+      "typeId": "dir-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 32 km North and then 60 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "66 km",
+        "68 km",
+        "70 km",
+        "72 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(32² + 60²) = √(1024 + 3600) = 68 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q23",
+      "typeId": "dir-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 28 km North and then 96 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "98 km",
+        "100 km",
+        "102 km",
+        "104 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(28² + 96²) = √(784 + 9216) = 100 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q24",
+      "typeId": "dir-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 36 km North and then 48 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "58 km",
+        "60 km",
+        "62 km",
+        "64 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(36² + 48²) = √(1296 + 2304) = 60 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t2-q25",
+      "typeId": "dir-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A cyclist rides 15 km North and then 20 km East."
+      ],
+      "questionPrompt": "What is the shortest straight-line distance from the start?",
+      "options": [
+        "23 km",
+        "25 km",
+        "27 km",
+        "29 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Pythagoras theorem: √(15² + 20²) = √(225 + 400) = 25 km.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q1",
+      "typeId": "dir-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's right, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q2",
+      "typeId": "dir-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's left, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q3",
+      "typeId": "dir-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's left, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q4",
+      "typeId": "dir-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's right, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q5",
+      "typeId": "dir-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's left, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q6",
+      "typeId": "dir-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's left, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q7",
+      "typeId": "dir-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's right, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q8",
+      "typeId": "dir-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's left, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q9",
+      "typeId": "dir-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's left, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q10",
+      "typeId": "dir-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's right, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q11",
+      "typeId": "dir-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's left, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q12",
+      "typeId": "dir-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's left, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q13",
+      "typeId": "dir-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's right, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q14",
+      "typeId": "dir-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's left, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q15",
+      "typeId": "dir-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's left, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q16",
+      "typeId": "dir-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's right, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q17",
+      "typeId": "dir-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's left, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q18",
+      "typeId": "dir-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's left, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q19",
+      "typeId": "dir-type-3",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's right, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q20",
+      "typeId": "dir-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's left, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q21",
+      "typeId": "dir-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's left, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q22",
+      "typeId": "dir-type-3",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's right, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q23",
+      "typeId": "dir-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's left, Ravi was facing North.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q24",
+      "typeId": "dir-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One evening before sunset, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's left."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evening shadows fall East. Since it fell to Ravi's left, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    },
+    {
+      "id": "dir-t3-q25",
+      "typeId": "dir-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "One morning after sunrise, Ravi stood facing a pole.",
+        "The shadow of the pole fell exactly to Ravi's right."
+      ],
+      "questionPrompt": "Which direction was Ravi facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "correctIndex": 1,
+      "explanation": "Morning shadows fall West. Since it fell to Ravi's right, Ravi was facing South.",
+      "svgKind": "direction-compass"
+    }
+  ]
+}

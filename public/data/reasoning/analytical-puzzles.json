@@ -1,0 +1,1430 @@
+{
+  "chapterId": "analytical-puzzles",
+  "mcqs": [
+    {
+      "id": "puz-t1-q1",
+      "typeId": "puz-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q2",
+      "typeId": "puz-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 7-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q3",
+      "typeId": "puz-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 8-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q4",
+      "typeId": "puz-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q5",
+      "typeId": "puz-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 7-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q6",
+      "typeId": "puz-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 8-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q7",
+      "typeId": "puz-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q8",
+      "typeId": "puz-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 7-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q9",
+      "typeId": "puz-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 8-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q10",
+      "typeId": "puz-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q11",
+      "typeId": "puz-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 7-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q12",
+      "typeId": "puz-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 8-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q13",
+      "typeId": "puz-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q14",
+      "typeId": "puz-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 7-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q15",
+      "typeId": "puz-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 8-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q16",
+      "typeId": "puz-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q17",
+      "typeId": "puz-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 7-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q18",
+      "typeId": "puz-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 8-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q19",
+      "typeId": "puz-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q20",
+      "typeId": "puz-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 7-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q21",
+      "typeId": "puz-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 8-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q22",
+      "typeId": "puz-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q23",
+      "typeId": "puz-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 7-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q24",
+      "typeId": "puz-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 8-floor building (1=bottom), A lives on Floor 2. Exactly 3 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 5",
+        "Floor 6",
+        "Floor 7",
+        "Floor 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 persons between A(2) and B ⇒ B = 2 + 3 + 1 = Floor 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t1-q25",
+      "typeId": "puz-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a 6-floor building (1=bottom), A lives on Floor 2. Exactly 2 persons live between A and B."
+      ],
+      "questionPrompt": "On which floor does B live?",
+      "options": [
+        "Floor 4",
+        "Floor 5",
+        "Floor 6",
+        "Floor 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 persons between A(2) and B ⇒ B = 2 + 2 + 1 = Floor 5.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q1",
+      "typeId": "puz-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, April, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "April",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only April has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q2",
+      "typeId": "puz-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, June, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "June",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only June has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q3",
+      "typeId": "puz-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, September, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "September",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only September has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q4",
+      "typeId": "puz-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, November, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "November",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only November has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q5",
+      "typeId": "puz-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, April, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "April",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only April has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q6",
+      "typeId": "puz-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, June, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "June",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only June has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q7",
+      "typeId": "puz-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, September, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "September",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only September has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q8",
+      "typeId": "puz-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, November, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "November",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only November has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q9",
+      "typeId": "puz-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, April, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "April",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only April has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q10",
+      "typeId": "puz-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, June, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "June",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only June has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q11",
+      "typeId": "puz-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, September, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "September",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only September has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q12",
+      "typeId": "puz-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, November, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "November",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only November has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q13",
+      "typeId": "puz-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, April, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "April",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only April has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q14",
+      "typeId": "puz-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, June, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "June",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only June has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q15",
+      "typeId": "puz-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, September, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "September",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only September has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q16",
+      "typeId": "puz-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, November, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "November",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only November has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q17",
+      "typeId": "puz-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, April, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "April",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only April has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q18",
+      "typeId": "puz-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, June, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "June",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only June has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q19",
+      "typeId": "puz-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, September, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "September",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only September has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q20",
+      "typeId": "puz-type-2",
+      "examTag": "CLAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, November, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "November",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only November has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q21",
+      "typeId": "puz-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, April, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "April",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only April has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q22",
+      "typeId": "puz-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, June, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "June",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only June has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q23",
+      "typeId": "puz-type-2",
+      "examTag": "Judiciary",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, September, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "September",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only September has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q24",
+      "typeId": "puz-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, November, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "November",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only November has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t2-q25",
+      "typeId": "puz-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Interviews are scheduled in Jan, April, Jul, and Aug. Ravi's interview is in a 30-day month."
+      ],
+      "questionPrompt": "In which month is Ravi’s interview?",
+      "options": [
+        "April",
+        "January",
+        "July",
+        "August"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jan (31), Jul (31), Aug (31) all have 31 days. Only April has 30 days.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q1",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 4 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 4 × 3 / 2 = 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q2",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 5 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 5 × 4 / 2 = 10.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q3",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 6 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "13",
+        "15",
+        "17",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 6 × 5 / 2 = 15.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q4",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 7 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "19",
+        "21",
+        "23",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 7 × 6 / 2 = 21.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q5",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 8 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 8 × 7 / 2 = 28.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q6",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 9 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 9 × 8 / 2 = 36.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q7",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 10 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "43",
+        "45",
+        "47",
+        "49"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 10 × 9 / 2 = 45.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q8",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 4 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 4 × 3 / 2 = 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q9",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 5 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 5 × 4 / 2 = 10.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q10",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 6 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "13",
+        "15",
+        "17",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 6 × 5 / 2 = 15.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q11",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 7 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "19",
+        "21",
+        "23",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 7 × 6 / 2 = 21.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q12",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 8 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 8 × 7 / 2 = 28.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q13",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 9 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 9 × 8 / 2 = 36.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q14",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 10 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "43",
+        "45",
+        "47",
+        "49"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 10 × 9 / 2 = 45.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q15",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 4 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 4 × 3 / 2 = 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q16",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 5 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 5 × 4 / 2 = 10.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q17",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 6 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "13",
+        "15",
+        "17",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 6 × 5 / 2 = 15.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q18",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 7 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "19",
+        "21",
+        "23",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 7 × 6 / 2 = 21.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q19",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 8 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 8 × 7 / 2 = 28.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q20",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 9 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 9 × 8 / 2 = 36.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q21",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 10 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "43",
+        "45",
+        "47",
+        "49"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 10 × 9 / 2 = 45.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q22",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 4 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 4 × 3 / 2 = 6.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q23",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 5 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 5 × 4 / 2 = 10.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q24",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 6 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "13",
+        "15",
+        "17",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 6 × 5 / 2 = 15.",
+      "svgKind": "puzzle-grid"
+    },
+    {
+      "id": "puz-t3-q25",
+      "typeId": "puz-type-3",
+      "examTag": "CAT DILR",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In a single round-robin tournament with 7 teams, each team plays every other team once."
+      ],
+      "questionPrompt": "How many total matches are played?",
+      "options": [
+        "19",
+        "21",
+        "23",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total matches = N(N − 1)/2 = 7 × 6 / 2 = 21.",
+      "svgKind": "puzzle-grid"
+    }
+  ]
+}

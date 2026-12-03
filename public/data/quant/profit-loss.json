@@ -1,0 +1,1430 @@
+{
+  "chapterId": "profit-loss",
+  "mcqs": [
+    {
+      "id": "pl-t1-q1",
+      "typeId": "pl-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 12 articles equals the selling price of 10 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(12 − 10) / 10] × 100 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q2",
+      "typeId": "pl-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 16 articles equals the selling price of 12 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "28%",
+        "33%",
+        "38%",
+        "43%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(16 − 12) / 12] × 100 = 33%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q3",
+      "typeId": "pl-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 20 articles equals the selling price of 14 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "38%",
+        "43%",
+        "48%",
+        "53%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(20 − 14) / 14] × 100 = 43%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q4",
+      "typeId": "pl-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 19 articles equals the selling price of 16 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "14%",
+        "19%",
+        "24%",
+        "29%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(19 − 16) / 16] × 100 = 19%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q5",
+      "typeId": "pl-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 23 articles equals the selling price of 18 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "23%",
+        "28%",
+        "33%",
+        "38%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(23 − 18) / 18] × 100 = 28%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q6",
+      "typeId": "pl-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 14 articles equals the selling price of 10 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(14 − 10) / 10] × 100 = 40%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q7",
+      "typeId": "pl-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 14 articles equals the selling price of 12 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "12%",
+        "17%",
+        "22%",
+        "27%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(14 − 12) / 12] × 100 = 17%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q8",
+      "typeId": "pl-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 18 articles equals the selling price of 14 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "24%",
+        "29%",
+        "34%",
+        "39%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(18 − 14) / 14] × 100 = 29%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q9",
+      "typeId": "pl-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 22 articles equals the selling price of 16 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "33%",
+        "38%",
+        "43%",
+        "48%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(22 − 16) / 16] × 100 = 38%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q10",
+      "typeId": "pl-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 22 articles equals the selling price of 18 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "17%",
+        "22%",
+        "27%",
+        "32%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(22 − 18) / 18] × 100 = 22%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q11",
+      "typeId": "pl-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 13 articles equals the selling price of 10 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(13 − 10) / 10] × 100 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q12",
+      "typeId": "pl-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 17 articles equals the selling price of 12 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "37%",
+        "42%",
+        "47%",
+        "52%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(17 − 12) / 12] × 100 = 42%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q13",
+      "typeId": "pl-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 17 articles equals the selling price of 14 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "16%",
+        "21%",
+        "26%",
+        "31%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(17 − 14) / 14] × 100 = 21%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q14",
+      "typeId": "pl-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 21 articles equals the selling price of 16 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "26%",
+        "31%",
+        "36%",
+        "41%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(21 − 16) / 16] × 100 = 31%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q15",
+      "typeId": "pl-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 25 articles equals the selling price of 18 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "34%",
+        "39%",
+        "44%",
+        "49%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(25 − 18) / 18] × 100 = 39%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q16",
+      "typeId": "pl-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 12 articles equals the selling price of 10 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(12 − 10) / 10] × 100 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q17",
+      "typeId": "pl-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 16 articles equals the selling price of 12 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "28%",
+        "33%",
+        "38%",
+        "43%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(16 − 12) / 12] × 100 = 33%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q18",
+      "typeId": "pl-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 20 articles equals the selling price of 14 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "38%",
+        "43%",
+        "48%",
+        "53%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(20 − 14) / 14] × 100 = 43%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q19",
+      "typeId": "pl-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 19 articles equals the selling price of 16 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "14%",
+        "19%",
+        "24%",
+        "29%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(19 − 16) / 16] × 100 = 19%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q20",
+      "typeId": "pl-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 23 articles equals the selling price of 18 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "23%",
+        "28%",
+        "33%",
+        "38%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(23 − 18) / 18] × 100 = 28%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q21",
+      "typeId": "pl-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 14 articles equals the selling price of 10 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(14 − 10) / 10] × 100 = 40%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q22",
+      "typeId": "pl-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 14 articles equals the selling price of 12 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "12%",
+        "17%",
+        "22%",
+        "27%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(14 − 12) / 12] × 100 = 17%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q23",
+      "typeId": "pl-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 18 articles equals the selling price of 14 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "24%",
+        "29%",
+        "34%",
+        "39%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(18 − 14) / 14] × 100 = 29%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q24",
+      "typeId": "pl-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 22 articles equals the selling price of 16 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "33%",
+        "38%",
+        "43%",
+        "48%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(22 − 16) / 16] × 100 = 38%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t1-q25",
+      "typeId": "pl-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The cost price of 22 articles equals the selling price of 18 articles."
+      ],
+      "questionPrompt": "Find the profit percentage:",
+      "options": [
+        "17%",
+        "22%",
+        "27%",
+        "32%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(22 − 18) / 18] × 100 = 22%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q1",
+      "typeId": "pl-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "3 : 4",
+        "4 : 3",
+        "10 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 120 = 3 : 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q2",
+      "typeId": "pl-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 20% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "16 : 25",
+        "25 : 16",
+        "20 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 80 / 125 = 16 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q3",
+      "typeId": "pl-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 30% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "7 : 12",
+        "12 : 7",
+        "30 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 70 / 120 = 7 : 12.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q4",
+      "typeId": "pl-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "18 : 25",
+        "25 : 18",
+        "10 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 125 = 18 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q5",
+      "typeId": "pl-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 20% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "2 : 3",
+        "3 : 2",
+        "20 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 80 / 120 = 2 : 3.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q6",
+      "typeId": "pl-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 30% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "14 : 25",
+        "25 : 14",
+        "30 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 70 / 125 = 14 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q7",
+      "typeId": "pl-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "3 : 4",
+        "4 : 3",
+        "10 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 120 = 3 : 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q8",
+      "typeId": "pl-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 20% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "16 : 25",
+        "25 : 16",
+        "20 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 80 / 125 = 16 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q9",
+      "typeId": "pl-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 30% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "7 : 12",
+        "12 : 7",
+        "30 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 70 / 120 = 7 : 12.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q10",
+      "typeId": "pl-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "18 : 25",
+        "25 : 18",
+        "10 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 125 = 18 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q11",
+      "typeId": "pl-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 20% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "2 : 3",
+        "3 : 2",
+        "20 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 80 / 120 = 2 : 3.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q12",
+      "typeId": "pl-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 30% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "14 : 25",
+        "25 : 14",
+        "30 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 70 / 125 = 14 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q13",
+      "typeId": "pl-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "3 : 4",
+        "4 : 3",
+        "10 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 120 = 3 : 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q14",
+      "typeId": "pl-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 20% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "16 : 25",
+        "25 : 16",
+        "20 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 80 / 125 = 16 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q15",
+      "typeId": "pl-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 30% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "7 : 12",
+        "12 : 7",
+        "30 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 70 / 120 = 7 : 12.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q16",
+      "typeId": "pl-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "18 : 25",
+        "25 : 18",
+        "10 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 125 = 18 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q17",
+      "typeId": "pl-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 20% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "2 : 3",
+        "3 : 2",
+        "20 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 80 / 120 = 2 : 3.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q18",
+      "typeId": "pl-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 30% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "14 : 25",
+        "25 : 14",
+        "30 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 70 / 125 = 14 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q19",
+      "typeId": "pl-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "3 : 4",
+        "4 : 3",
+        "10 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 120 = 3 : 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q20",
+      "typeId": "pl-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 20% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "16 : 25",
+        "25 : 16",
+        "20 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 80 / 125 = 16 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q21",
+      "typeId": "pl-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 30% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "7 : 12",
+        "12 : 7",
+        "30 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 70 / 120 = 7 : 12.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q22",
+      "typeId": "pl-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "18 : 25",
+        "25 : 18",
+        "10 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 125 = 18 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q23",
+      "typeId": "pl-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 20% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "2 : 3",
+        "3 : 2",
+        "20 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 80 / 120 = 2 : 3.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q24",
+      "typeId": "pl-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 30% discount on Marked Price and still earns 25% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "14 : 25",
+        "25 : 14",
+        "30 : 25",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 70 / 125 = 14 : 25.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t2-q25",
+      "typeId": "pl-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A trader allows 10% discount on Marked Price and still earns 20% profit."
+      ],
+      "questionPrompt": "Find the ratio CP : MP:",
+      "options": [
+        "3 : 4",
+        "4 : 3",
+        "10 : 20",
+        "1 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "CP / MP = (100 − D) / (100 + P) = 90 / 120 = 3 : 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q1",
+      "typeId": "pl-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 800g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 800) / 800] × 100 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q2",
+      "typeId": "pl-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 750g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "28.299999999999997%",
+        "33.3%",
+        "38.3%",
+        "43.3%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 750) / 750] × 100 = 33.3%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q3",
+      "typeId": "pl-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 900g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "6.1%",
+        "11.1%",
+        "16.1%",
+        "21.1%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 900) / 900] × 100 = 11.1%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q4",
+      "typeId": "pl-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 500g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "95%",
+        "100%",
+        "105%",
+        "110%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 500) / 500] × 100 = 100%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q5",
+      "typeId": "pl-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 600g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "61.7%",
+        "66.7%",
+        "71.7%",
+        "76.7%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 600) / 600] × 100 = 66.7%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q6",
+      "typeId": "pl-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 800g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 800) / 800] × 100 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q7",
+      "typeId": "pl-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 750g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "28.299999999999997%",
+        "33.3%",
+        "38.3%",
+        "43.3%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 750) / 750] × 100 = 33.3%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q8",
+      "typeId": "pl-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 900g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "6.1%",
+        "11.1%",
+        "16.1%",
+        "21.1%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 900) / 900] × 100 = 11.1%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q9",
+      "typeId": "pl-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 500g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "95%",
+        "100%",
+        "105%",
+        "110%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 500) / 500] × 100 = 100%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q10",
+      "typeId": "pl-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 600g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "61.7%",
+        "66.7%",
+        "71.7%",
+        "76.7%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 600) / 600] × 100 = 66.7%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q11",
+      "typeId": "pl-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 800g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 800) / 800] × 100 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q12",
+      "typeId": "pl-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 750g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "28.299999999999997%",
+        "33.3%",
+        "38.3%",
+        "43.3%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 750) / 750] × 100 = 33.3%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q13",
+      "typeId": "pl-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 900g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "6.1%",
+        "11.1%",
+        "16.1%",
+        "21.1%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 900) / 900] × 100 = 11.1%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q14",
+      "typeId": "pl-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 500g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "95%",
+        "100%",
+        "105%",
+        "110%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 500) / 500] × 100 = 100%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q15",
+      "typeId": "pl-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 600g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "61.7%",
+        "66.7%",
+        "71.7%",
+        "76.7%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 600) / 600] × 100 = 66.7%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q16",
+      "typeId": "pl-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 800g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 800) / 800] × 100 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q17",
+      "typeId": "pl-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 750g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "28.299999999999997%",
+        "33.3%",
+        "38.3%",
+        "43.3%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 750) / 750] × 100 = 33.3%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q18",
+      "typeId": "pl-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 900g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "6.1%",
+        "11.1%",
+        "16.1%",
+        "21.1%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 900) / 900] × 100 = 11.1%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q19",
+      "typeId": "pl-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 500g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "95%",
+        "100%",
+        "105%",
+        "110%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 500) / 500] × 100 = 100%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q20",
+      "typeId": "pl-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 600g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "61.7%",
+        "66.7%",
+        "71.7%",
+        "76.7%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 600) / 600] × 100 = 66.7%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q21",
+      "typeId": "pl-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 800g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 800) / 800] × 100 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q22",
+      "typeId": "pl-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 750g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "28.299999999999997%",
+        "33.3%",
+        "38.3%",
+        "43.3%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 750) / 750] × 100 = 33.3%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q23",
+      "typeId": "pl-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 900g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "6.1%",
+        "11.1%",
+        "16.1%",
+        "21.1%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 900) / 900] × 100 = 11.1%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q24",
+      "typeId": "pl-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 500g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "95%",
+        "100%",
+        "105%",
+        "110%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 500) / 500] × 100 = 100%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pl-t3-q25",
+      "typeId": "pl-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A dishonest seller claims to sell at Cost Price but uses a 600g weight instead of 1000g."
+      ],
+      "questionPrompt": "Find his actual profit percentage:",
+      "options": [
+        "61.7%",
+        "66.7%",
+        "71.7%",
+        "76.7%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit% = [(1000 − 600) / 600] × 100 = 66.7%.",
+      "svgKind": "quant-bar"
+    }
+  ]
+}

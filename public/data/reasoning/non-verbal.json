@@ -1,0 +1,1430 @@
+{
+  "chapterId": "non-verbal",
+  "mcqs": [
+    {
+      "id": "nv-t1-q1",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 1:10."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "10:50",
+        "11:50",
+        "10:00",
+        "11:10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 1:10 = 10:50.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q2",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 2:20."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "9:40",
+        "10:40",
+        "9:50",
+        "10:20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 2:20 = 9:40.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q3",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 3:30."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "8:30",
+        "9:30",
+        "8:40",
+        "9:30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 3:30 = 8:30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q4",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 4:40."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "7:20",
+        "8:20",
+        "7:30",
+        "8:40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 4:40 = 7:20.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q5",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 5:10."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "6:50",
+        "7:50",
+        "6:00",
+        "7:10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 5:10 = 6:50.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q6",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 6:20."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "5:40",
+        "6:40",
+        "5:50",
+        "6:20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 6:20 = 5:40.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q7",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 7:30."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "4:30",
+        "5:30",
+        "4:40",
+        "5:30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 7:30 = 4:30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q8",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 8:40."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "3:20",
+        "4:20",
+        "3:30",
+        "4:40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 8:40 = 3:20.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q9",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 9:10."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "2:50",
+        "3:50",
+        "2:00",
+        "3:10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 9:10 = 2:50.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q10",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 10:20."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "1:40",
+        "2:40",
+        "1:50",
+        "2:20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 10:20 = 1:40.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q11",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 1:30."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "10:30",
+        "11:30",
+        "10:40",
+        "11:30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 1:30 = 10:30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q12",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 2:40."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "9:20",
+        "10:20",
+        "9:30",
+        "10:40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 2:40 = 9:20.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q13",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 3:10."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "8:50",
+        "9:50",
+        "8:00",
+        "9:10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 3:10 = 8:50.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q14",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 4:20."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "7:40",
+        "8:40",
+        "7:50",
+        "8:20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 4:20 = 7:40.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q15",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 5:30."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "6:30",
+        "7:30",
+        "6:40",
+        "7:30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 5:30 = 6:30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q16",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 6:40."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "5:20",
+        "6:20",
+        "5:30",
+        "6:40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 6:40 = 5:20.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q17",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 7:10."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "4:50",
+        "5:50",
+        "4:00",
+        "5:10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 7:10 = 4:50.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q18",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 8:20."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "3:40",
+        "4:40",
+        "3:50",
+        "4:20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 8:20 = 3:40.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q19",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 9:30."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "2:30",
+        "3:30",
+        "2:40",
+        "3:30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 9:30 = 2:30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q20",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 10:40."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "1:20",
+        "2:20",
+        "1:30",
+        "2:40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 10:40 = 1:20.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q21",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 1:10."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "10:50",
+        "11:50",
+        "10:00",
+        "11:10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 1:10 = 10:50.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q22",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 2:20."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "9:40",
+        "10:40",
+        "9:50",
+        "10:20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 2:20 = 9:40.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q23",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 3:30."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "8:30",
+        "9:30",
+        "8:40",
+        "9:30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 3:30 = 8:30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q24",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 4:40."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "7:20",
+        "8:20",
+        "7:30",
+        "8:40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 4:40 = 7:20.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t1-q25",
+      "typeId": "nv-type-1",
+      "examTag": "SSC / CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "An analog clock shows 5:10."
+      ],
+      "questionPrompt": "What time will it show in a vertical mirror?",
+      "options": [
+        "6:50",
+        "7:50",
+        "6:00",
+        "7:10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mirror time = 11:60 − 5:10 = 6:50.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q1",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^1 = 2 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q2",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 2 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^2 = 8 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q3",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 3 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^3 = 8 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q4",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^1 = 4 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q5",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 2 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^2 = 4 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q6",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 3 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "14",
+        "16",
+        "18",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^3 = 16 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q7",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^1 = 2 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q8",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 2 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^2 = 8 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q9",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 3 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^3 = 8 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q10",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^1 = 4 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q11",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 2 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^2 = 4 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q12",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 3 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "14",
+        "16",
+        "18",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^3 = 16 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q13",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^1 = 2 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q14",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 2 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^2 = 8 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q15",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 3 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^3 = 8 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q16",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^1 = 4 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q17",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 2 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^2 = 4 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q18",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 3 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "14",
+        "16",
+        "18",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^3 = 16 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q19",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^1 = 2 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q20",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 2 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^2 = 8 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q21",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 3 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^3 = 8 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q22",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^1 = 4 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q23",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 2 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^2 = 4 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q24",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 3 time(s) in half and 2 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "14",
+        "16",
+        "18",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 2 × 2^3 = 16 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t2-q25",
+      "typeId": "nv-type-2",
+      "examTag": "SSC CHSL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A square sheet is folded 1 time(s) in half and 1 hole(s) are punched away from the fold lines."
+      ],
+      "questionPrompt": "How many holes will appear when fully unfolded?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each fold doubles layers: 1 × 2^1 = 2 holes.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q1",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 2×2 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..2) = 5.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q2",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..3) = 14.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q3",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..4) = 30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q4",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "53",
+        "55",
+        "57",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..5) = 55.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q5",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 2×2 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..2) = 5.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q6",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..3) = 14.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q7",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..4) = 30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q8",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "53",
+        "55",
+        "57",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..5) = 55.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q9",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 2×2 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..2) = 5.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q10",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..3) = 14.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q11",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..4) = 30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q12",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "53",
+        "55",
+        "57",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..5) = 55.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q13",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 2×2 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..2) = 5.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q14",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..3) = 14.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q15",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..4) = 30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q16",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "53",
+        "55",
+        "57",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..5) = 55.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q17",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 2×2 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..2) = 5.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q18",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..3) = 14.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q19",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..4) = 30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q20",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "53",
+        "55",
+        "57",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..5) = 55.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q21",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 2×2 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..2) = 5.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q22",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 3×3 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..3) = 14.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q23",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 4×4 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..4) = 30.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q24",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 5×5 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "53",
+        "55",
+        "57",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..5) = 55.",
+      "svgKind": "nonverbal-mirror"
+    },
+    {
+      "id": "nv-t3-q25",
+      "typeId": "nv-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A 2×2 square grid is drawn."
+      ],
+      "questionPrompt": "Find the total number of squares in the grid:",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total squares in an n×n grid = Σk² (k=1..2) = 5.",
+      "svgKind": "nonverbal-mirror"
+    }
+  ]
+}

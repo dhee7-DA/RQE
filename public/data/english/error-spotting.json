@@ -1,0 +1,1430 @@
+{
+  "chapterId": "error-spotting",
+  "mcqs": [
+    {
+      "id": "err-t1-q1",
+      "typeId": "err-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q2",
+      "typeId": "err-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The quality of these apples (A) / are very good (B) / this season. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"is\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q3",
+      "typeId": "err-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Neither of the two brothers (A) / have arrived (B) / at the station yet. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"has\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q4",
+      "typeId": "err-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q5",
+      "typeId": "err-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The quality of these apples (A) / are very good (B) / this season. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"is\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q6",
+      "typeId": "err-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Neither of the two brothers (A) / have arrived (B) / at the station yet. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"has\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q7",
+      "typeId": "err-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q8",
+      "typeId": "err-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The quality of these apples (A) / are very good (B) / this season. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"is\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q9",
+      "typeId": "err-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Neither of the two brothers (A) / have arrived (B) / at the station yet. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"has\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q10",
+      "typeId": "err-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q11",
+      "typeId": "err-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The quality of these apples (A) / are very good (B) / this season. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"is\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q12",
+      "typeId": "err-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Neither of the two brothers (A) / have arrived (B) / at the station yet. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"has\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q13",
+      "typeId": "err-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q14",
+      "typeId": "err-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "The quality of these apples (A) / are very good (B) / this season. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"is\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q15",
+      "typeId": "err-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Neither of the two brothers (A) / have arrived (B) / at the station yet. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"has\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q16",
+      "typeId": "err-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q17",
+      "typeId": "err-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The quality of these apples (A) / are very good (B) / this season. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"is\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q18",
+      "typeId": "err-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Neither of the two brothers (A) / have arrived (B) / at the station yet. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"has\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q19",
+      "typeId": "err-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q20",
+      "typeId": "err-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The quality of these apples (A) / are very good (B) / this season. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"is\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q21",
+      "typeId": "err-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Neither of the two brothers (A) / have arrived (B) / at the station yet. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"has\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q22",
+      "typeId": "err-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q23",
+      "typeId": "err-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The quality of these apples (A) / are very good (B) / this season. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"is\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q24",
+      "typeId": "err-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Neither of the two brothers (A) / have arrived (B) / at the station yet. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"has\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t1-q25",
+      "typeId": "err-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "One of the players (A) / were injured (B) / during practice. (C) / No error (D)"
+      ],
+      "questionPrompt": "Identify the grammatical error:",
+      "options": [
+        "Part (B) — use \"was\"",
+        "Part (A)",
+        "Part (C)",
+        "No error (D)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Singular subject (\"One\", \"The quality\", \"Neither\") requires a singular verb.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q1",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q2",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q3",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q4",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q5",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q6",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q7",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q8",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q9",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q10",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q11",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q12",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q13",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q14",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q15",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q16",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q17",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q18",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q19",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q20",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q21",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q22",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q23",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q24",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t2-q25",
+      "typeId": "err-type-2",
+      "examTag": "IBPS / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Hardly had the train left the platform _____ it began to rain.\""
+      ],
+      "questionPrompt": "Select the correct correlative conjunction:",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Hardly / Scarcely\" always pairs with \"when\" (whereas \"No sooner\" pairs with \"than\").",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q1",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q2",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q3",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q4",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q5",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q6",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q7",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q8",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q9",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q10",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q11",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q12",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q13",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q14",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q15",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q16",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q17",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q18",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q19",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q20",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q21",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q22",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q23",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q24",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "err-t3-q25",
+      "typeId": "err-type-3",
+      "examTag": "CAT / SSC",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Choose the grammatically parallel and non-redundant sentence:"
+      ],
+      "questionPrompt": "Select the correct sentence:",
+      "options": [
+        "She enjoys reading, sketching, and swimming.",
+        "She enjoys reading, sketching, and to swim.",
+        "She returned back the book yesterday.",
+        "Please repeat the question again."
+      ],
+      "correctIndex": 0,
+      "explanation": "Option 1 maintains parallel gerunds (-ing) and avoids \"return back\" / \"repeat again\" redundancy.",
+      "svgKind": "english-grammar"
+    }
+  ]
+}

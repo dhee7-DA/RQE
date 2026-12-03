@@ -1,0 +1,1430 @@
+{
+  "chapterId": "time-work",
+  "mcqs": [
+    {
+      "id": "tw-t1-q1",
+      "typeId": "tw-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 10 days and B completes it in 15 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "4 days",
+        "6 days",
+        "8 days",
+        "10 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(10, 15): Combined time = (10 × 15) / (10 + 15) = 6 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q2",
+      "typeId": "tw-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 12 days and B completes it in 24 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "6 days",
+        "8 days",
+        "10 days",
+        "12 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(12, 24): Combined time = (12 × 24) / (12 + 24) = 8 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q3",
+      "typeId": "tw-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 20 days and B completes it in 30 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "10 days",
+        "12 days",
+        "14 days",
+        "16 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(20, 30): Combined time = (20 × 30) / (20 + 30) = 12 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q4",
+      "typeId": "tw-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 15 days and B completes it in 30 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "8 days",
+        "10 days",
+        "12 days",
+        "14 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(15, 30): Combined time = (15 × 30) / (15 + 30) = 10 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q5",
+      "typeId": "tw-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 12 days and B completes it in 36 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "7 days",
+        "9 days",
+        "11 days",
+        "13 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(12, 36): Combined time = (12 × 36) / (12 + 36) = 9 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q6",
+      "typeId": "tw-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 20 days and B completes it in 30 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "10 days",
+        "12 days",
+        "14 days",
+        "16 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(20, 30): Combined time = (20 × 30) / (20 + 30) = 12 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q7",
+      "typeId": "tw-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 24 days and B completes it in 48 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "14 days",
+        "16 days",
+        "18 days",
+        "20 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(24, 48): Combined time = (24 × 48) / (24 + 48) = 16 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q8",
+      "typeId": "tw-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 40 days and B completes it in 60 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "22 days",
+        "24 days",
+        "26 days",
+        "28 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(40, 60): Combined time = (40 × 60) / (40 + 60) = 24 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q9",
+      "typeId": "tw-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 30 days and B completes it in 60 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "18 days",
+        "20 days",
+        "22 days",
+        "24 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(30, 60): Combined time = (30 × 60) / (30 + 60) = 20 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q10",
+      "typeId": "tw-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 24 days and B completes it in 72 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "16 days",
+        "18 days",
+        "20 days",
+        "22 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(24, 72): Combined time = (24 × 72) / (24 + 72) = 18 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q11",
+      "typeId": "tw-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 30 days and B completes it in 45 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "16 days",
+        "18 days",
+        "20 days",
+        "22 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(30, 45): Combined time = (30 × 45) / (30 + 45) = 18 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q12",
+      "typeId": "tw-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 36 days and B completes it in 72 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "22 days",
+        "24 days",
+        "26 days",
+        "28 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(36, 72): Combined time = (36 × 72) / (36 + 72) = 24 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q13",
+      "typeId": "tw-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 60 days and B completes it in 90 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "34 days",
+        "36 days",
+        "38 days",
+        "40 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(60, 90): Combined time = (60 × 90) / (60 + 90) = 36 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q14",
+      "typeId": "tw-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 45 days and B completes it in 90 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "28 days",
+        "30 days",
+        "32 days",
+        "34 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(45, 90): Combined time = (45 × 90) / (45 + 90) = 30 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q15",
+      "typeId": "tw-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 36 days and B completes it in 108 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "25 days",
+        "27 days",
+        "29 days",
+        "31 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(36, 108): Combined time = (36 × 108) / (36 + 108) = 27 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q16",
+      "typeId": "tw-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 40 days and B completes it in 60 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "22 days",
+        "24 days",
+        "26 days",
+        "28 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(40, 60): Combined time = (40 × 60) / (40 + 60) = 24 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q17",
+      "typeId": "tw-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 48 days and B completes it in 96 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "30 days",
+        "32 days",
+        "34 days",
+        "36 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(48, 96): Combined time = (48 × 96) / (48 + 96) = 32 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q18",
+      "typeId": "tw-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 80 days and B completes it in 120 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "46 days",
+        "48 days",
+        "50 days",
+        "52 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(80, 120): Combined time = (80 × 120) / (80 + 120) = 48 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q19",
+      "typeId": "tw-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 60 days and B completes it in 120 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "38 days",
+        "40 days",
+        "42 days",
+        "44 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(60, 120): Combined time = (60 × 120) / (60 + 120) = 40 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q20",
+      "typeId": "tw-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 48 days and B completes it in 144 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "34 days",
+        "36 days",
+        "38 days",
+        "40 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(48, 144): Combined time = (48 × 144) / (48 + 144) = 36 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q21",
+      "typeId": "tw-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 50 days and B completes it in 75 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "28 days",
+        "30 days",
+        "32 days",
+        "34 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(50, 75): Combined time = (50 × 75) / (50 + 75) = 30 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q22",
+      "typeId": "tw-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 60 days and B completes it in 120 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "38 days",
+        "40 days",
+        "42 days",
+        "44 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(60, 120): Combined time = (60 × 120) / (60 + 120) = 40 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q23",
+      "typeId": "tw-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 100 days and B completes it in 150 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "58 days",
+        "60 days",
+        "62 days",
+        "64 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(100, 150): Combined time = (100 × 150) / (100 + 150) = 60 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q24",
+      "typeId": "tw-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 75 days and B completes it in 150 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "48 days",
+        "50 days",
+        "52 days",
+        "54 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(75, 150): Combined time = (75 × 150) / (75 + 150) = 50 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t1-q25",
+      "typeId": "tw-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A completes a task in 60 days and B completes it in 180 days."
+      ],
+      "questionPrompt": "In how many days will they finish working together?",
+      "options": [
+        "43 days",
+        "45 days",
+        "47 days",
+        "49 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using LCM(60, 180): Combined time = (60 × 180) / (60 + 180) = 45 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q1",
+      "typeId": "tw-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 10 workers can finish a project in 12 days, how many days will 6 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "18 days",
+        "20 days",
+        "22 days",
+        "24 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 10 × 12 = 6 × D₂ ⇒ D₂ = 20 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q2",
+      "typeId": "tw-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 12 workers can finish a project in 15 days, how many days will 8 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "20.5 days",
+        "22.5 days",
+        "24.5 days",
+        "26.5 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 12 × 15 = 8 × D₂ ⇒ D₂ = 22.5 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q3",
+      "typeId": "tw-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 14 workers can finish a project in 18 days, how many days will 10 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "23.2 days",
+        "25.2 days",
+        "27.2 days",
+        "29.2 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 14 × 18 = 10 × D₂ ⇒ D₂ = 25.2 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q4",
+      "typeId": "tw-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 16 workers can finish a project in 12 days, how many days will 12 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "14 days",
+        "16 days",
+        "18 days",
+        "20 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 16 × 12 = 12 × D₂ ⇒ D₂ = 16 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q5",
+      "typeId": "tw-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 18 workers can finish a project in 15 days, how many days will 6 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "43 days",
+        "45 days",
+        "47 days",
+        "49 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 18 × 15 = 6 × D₂ ⇒ D₂ = 45 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q6",
+      "typeId": "tw-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 10 workers can finish a project in 18 days, how many days will 8 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "20.5 days",
+        "22.5 days",
+        "24.5 days",
+        "26.5 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 10 × 18 = 8 × D₂ ⇒ D₂ = 22.5 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q7",
+      "typeId": "tw-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 12 workers can finish a project in 12 days, how many days will 10 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "12.4 days",
+        "14.4 days",
+        "16.4 days",
+        "18.4 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 12 × 12 = 10 × D₂ ⇒ D₂ = 14.4 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q8",
+      "typeId": "tw-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 14 workers can finish a project in 15 days, how many days will 12 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "15.5 days",
+        "17.5 days",
+        "19.5 days",
+        "21.5 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 14 × 15 = 12 × D₂ ⇒ D₂ = 17.5 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q9",
+      "typeId": "tw-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 16 workers can finish a project in 18 days, how many days will 6 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "46 days",
+        "48 days",
+        "50 days",
+        "52 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 16 × 18 = 6 × D₂ ⇒ D₂ = 48 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q10",
+      "typeId": "tw-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 18 workers can finish a project in 12 days, how many days will 8 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "25 days",
+        "27 days",
+        "29 days",
+        "31 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 18 × 12 = 8 × D₂ ⇒ D₂ = 27 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q11",
+      "typeId": "tw-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 10 workers can finish a project in 15 days, how many days will 10 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "13 days",
+        "15 days",
+        "17 days",
+        "19 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 10 × 15 = 10 × D₂ ⇒ D₂ = 15 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q12",
+      "typeId": "tw-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 12 workers can finish a project in 18 days, how many days will 12 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "16 days",
+        "18 days",
+        "20 days",
+        "22 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 12 × 18 = 12 × D₂ ⇒ D₂ = 18 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q13",
+      "typeId": "tw-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 14 workers can finish a project in 12 days, how many days will 6 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "26 days",
+        "28 days",
+        "30 days",
+        "32 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 14 × 12 = 6 × D₂ ⇒ D₂ = 28 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q14",
+      "typeId": "tw-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 16 workers can finish a project in 15 days, how many days will 8 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "28 days",
+        "30 days",
+        "32 days",
+        "34 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 16 × 15 = 8 × D₂ ⇒ D₂ = 30 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q15",
+      "typeId": "tw-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 18 workers can finish a project in 18 days, how many days will 10 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "30.4 days",
+        "32.4 days",
+        "34.4 days",
+        "36.4 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 18 × 18 = 10 × D₂ ⇒ D₂ = 32.4 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q16",
+      "typeId": "tw-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 10 workers can finish a project in 12 days, how many days will 12 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "8 days",
+        "10 days",
+        "12 days",
+        "14 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 10 × 12 = 12 × D₂ ⇒ D₂ = 10 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q17",
+      "typeId": "tw-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 12 workers can finish a project in 15 days, how many days will 6 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "28 days",
+        "30 days",
+        "32 days",
+        "34 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 12 × 15 = 6 × D₂ ⇒ D₂ = 30 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q18",
+      "typeId": "tw-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 14 workers can finish a project in 18 days, how many days will 8 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "29.5 days",
+        "31.5 days",
+        "33.5 days",
+        "35.5 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 14 × 18 = 8 × D₂ ⇒ D₂ = 31.5 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q19",
+      "typeId": "tw-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 16 workers can finish a project in 12 days, how many days will 10 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "17.2 days",
+        "19.2 days",
+        "21.2 days",
+        "23.2 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 16 × 12 = 10 × D₂ ⇒ D₂ = 19.2 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q20",
+      "typeId": "tw-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 18 workers can finish a project in 15 days, how many days will 12 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "20.5 days",
+        "22.5 days",
+        "24.5 days",
+        "26.5 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 18 × 15 = 12 × D₂ ⇒ D₂ = 22.5 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q21",
+      "typeId": "tw-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 10 workers can finish a project in 18 days, how many days will 6 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "28 days",
+        "30 days",
+        "32 days",
+        "34 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 10 × 18 = 6 × D₂ ⇒ D₂ = 30 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q22",
+      "typeId": "tw-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 12 workers can finish a project in 12 days, how many days will 8 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "16 days",
+        "18 days",
+        "20 days",
+        "22 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 12 × 12 = 8 × D₂ ⇒ D₂ = 18 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q23",
+      "typeId": "tw-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 14 workers can finish a project in 15 days, how many days will 10 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "19 days",
+        "21 days",
+        "23 days",
+        "25 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 14 × 15 = 10 × D₂ ⇒ D₂ = 21 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q24",
+      "typeId": "tw-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 16 workers can finish a project in 18 days, how many days will 12 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "22 days",
+        "24 days",
+        "26 days",
+        "28 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 16 × 18 = 12 × D₂ ⇒ D₂ = 24 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t2-q25",
+      "typeId": "tw-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "If 18 workers can finish a project in 12 days, how many days will 6 workers take?"
+      ],
+      "questionPrompt": "Select the required days:",
+      "options": [
+        "34 days",
+        "36 days",
+        "38 days",
+        "40 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "M₁D₁ = M₂D₂ ⇒ 18 × 12 = 6 × D₂ ⇒ D₂ = 36 days.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q1",
+      "typeId": "tw-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 10 hrs while Pipe B empties it in 20 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "16 hrs",
+        "20 hrs",
+        "24 hrs",
+        "28 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/10 − 1/20 = 1/20 per hr ⇒ 20 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q2",
+      "typeId": "tw-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 12 hrs while Pipe B empties it in 24 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "20 hrs",
+        "24 hrs",
+        "28 hrs",
+        "32 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/12 − 1/24 = 1/24 per hr ⇒ 24 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q3",
+      "typeId": "tw-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 14 hrs while Pipe B empties it in 28 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "24 hrs",
+        "28 hrs",
+        "32 hrs",
+        "36 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/14 − 1/28 = 1/28 per hr ⇒ 28 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q4",
+      "typeId": "tw-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 16 hrs while Pipe B empties it in 32 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "28 hrs",
+        "32 hrs",
+        "36 hrs",
+        "40 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/16 − 1/32 = 1/32 per hr ⇒ 32 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q5",
+      "typeId": "tw-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 18 hrs while Pipe B empties it in 36 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "32 hrs",
+        "36 hrs",
+        "40 hrs",
+        "44 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/18 − 1/36 = 1/36 per hr ⇒ 36 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q6",
+      "typeId": "tw-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 10 hrs while Pipe B empties it in 20 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "16 hrs",
+        "20 hrs",
+        "24 hrs",
+        "28 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/10 − 1/20 = 1/20 per hr ⇒ 20 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q7",
+      "typeId": "tw-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 12 hrs while Pipe B empties it in 24 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "20 hrs",
+        "24 hrs",
+        "28 hrs",
+        "32 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/12 − 1/24 = 1/24 per hr ⇒ 24 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q8",
+      "typeId": "tw-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 14 hrs while Pipe B empties it in 28 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "24 hrs",
+        "28 hrs",
+        "32 hrs",
+        "36 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/14 − 1/28 = 1/28 per hr ⇒ 28 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q9",
+      "typeId": "tw-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 16 hrs while Pipe B empties it in 32 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "28 hrs",
+        "32 hrs",
+        "36 hrs",
+        "40 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/16 − 1/32 = 1/32 per hr ⇒ 32 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q10",
+      "typeId": "tw-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 18 hrs while Pipe B empties it in 36 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "32 hrs",
+        "36 hrs",
+        "40 hrs",
+        "44 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/18 − 1/36 = 1/36 per hr ⇒ 36 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q11",
+      "typeId": "tw-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 10 hrs while Pipe B empties it in 20 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "16 hrs",
+        "20 hrs",
+        "24 hrs",
+        "28 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/10 − 1/20 = 1/20 per hr ⇒ 20 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q12",
+      "typeId": "tw-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 12 hrs while Pipe B empties it in 24 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "20 hrs",
+        "24 hrs",
+        "28 hrs",
+        "32 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/12 − 1/24 = 1/24 per hr ⇒ 24 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q13",
+      "typeId": "tw-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 14 hrs while Pipe B empties it in 28 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "24 hrs",
+        "28 hrs",
+        "32 hrs",
+        "36 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/14 − 1/28 = 1/28 per hr ⇒ 28 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q14",
+      "typeId": "tw-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 16 hrs while Pipe B empties it in 32 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "28 hrs",
+        "32 hrs",
+        "36 hrs",
+        "40 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/16 − 1/32 = 1/32 per hr ⇒ 32 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q15",
+      "typeId": "tw-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 18 hrs while Pipe B empties it in 36 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "32 hrs",
+        "36 hrs",
+        "40 hrs",
+        "44 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/18 − 1/36 = 1/36 per hr ⇒ 36 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q16",
+      "typeId": "tw-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 10 hrs while Pipe B empties it in 20 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "16 hrs",
+        "20 hrs",
+        "24 hrs",
+        "28 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/10 − 1/20 = 1/20 per hr ⇒ 20 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q17",
+      "typeId": "tw-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 12 hrs while Pipe B empties it in 24 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "20 hrs",
+        "24 hrs",
+        "28 hrs",
+        "32 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/12 − 1/24 = 1/24 per hr ⇒ 24 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q18",
+      "typeId": "tw-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 14 hrs while Pipe B empties it in 28 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "24 hrs",
+        "28 hrs",
+        "32 hrs",
+        "36 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/14 − 1/28 = 1/28 per hr ⇒ 28 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q19",
+      "typeId": "tw-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 16 hrs while Pipe B empties it in 32 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "28 hrs",
+        "32 hrs",
+        "36 hrs",
+        "40 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/16 − 1/32 = 1/32 per hr ⇒ 32 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q20",
+      "typeId": "tw-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 18 hrs while Pipe B empties it in 36 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "32 hrs",
+        "36 hrs",
+        "40 hrs",
+        "44 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/18 − 1/36 = 1/36 per hr ⇒ 36 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q21",
+      "typeId": "tw-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 10 hrs while Pipe B empties it in 20 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "16 hrs",
+        "20 hrs",
+        "24 hrs",
+        "28 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/10 − 1/20 = 1/20 per hr ⇒ 20 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q22",
+      "typeId": "tw-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 12 hrs while Pipe B empties it in 24 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "20 hrs",
+        "24 hrs",
+        "28 hrs",
+        "32 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/12 − 1/24 = 1/24 per hr ⇒ 24 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q23",
+      "typeId": "tw-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 14 hrs while Pipe B empties it in 28 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "24 hrs",
+        "28 hrs",
+        "32 hrs",
+        "36 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/14 − 1/28 = 1/28 per hr ⇒ 28 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q24",
+      "typeId": "tw-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 16 hrs while Pipe B empties it in 32 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "28 hrs",
+        "32 hrs",
+        "36 hrs",
+        "40 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/16 − 1/32 = 1/32 per hr ⇒ 32 hrs.",
+      "svgKind": "quant-work"
+    },
+    {
+      "id": "tw-t3-q25",
+      "typeId": "tw-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Pipe A fills a tank in 18 hrs while Pipe B empties it in 36 hrs."
+      ],
+      "questionPrompt": "If both are opened together, in how many hours will the tank fill?",
+      "options": [
+        "32 hrs",
+        "36 hrs",
+        "40 hrs",
+        "44 hrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Net rate = 1/18 − 1/36 = 1/36 per hr ⇒ 36 hrs.",
+      "svgKind": "quant-work"
+    }
+  ]
+}

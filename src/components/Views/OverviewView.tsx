@@ -1,9 +1,10 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { Brain, Calculator, BookOpen, Timer, ArrowRight, Target, Sparkles } from 'lucide-react';
+import { Brain, Calculator, BookOpen, Timer, ArrowRight, Target, Sparkles, Columns2, Layers, ShieldAlert, FileSpreadsheet } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { getExamProfile } from '../../data/examProfiles';
 import { getStudyActivitySnapshot } from '../../services/studyActivityService';
+import { getReadinessIndex } from '../../services/readinessService';
 import {
   EditorialHoverCard,
   StudyTelemetryCard,
@@ -17,6 +18,7 @@ export const OverviewView: React.FC = () => {
   const { examTrack, setActiveTab, bookmarkedTopics, toggleBookmark } = useTheme();
   const profile = getExamProfile(examTrack);
   const snapshot = getStudyActivitySnapshot();
+  const readiness = getReadinessIndex();
 
   const accuracy =
     snapshot.totalSolved > 0
@@ -125,7 +127,7 @@ export const OverviewView: React.FC = () => {
           <div>
             <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Readiness</div>
             <div className="text-xl font-black font-mono text-[var(--accent)] tabular-nums">
-              0%
+              {readiness}%
             </div>
           </div>
         </div>
@@ -204,6 +206,31 @@ export const OverviewView: React.FC = () => {
             <ArrowRight className="w-3.5 h-3.5" />
           </div>
         </EditorialHoverCard>
+      </motion.section>
+
+      {/* Quick-Access Tools Strip */}
+      <motion.section variants={staggerItemVariants} className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        {[
+          { id: 'passages-sets' as const, label: 'Passages & DI Sets', sub: '7 Split-Screen Sets', icon: <Columns2 className="w-4 h-4 text-[var(--accent)]" /> },
+          { id: 'cheatsheets' as const, label: 'Master Cheatsheets', sub: 'Formulas & Grammar', icon: <FileSpreadsheet className="w-4 h-4 text-[var(--accent)]" /> },
+          { id: 'flashcards' as const, label: '5-Box SRS', sub: '30 High-Yield Cards', icon: <Layers className="w-4 h-4 text-[var(--accent)]" /> },
+          { id: 'mistake-vault' as const, label: 'Mistake Vault', sub: 'Auto Error Capture', icon: <ShieldAlert className="w-4 h-4 text-[var(--accent)]" /> },
+        ].map((tool) => (
+          <button
+            key={tool.id}
+            type="button"
+            onClick={() => setActiveTab(tool.id)}
+            className="p-4 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-left flex items-center gap-3 transition-all btn-tactile cursor-pointer"
+          >
+            <div className="w-9 h-9 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-center shrink-0">
+              {tool.icon}
+            </div>
+            <div className="min-w-0">
+              <div className="text-xs font-bold text-[var(--text-primary)] truncate">{tool.label}</div>
+              <div className="text-[10px] font-mono text-[var(--text-muted)] truncate">{tool.sub}</div>
+            </div>
+          </button>
+        ))}
       </motion.section>
 
       {/* Telemetry, Streak Matrix & Up Next Queue */}

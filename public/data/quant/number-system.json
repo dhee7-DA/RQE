@@ -1,0 +1,1430 @@
+{
+  "chapterId": "number-system",
+  "mcqs": [
+    {
+      "id": "ns-t1-q1",
+      "typeId": "ns-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 23x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 9 + x must be divisible by 9 ⇒ x = 0.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q2",
+      "typeId": "ns-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 34x5 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 12 + x must be divisible by 9 ⇒ x = 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q3",
+      "typeId": "ns-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 45x6 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 15 + x must be divisible by 9 ⇒ x = 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q4",
+      "typeId": "ns-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 56x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 15 + x must be divisible by 9 ⇒ x = 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q5",
+      "typeId": "ns-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 63x5 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 14 + x must be divisible by 9 ⇒ x = 4.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q6",
+      "typeId": "ns-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 24x6 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 12 + x must be divisible by 9 ⇒ x = 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q7",
+      "typeId": "ns-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 35x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 12 + x must be divisible by 9 ⇒ x = 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q8",
+      "typeId": "ns-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 46x5 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 15 + x must be divisible by 9 ⇒ x = 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q9",
+      "typeId": "ns-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 53x6 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 14 + x must be divisible by 9 ⇒ x = 4.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q10",
+      "typeId": "ns-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 64x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 14 + x must be divisible by 9 ⇒ x = 4.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q11",
+      "typeId": "ns-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 25x5 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 12 + x must be divisible by 9 ⇒ x = 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q12",
+      "typeId": "ns-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 36x6 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 15 + x must be divisible by 9 ⇒ x = 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q13",
+      "typeId": "ns-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 43x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 11 + x must be divisible by 9 ⇒ x = 7.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q14",
+      "typeId": "ns-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 54x5 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 14 + x must be divisible by 9 ⇒ x = 4.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q15",
+      "typeId": "ns-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 65x6 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 17 + x must be divisible by 9 ⇒ x = 1.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q16",
+      "typeId": "ns-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 26x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 12 + x must be divisible by 9 ⇒ x = 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q17",
+      "typeId": "ns-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 33x5 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 11 + x must be divisible by 9 ⇒ x = 7.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q18",
+      "typeId": "ns-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 44x6 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 14 + x must be divisible by 9 ⇒ x = 4.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q19",
+      "typeId": "ns-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 55x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 14 + x must be divisible by 9 ⇒ x = 4.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q20",
+      "typeId": "ns-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 66x5 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 17 + x must be divisible by 9 ⇒ x = 1.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q21",
+      "typeId": "ns-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 23x6 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 11 + x must be divisible by 9 ⇒ x = 7.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q22",
+      "typeId": "ns-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 34x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 11 + x must be divisible by 9 ⇒ x = 7.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q23",
+      "typeId": "ns-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 45x5 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 14 + x must be divisible by 9 ⇒ x = 4.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q24",
+      "typeId": "ns-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 56x6 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 17 + x must be divisible by 9 ⇒ x = 1.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t1-q25",
+      "typeId": "ns-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "If the 4-digit number 63x4 is divisible by 9:"
+      ],
+      "questionPrompt": "Find the digit x (0–8):",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum of digits = 13 + x must be divisible by 9 ⇒ x = 5.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q1",
+      "typeId": "ns-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 2^21."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "21 mod 4 = 1 (use 1). Unit digit of 2^1 is 2.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q2",
+      "typeId": "ns-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 3^22."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "22 mod 4 = 2 (use 2). Unit digit of 3^2 is 9.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q3",
+      "typeId": "ns-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 7^23."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "23 mod 4 = 3 (use 3). Unit digit of 7^3 is 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q4",
+      "typeId": "ns-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 8^24."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "24 mod 4 = 0 (use 4). Unit digit of 8^4 is 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q5",
+      "typeId": "ns-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 2^25."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "25 mod 4 = 1 (use 1). Unit digit of 2^1 is 2.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q6",
+      "typeId": "ns-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 3^26."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "26 mod 4 = 2 (use 2). Unit digit of 3^2 is 9.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q7",
+      "typeId": "ns-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 7^27."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "27 mod 4 = 3 (use 3). Unit digit of 7^3 is 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q8",
+      "typeId": "ns-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 8^28."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "28 mod 4 = 0 (use 4). Unit digit of 8^4 is 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q9",
+      "typeId": "ns-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 2^29."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "29 mod 4 = 1 (use 1). Unit digit of 2^1 is 2.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q10",
+      "typeId": "ns-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 3^30."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "30 mod 4 = 2 (use 2). Unit digit of 3^2 is 9.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q11",
+      "typeId": "ns-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 7^31."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "31 mod 4 = 3 (use 3). Unit digit of 7^3 is 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q12",
+      "typeId": "ns-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 8^32."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "32 mod 4 = 0 (use 4). Unit digit of 8^4 is 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q13",
+      "typeId": "ns-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 2^33."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "33 mod 4 = 1 (use 1). Unit digit of 2^1 is 2.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q14",
+      "typeId": "ns-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 3^34."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "34 mod 4 = 2 (use 2). Unit digit of 3^2 is 9.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q15",
+      "typeId": "ns-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 7^35."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "35 mod 4 = 3 (use 3). Unit digit of 7^3 is 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q16",
+      "typeId": "ns-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 8^36."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "36 mod 4 = 0 (use 4). Unit digit of 8^4 is 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q17",
+      "typeId": "ns-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 2^37."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "37 mod 4 = 1 (use 1). Unit digit of 2^1 is 2.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q18",
+      "typeId": "ns-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 3^38."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "38 mod 4 = 2 (use 2). Unit digit of 3^2 is 9.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q19",
+      "typeId": "ns-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 7^39."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "39 mod 4 = 3 (use 3). Unit digit of 7^3 is 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q20",
+      "typeId": "ns-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 8^40."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "40 mod 4 = 0 (use 4). Unit digit of 8^4 is 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q21",
+      "typeId": "ns-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 2^41."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "41 mod 4 = 1 (use 1). Unit digit of 2^1 is 2.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q22",
+      "typeId": "ns-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 3^42."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "42 mod 4 = 2 (use 2). Unit digit of 3^2 is 9.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q23",
+      "typeId": "ns-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 7^43."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "43 mod 4 = 3 (use 3). Unit digit of 7^3 is 3.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q24",
+      "typeId": "ns-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 8^44."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "44 mod 4 = 0 (use 4). Unit digit of 8^4 is 6.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t2-q25",
+      "typeId": "ns-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Find the unit digit of 2^45."
+      ],
+      "questionPrompt": "Select the unit digit:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "45 mod 4 = 1 (use 1). Unit digit of 2^1 is 2.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q1",
+      "typeId": "ns-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 6 and their LCM is 36. One number is 12."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "14",
+        "18",
+        "22",
+        "26"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (6 × 36) / 12 = 18.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q2",
+      "typeId": "ns-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 8 and their LCM is 48. One number is 16."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "20",
+        "24",
+        "28",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (8 × 48) / 16 = 24.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q3",
+      "typeId": "ns-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 10 and their LCM is 60. One number is 20."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "26",
+        "30",
+        "34",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (10 × 60) / 20 = 30.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q4",
+      "typeId": "ns-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 12 and their LCM is 72. One number is 24."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "32",
+        "36",
+        "40",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (12 × 72) / 24 = 36.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q5",
+      "typeId": "ns-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 14 and their LCM is 84. One number is 28."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "38",
+        "42",
+        "46",
+        "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (14 × 84) / 28 = 42.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q6",
+      "typeId": "ns-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 6 and their LCM is 36. One number is 12."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "14",
+        "18",
+        "22",
+        "26"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (6 × 36) / 12 = 18.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q7",
+      "typeId": "ns-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 8 and their LCM is 48. One number is 16."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "20",
+        "24",
+        "28",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (8 × 48) / 16 = 24.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q8",
+      "typeId": "ns-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 10 and their LCM is 60. One number is 20."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "26",
+        "30",
+        "34",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (10 × 60) / 20 = 30.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q9",
+      "typeId": "ns-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 12 and their LCM is 72. One number is 24."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "32",
+        "36",
+        "40",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (12 × 72) / 24 = 36.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q10",
+      "typeId": "ns-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 14 and their LCM is 84. One number is 28."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "38",
+        "42",
+        "46",
+        "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (14 × 84) / 28 = 42.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q11",
+      "typeId": "ns-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 6 and their LCM is 36. One number is 12."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "14",
+        "18",
+        "22",
+        "26"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (6 × 36) / 12 = 18.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q12",
+      "typeId": "ns-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 8 and their LCM is 48. One number is 16."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "20",
+        "24",
+        "28",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (8 × 48) / 16 = 24.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q13",
+      "typeId": "ns-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 10 and their LCM is 60. One number is 20."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "26",
+        "30",
+        "34",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (10 × 60) / 20 = 30.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q14",
+      "typeId": "ns-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 12 and their LCM is 72. One number is 24."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "32",
+        "36",
+        "40",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (12 × 72) / 24 = 36.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q15",
+      "typeId": "ns-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 14 and their LCM is 84. One number is 28."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "38",
+        "42",
+        "46",
+        "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (14 × 84) / 28 = 42.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q16",
+      "typeId": "ns-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 6 and their LCM is 36. One number is 12."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "14",
+        "18",
+        "22",
+        "26"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (6 × 36) / 12 = 18.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q17",
+      "typeId": "ns-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 8 and their LCM is 48. One number is 16."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "20",
+        "24",
+        "28",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (8 × 48) / 16 = 24.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q18",
+      "typeId": "ns-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 10 and their LCM is 60. One number is 20."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "26",
+        "30",
+        "34",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (10 × 60) / 20 = 30.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q19",
+      "typeId": "ns-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 12 and their LCM is 72. One number is 24."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "32",
+        "36",
+        "40",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (12 × 72) / 24 = 36.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q20",
+      "typeId": "ns-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 14 and their LCM is 84. One number is 28."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "38",
+        "42",
+        "46",
+        "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (14 × 84) / 28 = 42.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q21",
+      "typeId": "ns-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 6 and their LCM is 36. One number is 12."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "14",
+        "18",
+        "22",
+        "26"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (6 × 36) / 12 = 18.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q22",
+      "typeId": "ns-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 8 and their LCM is 48. One number is 16."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "20",
+        "24",
+        "28",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (8 × 48) / 16 = 24.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q23",
+      "typeId": "ns-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 10 and their LCM is 60. One number is 20."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "26",
+        "30",
+        "34",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (10 × 60) / 20 = 30.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q24",
+      "typeId": "ns-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 12 and their LCM is 72. One number is 24."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "32",
+        "36",
+        "40",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (12 × 72) / 24 = 36.",
+      "svgKind": "quant-number"
+    },
+    {
+      "id": "ns-t3-q25",
+      "typeId": "ns-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "HCF of two numbers is 14 and their LCM is 84. One number is 28."
+      ],
+      "questionPrompt": "Find the other number:",
+      "options": [
+        "38",
+        "42",
+        "46",
+        "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other number = (HCF × LCM) / First = (14 × 84) / 28 = 42.",
+      "svgKind": "quant-number"
+    }
+  ]
+}

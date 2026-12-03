@@ -10,6 +10,7 @@ import {
   Layers,
   ShieldAlert,
   FileSpreadsheet,
+  Columns2,
   PanelLeftClose,
   PanelLeftOpen,
   X,
@@ -38,6 +39,7 @@ const NAV_GROUPS: { heading: string; items: NavItem[] }[] = [
       { id: 'reasoning', label: 'Reasoning (R)', badge: 'LR·AR', icon: <Brain className="w-4 h-4" /> },
       { id: 'quant', label: 'Quantitative (Q)', badge: 'QA·DI', icon: <Calculator className="w-4 h-4" /> },
       { id: 'english', label: 'English (E)', badge: 'RC·VA', icon: <BookOpen className="w-4 h-4" /> },
+      { id: 'passages-sets', label: 'Passages & DI Sets', badge: 'Split', icon: <Columns2 className="w-4 h-4" /> },
     ],
   },
   {

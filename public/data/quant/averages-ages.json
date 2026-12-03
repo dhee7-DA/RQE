@@ -1,0 +1,1430 @@
+{
+  "chapterId": "averages-ages",
+  "mcqs": [
+    {
+      "id": "avg-t1-q1",
+      "typeId": "avg-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 8 students is 18 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "25",
+        "27",
+        "29",
+        "31"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 18 + (1 × 9) = 27.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q2",
+      "typeId": "avg-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 9 students is 19 years. When 1 teacher joins, the average increases by 2 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "37",
+        "39",
+        "41",
+        "43"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 19 + (2 × 10) = 39.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q3",
+      "typeId": "avg-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 10 students is 20 years. When 1 teacher joins, the average increases by 3 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "51",
+        "53",
+        "55",
+        "57"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 20 + (3 × 11) = 53.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q4",
+      "typeId": "avg-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 11 students is 21 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "31",
+        "33",
+        "35",
+        "37"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 21 + (1 × 12) = 33.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q5",
+      "typeId": "avg-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 12 students is 22 years. When 1 teacher joins, the average increases by 2 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 22 + (2 × 13) = 48.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q6",
+      "typeId": "avg-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 13 students is 18 years. When 1 teacher joins, the average increases by 3 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "58",
+        "60",
+        "62",
+        "64"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 18 + (3 × 14) = 60.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q7",
+      "typeId": "avg-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 8 students is 19 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 19 + (1 × 9) = 28.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q8",
+      "typeId": "avg-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 9 students is 20 years. When 1 teacher joins, the average increases by 2 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 20 + (2 × 10) = 40.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q9",
+      "typeId": "avg-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 10 students is 21 years. When 1 teacher joins, the average increases by 3 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 21 + (3 × 11) = 54.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q10",
+      "typeId": "avg-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 11 students is 22 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 22 + (1 × 12) = 34.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q11",
+      "typeId": "avg-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 12 students is 18 years. When 1 teacher joins, the average increases by 2 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 18 + (2 × 13) = 44.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q12",
+      "typeId": "avg-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 13 students is 19 years. When 1 teacher joins, the average increases by 3 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "59",
+        "61",
+        "63",
+        "65"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 19 + (3 × 14) = 61.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q13",
+      "typeId": "avg-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 8 students is 20 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "27",
+        "29",
+        "31",
+        "33"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 20 + (1 × 9) = 29.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q14",
+      "typeId": "avg-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 9 students is 21 years. When 1 teacher joins, the average increases by 2 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "39",
+        "41",
+        "43",
+        "45"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 21 + (2 × 10) = 41.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q15",
+      "typeId": "avg-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 10 students is 22 years. When 1 teacher joins, the average increases by 3 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "53",
+        "55",
+        "57",
+        "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 22 + (3 × 11) = 55.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q16",
+      "typeId": "avg-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 11 students is 18 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 18 + (1 × 12) = 30.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q17",
+      "typeId": "avg-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 12 students is 19 years. When 1 teacher joins, the average increases by 2 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "43",
+        "45",
+        "47",
+        "49"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 19 + (2 × 13) = 45.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q18",
+      "typeId": "avg-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 13 students is 20 years. When 1 teacher joins, the average increases by 3 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "60",
+        "62",
+        "64",
+        "66"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 20 + (3 × 14) = 62.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q19",
+      "typeId": "avg-type-1",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 8 students is 21 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 21 + (1 × 9) = 30.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q20",
+      "typeId": "avg-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 9 students is 22 years. When 1 teacher joins, the average increases by 2 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 22 + (2 × 10) = 42.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q21",
+      "typeId": "avg-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 10 students is 18 years. When 1 teacher joins, the average increases by 3 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "49",
+        "51",
+        "53",
+        "55"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 18 + (3 × 11) = 51.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q22",
+      "typeId": "avg-type-1",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 11 students is 19 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "29",
+        "31",
+        "33",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 19 + (1 × 12) = 31.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q23",
+      "typeId": "avg-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 12 students is 20 years. When 1 teacher joins, the average increases by 2 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "44",
+        "46",
+        "48",
+        "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 20 + (2 × 13) = 46.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q24",
+      "typeId": "avg-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 13 students is 21 years. When 1 teacher joins, the average increases by 3 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "61",
+        "63",
+        "65",
+        "67"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 21 + (3 × 14) = 63.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t1-q25",
+      "typeId": "avg-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Average age of 8 students is 22 years. When 1 teacher joins, the average increases by 1 years."
+      ],
+      "questionPrompt": "Find the teacher’s age:",
+      "options": [
+        "29",
+        "31",
+        "33",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newcomer = Old Avg + (ΔAvg × New Count) = 22 + (1 × 9) = 31.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q1",
+      "typeId": "avg-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 20."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "22",
+        "24",
+        "26",
+        "28"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 20, so the 5 numbers are 16, 18, 20, 22, 24.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q2",
+      "typeId": "avg-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 22."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "24",
+        "26",
+        "28",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 22, so the 5 numbers are 18, 20, 22, 24, 26.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q3",
+      "typeId": "avg-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 24."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 24, so the 5 numbers are 20, 22, 24, 26, 28.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q4",
+      "typeId": "avg-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 26."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 26, so the 5 numbers are 22, 24, 26, 28, 30.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q5",
+      "typeId": "avg-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 28."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 28, so the 5 numbers are 24, 26, 28, 30, 32.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q6",
+      "typeId": "avg-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 30."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 30, so the 5 numbers are 26, 28, 30, 32, 34.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q7",
+      "typeId": "avg-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 32."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 32, so the 5 numbers are 28, 30, 32, 34, 36.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q8",
+      "typeId": "avg-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 34."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 34, so the 5 numbers are 30, 32, 34, 36, 38.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q9",
+      "typeId": "avg-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 36."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 36, so the 5 numbers are 32, 34, 36, 38, 40.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q10",
+      "typeId": "avg-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 38."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 38, so the 5 numbers are 34, 36, 38, 40, 42.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q11",
+      "typeId": "avg-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 40."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 40, so the 5 numbers are 36, 38, 40, 42, 44.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q12",
+      "typeId": "avg-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 42."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "44",
+        "46",
+        "48",
+        "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 42, so the 5 numbers are 38, 40, 42, 44, 46.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q13",
+      "typeId": "avg-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 44."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 44, so the 5 numbers are 40, 42, 44, 46, 48.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q14",
+      "typeId": "avg-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 46."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 46, so the 5 numbers are 42, 44, 46, 48, 50.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q15",
+      "typeId": "avg-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 48."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "50",
+        "52",
+        "54",
+        "56"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 48, so the 5 numbers are 44, 46, 48, 50, 52.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q16",
+      "typeId": "avg-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 50."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 50, so the 5 numbers are 46, 48, 50, 52, 54.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q17",
+      "typeId": "avg-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 52."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "54",
+        "56",
+        "58",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 52, so the 5 numbers are 48, 50, 52, 54, 56.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q18",
+      "typeId": "avg-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 54."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "56",
+        "58",
+        "60",
+        "62"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 54, so the 5 numbers are 50, 52, 54, 56, 58.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q19",
+      "typeId": "avg-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 56."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "58",
+        "60",
+        "62",
+        "64"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 56, so the 5 numbers are 52, 54, 56, 58, 60.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q20",
+      "typeId": "avg-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 58."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "60",
+        "62",
+        "64",
+        "66"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 58, so the 5 numbers are 54, 56, 58, 60, 62.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q21",
+      "typeId": "avg-type-2",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 60."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "62",
+        "64",
+        "66",
+        "68"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 60, so the 5 numbers are 56, 58, 60, 62, 64.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q22",
+      "typeId": "avg-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 62."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "64",
+        "66",
+        "68",
+        "70"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 62, so the 5 numbers are 58, 60, 62, 64, 66.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q23",
+      "typeId": "avg-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 64."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "66",
+        "68",
+        "70",
+        "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 64, so the 5 numbers are 60, 62, 64, 66, 68.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q24",
+      "typeId": "avg-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 66."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "68",
+        "70",
+        "72",
+        "74"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 66, so the 5 numbers are 62, 64, 66, 68, 70.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t2-q25",
+      "typeId": "avg-type-2",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The average of 5 consecutive even numbers is 68."
+      ],
+      "questionPrompt": "Find the largest of these 5 numbers:",
+      "options": [
+        "70",
+        "72",
+        "74",
+        "76"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle (3rd) number = 68, so the 5 numbers are 64, 66, 68, 70, 72.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q1",
+      "typeId": "avg-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 4 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "9 yrs",
+        "12 yrs",
+        "15 yrs",
+        "18 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 4 years ⇒ A's present age = 3 × 4 = 12 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q2",
+      "typeId": "avg-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 5 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "12 yrs",
+        "15 yrs",
+        "18 yrs",
+        "21 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 5 years ⇒ A's present age = 3 × 5 = 15 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q3",
+      "typeId": "avg-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 6 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "15 yrs",
+        "18 yrs",
+        "21 yrs",
+        "24 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 6 years ⇒ A's present age = 3 × 6 = 18 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q4",
+      "typeId": "avg-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 7 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "18 yrs",
+        "21 yrs",
+        "24 yrs",
+        "27 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 7 years ⇒ A's present age = 3 × 7 = 21 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q5",
+      "typeId": "avg-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 8 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "21 yrs",
+        "24 yrs",
+        "27 yrs",
+        "30 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 8 years ⇒ A's present age = 3 × 8 = 24 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q6",
+      "typeId": "avg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 9 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "24 yrs",
+        "27 yrs",
+        "30 yrs",
+        "33 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 9 years ⇒ A's present age = 3 × 9 = 27 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q7",
+      "typeId": "avg-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 4 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "9 yrs",
+        "12 yrs",
+        "15 yrs",
+        "18 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 4 years ⇒ A's present age = 3 × 4 = 12 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q8",
+      "typeId": "avg-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 5 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "12 yrs",
+        "15 yrs",
+        "18 yrs",
+        "21 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 5 years ⇒ A's present age = 3 × 5 = 15 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q9",
+      "typeId": "avg-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 6 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "15 yrs",
+        "18 yrs",
+        "21 yrs",
+        "24 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 6 years ⇒ A's present age = 3 × 6 = 18 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q10",
+      "typeId": "avg-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 7 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "18 yrs",
+        "21 yrs",
+        "24 yrs",
+        "27 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 7 years ⇒ A's present age = 3 × 7 = 21 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q11",
+      "typeId": "avg-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 8 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "21 yrs",
+        "24 yrs",
+        "27 yrs",
+        "30 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 8 years ⇒ A's present age = 3 × 8 = 24 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q12",
+      "typeId": "avg-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 9 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "24 yrs",
+        "27 yrs",
+        "30 yrs",
+        "33 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 9 years ⇒ A's present age = 3 × 9 = 27 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q13",
+      "typeId": "avg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 4 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "9 yrs",
+        "12 yrs",
+        "15 yrs",
+        "18 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 4 years ⇒ A's present age = 3 × 4 = 12 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q14",
+      "typeId": "avg-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 5 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "12 yrs",
+        "15 yrs",
+        "18 yrs",
+        "21 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 5 years ⇒ A's present age = 3 × 5 = 15 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q15",
+      "typeId": "avg-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 6 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "15 yrs",
+        "18 yrs",
+        "21 yrs",
+        "24 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 6 years ⇒ A's present age = 3 × 6 = 18 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q16",
+      "typeId": "avg-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 7 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "18 yrs",
+        "21 yrs",
+        "24 yrs",
+        "27 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 7 years ⇒ A's present age = 3 × 7 = 21 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q17",
+      "typeId": "avg-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 8 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "21 yrs",
+        "24 yrs",
+        "27 yrs",
+        "30 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 8 years ⇒ A's present age = 3 × 8 = 24 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q18",
+      "typeId": "avg-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 9 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "24 yrs",
+        "27 yrs",
+        "30 yrs",
+        "33 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 9 years ⇒ A's present age = 3 × 9 = 27 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q19",
+      "typeId": "avg-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 4 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "9 yrs",
+        "12 yrs",
+        "15 yrs",
+        "18 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 4 years ⇒ A's present age = 3 × 4 = 12 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q20",
+      "typeId": "avg-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 5 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "12 yrs",
+        "15 yrs",
+        "18 yrs",
+        "21 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 5 years ⇒ A's present age = 3 × 5 = 15 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q21",
+      "typeId": "avg-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 6 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "15 yrs",
+        "18 yrs",
+        "21 yrs",
+        "24 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 6 years ⇒ A's present age = 3 × 6 = 18 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q22",
+      "typeId": "avg-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 7 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "18 yrs",
+        "21 yrs",
+        "24 yrs",
+        "27 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 7 years ⇒ A's present age = 3 × 7 = 21 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q23",
+      "typeId": "avg-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 8 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "21 yrs",
+        "24 yrs",
+        "27 yrs",
+        "30 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 8 years ⇒ A's present age = 3 × 8 = 24 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q24",
+      "typeId": "avg-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 9 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "24 yrs",
+        "27 yrs",
+        "30 yrs",
+        "33 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 9 years ⇒ A's present age = 3 × 9 = 27 yrs.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "avg-t3-q25",
+      "typeId": "avg-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "Present age ratio of A:B is 3:4. After 4 years, the ratio becomes 4:5."
+      ],
+      "questionPrompt": "What is A's present age?",
+      "options": [
+        "9 yrs",
+        "12 yrs",
+        "15 yrs",
+        "18 yrs"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ratio part = 4 years ⇒ A's present age = 3 × 4 = 12 yrs.",
+      "svgKind": "quant-bar"
+    }
+  ]
+}

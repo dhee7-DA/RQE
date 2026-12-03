@@ -1,0 +1,1430 @@
+{
+  "chapterId": "percentages",
+  "mcqs": [
+    {
+      "id": "pct-t1-q1",
+      "typeId": "pct-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (125) is 25% more than B's score (100)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "18%",
+        "20%",
+        "22%",
+        "24%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [25 / (100 + 25)] × 100 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q2",
+      "typeId": "pct-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (144) is 20% more than B's score (120)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "14.670000000000002%",
+        "16.67%",
+        "18.67%",
+        "20.67%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [20 / (100 + 20)] × 100 = 16.67%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q3",
+      "typeId": "pct-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (210) is 50% more than B's score (140)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "31.33%",
+        "33.33%",
+        "35.33%",
+        "37.33%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [50 / (100 + 50)] × 100 = 33.33%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q4",
+      "typeId": "pct-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (320) is 100% more than B's score (160)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "48%",
+        "50%",
+        "52%",
+        "54%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [100 / (100 + 100)] × 100 = 50%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q5",
+      "typeId": "pct-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (198) is 10% more than B's score (180)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "7.09%",
+        "9.09%",
+        "11.09%",
+        "13.09%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [10 / (100 + 10)] × 100 = 9.09%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q6",
+      "typeId": "pct-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (125) is 25% more than B's score (100)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "18%",
+        "20%",
+        "22%",
+        "24%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [25 / (100 + 25)] × 100 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q7",
+      "typeId": "pct-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (144) is 20% more than B's score (120)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "14.670000000000002%",
+        "16.67%",
+        "18.67%",
+        "20.67%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [20 / (100 + 20)] × 100 = 16.67%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q8",
+      "typeId": "pct-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (210) is 50% more than B's score (140)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "31.33%",
+        "33.33%",
+        "35.33%",
+        "37.33%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [50 / (100 + 50)] × 100 = 33.33%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q9",
+      "typeId": "pct-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (320) is 100% more than B's score (160)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "48%",
+        "50%",
+        "52%",
+        "54%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [100 / (100 + 100)] × 100 = 50%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q10",
+      "typeId": "pct-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (198) is 10% more than B's score (180)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "7.09%",
+        "9.09%",
+        "11.09%",
+        "13.09%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [10 / (100 + 10)] × 100 = 9.09%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q11",
+      "typeId": "pct-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (125) is 25% more than B's score (100)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "18%",
+        "20%",
+        "22%",
+        "24%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [25 / (100 + 25)] × 100 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q12",
+      "typeId": "pct-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (144) is 20% more than B's score (120)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "14.670000000000002%",
+        "16.67%",
+        "18.67%",
+        "20.67%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [20 / (100 + 20)] × 100 = 16.67%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q13",
+      "typeId": "pct-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (210) is 50% more than B's score (140)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "31.33%",
+        "33.33%",
+        "35.33%",
+        "37.33%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [50 / (100 + 50)] × 100 = 33.33%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q14",
+      "typeId": "pct-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (320) is 100% more than B's score (160)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "48%",
+        "50%",
+        "52%",
+        "54%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [100 / (100 + 100)] × 100 = 50%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q15",
+      "typeId": "pct-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (198) is 10% more than B's score (180)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "7.09%",
+        "9.09%",
+        "11.09%",
+        "13.09%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [10 / (100 + 10)] × 100 = 9.09%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q16",
+      "typeId": "pct-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (125) is 25% more than B's score (100)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "18%",
+        "20%",
+        "22%",
+        "24%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [25 / (100 + 25)] × 100 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q17",
+      "typeId": "pct-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (144) is 20% more than B's score (120)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "14.670000000000002%",
+        "16.67%",
+        "18.67%",
+        "20.67%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [20 / (100 + 20)] × 100 = 16.67%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q18",
+      "typeId": "pct-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (210) is 50% more than B's score (140)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "31.33%",
+        "33.33%",
+        "35.33%",
+        "37.33%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [50 / (100 + 50)] × 100 = 33.33%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q19",
+      "typeId": "pct-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (320) is 100% more than B's score (160)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "48%",
+        "50%",
+        "52%",
+        "54%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [100 / (100 + 100)] × 100 = 50%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q20",
+      "typeId": "pct-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (198) is 10% more than B's score (180)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "7.09%",
+        "9.09%",
+        "11.09%",
+        "13.09%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [10 / (100 + 10)] × 100 = 9.09%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q21",
+      "typeId": "pct-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (125) is 25% more than B's score (100)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "18%",
+        "20%",
+        "22%",
+        "24%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [25 / (100 + 25)] × 100 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q22",
+      "typeId": "pct-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (144) is 20% more than B's score (120)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "14.670000000000002%",
+        "16.67%",
+        "18.67%",
+        "20.67%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [20 / (100 + 20)] × 100 = 16.67%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q23",
+      "typeId": "pct-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (210) is 50% more than B's score (140)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "31.33%",
+        "33.33%",
+        "35.33%",
+        "37.33%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [50 / (100 + 50)] × 100 = 33.33%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q24",
+      "typeId": "pct-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (320) is 100% more than B's score (160)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "48%",
+        "50%",
+        "52%",
+        "54%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [100 / (100 + 100)] × 100 = 50%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t1-q25",
+      "typeId": "pct-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "A's score (198) is 10% more than B's score (180)."
+      ],
+      "questionPrompt": "By what percentage is B's score less than A's?",
+      "options": [
+        "7.09%",
+        "9.09%",
+        "11.09%",
+        "13.09%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse % = [10 / (100 + 10)] × 100 = 9.09%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q1",
+      "typeId": "pct-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 10% and then decreased by 10%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "0% decrease",
+        "1% decrease",
+        "2% decrease",
+        "3% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +10% and −10% always yields a net decrease of (10²/100)% = 1% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q2",
+      "typeId": "pct-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 15% and then decreased by 15%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "1.25% decrease",
+        "2.25% decrease",
+        "3.25% decrease",
+        "4.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +15% and −15% always yields a net decrease of (15²/100)% = 2.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q3",
+      "typeId": "pct-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 20% and then decreased by 20%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "3% decrease",
+        "4% decrease",
+        "5% decrease",
+        "6% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +20% and −20% always yields a net decrease of (20²/100)% = 4% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q4",
+      "typeId": "pct-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 25% and then decreased by 25%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "5.25% decrease",
+        "6.25% decrease",
+        "7.25% decrease",
+        "8.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +25% and −25% always yields a net decrease of (25²/100)% = 6.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q5",
+      "typeId": "pct-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 30% and then decreased by 30%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "8% decrease",
+        "9% decrease",
+        "10% decrease",
+        "11% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +30% and −30% always yields a net decrease of (30²/100)% = 9% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q6",
+      "typeId": "pct-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 10% and then decreased by 10%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "0% decrease",
+        "1% decrease",
+        "2% decrease",
+        "3% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +10% and −10% always yields a net decrease of (10²/100)% = 1% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q7",
+      "typeId": "pct-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 15% and then decreased by 15%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "1.25% decrease",
+        "2.25% decrease",
+        "3.25% decrease",
+        "4.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +15% and −15% always yields a net decrease of (15²/100)% = 2.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q8",
+      "typeId": "pct-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 20% and then decreased by 20%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "3% decrease",
+        "4% decrease",
+        "5% decrease",
+        "6% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +20% and −20% always yields a net decrease of (20²/100)% = 4% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q9",
+      "typeId": "pct-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 25% and then decreased by 25%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "5.25% decrease",
+        "6.25% decrease",
+        "7.25% decrease",
+        "8.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +25% and −25% always yields a net decrease of (25²/100)% = 6.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q10",
+      "typeId": "pct-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 30% and then decreased by 30%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "8% decrease",
+        "9% decrease",
+        "10% decrease",
+        "11% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +30% and −30% always yields a net decrease of (30²/100)% = 9% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q11",
+      "typeId": "pct-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 10% and then decreased by 10%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "0% decrease",
+        "1% decrease",
+        "2% decrease",
+        "3% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +10% and −10% always yields a net decrease of (10²/100)% = 1% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q12",
+      "typeId": "pct-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 15% and then decreased by 15%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "1.25% decrease",
+        "2.25% decrease",
+        "3.25% decrease",
+        "4.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +15% and −15% always yields a net decrease of (15²/100)% = 2.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q13",
+      "typeId": "pct-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 20% and then decreased by 20%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "3% decrease",
+        "4% decrease",
+        "5% decrease",
+        "6% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +20% and −20% always yields a net decrease of (20²/100)% = 4% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q14",
+      "typeId": "pct-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 25% and then decreased by 25%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "5.25% decrease",
+        "6.25% decrease",
+        "7.25% decrease",
+        "8.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +25% and −25% always yields a net decrease of (25²/100)% = 6.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q15",
+      "typeId": "pct-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 30% and then decreased by 30%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "8% decrease",
+        "9% decrease",
+        "10% decrease",
+        "11% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +30% and −30% always yields a net decrease of (30²/100)% = 9% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q16",
+      "typeId": "pct-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 10% and then decreased by 10%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "0% decrease",
+        "1% decrease",
+        "2% decrease",
+        "3% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +10% and −10% always yields a net decrease of (10²/100)% = 1% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q17",
+      "typeId": "pct-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 15% and then decreased by 15%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "1.25% decrease",
+        "2.25% decrease",
+        "3.25% decrease",
+        "4.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +15% and −15% always yields a net decrease of (15²/100)% = 2.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q18",
+      "typeId": "pct-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 20% and then decreased by 20%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "3% decrease",
+        "4% decrease",
+        "5% decrease",
+        "6% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +20% and −20% always yields a net decrease of (20²/100)% = 4% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q19",
+      "typeId": "pct-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 25% and then decreased by 25%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "5.25% decrease",
+        "6.25% decrease",
+        "7.25% decrease",
+        "8.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +25% and −25% always yields a net decrease of (25²/100)% = 6.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q20",
+      "typeId": "pct-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 30% and then decreased by 30%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "8% decrease",
+        "9% decrease",
+        "10% decrease",
+        "11% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +30% and −30% always yields a net decrease of (30²/100)% = 9% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q21",
+      "typeId": "pct-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 10% and then decreased by 10%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "0% decrease",
+        "1% decrease",
+        "2% decrease",
+        "3% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +10% and −10% always yields a net decrease of (10²/100)% = 1% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q22",
+      "typeId": "pct-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 15% and then decreased by 15%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "1.25% decrease",
+        "2.25% decrease",
+        "3.25% decrease",
+        "4.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +15% and −15% always yields a net decrease of (15²/100)% = 2.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q23",
+      "typeId": "pct-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 20% and then decreased by 20%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "3% decrease",
+        "4% decrease",
+        "5% decrease",
+        "6% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +20% and −20% always yields a net decrease of (20²/100)% = 4% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q24",
+      "typeId": "pct-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 25% and then decreased by 25%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "5.25% decrease",
+        "6.25% decrease",
+        "7.25% decrease",
+        "8.25% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +25% and −25% always yields a net decrease of (25²/100)% = 6.25% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t2-q25",
+      "typeId": "pct-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A price is first increased by 30% and then decreased by 30%."
+      ],
+      "questionPrompt": "What is the net percentage change?",
+      "options": [
+        "8% decrease",
+        "9% decrease",
+        "10% decrease",
+        "11% decrease"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal +30% and −30% always yields a net decrease of (30²/100)% = 9% decrease.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q1",
+      "typeId": "pct-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 55% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 55 + 50 − 90 = 15%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q2",
+      "typeId": "pct-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 60% passed in Quant, 55% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 60 + 55 − 90 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q3",
+      "typeId": "pct-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 65% passed in Quant, 60% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "30%",
+        "35%",
+        "40%",
+        "45%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 65 + 60 − 90 = 35%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q4",
+      "typeId": "pct-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 70% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 70 + 50 − 90 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q5",
+      "typeId": "pct-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 55% passed in Quant, 55% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 55 + 55 − 90 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q6",
+      "typeId": "pct-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 60% passed in Quant, 60% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 60 + 60 − 90 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q7",
+      "typeId": "pct-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 65% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 65 + 50 − 90 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q8",
+      "typeId": "pct-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 70% passed in Quant, 55% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "30%",
+        "35%",
+        "40%",
+        "45%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 70 + 55 − 90 = 35%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q9",
+      "typeId": "pct-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 55% passed in Quant, 60% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 55 + 60 − 90 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q10",
+      "typeId": "pct-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 60% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 60 + 50 − 90 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q11",
+      "typeId": "pct-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 65% passed in Quant, 55% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 65 + 55 − 90 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q12",
+      "typeId": "pct-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 70% passed in Quant, 60% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 70 + 60 − 90 = 40%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q13",
+      "typeId": "pct-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 55% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 55 + 50 − 90 = 15%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q14",
+      "typeId": "pct-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 60% passed in Quant, 55% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 60 + 55 − 90 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q15",
+      "typeId": "pct-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 65% passed in Quant, 60% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "30%",
+        "35%",
+        "40%",
+        "45%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 65 + 60 − 90 = 35%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q16",
+      "typeId": "pct-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 70% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 70 + 50 − 90 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q17",
+      "typeId": "pct-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 55% passed in Quant, 55% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 55 + 55 − 90 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q18",
+      "typeId": "pct-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 60% passed in Quant, 60% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 60 + 60 − 90 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q19",
+      "typeId": "pct-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 65% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 65 + 50 − 90 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q20",
+      "typeId": "pct-type-3",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 70% passed in Quant, 55% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "30%",
+        "35%",
+        "40%",
+        "45%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 70 + 55 − 90 = 35%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q21",
+      "typeId": "pct-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 55% passed in Quant, 60% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 55 + 60 − 90 = 25%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q22",
+      "typeId": "pct-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 60% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 60 + 50 − 90 = 20%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q23",
+      "typeId": "pct-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 65% passed in Quant, 55% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 65 + 55 − 90 = 30%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q24",
+      "typeId": "pct-type-3",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 70% passed in Quant, 60% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "35%",
+        "40%",
+        "45%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 70 + 60 − 90 = 40%.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "pct-t3-q25",
+      "typeId": "pct-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "In an exam, 55% passed in Quant, 50% passed in English, and 10% failed in both."
+      ],
+      "questionPrompt": "What % of students passed in both subjects?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 1 pass = 100 − 10 = 90%. Both = 55 + 50 − 90 = 15%.",
+      "svgKind": "quant-bar"
+    }
+  ]
+}

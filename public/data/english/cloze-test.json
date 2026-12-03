@@ -1,0 +1,1430 @@
+{
+  "chapterId": "cloze-test",
+  "mcqs": [
+    {
+      "id": "clz-t1-q1",
+      "typeId": "clz-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q2",
+      "typeId": "clz-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The committee praised her _____ analysis of the budget."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "lucid",
+        "murky",
+        "vague",
+        "hazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"lucid\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q3",
+      "typeId": "clz-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Because the evidence was _____, the case was dismissed."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "flimsy",
+        "airtight",
+        "robust",
+        "solid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"flimsy\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q4",
+      "typeId": "clz-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q5",
+      "typeId": "clz-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "The committee praised her _____ analysis of the budget."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "lucid",
+        "murky",
+        "vague",
+        "hazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"lucid\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q6",
+      "typeId": "clz-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Because the evidence was _____, the case was dismissed."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "flimsy",
+        "airtight",
+        "robust",
+        "solid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"flimsy\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q7",
+      "typeId": "clz-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q8",
+      "typeId": "clz-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The committee praised her _____ analysis of the budget."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "lucid",
+        "murky",
+        "vague",
+        "hazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"lucid\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q9",
+      "typeId": "clz-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Because the evidence was _____, the case was dismissed."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "flimsy",
+        "airtight",
+        "robust",
+        "solid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"flimsy\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q10",
+      "typeId": "clz-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q11",
+      "typeId": "clz-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "The committee praised her _____ analysis of the budget."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "lucid",
+        "murky",
+        "vague",
+        "hazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"lucid\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q12",
+      "typeId": "clz-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Because the evidence was _____, the case was dismissed."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "flimsy",
+        "airtight",
+        "robust",
+        "solid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"flimsy\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q13",
+      "typeId": "clz-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q14",
+      "typeId": "clz-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "The committee praised her _____ analysis of the budget."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "lucid",
+        "murky",
+        "vague",
+        "hazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"lucid\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q15",
+      "typeId": "clz-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Because the evidence was _____, the case was dismissed."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "flimsy",
+        "airtight",
+        "robust",
+        "solid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"flimsy\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q16",
+      "typeId": "clz-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q17",
+      "typeId": "clz-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "The committee praised her _____ analysis of the budget."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "lucid",
+        "murky",
+        "vague",
+        "hazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"lucid\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q18",
+      "typeId": "clz-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Because the evidence was _____, the case was dismissed."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "flimsy",
+        "airtight",
+        "robust",
+        "solid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"flimsy\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q19",
+      "typeId": "clz-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q20",
+      "typeId": "clz-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The committee praised her _____ analysis of the budget."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "lucid",
+        "murky",
+        "vague",
+        "hazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"lucid\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q21",
+      "typeId": "clz-type-1",
+      "examTag": "Judiciary",
+      "difficulty": "Easy",
+      "prompt": [
+        "Because the evidence was _____, the case was dismissed."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "flimsy",
+        "airtight",
+        "robust",
+        "solid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"flimsy\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q22",
+      "typeId": "clz-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q23",
+      "typeId": "clz-type-1",
+      "examTag": "CLAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "The committee praised her _____ analysis of the budget."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "lucid",
+        "murky",
+        "vague",
+        "hazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"lucid\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q24",
+      "typeId": "clz-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Because the evidence was _____, the case was dismissed."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "flimsy",
+        "airtight",
+        "robust",
+        "solid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"flimsy\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t1-q25",
+      "typeId": "clz-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Despite his _____ schedule, he mentored every intern."
+      ],
+      "questionPrompt": "Choose the best word to fill the blank:",
+      "options": [
+        "hectic",
+        "idle",
+        "vacant",
+        "lax"
+      ],
+      "correctIndex": 0,
+      "explanation": "Context and tone polarity require \"hectic\".",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q1",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q2",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q3",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q4",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q5",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q6",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q7",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q8",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q9",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q10",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q11",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q12",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q13",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q14",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q15",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q16",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q17",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q18",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q19",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q20",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q21",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q22",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q23",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q24",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t2-q25",
+      "typeId": "clz-type-2",
+      "examTag": "SSC / IBPS",
+      "difficulty": "Moderate",
+      "prompt": [
+        "\"Wetlands _____ floodwaters during heavy monsoons and slowly recharge groundwater aquifers.\""
+      ],
+      "questionPrompt": "Select the contextually accurate verb:",
+      "options": [
+        "absorb",
+        "ignite",
+        "shatter",
+        "evade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wetlands act as sponges that \"absorb\" floodwaters and recharge aquifers.",
+      "svgKind": "english-rc"
+    },
+    {
+      "id": "clz-t3-q1",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q2",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "We must _____ from spreading unverified rumors."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "abstain",
+        "insist",
+        "rely",
+        "depend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q3",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "He was acquitted _____ all charges by the court."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q4",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q5",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "We must _____ from spreading unverified rumors."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "abstain",
+        "insist",
+        "rely",
+        "depend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q6",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "He was acquitted _____ all charges by the court."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q7",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q8",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "We must _____ from spreading unverified rumors."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "abstain",
+        "insist",
+        "rely",
+        "depend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q9",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "He was acquitted _____ all charges by the court."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q10",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q11",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "We must _____ from spreading unverified rumors."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "abstain",
+        "insist",
+        "rely",
+        "depend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q12",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "He was acquitted _____ all charges by the court."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q13",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q14",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "We must _____ from spreading unverified rumors."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "abstain",
+        "insist",
+        "rely",
+        "depend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q15",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "He was acquitted _____ all charges by the court."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q16",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q17",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "We must _____ from spreading unverified rumors."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "abstain",
+        "insist",
+        "rely",
+        "depend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q18",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "He was acquitted _____ all charges by the court."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q19",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q20",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "We must _____ from spreading unverified rumors."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "abstain",
+        "insist",
+        "rely",
+        "depend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q21",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "He was acquitted _____ all charges by the court."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q22",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q23",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "We must _____ from spreading unverified rumors."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "abstain",
+        "insist",
+        "rely",
+        "depend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q24",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "He was acquitted _____ all charges by the court."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    },
+    {
+      "id": "clz-t3-q25",
+      "typeId": "clz-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "All employees must _____ with safety protocols."
+      ],
+      "questionPrompt": "Select the exact collocation:",
+      "options": [
+        "comply",
+        "abide",
+        "adhere",
+        "conform"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fixed collocation: \"comply with\", \"abstain from\", \"acquitted of\".",
+      "svgKind": "english-grammar"
+    }
+  ]
+}

@@ -1,0 +1,1430 @@
+{
+  "chapterId": "ratio-mixtures",
+  "mcqs": [
+    {
+      "id": "rat-t1-q1",
+      "typeId": "rat-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 2 and 8 (given a=2, b=3, c=4 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(2 × 8) = √(16) = 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q2",
+      "typeId": "rat-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 3 and 12 (given a=3, b=4, c=5 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(3 × 12) = √(36) = 6.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q3",
+      "typeId": "rat-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 4 and 16 (given a=4, b=5, c=6 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(4 × 16) = √(64) = 8.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q4",
+      "typeId": "rat-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 5 and 20 (given a=5, b=3, c=7 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(5 × 20) = √(100) = 10.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q5",
+      "typeId": "rat-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 6 and 24 (given a=2, b=4, c=8 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(6 × 24) = √(144) = 12.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q6",
+      "typeId": "rat-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 7 and 28 (given a=3, b=5, c=4 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(7 × 28) = √(196) = 14.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q7",
+      "typeId": "rat-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 2 and 8 (given a=4, b=3, c=5 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(2 × 8) = √(16) = 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q8",
+      "typeId": "rat-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 3 and 12 (given a=5, b=4, c=6 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(3 × 12) = √(36) = 6.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q9",
+      "typeId": "rat-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 4 and 16 (given a=2, b=5, c=7 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(4 × 16) = √(64) = 8.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q10",
+      "typeId": "rat-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 5 and 20 (given a=3, b=3, c=8 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(5 × 20) = √(100) = 10.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q11",
+      "typeId": "rat-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 6 and 24 (given a=4, b=4, c=4 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(6 × 24) = √(144) = 12.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q12",
+      "typeId": "rat-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 7 and 28 (given a=5, b=5, c=5 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(7 × 28) = √(196) = 14.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q13",
+      "typeId": "rat-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 2 and 8 (given a=2, b=3, c=6 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(2 × 8) = √(16) = 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q14",
+      "typeId": "rat-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 3 and 12 (given a=3, b=4, c=7 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(3 × 12) = √(36) = 6.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q15",
+      "typeId": "rat-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 4 and 16 (given a=4, b=5, c=8 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(4 × 16) = √(64) = 8.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q16",
+      "typeId": "rat-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 5 and 20 (given a=5, b=3, c=4 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(5 × 20) = √(100) = 10.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q17",
+      "typeId": "rat-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 6 and 24 (given a=2, b=4, c=5 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(6 × 24) = √(144) = 12.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q18",
+      "typeId": "rat-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 7 and 28 (given a=3, b=5, c=6 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(7 × 28) = √(196) = 14.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q19",
+      "typeId": "rat-type-1",
+      "examTag": "CUET",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 2 and 8 (given a=4, b=3, c=7 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(2 × 8) = √(16) = 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q20",
+      "typeId": "rat-type-1",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 3 and 12 (given a=5, b=4, c=8 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(3 × 12) = √(36) = 6.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q21",
+      "typeId": "rat-type-1",
+      "examTag": "CLAT QT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 4 and 16 (given a=2, b=5, c=4 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(4 × 16) = √(64) = 8.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q22",
+      "typeId": "rat-type-1",
+      "examTag": "CAT",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 5 and 20 (given a=3, b=3, c=5 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(5 × 20) = √(100) = 10.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q23",
+      "typeId": "rat-type-1",
+      "examTag": "IBPS PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 6 and 24 (given a=4, b=4, c=6 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(6 × 24) = √(144) = 12.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q24",
+      "typeId": "rat-type-1",
+      "examTag": "SBI PO",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 7 and 28 (given a=5, b=5, c=7 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(7 × 28) = √(196) = 14.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t1-q25",
+      "typeId": "rat-type-1",
+      "examTag": "SSC CGL",
+      "difficulty": "Easy",
+      "prompt": [
+        "Find the mean proportional between 2 and 8 (given a=2, b=3, c=8 context)."
+      ],
+      "questionPrompt": "Select the mean proportional:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean proportional = √(2 × 8) = √(16) = 4.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q1",
+      "typeId": "rat-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹2000 and B invests ₹3000 for 12 months. Total profit is ₹10000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹3500",
+        "₹4000",
+        "₹4500",
+        "₹5000"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 2000:3000. A's share = 10000 × (2000/5000) ≈ ₹4000.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q2",
+      "typeId": "rat-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹3000 and B invests ₹4000 for 12 months. Total profit is ₹10500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹4000",
+        "₹4500",
+        "₹5000",
+        "₹5500"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 3000:4000. A's share = 10500 × (3000/7000) ≈ ₹4500.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q3",
+      "typeId": "rat-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹4000 and B invests ₹5000 for 12 months. Total profit is ₹11000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹4389",
+        "₹4889",
+        "₹5389",
+        "₹5889"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 4000:5000. A's share = 11000 × (4000/9000) ≈ ₹4889.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q4",
+      "typeId": "rat-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹5000 and B invests ₹3000 for 12 months. Total profit is ₹11500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹6688",
+        "₹7188",
+        "₹7688",
+        "₹8188"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 5000:3000. A's share = 11500 × (5000/8000) ≈ ₹7188.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q5",
+      "typeId": "rat-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹2000 and B invests ₹4000 for 12 months. Total profit is ₹12000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹3500",
+        "₹4000",
+        "₹4500",
+        "₹5000"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 2000:4000. A's share = 12000 × (2000/6000) ≈ ₹4000.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q6",
+      "typeId": "rat-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹3000 and B invests ₹5000 for 12 months. Total profit is ₹12500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹4188",
+        "₹4688",
+        "₹5188",
+        "₹5688"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 3000:5000. A's share = 12500 × (3000/8000) ≈ ₹4688.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q7",
+      "typeId": "rat-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹4000 and B invests ₹3000 for 12 months. Total profit is ₹13000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹6929",
+        "₹7429",
+        "₹7929",
+        "₹8429"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 4000:3000. A's share = 13000 × (4000/7000) ≈ ₹7429.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q8",
+      "typeId": "rat-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹5000 and B invests ₹4000 for 12 months. Total profit is ₹13500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹7000",
+        "₹7500",
+        "₹8000",
+        "₹8500"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 5000:4000. A's share = 13500 × (5000/9000) ≈ ₹7500.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q9",
+      "typeId": "rat-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹2000 and B invests ₹5000 for 12 months. Total profit is ₹14000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹3500",
+        "₹4000",
+        "₹4500",
+        "₹5000"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 2000:5000. A's share = 14000 × (2000/7000) ≈ ₹4000.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q10",
+      "typeId": "rat-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹3000 and B invests ₹3000 for 12 months. Total profit is ₹14500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹6750",
+        "₹7250",
+        "₹7750",
+        "₹8250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 3000:3000. A's share = 14500 × (3000/6000) ≈ ₹7250.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q11",
+      "typeId": "rat-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹4000 and B invests ₹4000 for 12 months. Total profit is ₹15000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹7000",
+        "₹7500",
+        "₹8000",
+        "₹8500"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 4000:4000. A's share = 15000 × (4000/8000) ≈ ₹7500.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q12",
+      "typeId": "rat-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹5000 and B invests ₹5000 for 12 months. Total profit is ₹15500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹7250",
+        "₹7750",
+        "₹8250",
+        "₹8750"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 5000:5000. A's share = 15500 × (5000/10000) ≈ ₹7750.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q13",
+      "typeId": "rat-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹2000 and B invests ₹3000 for 12 months. Total profit is ₹16000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹5900",
+        "₹6400",
+        "₹6900",
+        "₹7400"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 2000:3000. A's share = 16000 × (2000/5000) ≈ ₹6400.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q14",
+      "typeId": "rat-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹3000 and B invests ₹4000 for 12 months. Total profit is ₹16500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹6571",
+        "₹7071",
+        "₹7571",
+        "₹8071"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 3000:4000. A's share = 16500 × (3000/7000) ≈ ₹7071.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q15",
+      "typeId": "rat-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹4000 and B invests ₹5000 for 12 months. Total profit is ₹17000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹7056",
+        "₹7556",
+        "₹8056",
+        "₹8556"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 4000:5000. A's share = 17000 × (4000/9000) ≈ ₹7556.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q16",
+      "typeId": "rat-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹5000 and B invests ₹3000 for 12 months. Total profit is ₹17500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹10438",
+        "₹10938",
+        "₹11438",
+        "₹11938"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 5000:3000. A's share = 17500 × (5000/8000) ≈ ₹10938.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q17",
+      "typeId": "rat-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹2000 and B invests ₹4000 for 12 months. Total profit is ₹18000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹5500",
+        "₹6000",
+        "₹6500",
+        "₹7000"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 2000:4000. A's share = 18000 × (2000/6000) ≈ ₹6000.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q18",
+      "typeId": "rat-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹3000 and B invests ₹5000 for 12 months. Total profit is ₹18500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹6438",
+        "₹6938",
+        "₹7438",
+        "₹7938"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 3000:5000. A's share = 18500 × (3000/8000) ≈ ₹6938.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q19",
+      "typeId": "rat-type-2",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹4000 and B invests ₹3000 for 12 months. Total profit is ₹19000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹10357",
+        "₹10857",
+        "₹11357",
+        "₹11857"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 4000:3000. A's share = 19000 × (4000/7000) ≈ ₹10857.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q20",
+      "typeId": "rat-type-2",
+      "examTag": "CLAT QT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹5000 and B invests ₹4000 for 12 months. Total profit is ₹19500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹10333",
+        "₹10833",
+        "₹11333",
+        "₹11833"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 5000:4000. A's share = 19500 × (5000/9000) ≈ ₹10833.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q21",
+      "typeId": "rat-type-2",
+      "examTag": "CAT",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹2000 and B invests ₹5000 for 12 months. Total profit is ₹20000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹5214",
+        "₹5714",
+        "₹6214",
+        "₹6714"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 2000:5000. A's share = 20000 × (2000/7000) ≈ ₹5714.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q22",
+      "typeId": "rat-type-2",
+      "examTag": "IBPS PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹3000 and B invests ₹3000 for 12 months. Total profit is ₹20500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹9750",
+        "₹10250",
+        "₹10750",
+        "₹11250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 3000:3000. A's share = 20500 × (3000/6000) ≈ ₹10250.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q23",
+      "typeId": "rat-type-2",
+      "examTag": "SBI PO",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹4000 and B invests ₹4000 for 12 months. Total profit is ₹21000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹10000",
+        "₹10500",
+        "₹11000",
+        "₹11500"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 4000:4000. A's share = 21000 × (4000/8000) ≈ ₹10500.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q24",
+      "typeId": "rat-type-2",
+      "examTag": "SSC CGL",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹5000 and B invests ₹5000 for 12 months. Total profit is ₹21500."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹10250",
+        "₹10750",
+        "₹11250",
+        "₹11750"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 5000:5000. A's share = 21500 × (5000/10000) ≈ ₹10750.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t2-q25",
+      "typeId": "rat-type-2",
+      "examTag": "CUET",
+      "difficulty": "Moderate",
+      "prompt": [
+        "A invests ₹2000 and B invests ₹3000 for 12 months. Total profit is ₹22000."
+      ],
+      "questionPrompt": "What is A's approximate share of profit (in ₹)?",
+      "options": [
+        "₹8300",
+        "₹8800",
+        "₹9300",
+        "₹9800"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit ratio = 2000:3000. A's share = 22000 × (2000/5000) ≈ ₹8800.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q1",
+      "typeId": "rat-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 40 L of pure milk, 4 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "30.4 L",
+        "32.4 L",
+        "34.4 L",
+        "36.4 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 40 × (1 − 4/40)² = 40 × 0.81 = 32.4 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q2",
+      "typeId": "rat-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 50 L of pure milk, 5 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "38.5 L",
+        "40.5 L",
+        "42.5 L",
+        "44.5 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 50 × (1 − 5/50)² = 50 × 0.81 = 40.5 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q3",
+      "typeId": "rat-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 60 L of pure milk, 6 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "46.6 L",
+        "48.6 L",
+        "50.6 L",
+        "52.6 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 60 × (1 − 6/60)² = 60 × 0.81 = 48.6 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q4",
+      "typeId": "rat-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 70 L of pure milk, 7 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "54.7 L",
+        "56.7 L",
+        "58.7 L",
+        "60.7 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 70 × (1 − 7/70)² = 70 × 0.81 = 56.7 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q5",
+      "typeId": "rat-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 40 L of pure milk, 4 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "30.4 L",
+        "32.4 L",
+        "34.4 L",
+        "36.4 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 40 × (1 − 4/40)² = 40 × 0.81 = 32.4 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q6",
+      "typeId": "rat-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 50 L of pure milk, 5 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "38.5 L",
+        "40.5 L",
+        "42.5 L",
+        "44.5 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 50 × (1 − 5/50)² = 50 × 0.81 = 40.5 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q7",
+      "typeId": "rat-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 60 L of pure milk, 6 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "46.6 L",
+        "48.6 L",
+        "50.6 L",
+        "52.6 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 60 × (1 − 6/60)² = 60 × 0.81 = 48.6 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q8",
+      "typeId": "rat-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 70 L of pure milk, 7 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "54.7 L",
+        "56.7 L",
+        "58.7 L",
+        "60.7 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 70 × (1 − 7/70)² = 70 × 0.81 = 56.7 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q9",
+      "typeId": "rat-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 40 L of pure milk, 4 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "30.4 L",
+        "32.4 L",
+        "34.4 L",
+        "36.4 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 40 × (1 − 4/40)² = 40 × 0.81 = 32.4 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q10",
+      "typeId": "rat-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 50 L of pure milk, 5 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "38.5 L",
+        "40.5 L",
+        "42.5 L",
+        "44.5 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 50 × (1 − 5/50)² = 50 × 0.81 = 40.5 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q11",
+      "typeId": "rat-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 60 L of pure milk, 6 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "46.6 L",
+        "48.6 L",
+        "50.6 L",
+        "52.6 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 60 × (1 − 6/60)² = 60 × 0.81 = 48.6 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q12",
+      "typeId": "rat-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 70 L of pure milk, 7 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "54.7 L",
+        "56.7 L",
+        "58.7 L",
+        "60.7 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 70 × (1 − 7/70)² = 70 × 0.81 = 56.7 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q13",
+      "typeId": "rat-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 40 L of pure milk, 4 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "30.4 L",
+        "32.4 L",
+        "34.4 L",
+        "36.4 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 40 × (1 − 4/40)² = 40 × 0.81 = 32.4 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q14",
+      "typeId": "rat-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 50 L of pure milk, 5 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "38.5 L",
+        "40.5 L",
+        "42.5 L",
+        "44.5 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 50 × (1 − 5/50)² = 50 × 0.81 = 40.5 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q15",
+      "typeId": "rat-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 60 L of pure milk, 6 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "46.6 L",
+        "48.6 L",
+        "50.6 L",
+        "52.6 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 60 × (1 − 6/60)² = 60 × 0.81 = 48.6 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q16",
+      "typeId": "rat-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 70 L of pure milk, 7 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "54.7 L",
+        "56.7 L",
+        "58.7 L",
+        "60.7 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 70 × (1 − 7/70)² = 70 × 0.81 = 56.7 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q17",
+      "typeId": "rat-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 40 L of pure milk, 4 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "30.4 L",
+        "32.4 L",
+        "34.4 L",
+        "36.4 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 40 × (1 − 4/40)² = 40 × 0.81 = 32.4 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q18",
+      "typeId": "rat-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 50 L of pure milk, 5 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "38.5 L",
+        "40.5 L",
+        "42.5 L",
+        "44.5 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 50 × (1 − 5/50)² = 50 × 0.81 = 40.5 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q19",
+      "typeId": "rat-type-3",
+      "examTag": "CLAT QT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 60 L of pure milk, 6 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "46.6 L",
+        "48.6 L",
+        "50.6 L",
+        "52.6 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 60 × (1 − 6/60)² = 60 × 0.81 = 48.6 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q20",
+      "typeId": "rat-type-3",
+      "examTag": "CAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 70 L of pure milk, 7 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "54.7 L",
+        "56.7 L",
+        "58.7 L",
+        "60.7 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 70 × (1 − 7/70)² = 70 × 0.81 = 56.7 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q21",
+      "typeId": "rat-type-3",
+      "examTag": "IBPS PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 40 L of pure milk, 4 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "30.4 L",
+        "32.4 L",
+        "34.4 L",
+        "36.4 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 40 × (1 − 4/40)² = 40 × 0.81 = 32.4 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q22",
+      "typeId": "rat-type-3",
+      "examTag": "SBI PO",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 50 L of pure milk, 5 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "38.5 L",
+        "40.5 L",
+        "42.5 L",
+        "44.5 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 50 × (1 − 5/50)² = 50 × 0.81 = 40.5 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q23",
+      "typeId": "rat-type-3",
+      "examTag": "SSC CGL",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 60 L of pure milk, 6 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "46.6 L",
+        "48.6 L",
+        "50.6 L",
+        "52.6 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 60 × (1 − 6/60)² = 60 × 0.81 = 48.6 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q24",
+      "typeId": "rat-type-3",
+      "examTag": "CUET",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 70 L of pure milk, 7 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "54.7 L",
+        "56.7 L",
+        "58.7 L",
+        "60.7 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 70 × (1 − 7/70)² = 70 × 0.81 = 56.7 L.",
+      "svgKind": "quant-bar"
+    },
+    {
+      "id": "rat-t3-q25",
+      "typeId": "rat-type-3",
+      "examTag": "UPSC CSAT",
+      "difficulty": "Hard",
+      "prompt": [
+        "From 40 L of pure milk, 4 L is drawn and replaced with water, and the process is repeated once more."
+      ],
+      "questionPrompt": "How much milk remains in the container?",
+      "options": [
+        "30.4 L",
+        "32.4 L",
+        "34.4 L",
+        "36.4 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remaining milk = 40 × (1 − 4/40)² = 40 × 0.81 = 32.4 L.",
+      "svgKind": "quant-bar"
+    }
+  ]
+}
