@@ -20,6 +20,7 @@ import { MobileBottomDock } from './components/Layout/MobileBottomDock';
 import { ToastHost } from './components/Common/ToastHost';
 import { BackToTopButton } from './components/Common/BackToTopButton';
 import { ExamScratchpadDrawer } from './components/Common/ExamScratchpadDrawer';
+import { ShortcutsModal } from './components/Common/ShortcutsModal';
 import { viewTransitionVariants } from './lib/motionTokens';
 import type { ActiveViewTab } from './types/rqe';
 
@@ -65,6 +66,7 @@ const WorkspaceShell: React.FC = () => {
         <ProgressVaultModal />
         <SearchModal />
         <BackToTopButton />
+        <ShortcutsModal />
         <ToastHost />
       </>
     );
@@ -97,6 +99,7 @@ const WorkspaceShell: React.FC = () => {
       <SearchModal />
       <ExamScratchpadDrawer open={calcOpen} onClose={() => setCalcOpen(false)} />
       <BackToTopButton />
+      <ShortcutsModal />
       <ToastHost />
     </div>
   );

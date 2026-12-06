@@ -16,13 +16,14 @@ import {
 import { useTheme } from '../../context/ThemeContext';
 import { getExamProfile } from '../../data/examProfiles';
 import { getStudyActivitySnapshot } from '../../services/studyActivityService';
-import { getReadinessIndex } from '../../services/readinessService';
+import { getMockHistory, getReadinessIndex } from '../../services/readinessService';
 import {
   EditorialHoverCard,
   UpNextHeroQueue,
   type UpNextQueueItem,
 } from '../Common/EditorialMotionCards';
 import { AnimatedCounter, ReadinessRing } from '../Common/AnimatedTelemetry';
+import { ActivitySparkline } from '../Common/ActivitySparkline';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
 export const OverviewView: React.FC = () => {
@@ -30,6 +31,7 @@ export const OverviewView: React.FC = () => {
   const profile = getExamProfile(examTrack);
   const snapshot = getStudyActivitySnapshot();
   const readiness = getReadinessIndex();
+  const mockHistory = getMockHistory();
 
   const accuracy =
     snapshot.totalSolved > 0
@@ -285,6 +287,10 @@ export const OverviewView: React.FC = () => {
             ))}
           </div>
         </div>
+      </motion.section>
+      {/* Row 4: Mock Accuracy Sparkline */}
+      <motion.section variants={staggerItemVariants}>
+        <ActivitySparkline history={mockHistory} onStartMock={() => setActiveTab('mock-engine')} />
       </motion.section>
     </motion.div>
   );
