@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 17:53:59 (+05:30) |
+| **Last Log Sync** | 2026-12-06 18:39:12 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `0d0546e` (2026-12-06T17:50:30+05:30) |
-| **Total Commits** | 6 |
+| **Branch / HEAD** | `main` @ `ff0a693` (2026-12-06T17:54:11+05:30) |
+| **Total Commits** | 7 |
 | **Total Files Indexed** | 100 (100 tracked, 0 new untracked) |
-| **Working Tree** | 2 pending change(s) |
+| **Working Tree** | 7 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,16 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 18:39:12 (+05:30)] Modernize SubjectWorkbench: Sticky frosted chapter bar, pillar summary strip & clickable question-type pills (DONE)
+- **Details:** Updated SubjectWorkbench.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (6):** `M src/App.tsx`, `M src/components/Layout/Header.tsx`, `M src/components/Layout/Sidebar.tsx`, `M src/components/Views/OverviewView.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `M src/index.css`
+- **Git HEAD:** `main` @ `ff0a693`
+
+### [2026-12-06 18:04:54 (+05:30)] UI & Component Placement Polish: Centered command search header, sliding sidebar indicator, ambient canvas & 12-col bento Overview (DONE)
+- **Details:** Updated index.css, App.tsx, Header.tsx, Sidebar.tsx, OverviewView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (5):** `M src/App.tsx`, `M src/components/Layout/Header.tsx`, `M src/components/Layout/Sidebar.tsx`, `M src/components/Views/OverviewView.tsx`, `M src/index.css`
+- **Git HEAD:** `main` @ `ff0a693`
 
 ### [2026-12-06 17:53:59 (+05:30)] Step 5: Split-Pane Sets Timers, Highlighter & Font Sizing + Cheatsheets Search, Markdown Export & Print (DONE)
 - **Details:** Upgraded SplitPaneSetsView.tsx and CheatsheetsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -121,7 +131,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 29.9 KB | 306 | `0d0546e` (2026-12-06) |
+| `PROJECT_LOG.md` | 31.1 KB | 318 | `ff0a693` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -206,7 +216,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/App.tsx` | 2.7 KB | 84 | `97fbd40` (2026-12-03) |
-| `src/index.css` | 24.8 KB | 905 | `c44697c` (2026-12-03) |
+| `src/index.css` | 25.3 KB | 920 | `c44697c` (2026-12-03) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Common` (3 files)
@@ -221,9 +231,9 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Layout/Header.tsx` | 4.2 KB | 96 | `87c9717` (2026-12-06) |
+| `src/components/Layout/Header.tsx` | 6.1 KB | 137 | `87c9717` (2026-12-06) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 2.9 KB | 72 | `87c9717` (2026-12-06) |
-| `src/components/Layout/Sidebar.tsx` | 7.2 KB | 197 | `97fbd40` (2026-12-03) |
+| `src/components/Layout/Sidebar.tsx` | 7.5 KB | 204 | `97fbd40` (2026-12-03) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
 ### `src/components/VectorDiagrams` (3 files)
@@ -238,17 +248,17 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 15.0 KB | 296 | `97fbd40` (2026-12-03) |
+| `src/components/Views/CheatsheetsView.tsx` | 15.0 KB | 296 | `ff0a693` (2026-12-06) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 15.9 KB | 347 | `0d0546e` (2026-12-06) |
 | `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
 | `src/components/Views/MockSimulatorView.tsx` | 35.9 KB | 826 | `8b4c5d2` (2026-12-06) |
-| `src/components/Views/OverviewView.tsx` | 11.5 KB | 241 | `87c9717` (2026-12-06) |
+| `src/components/Views/OverviewView.tsx` | 12.2 KB | 297 | `87c9717` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.0 KB | 473 | `a31d45b` (2026-12-06) |
-| `src/components/Views/SplitPaneSetsView.tsx` | 16.1 KB | 385 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SubjectWorkbench.tsx` | 38.2 KB | 857 | `87c9717` (2026-12-06) |
+| `src/components/Views/SplitPaneSetsView.tsx` | 16.1 KB | 385 | `ff0a693` (2026-12-06) |
+| `src/components/Views/SubjectWorkbench.tsx` | 40.6 KB | 893 | `87c9717` (2026-12-06) |
 
 ### `src/context` (1 file)
 
@@ -298,10 +308,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**6** commits, newest first).
+> Complete git history (**7** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 7 | 2026-12-06 | `ff0a693` | 3 | feat(sets-sheets): Split-Pane timers & highlighter + Cheatsheets search, export & print |
 | 6 | 2026-12-06 | `0d0546e` | 4 | feat(srs-vault): Mistake Vault re-practice & notes + 5-Box SRS due queues |
 | 5 | 2026-12-06 | `a31d45b` | 3 | feat(arcade): procedural Speed Arcade sprints, combo streaks & personal bests |
 | 4 | 2026-12-06 | `8b4c5d2` | 3 | feat(mock): section-locked multi-exam simulator across all 38 chapters |

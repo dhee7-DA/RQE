@@ -46,7 +46,7 @@ const WorkspaceShell: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[var(--bg-base)] text-[var(--text-primary)]">
+    <div className="min-h-screen flex flex-col bg-[var(--bg-base)] workspace-ambient-bg text-[var(--text-primary)]">
       <Header />
       <div className="flex flex-1 min-w-0">
         <Sidebar />

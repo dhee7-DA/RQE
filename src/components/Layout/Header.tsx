@@ -4,10 +4,25 @@ import { useTheme } from '../../context/ThemeContext';
 import { ThemeSelector } from './ThemeSelector';
 import { HeaderFocusPopover } from './HeaderFocusPopover';
 import { EXAM_PROFILES } from '../../data/examProfiles';
-import type { ExamTrackId } from '../../types/rqe';
+import type { ActiveViewTab, ExamTrackId } from '../../types/rqe';
+
+const TAB_LABELS: Record<ActiveViewTab, string> = {
+  overview: 'Overview',
+  reasoning: 'Reasoning',
+  quant: 'Quant',
+  english: 'English',
+  'passages-sets': 'Passages & DI',
+  'mock-engine': 'Exam Mock',
+  'speed-arcade': 'Speed Arcade',
+  flashcards: '5-Box SRS',
+  'mistake-vault': 'Mistake Vault',
+  cheatsheets: 'Cheatsheets',
+};
 
 export const Header: React.FC = () => {
   const {
+    activeTab,
+    setActiveTab,
     examTrack,
     setExamTrack,
     setMobileMenuOpen,
@@ -16,42 +31,68 @@ export const Header: React.FC = () => {
   } = useTheme();
 
   return (
-    <header className="sticky top-0 z-30 h-16 px-3 sm:px-6 border-b border-[var(--border-subtle)] bg-[var(--bg-base)]/85 backdrop-blur-xl flex items-center justify-between gap-2">
-      {/* Left: Mobile Drawer Trigger + Brand */}
+    <header className="sticky top-0 z-30 h-16 px-3 sm:px-6 border-b border-[var(--border-subtle)] glass-header flex items-center justify-between gap-3">
+      {/* Left: Mobile Drawer Trigger + Brand + Active Route Pill */}
       <div className="flex items-center gap-2.5 min-w-0">
         <button
           type="button"
           onClick={() => setMobileMenuOpen(true)}
           aria-label="Open navigation menu"
-          className="lg:hidden w-10 h-10 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-center text-[var(--text-primary)] btn-tactile shrink-0 cursor-pointer"
+          className="lg:hidden w-9 h-9 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-center text-[var(--text-primary)] btn-tactile shrink-0 cursor-pointer"
         >
           <Menu className="w-4 h-4" />
         </button>
 
-        <div className="flex items-center gap-2 min-w-0">
-          <div className="w-8 h-8 rounded-lg bg-[var(--accent)] text-[var(--accent-contrast)] font-mono font-black text-xs flex items-center justify-center shrink-0 shadow-sm">
+        <button
+          type="button"
+          onClick={() => setActiveTab('overview')}
+          className="flex items-center gap-2.5 min-w-0 text-left cursor-pointer group"
+        >
+          <div className="w-8 h-8 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] font-mono font-black text-xs flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
             RQE
           </div>
           <div className="min-w-0 hidden sm:block">
-            <div className="text-sm font-bold tracking-tight text-[var(--text-primary)] truncate">
-              PRELIMS (RQE)
+            <div className="flex items-center gap-2">
+              <span className="text-sm font-extrabold tracking-tight text-[var(--text-primary)] truncate">
+                PRELIMS (RQE)
+              </span>
+              <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+                {TAB_LABELS[activeTab]}
+              </span>
             </div>
             <div className="text-[10px] font-mono text-[var(--text-muted)] truncate">
-              Reasoning · Quant · English
+              38 Chapters · 29,000 Unique MCQs
             </div>
           </div>
-        </div>
+        </button>
       </div>
 
-      {/* Center/Right: Exam Track Selector + Telemetry + Actions */}
-      <div className="flex items-center gap-2 shrink-0">
+      {/* Center: Command Search Bar (Desktop) */}
+      <div className="hidden md:flex flex-1 max-w-md justify-center">
+        <button
+          type="button"
+          onClick={() => setSearchOpen(true)}
+          className="w-full h-9 px-3.5 rounded-xl bg-[var(--bg-surface)]/90 hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-between gap-3 text-xs text-[var(--text-muted)] transition-colors cursor-pointer"
+        >
+          <span className="flex items-center gap-2 truncate">
+            <Search className="w-3.5 h-3.5 text-[var(--text-secondary)] shrink-0" />
+            <span className="truncate">Search chapters, shortcuts, formulas...</span>
+          </span>
+          <kbd className="text-[10px] font-mono px-1.5 py-0.5 rounded-md bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-muted)] shrink-0">
+            Ctrl K
+          </kbd>
+        </button>
+      </div>
+
+      {/* Right: Exam Track Selector + Hidden Focus Telemetry + Actions */}
+      <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
         {/* Exam Track Selector */}
         <div className="relative">
           <select
             aria-label="Select target exam"
             value={examTrack}
             onChange={(e) => setExamTrack(e.target.value as ExamTrackId)}
-            className="appearance-none h-10 pl-3 pr-7 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono font-semibold text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent)] cursor-pointer max-w-[130px] sm:max-w-none truncate"
+            className="appearance-none h-9 pl-3 pr-7 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono font-semibold text-[var(--text-primary)] focus:outline-none focus:border-[var(--accent)] cursor-pointer max-w-[126px] sm:max-w-none truncate"
           >
             {EXAM_PROFILES.map((p) => (
               <option key={p.id} value={p.id}>
@@ -65,13 +106,13 @@ export const Header: React.FC = () => {
         {/* Hidden-by-default Study Time & Streak Popover Trigger */}
         <HeaderFocusPopover />
 
-        {/* Search Trigger */}
+        {/* Mobile Search Trigger */}
         <button
           type="button"
           onClick={() => setSearchOpen(true)}
           title="Quick Search"
           aria-label="Quick Search"
-          className="hidden sm:flex w-10 h-10 rounded-xl bg-[var(--bg-surface)] hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] btn-tactile cursor-pointer"
+          className="md:hidden w-9 h-9 rounded-xl bg-[var(--bg-surface)] hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] btn-tactile cursor-pointer"
         >
           <Search className="w-4 h-4" />
         </button>
@@ -82,7 +123,7 @@ export const Header: React.FC = () => {
           onClick={() => setVaultModalOpen(true)}
           title="Progress Vault & Backup"
           aria-label="Progress Vault"
-          className="w-10 h-10 rounded-xl bg-[var(--bg-surface)] hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] btn-tactile cursor-pointer"
+          className="w-9 h-9 rounded-xl bg-[var(--bg-surface)] hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] btn-tactile cursor-pointer"
         >
           <Database className="w-4 h-4" />
         </button>

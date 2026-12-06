@@ -107,13 +107,20 @@ export const Sidebar: React.FC = () => {
                     type="button"
                     onClick={() => handleSelect(item.id)}
                     title={sidebarCollapsed && !isMobile ? item.label : undefined}
-                    className={`w-full flex items-center justify-between gap-2.5 px-2.5 py-2.5 rounded-xl text-xs font-medium transition-all btn-tactile cursor-pointer ${
+                    className={`relative w-full flex items-center justify-between gap-2.5 px-2.5 py-2.5 rounded-xl text-xs font-medium transition-colors btn-tactile cursor-pointer ${
                       isActive
-                        ? 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold shadow-sm'
+                        ? 'text-[var(--accent-contrast)] font-bold'
                         : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface-elevated)]'
                     }`}
                   >
-                    <div className="flex items-center gap-2.5 min-w-0">
+                    {isActive && (
+                      <motion.div
+                        layoutId={isMobile ? 'sidebar-pill-mobile' : 'sidebar-pill-desktop'}
+                        transition={springs.snappy}
+                        className="absolute inset-0 rounded-xl bg-[var(--accent)] shadow-sm -z-0"
+                      />
+                    )}
+                    <div className="relative z-10 flex items-center gap-2.5 min-w-0">
                       <span className="shrink-0">{item.icon}</span>
                       {(!sidebarCollapsed || isMobile) && (
                         <span className="truncate">{item.label}</span>
@@ -121,7 +128,7 @@ export const Sidebar: React.FC = () => {
                     </div>
                     {(!sidebarCollapsed || isMobile) && item.badge && (
                       <span
-                        className={`text-[9px] font-mono px-1.5 py-0.5 rounded-md shrink-0 ${
+                        className={`relative z-10 text-[9px] font-mono px-1.5 py-0.5 rounded-md shrink-0 ${
                           isActive
                             ? 'bg-black/20 text-[var(--accent-contrast)]'
                             : 'bg-[var(--badge-bg)] text-[var(--text-muted)] border border-[var(--badge-border)]'
