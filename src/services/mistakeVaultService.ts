@@ -10,6 +10,7 @@ export interface MistakeEntry {
   correctOption: string;
   explanation: string;
   recordedAt: string;
+  note?: string;
 }
 
 const MISTAKE_STORAGE_KEY = 'rqe_mistake_vault_v1';
@@ -24,11 +25,22 @@ export function getMistakes(): MistakeEntry[] {
 }
 
 export function recordMistake(entry: Omit<MistakeEntry, 'recordedAt'>): void {
-  const existing = getMistakes().filter((m) => m.id !== entry.id);
+  const existing = getMistakes();
+  const prev = existing.find((m) => m.id === entry.id);
+  const filtered = existing.filter((m) => m.id !== entry.id);
   const next: MistakeEntry[] = [
-    { ...entry, recordedAt: new Date().toISOString() },
-    ...existing,
+    { ...entry, note: entry.note ?? prev?.note, recordedAt: new Date().toISOString() },
+    ...filtered,
   ].slice(0, 200);
+  try {
+    localStorage.setItem(MISTAKE_STORAGE_KEY, JSON.stringify(next));
+  } catch {
+    // ignore
+  }
+}
+
+export function updateMistakeNote(id: string, note: string): void {
+  const next = getMistakes().map((m) => (m.id === id ? { ...m, note } : m));
   try {
     localStorage.setItem(MISTAKE_STORAGE_KEY, JSON.stringify(next));
   } catch {

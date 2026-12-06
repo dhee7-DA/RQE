@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Layers, RotateCw, Check, X } from 'lucide-react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { Layers, RotateCw, Check, X, Clock, Keyboard } from 'lucide-react';
 import { motion } from 'motion/react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
@@ -9,6 +9,11 @@ interface SRSCard {
   pillar: 'R' | 'Q' | 'E';
   front: string;
   back: string;
+}
+
+interface SRSMetaEntry {
+  nextDueAt: number;
+  reviews: number;
 }
 
 const SRS_DECK: SRSCard[] = [
@@ -50,6 +55,15 @@ const SRS_DECK: SRSCard[] = [
 ];
 
 const SRS_KEY = 'rqe_srs_boxes_v1';
+const SRS_META_KEY = 'rqe_srs_meta_v1';
+const BOX_INTERVAL_DAYS: Record<number, number> = { 1: 0, 2: 1, 3: 3, 4: 7, 5: 14 };
+const BOX_LABELS: Record<number, string> = {
+  1: 'Now',
+  2: '+1d',
+  3: '+3d',
+  4: '+7d',
+  5: 'Mastered',
+};
 
 export const FlashcardsView: React.FC = () => {
   const [boxes, setBoxes] = useState<Record<string, number>>(() => {
@@ -60,32 +74,108 @@ export const FlashcardsView: React.FC = () => {
       return {};
     }
   });
+  const [meta, setMeta] = useState<Record<string, SRSMetaEntry>>(() => {
+    try {
+      const raw = localStorage.getItem(SRS_META_KEY);
+      return raw ? (JSON.parse(raw) as Record<string, SRSMetaEntry>) : {};
+    } catch {
+      return {};
+    }
+  });
+
   const [pillarFilter, setPillarFilter] = useState<'ALL' | 'R' | 'Q' | 'E'>('ALL');
+  const [boxFilter, setBoxFilter] = useState<number | null>(null);
+  const [dueOnly, setDueOnly] = useState(false);
   const [idx, setIdx] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [nowTs, setNowTs] = useState(() => Date.now());
 
-  const deck = pillarFilter === 'ALL' ? SRS_DECK : SRS_DECK.filter((c) => c.pillar === pillarFilter);
-  const card = deck[idx % deck.length];
-  const boxNum = boxes[card.id] || 1;
+  const dueCount = useMemo(
+    () =>
+      SRS_DECK.filter((c) => {
+        const m = meta[c.id];
+        return !m || m.nextDueAt <= nowTs;
+      }).length,
+    [meta, nowTs]
+  );
+
+  const deck = useMemo(() => {
+    return SRS_DECK.filter((c) => {
+      if (pillarFilter !== 'ALL' && c.pillar !== pillarFilter) return false;
+      const b = boxes[c.id] || 1;
+      if (boxFilter !== null && b !== boxFilter) return false;
+      if (dueOnly) {
+        const m = meta[c.id];
+        if (m && m.nextDueAt > nowTs) return false;
+      }
+      return true;
+    });
+  }, [pillarFilter, boxFilter, dueOnly, boxes, meta, nowTs]);
+
+  const card = deck.length > 0 ? deck[idx % deck.length] : null;
+  const boxNum = card ? boxes[card.id] || 1 : 1;
   const masteredCount = SRS_DECK.filter((c) => (boxes[c.id] || 1) >= 5).length;
+  const masteryPct = Math.round((masteredCount / SRS_DECK.length) * 100);
 
-  const gradeCard = (known: boolean) => {
-    const nextBox = known ? Math.min(5, boxNum + 1) : 1;
-    const next = { ...boxes, [card.id]: nextBox };
-    setBoxes(next);
-    try {
-      localStorage.setItem(SRS_KEY, JSON.stringify(next));
-    } catch {
-      // ignore
-    }
-    recordStudySession(1, 1, known ? 1 : 0, known ? 8 : 2);
-    setFlipped(false);
-    setIdx((i) => (i + 1) % deck.length);
-  };
+  const boxCounts = [1, 2, 3, 4, 5].map((b) => ({
+    box: b,
+    count: SRS_DECK.filter((c) => (boxes[c.id] || 1) === b).length,
+  }));
+
+  const gradeCard = useCallback(
+    (known: boolean) => {
+      if (!card) return;
+      const currentBox = boxes[card.id] || 1;
+      const nextBox = known ? Math.min(5, currentBox + 1) : 1;
+      const nextBoxes = { ...boxes, [card.id]: nextBox };
+      const days = BOX_INTERVAL_DAYS[nextBox] || 0;
+      const ts = Date.now();
+      const nextMeta: Record<string, SRSMetaEntry> = {
+        ...meta,
+        [card.id]: {
+          nextDueAt: ts + days * 24 * 60 * 60 * 1000,
+          reviews: (meta[card.id]?.reviews || 0) + 1,
+        },
+      };
+
+      setBoxes(nextBoxes);
+      setMeta(nextMeta);
+      setNowTs(ts);
+
+      try {
+        localStorage.setItem(SRS_KEY, JSON.stringify(nextBoxes));
+        localStorage.setItem(SRS_META_KEY, JSON.stringify(nextMeta));
+      } catch {
+        // ignore
+      }
+
+      recordStudySession(1, 1, known ? 1 : 0, known ? 8 : 2);
+      setFlipped(false);
+      setIdx((i) => (deck.length > 0 ? (i + 1) % deck.length : 0));
+    },
+    [card, boxes, meta, deck.length]
+  );
+
+  // Keyboard shortcuts: Space to flip, 1 = Reset, 2 = Promote
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      if (e.key === ' ') {
+        e.preventDefault();
+        setFlipped((f) => !f);
+      } else if (e.key === '1') {
+        gradeCard(false);
+      } else if (e.key === '2') {
+        gradeCard(true);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [gradeCard]);
 
   return (
     <div className="space-y-6">
-      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid space-y-4">
+      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
@@ -96,71 +186,161 @@ export const FlashcardsView: React.FC = () => {
               RQE Flashcards ({SRS_DECK.length} High-Yield Cards)
             </h1>
           </div>
-          <div className="text-xs font-mono text-[var(--text-secondary)] tabular-nums">
-            Mastered (Box 5): <strong className="text-[var(--accent)]">{masteredCount}</strong> / {SRS_DECK.length}
+          <div className="flex items-center gap-3 text-xs font-mono text-[var(--text-secondary)] tabular-nums">
+            <span>
+              Due Today: <strong className="text-[var(--accent)]">{dueCount}</strong>
+            </span>
+            <span>
+              Mastered: <strong className="text-[var(--success-text)]">{masteredCount}/{SRS_DECK.length}</strong> ({masteryPct}%)
+            </span>
           </div>
         </div>
 
-        <SlidingSegmentedControl
-          layoutGroupId="srs-pillar-filter"
-          value={pillarFilter}
-          onChange={(v) => {
-            setPillarFilter(v);
-            setIdx(0);
-            setFlipped(false);
-          }}
-          options={[
-            { id: 'ALL', label: 'All', count: SRS_DECK.length },
-            { id: 'R', label: 'Reasoning', count: 10 },
-            { id: 'Q', label: 'Quant', count: 10 },
-            { id: 'E', label: 'English', count: 10 },
-          ]}
-        />
-      </div>
+        {/* Mastery Progress Bar */}
+        <div className="h-1.5 w-full rounded-full bg-[var(--bg-base)] overflow-hidden border border-[var(--border-subtle)]">
+          <div
+            className="h-full bg-[var(--accent)] transition-all duration-300"
+            style={{ width: `${masteryPct}%` }}
+          />
+        </div>
 
-      <div className="max-w-xl space-y-4">
-        <motion.div
-          onClick={() => setFlipped((f) => !f)}
-          whileTap={{ scale: 0.99 }}
-          className="p-6 sm:p-8 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-strong)] min-h-[220px] flex flex-col justify-between cursor-pointer shadow-sm"
-        >
-          <div className="flex items-center justify-between text-xs font-mono text-[var(--text-muted)]">
-            <span className="px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
-              Pillar {card.pillar} · Box {boxNum}/5 · Card {(idx % deck.length) + 1}/{deck.length}
-            </span>
-            <span className="inline-flex items-center gap-1">
-              <RotateCw className="w-3 h-3" /> Tap to flip
-            </span>
-          </div>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <SlidingSegmentedControl
+            layoutGroupId="srs-pillar-filter"
+            value={pillarFilter}
+            onChange={(v) => {
+              setPillarFilter(v);
+              setIdx(0);
+              setFlipped(false);
+            }}
+            options={[
+              { id: 'ALL', label: 'All', count: SRS_DECK.length },
+              { id: 'R', label: 'Reasoning', count: 10 },
+              { id: 'Q', label: 'Quant', count: 10 },
+              { id: 'E', label: 'English', count: 10 },
+            ]}
+          />
 
-          <div className="py-6 text-center text-base sm:text-lg font-bold text-[var(--text-primary)] leading-relaxed">
-            {flipped ? card.back : card.front}
-          </div>
-
-          <div className="text-[10px] font-mono text-center text-[var(--text-muted)]">
-            {flipped ? 'Answer / Rule' : 'Prompt — Click to reveal'}
-          </div>
-        </motion.div>
-
-        <div className="flex items-center gap-3">
           <button
             type="button"
-            onClick={() => gradeCard(false)}
-            className="flex-1 py-3 rounded-xl bg-[var(--error-bg)] border border-[var(--error-border)] text-[var(--error-text)] text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"
+            onClick={() => {
+              setDueOnly((d) => !d);
+              setIdx(0);
+              setFlipped(false);
+            }}
+            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-mono font-bold cursor-pointer transition-colors ${
+              dueOnly
+                ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
           >
-            <X className="w-4 h-4" />
-            <span>Reset to Box 1</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => gradeCard(true)}
-            className="flex-1 py-3 rounded-xl bg-[var(--success-bg)] border border-[var(--success-border)] text-[var(--success-text)] text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"
-          >
-            <Check className="w-4 h-4" />
-            <span>Promote to Box {Math.min(5, boxNum + 1)}</span>
+            <Clock className="w-3.5 h-3.5" />
+            <span>Due Only ({dueCount})</span>
           </button>
         </div>
+
+        {/* Leitner Box Filter Strip */}
+        <div className="grid grid-cols-3 sm:grid-cols-6 gap-2 pt-1">
+          <button
+            type="button"
+            onClick={() => {
+              setBoxFilter(null);
+              setIdx(0);
+              setFlipped(false);
+            }}
+            className={`p-2 rounded-xl border text-left text-[11px] font-mono cursor-pointer ${
+              boxFilter === null
+                ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            <div>All Boxes</div>
+            <div className="text-xs font-black">{SRS_DECK.length}</div>
+          </button>
+          {boxCounts.map(({ box, count }) => (
+            <button
+              key={box}
+              type="button"
+              onClick={() => {
+                setBoxFilter(boxFilter === box ? null : box);
+                setIdx(0);
+                setFlipped(false);
+              }}
+              className={`p-2 rounded-xl border text-left text-[11px] font-mono cursor-pointer ${
+                boxFilter === box
+                  ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                  : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+              }`}
+            >
+              <div>
+                Box {box} ({BOX_LABELS[box]})
+              </div>
+              <div className="text-xs font-black">{count}</div>
+            </button>
+          ))}
+        </div>
       </div>
+
+      {!card ? (
+        <div className="p-8 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] max-w-xl text-center space-y-2">
+          <div className="text-sm font-bold text-[var(--text-primary)]">
+            No cards match this filter
+          </div>
+          <p className="text-xs text-[var(--text-muted)]">
+            Switch off &ldquo;Due Only&rdquo; or select &ldquo;All Boxes&rdquo; to keep reviewing.
+          </p>
+        </div>
+      ) : (
+        <div className="max-w-xl space-y-4">
+          <motion.div
+            onClick={() => setFlipped((f) => !f)}
+            whileTap={{ scale: 0.99 }}
+            className="p-6 sm:p-8 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-strong)] min-h-[220px] flex flex-col justify-between cursor-pointer shadow-sm"
+          >
+            <div className="flex items-center justify-between text-xs font-mono text-[var(--text-muted)]">
+              <span className="px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+                Pillar {card.pillar} · Box {boxNum}/5 ({BOX_LABELS[boxNum]}) · Card{' '}
+                {(idx % deck.length) + 1}/{deck.length}
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <RotateCw className="w-3 h-3" /> Tap or Space
+              </span>
+            </div>
+
+            <div className="py-6 text-center text-base sm:text-lg font-bold text-[var(--text-primary)] leading-relaxed">
+              {flipped ? card.back : card.front}
+            </div>
+
+            <div className="text-[10px] font-mono text-center text-[var(--text-muted)]">
+              {flipped ? 'Answer / Rule' : 'Prompt — Click or press Space to reveal'}
+            </div>
+          </motion.div>
+
+          <div className="flex items-center gap-3">
+            <button
+              type="button"
+              onClick={() => gradeCard(false)}
+              className="flex-1 py-3 rounded-xl bg-[var(--error-bg)] border border-[var(--error-border)] text-[var(--error-text)] text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+              <span>[1] Reset to Box 1</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => gradeCard(true)}
+              className="flex-1 py-3 rounded-xl bg-[var(--success-bg)] border border-[var(--success-border)] text-[var(--success-text)] text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <Check className="w-4 h-4" />
+              <span>[2] Promote to Box {Math.min(5, boxNum + 1)}</span>
+            </button>
+          </div>
+
+          <div className="flex items-center justify-center gap-1.5 text-[11px] font-mono text-[var(--text-muted)]">
+            <Keyboard className="w-3.5 h-3.5" />
+            <span>Shortcuts: Space = Flip · 1 = Reset · 2 = Promote</span>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

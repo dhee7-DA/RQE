@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 15:49:21 (+05:30) |
+| **Last Log Sync** | 2026-12-06 17:47:55 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `8b4c5d2` (2026-12-06T15:34:51+05:30) |
-| **Total Commits** | 4 |
-| **Total Files Indexed** | 100 (99 tracked, 1 new untracked) |
-| **Working Tree** | 2 pending change(s) |
+| **Branch / HEAD** | `main` @ `a31d45b` (2026-12-06T17:44:42+05:30) |
+| **Total Commits** | 5 |
+| **Total Files Indexed** | 100 (100 tracked, 0 new untracked) |
+| **Working Tree** | 3 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 17:47:55 (+05:30)] Step 4: Mistake Vault Re-Practice & Notes + 5-Box Leitner SRS Due Queues & Mastery Bar (DONE)
+- **Details:** Upgraded mistakeVaultService.ts, MistakeVaultView.tsx, and FlashcardsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (3):** `M src/components/Views/FlashcardsView.tsx`, `M src/components/Views/MistakeVaultView.tsx`, `M src/services/mistakeVaultService.ts`
+- **Git HEAD:** `main` @ `a31d45b`
 
 ### [2026-12-06 15:49:21 (+05:30)] Step 3: Procedural Speed Arcade & Mental Math Drills with 60s/120s timed sprints, combo streaks, keyboard shortcuts & Personal Bests (DONE)
 - **Details:** Added src/services/speedDrillEngine.ts and upgraded SpeedArcadeView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -111,7 +116,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 28.6 KB | 293 | `8b4c5d2` (2026-12-06) |
+| `PROJECT_LOG.md` | 29.2 KB | 300 | `a31d45b` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -230,13 +235,13 @@
 | :--- | ---: | ---: | :--- |
 | `src/components/Views/CheatsheetsView.tsx` | 9.5 KB | 172 | `97fbd40` (2026-12-03) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
-| `src/components/Views/FlashcardsView.tsx` | 9.4 KB | 167 | `97fbd40` (2026-12-03) |
-| `src/components/Views/MistakeVaultView.tsx` | 4.6 KB | 111 | `97fbd40` (2026-12-03) |
+| `src/components/Views/FlashcardsView.tsx` | 15.9 KB | 347 | `97fbd40` (2026-12-03) |
+| `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `97fbd40` (2026-12-03) |
 | `src/components/Views/MockSimulatorView.tsx` | 35.9 KB | 826 | `8b4c5d2` (2026-12-06) |
 | `src/components/Views/OverviewView.tsx` | 11.5 KB | 241 | `87c9717` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SpeedArcadeView.tsx` | 19.0 KB | 473 | `97fbd40` (2026-12-03) |
+| `src/components/Views/SpeedArcadeView.tsx` | 19.0 KB | 473 | `a31d45b` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 11.4 KB | 258 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SubjectWorkbench.tsx` | 38.2 KB | 857 | `87c9717` (2026-12-06) |
 
@@ -267,10 +272,10 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/services/mistakeVaultService.ts` | 1.2 KB | 55 | `97fbd40` (2026-12-03) |
+| `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `97fbd40` (2026-12-03) |
 | `src/services/mockEngine.ts` | 5.7 KB | 157 | `8b4c5d2` (2026-12-06) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
-| `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | new (uncommitted) |
+| `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | `a31d45b` (2026-12-06) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
 
 ### `src/types` (3 files)
@@ -288,10 +293,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**4** commits, newest first).
+> Complete git history (**5** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 5 | 2026-12-06 | `a31d45b` | 3 | feat(arcade): procedural Speed Arcade sprints, combo streaks & personal bests |
 | 4 | 2026-12-06 | `8b4c5d2` | 3 | feat(mock): section-locked multi-exam simulator across all 38 chapters |
 | 3 | 2026-12-06 | `87c9717` | 53 | feat: 29k unique MCQs across 38 chapters, 5x parametric SVGs, header focus widget & audit |
 | 2 | 2026-12-03 | `97fbd40` | 74 | feat: full RQE workbench (R:14, Q:14, E:10, 2900 MCQs, SVGs, Split-Pane, Simulator, PWA) |
