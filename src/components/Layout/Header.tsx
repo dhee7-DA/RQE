@@ -19,7 +19,11 @@ const TAB_LABELS: Record<ActiveViewTab, string> = {
   cheatsheets: 'Cheatsheets',
 };
 
-export const Header: React.FC = () => {
+interface HeaderProps {
+  onReturnHome?: () => void;
+}
+
+export const Header: React.FC<HeaderProps> = ({ onReturnHome }) => {
   const {
     activeTab,
     setActiveTab,
@@ -45,7 +49,8 @@ export const Header: React.FC = () => {
 
         <button
           type="button"
-          onClick={() => setActiveTab('overview')}
+          onClick={() => (onReturnHome ? onReturnHome() : setActiveTab('overview'))}
+          title="Back to Landing Page"
           className="flex items-center gap-2.5 min-w-0 text-left cursor-pointer group"
         >
           <div className="w-8 h-8 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] font-mono font-black text-xs flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">

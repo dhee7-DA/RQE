@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 18:39:12 (+05:30) |
+| **Last Log Sync** | 2026-12-06 18:50:28 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `ff0a693` (2026-12-06T17:54:11+05:30) |
-| **Total Commits** | 7 |
-| **Total Files Indexed** | 100 (100 tracked, 0 new untracked) |
-| **Working Tree** | 7 pending change(s) |
+| **Branch / HEAD** | `main` @ `f647579` (2026-12-06T18:39:40+05:30) |
+| **Total Commits** | 8 |
+| **Total Files Indexed** | 101 (100 tracked, 1 new untracked) |
+| **Working Tree** | 4 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 18:50:28 (+05:30)] Added dedicated LandingPageView with interactive SVG preview, 3 Pillars, 7 Exam Tracks & 6 Studio modules (DONE)
+- **Details:** Created LandingPageView.tsx, wired App.tsx & Header.tsx, updated smoke_check.py; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (4):** `M scripts/smoke_check.py`, `M src/App.tsx`, `M src/components/Layout/Header.tsx`, `?? src/components/Views/LandingPageView.tsx`
+- **Git HEAD:** `main` @ `f647579`
 
 ### [2026-12-06 18:39:12 (+05:30)] Modernize SubjectWorkbench: Sticky frosted chapter bar, pillar summary strip & clickable question-type pills (DONE)
 - **Details:** Updated SubjectWorkbench.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -119,7 +124,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **100** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **101** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -131,7 +136,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 31.1 KB | 318 | `ff0a693` (2026-12-06) |
+| `PROJECT_LOG.md` | 31.6 KB | 323 | `f647579` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -208,15 +213,15 @@
 | `scripts/generate_quant_packs.cjs` | 31.6 KB | 960 | `87c9717` (2026-12-06) |
 | `scripts/generate_reasoning_packs.cjs` | 36.2 KB | 999 | `87c9717` (2026-12-06) |
 | `scripts/generate_syllogisms_pack.cjs` | 13.7 KB | 329 | `87c9717` (2026-12-06) |
-| `scripts/smoke_check.py` | 2.4 KB | — | `97fbd40` (2026-12-03) |
+| `scripts/smoke_check.py` | 2.6 KB | — | `97fbd40` (2026-12-03) |
 | `scripts/updateProjectLog.cjs` | 10.2 KB | 345 | `c44697c` (2026-12-03) |
 
 ### `src` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 2.7 KB | 84 | `97fbd40` (2026-12-03) |
-| `src/index.css` | 25.3 KB | 920 | `c44697c` (2026-12-03) |
+| `src/App.tsx` | 3.3 KB | 102 | `f647579` (2026-12-06) |
+| `src/index.css` | 25.3 KB | 920 | `f647579` (2026-12-06) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Common` (3 files)
@@ -231,9 +236,9 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Layout/Header.tsx` | 6.1 KB | 137 | `87c9717` (2026-12-06) |
+| `src/components/Layout/Header.tsx` | 6.2 KB | 142 | `f647579` (2026-12-06) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 2.9 KB | 72 | `87c9717` (2026-12-06) |
-| `src/components/Layout/Sidebar.tsx` | 7.5 KB | 204 | `97fbd40` (2026-12-03) |
+| `src/components/Layout/Sidebar.tsx` | 7.5 KB | 204 | `f647579` (2026-12-06) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
 ### `src/components/VectorDiagrams` (3 files)
@@ -244,21 +249,22 @@
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 18.1 KB | 286 | `87c9717` (2026-12-06) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
 
-### `src/components/Views` (11 files)
+### `src/components/Views` (12 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Views/CheatsheetsView.tsx` | 15.0 KB | 296 | `ff0a693` (2026-12-06) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 15.9 KB | 347 | `0d0546e` (2026-12-06) |
+| `src/components/Views/LandingPageView.tsx` | 20.4 KB | 444 | new (uncommitted) |
 | `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
 | `src/components/Views/MockSimulatorView.tsx` | 35.9 KB | 826 | `8b4c5d2` (2026-12-06) |
-| `src/components/Views/OverviewView.tsx` | 12.2 KB | 297 | `87c9717` (2026-12-06) |
+| `src/components/Views/OverviewView.tsx` | 12.2 KB | 297 | `f647579` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.0 KB | 473 | `a31d45b` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.1 KB | 385 | `ff0a693` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 40.6 KB | 893 | `87c9717` (2026-12-06) |
+| `src/components/Views/SubjectWorkbench.tsx` | 40.6 KB | 893 | `f647579` (2026-12-06) |
 
 ### `src/context` (1 file)
 
@@ -308,10 +314,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**7** commits, newest first).
+> Complete git history (**8** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 8 | 2026-12-06 | `f647579` | 7 | ui(modernize): glass header command bar, sliding sidebar, bento overview & sticky workbench |
 | 7 | 2026-12-06 | `ff0a693` | 3 | feat(sets-sheets): Split-Pane timers & highlighter + Cheatsheets search, export & print |
 | 6 | 2026-12-06 | `0d0546e` | 4 | feat(srs-vault): Mistake Vault re-practice & notes + 5-Box SRS due queues |
 | 5 | 2026-12-06 | `a31d45b` | 3 | feat(arcade): procedural Speed Arcade sprints, combo streaks & personal bests |

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { AnimatePresence, motion, MotionConfig } from 'motion/react';
 import { ThemeProvider, useTheme } from './context/ThemeContext';
 import { Header } from './components/Layout/Header';
@@ -15,10 +15,13 @@ import { SpeedArcadeView } from './components/Views/SpeedArcadeView';
 import { FlashcardsView } from './components/Views/FlashcardsView';
 import { MistakeVaultView } from './components/Views/MistakeVaultView';
 import { CheatsheetsView } from './components/Views/CheatsheetsView';
+import { LandingPageView } from './components/Views/LandingPageView';
 import { viewTransitionVariants } from './lib/motionTokens';
+import type { ActiveViewTab } from './types/rqe';
 
 const WorkspaceShell: React.FC = () => {
-  const { activeTab } = useTheme();
+  const { activeTab, setActiveTab } = useTheme();
+  const [showLanding, setShowLanding] = useState(true);
 
   const renderView = () => {
     switch (activeTab) {
@@ -45,9 +48,24 @@ const WorkspaceShell: React.FC = () => {
     }
   };
 
+  if (showLanding) {
+    return (
+      <>
+        <LandingPageView
+          onEnterWorkbench={(tab?: ActiveViewTab) => {
+            if (tab) setActiveTab(tab);
+            setShowLanding(false);
+          }}
+        />
+        <ProgressVaultModal />
+        <SearchModal />
+      </>
+    );
+  }
+
   return (
     <div className="min-h-screen flex flex-col bg-[var(--bg-base)] workspace-ambient-bg text-[var(--text-primary)]">
-      <Header />
+      <Header onReturnHome={() => setShowLanding(true)} />
       <div className="flex flex-1 min-w-0">
         <Sidebar />
         <main className="flex-1 min-w-0 p-3 sm:p-6 lg:p-8 max-w-7xl mx-auto w-full">

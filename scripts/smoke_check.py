@@ -54,6 +54,10 @@ def main():
                 errors.append(f"[{vp_name}] Overview horizontal overflow: {overflow}px")
 
             if w >= 1024:
+                enter_btn = page.get_by_role("button", name="Enter Workbench").first
+                if enter_btn.count() > 0:
+                    enter_btn.click()
+                    page.wait_for_timeout(150)
                 for label in ROUTES:
                     btn = page.get_by_role("button", name=label).first
                     if btn.count() > 0:
