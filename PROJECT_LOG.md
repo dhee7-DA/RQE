@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 21:20:23 (+05:30) |
+| **Last Log Sync** | 2026-12-06 21:28:14 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `8aa4206` (2026-12-06T20:45:48+05:30) |
-| **Total Commits** | 14 |
-| **Total Files Indexed** | 114 (113 tracked, 1 new untracked) |
-| **Working Tree** | 6 pending change(s) |
+| **Branch / HEAD** | `main` @ `bd9b325` (2026-12-06T21:20:42+05:30) |
+| **Total Commits** | 15 |
+| **Total Files Indexed** | 117 (114 tracked, 3 new untracked) |
+| **Working Tree** | 4 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 21:28:14 (+05:30)] Added Simple Explanations & 258 Easy Worked Examples across all 86 Quant (42) & Reasoning (44) Question Types (DONE)
+- **Details:** Created simpleExplanationsQuant.ts, simpleExplanationsReasoning.ts, simpleExplanations.ts; integrated into SubjectWorkbench.tsx; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (4):** `M src/components/Views/SubjectWorkbench.tsx`, `?? src/data/simpleExplanations.ts`, `?? src/data/simpleExplanationsQuant.ts`, `?? src/data/simpleExplanationsReasoning.ts`
+- **Git HEAD:** `main` @ `bd9b325`
 
 ### [2026-12-06 21:20:23 (+05:30)] Inspiration-Driven UI Magic: RQE Competency Radar SVG, Mock Zen Focus Mode, Skill-Tree Path View, Confetti Burst & Exam Ticker (DONE)
 - **Details:** Added CompetencyRadarSVG.tsx; upgraded CelebrationPopup.tsx, OverviewView.tsx, MockSimulatorView.tsx, SubjectWorkbench.tsx, LandingPageView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -154,7 +159,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **114** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **117** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -166,7 +171,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 37.5 KB | 372 | `8aa4206` (2026-12-06) |
+| `PROJECT_LOG.md` | 38.4 KB | 379 | `bd9b325` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -261,8 +266,8 @@
 | `src/components/Common/ActivitySparkline.tsx` | 2.9 KB | 68 | `4e1e757` (2026-12-06) |
 | `src/components/Common/AnimatedTelemetry.tsx` | 2.2 KB | 78 | `26ecce5` (2026-12-06) |
 | `src/components/Common/BackToTopButton.tsx` | 1.4 KB | 37 | `26ecce5` (2026-12-06) |
-| `src/components/Common/CelebrationPopup.tsx` | 3.1 KB | 79 | `8aa4206` (2026-12-06) |
-| `src/components/Common/CompetencyRadarSVG.tsx` | 3.7 KB | 106 | new (uncommitted) |
+| `src/components/Common/CelebrationPopup.tsx` | 3.1 KB | 79 | `bd9b325` (2026-12-06) |
+| `src/components/Common/CompetencyRadarSVG.tsx` | 3.7 KB | 106 | `bd9b325` (2026-12-06) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 8.6 KB | 236 | `1e2c247` (2026-12-06) |
 | `src/components/Common/ProgressVaultModal.tsx` | 6.8 KB | 152 | `c44697c` (2026-12-03) |
@@ -297,15 +302,15 @@
 | `src/components/Views/CheatsheetsView.tsx` | 15.1 KB | 298 | `3d2c1a7` (2026-12-06) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 16.1 KB | 351 | `8aa4206` (2026-12-06) |
-| `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `1e2c247` (2026-12-06) |
+| `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
 | `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
-| `src/components/Views/MockSimulatorView.tsx` | 38.0 KB | 872 | `3d2c1a7` (2026-12-06) |
-| `src/components/Views/OverviewView.tsx` | 13.5 KB | 322 | `4e1e757` (2026-12-06) |
+| `src/components/Views/MockSimulatorView.tsx` | 38.0 KB | 872 | `bd9b325` (2026-12-06) |
+| `src/components/Views/OverviewView.tsx` | 13.5 KB | 322 | `bd9b325` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 45.7 KB | 988 | `8aa4206` (2026-12-06) |
+| `src/components/Views/SubjectWorkbench.tsx` | 49.8 KB | 1065 | `bd9b325` (2026-12-06) |
 
 ### `src/context` (1 file)
 
@@ -313,7 +318,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/context/ThemeContext.tsx` | 4.0 KB | 157 | `c44697c` (2026-12-03) |
 
-### `src/data` (6 files)
+### `src/data` (9 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -322,6 +327,9 @@
 | `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningChaptersFull.ts` | 69.7 KB | 1766 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningTopics.ts` | 23.9 KB | 520 | `97fbd40` (2026-12-03) |
+| `src/data/simpleExplanations.ts` | 489 B | 14 | new (uncommitted) |
+| `src/data/simpleExplanationsQuant.ts` | 48.6 KB | 1221 | new (uncommitted) |
+| `src/data/simpleExplanationsReasoning.ts` | 51.2 KB | 1249 | new (uncommitted) |
 | `src/data/splitPaneSets.ts` | 17.5 KB | 402 | `97fbd40` (2026-12-03) |
 
 ### `src/lib` (1 file)
@@ -357,10 +365,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**14** commits, newest first).
+> Complete git history (**15** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 15 | 2026-12-06 | `bd9b325` | 7 | ui(magic): CompetencyRadarSVG, Mock Zen Mode, Skill-Tree Path View, Confetti Burst & Exam Ticker |
 | 14 | 2026-12-06 | `8aa4206` | 9 | ui(celebrations): cute spring XP/combo pop-ups & bouncy toast progress bars |
 | 13 | 2026-12-06 | `4e1e757` | 6 | ui(studio): Pomodoro focus timer, ShortcutsModal (? key) & ActivitySparkline |
 | 12 | 2026-12-06 | `1e2c247` | 7 | ui(studio): exam calculator & scratchpad drawer, MCQ skeletons & landing highlights |

@@ -26,6 +26,7 @@ import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
 import { showToast } from '../../services/toastService';
 import { triggerCelebration } from '../../services/celebrationService';
+import { getSimpleGuide } from '../../data/simpleExplanations';
 import { drawerRevealVariants, EDITORIAL_SPRING } from '../../lib/motionTokens';
 
 interface SubjectWorkbenchProps {
@@ -344,6 +345,82 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
               </div>
             </div>
           </div>
+
+          {/* Plain-English Intuition & Easy Warm-Up Examples */}
+          {(() => {
+            const simple = getSimpleGuide(activeType.id);
+            if (!simple) return null;
+            return (
+              <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--accent)]/30 surface-specular space-y-5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <Sparkles className="w-4 h-4 text-[var(--accent)]" />
+                    <h3 className="text-base font-bold text-[var(--text-primary)]">
+                      Simple Explanation &amp; Easy Examples
+                    </h3>
+                  </div>
+                  <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+                    Zero-Jargon Intuition · 3 Easy Examples
+                  </span>
+                </div>
+
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+                  <div className="lg:col-span-6 p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                    <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+                      In Plain English
+                    </div>
+                    <p className="text-xs sm:text-sm text-[var(--text-primary)] leading-relaxed">
+                      {simple.plainEnglish}
+                    </p>
+                  </div>
+
+                  <div className="lg:col-span-6 p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                    <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+                      How to Solve Fast (Step-by-Step)
+                    </div>
+                    <ul className="space-y-1.5 text-xs text-[var(--text-secondary)]">
+                      {simple.quickSteps.map((step, sIdx) => (
+                        <li key={sIdx} className="flex items-start gap-2">
+                          <span className="font-mono font-bold text-[var(--accent)] shrink-0">
+                            {sIdx + 1}.
+                          </span>
+                          <span>{step}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                  {simple.easyExamples.map((ex, eIdx) => (
+                    <div
+                      key={ex.title}
+                      className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex flex-col justify-between gap-3"
+                    >
+                      <div className="space-y-2">
+                        <div className="flex items-center justify-between gap-2 text-[10px] font-mono">
+                          <span className="text-[var(--accent)] font-bold uppercase">
+                            Easy #{eIdx + 1} · {ex.title}
+                          </span>
+                        </div>
+                        <div className="text-xs font-bold text-[var(--text-primary)] leading-snug">
+                          {ex.question}
+                        </div>
+                        <ul className="space-y-1 text-[11px] font-mono text-[var(--text-secondary)] leading-relaxed">
+                          {ex.steps.map((st, idx) => (
+                            <li key={idx}>• {st}</li>
+                          ))}
+                        </ul>
+                      </div>
+                      <div className="pt-2 border-t border-[var(--border-subtle)] text-xs font-mono text-[var(--success-text)]">
+                        Answer: <strong>{ex.answer}</strong>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            );
+          })()}
 
           {/* Worked Examples */}
           <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4">
