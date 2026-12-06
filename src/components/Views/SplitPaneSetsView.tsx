@@ -1,5 +1,14 @@
-import React, { useState } from 'react';
-import { Columns2, CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import {
+  Columns2,
+  CheckCircle2,
+  XCircle,
+  RotateCcw,
+  Timer,
+  Highlighter,
+  ArrowRight,
+  Type,
+} from 'lucide-react';
 import { SPLIT_PANE_SETS } from '../../data/splitPaneSets';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
@@ -9,12 +18,42 @@ export const SplitPaneSetsView: React.FC = () => {
   const [kindFilter, setKindFilter] = useState<'all' | 'rc-passage' | 'di-chart' | 'dilr-puzzle'>('all');
   const [selectedSetId, setSelectedSetId] = useState(SPLIT_PANE_SETS[0].id);
   const [answers, setAnswers] = useState<Record<string, number>>({});
+  const [highlightedParas, setHighlightedParas] = useState<Record<string, boolean>>({});
+  const [textScale, setTextScale] = useState<'sm' | 'md' | 'lg'>('md');
+  const [setElapsedSec, setSetElapsedSec] = useState(0);
 
   const visibleSets =
     kindFilter === 'all' ? SPLIT_PANE_SETS : SPLIT_PANE_SETS.filter((s) => s.kind === kindFilter);
-  const activeSet = visibleSets.find((s) => s.id === selectedSetId) || visibleSets[0] || SPLIT_PANE_SETS[0];
+  const activeSet =
+    visibleSets.find((s) => s.id === selectedSetId) || visibleSets[0] || SPLIT_PANE_SETS[0];
 
-  const handleAnswer = (qId: string, optIdx: number, correctIdx: number, qText: string, opts: string[], exp: string) => {
+  const solvedCount = activeSet.questions.filter((q) => answers[q.id] !== undefined).length;
+  const correctCount = activeSet.questions.filter(
+    (q) => answers[q.id] === q.correctIndex
+  ).length;
+  const isSetComplete = solvedCount === activeSet.questions.length;
+
+  useEffect(() => {
+    if (isSetComplete) return;
+    const id = window.setInterval(() => {
+      setSetElapsedSec((s) => s + 1);
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [activeSet.id, isSetComplete]);
+
+  const selectSet = (id: string) => {
+    setSelectedSetId(id);
+    setSetElapsedSec(0);
+  };
+
+  const handleAnswer = (
+    qId: string,
+    optIdx: number,
+    correctIdx: number,
+    qText: string,
+    opts: string[],
+    exp: string
+  ) => {
     if (answers[qId] !== undefined) return;
     setAnswers((prev) => ({ ...prev, [qId]: optIdx }));
     const ok = optIdx === correctIdx;
@@ -39,15 +78,37 @@ export const SplitPaneSetsView: React.FC = () => {
       for (const q of activeSet.questions) delete next[q.id];
       return next;
     });
+    setSetElapsedSec(0);
   };
+
+  const toggleParaHighlight = (paraIdx: number) => {
+    const key = `${activeSet.id}-p${paraIdx}`;
+    setHighlightedParas((prev) => ({ ...prev, [key]: !prev[key] }));
+  };
+
+  const fmtTime = (s: number) => {
+    const m = Math.floor(s / 60);
+    const rem = s % 60;
+    return `${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
+  };
+
+  const activeSetIdx = visibleSets.findIndex((s) => s.id === activeSet.id);
+  const nextSet = visibleSets[(activeSetIdx + 1) % visibleSets.length];
 
   const maxBar = activeSet.chartBars
     ? Math.max(...activeSet.chartBars.map((b) => b.value), 1)
     : 1;
 
+  const textSizeCls =
+    textScale === 'sm'
+      ? 'text-xs'
+      : textScale === 'lg'
+      ? 'text-sm sm:text-base'
+      : 'text-xs sm:text-sm';
+
   return (
     <div className="space-y-6">
-      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid space-y-4">
+      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
@@ -58,23 +119,31 @@ export const SplitPaneSetsView: React.FC = () => {
               RC Passages, DI Charts &amp; DILR Sets
             </h1>
           </div>
-          <button
-            type="button"
-            onClick={resetSet}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
-          >
-            <RotateCcw className="w-3.5 h-3.5" /> Reset Set
-          </button>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono font-bold text-[var(--accent)] tabular-nums">
+              <Timer className="w-3.5 h-3.5" />
+              <span>{fmtTime(setElapsedSec)}</span>
+            </span>
+            <button
+              type="button"
+              onClick={resetSet}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer hover:border-[var(--border-strong)]"
+            >
+              <RotateCcw className="w-3.5 h-3.5" /> Reset Set
+            </button>
+          </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center justify-between gap-3">
           <SlidingSegmentedControl
             layoutGroupId="split-pane-kind"
             value={kindFilter}
             onChange={(k) => {
               setKindFilter(k);
-              const first = k === 'all' ? SPLIT_PANE_SETS[0] : SPLIT_PANE_SETS.find((s) => s.kind === k);
-              if (first) setSelectedSetId(first.id);
+              const first =
+                k === 'all' ? SPLIT_PANE_SETS[0] : SPLIT_PANE_SETS.find((s) => s.kind === k);
+              if (first) selectSet(first.id);
             }}
             options={[
               { id: 'all', label: 'All Sets', count: SPLIT_PANE_SETS.length },
@@ -83,6 +152,25 @@ export const SplitPaneSetsView: React.FC = () => {
               { id: 'dilr-puzzle', label: 'DILR Puzzles' },
             ]}
           />
+
+          {/* Passage Reading Size */}
+          <div className="inline-flex items-center gap-1 p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+            <Type className="w-3.5 h-3.5 text-[var(--text-muted)] ml-1.5" />
+            {(['sm', 'md', 'lg'] as const).map((sz) => (
+              <button
+                key={sz}
+                type="button"
+                onClick={() => setTextScale(sz)}
+                className={`px-2 py-1 rounded-lg text-[11px] font-mono uppercase cursor-pointer ${
+                  textScale === sz
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold'
+                    : 'text-[var(--text-secondary)]'
+                }`}
+              >
+                {sz}
+              </button>
+            ))}
+          </div>
         </div>
 
         <div className="flex flex-wrap gap-2">
@@ -93,7 +181,7 @@ export const SplitPaneSetsView: React.FC = () => {
               <button
                 key={s.id}
                 type="button"
-                onClick={() => setSelectedSetId(s.id)}
+                onClick={() => selectSet(s.id)}
                 className={`px-3 py-2 rounded-xl border text-left text-xs transition-all cursor-pointer ${
                   active
                     ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
@@ -124,10 +212,29 @@ export const SplitPaneSetsView: React.FC = () => {
           </div>
 
           {activeSet.paragraphs && (
-            <div className="space-y-3 text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed font-editorial">
-              {activeSet.paragraphs.map((p, idx) => (
-                <p key={idx}>{p}</p>
-              ))}
+            <div className="space-y-2.5">
+              <div className="inline-flex items-center gap-1 text-[10px] font-mono text-[var(--text-muted)]">
+                <Highlighter className="w-3 h-3" />
+                <span>Click any paragraph to highlight key lines</span>
+              </div>
+              <div className={`space-y-3 ${textSizeCls} text-[var(--text-secondary)] leading-relaxed font-editorial`}>
+                {activeSet.paragraphs.map((p, idx) => {
+                  const isHl = !!highlightedParas[`${activeSet.id}-p${idx}`];
+                  return (
+                    <p
+                      key={idx}
+                      onClick={() => toggleParaHighlight(idx)}
+                      className={`p-2.5 rounded-xl transition-colors cursor-pointer ${
+                        isHl
+                          ? 'bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--text-primary)]'
+                          : 'hover:bg-[var(--bg-base)]'
+                      }`}
+                    >
+                      {p}
+                    </p>
+                  );
+                })}
+              </div>
             </div>
           )}
 
@@ -197,6 +304,24 @@ export const SplitPaneSetsView: React.FC = () => {
 
         {/* Right Linked Questions */}
         <div className="lg:col-span-6 space-y-4">
+          {isSetComplete && (
+            <div className="p-4 rounded-2xl bg-[var(--success-bg)] border border-[var(--success-border)] flex flex-wrap items-center justify-between gap-3">
+              <div className="text-xs font-mono font-bold text-[var(--success-text)]">
+                Set Complete: {correctCount}/{activeSet.questions.length} correct in {fmtTime(setElapsedSec)}
+              </div>
+              {nextSet && nextSet.id !== activeSet.id && (
+                <button
+                  type="button"
+                  onClick={() => selectSet(nextSet.id)}
+                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer"
+                >
+                  <span>Next Set</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
+          )}
+
           {activeSet.questions.map((q, qIdx) => {
             const chosen = answers[q.id];
             const isAnswered = chosen !== undefined;
@@ -228,7 +353,9 @@ export const SplitPaneSetsView: React.FC = () => {
                         key={optIdx}
                         type="button"
                         disabled={isAnswered}
-                        onClick={() => handleAnswer(q.id, optIdx, q.correctIndex, q.question, q.options, q.explanation)}
+                        onClick={() =>
+                          handleAnswer(q.id, optIdx, q.correctIndex, q.question, q.options, q.explanation)
+                        }
                         className={`w-full text-left px-3.5 py-2.5 rounded-xl border text-xs flex items-center justify-between gap-2 ${
                           !isAnswered ? 'cursor-pointer' : 'cursor-default'
                         } ${cls}`}

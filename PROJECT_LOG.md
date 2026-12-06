@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 17:47:55 (+05:30) |
+| **Last Log Sync** | 2026-12-06 17:53:59 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `a31d45b` (2026-12-06T17:44:42+05:30) |
-| **Total Commits** | 5 |
+| **Branch / HEAD** | `main` @ `0d0546e` (2026-12-06T17:50:30+05:30) |
+| **Total Commits** | 6 |
 | **Total Files Indexed** | 100 (100 tracked, 0 new untracked) |
-| **Working Tree** | 3 pending change(s) |
+| **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 17:53:59 (+05:30)] Step 5: Split-Pane Sets Timers, Highlighter & Font Sizing + Cheatsheets Search, Markdown Export & Print (DONE)
+- **Details:** Upgraded SplitPaneSetsView.tsx and CheatsheetsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (2):** `M src/components/Views/CheatsheetsView.tsx`, `M src/components/Views/SplitPaneSetsView.tsx`
+- **Git HEAD:** `main` @ `0d0546e`
 
 ### [2026-12-06 17:47:55 (+05:30)] Step 4: Mistake Vault Re-Practice & Notes + 5-Box Leitner SRS Due Queues & Mastery Bar (DONE)
 - **Details:** Upgraded mistakeVaultService.ts, MistakeVaultView.tsx, and FlashcardsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -116,7 +121,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 29.2 KB | 300 | `a31d45b` (2026-12-06) |
+| `PROJECT_LOG.md` | 29.9 KB | 306 | `0d0546e` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -233,16 +238,16 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 9.5 KB | 172 | `97fbd40` (2026-12-03) |
+| `src/components/Views/CheatsheetsView.tsx` | 15.0 KB | 296 | `97fbd40` (2026-12-03) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
-| `src/components/Views/FlashcardsView.tsx` | 15.9 KB | 347 | `97fbd40` (2026-12-03) |
-| `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `97fbd40` (2026-12-03) |
+| `src/components/Views/FlashcardsView.tsx` | 15.9 KB | 347 | `0d0546e` (2026-12-06) |
+| `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
 | `src/components/Views/MockSimulatorView.tsx` | 35.9 KB | 826 | `8b4c5d2` (2026-12-06) |
 | `src/components/Views/OverviewView.tsx` | 11.5 KB | 241 | `87c9717` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.0 KB | 473 | `a31d45b` (2026-12-06) |
-| `src/components/Views/SplitPaneSetsView.tsx` | 11.4 KB | 258 | `97fbd40` (2026-12-03) |
+| `src/components/Views/SplitPaneSetsView.tsx` | 16.1 KB | 385 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SubjectWorkbench.tsx` | 38.2 KB | 857 | `87c9717` (2026-12-06) |
 
 ### `src/context` (1 file)
@@ -272,7 +277,7 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `97fbd40` (2026-12-03) |
+| `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `0d0546e` (2026-12-06) |
 | `src/services/mockEngine.ts` | 5.7 KB | 157 | `8b4c5d2` (2026-12-06) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
 | `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | `a31d45b` (2026-12-06) |
@@ -293,10 +298,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**5** commits, newest first).
+> Complete git history (**6** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 6 | 2026-12-06 | `0d0546e` | 4 | feat(srs-vault): Mistake Vault re-practice & notes + 5-Box SRS due queues |
 | 5 | 2026-12-06 | `a31d45b` | 3 | feat(arcade): procedural Speed Arcade sprints, combo streaks & personal bests |
 | 4 | 2026-12-06 | `8b4c5d2` | 3 | feat(mock): section-locked multi-exam simulator across all 38 chapters |
 | 3 | 2026-12-06 | `87c9717` | 53 | feat: 29k unique MCQs across 38 chapters, 5x parametric SVGs, header focus widget & audit |
