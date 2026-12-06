@@ -22,7 +22,7 @@ import { SlidingSegmentedControl, EditorialHoverCard } from '../Common/Editorial
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
-import { drawerRevealVariants } from '../../lib/motionTokens';
+import { drawerRevealVariants, EDITORIAL_SPRING } from '../../lib/motionTokens';
 
 interface SubjectWorkbenchProps {
   pillarLabel: string;
@@ -51,6 +51,8 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
   const [packError, setPackError] = useState<string | null>(null);
 
   const [currentIdx, setCurrentIdx] = useState<number>(0);
+  const [difficultyFilter, setDifficultyFilter] = useState<'All' | 'Easy' | 'Moderate' | 'Hard'>('All');
+  const [batchIdx, setBatchIdx] = useState<number>(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const practiceRef = useRef<HTMLDivElement>(null);
 
@@ -75,6 +77,8 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
   const handleOpenChapter = (ch: ChapterMeta) => {
     setSelectedChapterId(ch.id);
     setActiveTypeId(ch.types[0]?.id || '');
+    setDifficultyFilter('All');
+    setBatchIdx(0);
     setCurrentIdx(0);
     setPackError(null);
     if (!packs[ch.id]) {
@@ -100,14 +104,27 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
     return selectedChapter.types.find((t) => t.id === activeTypeId) || selectedChapter.types[0] || null;
   }, [selectedChapter, activeTypeId]);
 
-  const typeMcqs: CurriculumMCQ[] = useMemo(() => {
+  const allTypeMcqs: CurriculumMCQ[] = useMemo(() => {
     if (!selectedChapter || !activeType) return [];
     const pack = packs[selectedChapter.id];
     if (!pack) return [];
     return pack.mcqs.filter((m) => m.typeId === activeType.id);
   }, [packs, selectedChapter, activeType]);
 
-  const currentMcq = typeMcqs[currentIdx];
+  const filteredTypeMcqs: CurriculumMCQ[] = useMemo(() => {
+    if (difficultyFilter === 'All') return allTypeMcqs;
+    return allTypeMcqs.filter((m) => m.difficulty === difficultyFilter);
+  }, [allTypeMcqs, difficultyFilter]);
+
+  const BATCH_SIZE = 25;
+  const totalBatches = Math.max(1, Math.ceil(filteredTypeMcqs.length / BATCH_SIZE));
+  const safeBatchIdx = Math.min(batchIdx, totalBatches - 1);
+  const typeMcqs = useMemo(
+    () => filteredTypeMcqs.slice(safeBatchIdx * BATCH_SIZE, (safeBatchIdx + 1) * BATCH_SIZE),
+    [filteredTypeMcqs, safeBatchIdx]
+  );
+
+  const currentMcq = typeMcqs[currentIdx] || typeMcqs[0];
 
   useEffect(() => {
     if (!selectedChapter || typeMcqs.length === 0) return;
@@ -165,9 +182,13 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
   // DEEP-DIVE CHAPTER VIEW
   // =========================================================================
   if (selectedChapter && activeType) {
-    const typeAnsweredCount = typeMcqs.filter((m) => answers[m.id] !== undefined).length;
-    const typeCorrectCount = typeMcqs.filter((m) => answers[m.id] === m.correctIndex).length;
-    const progressPct = typeMcqs.length > 0 ? Math.round((typeAnsweredCount / typeMcqs.length) * 100) : 0;
+    const typeAnsweredCount = filteredTypeMcqs.filter((m) => answers[m.id] !== undefined).length;
+    const typeCorrectCount = filteredTypeMcqs.filter((m) => answers[m.id] === m.correctIndex).length;
+    const progressPct =
+      filteredTypeMcqs.length > 0 ? Math.round((typeAnsweredCount / filteredTypeMcqs.length) * 100) : 0;
+    const easyCount = allTypeMcqs.filter((m) => m.difficulty === 'Easy').length;
+    const modCount = allTypeMcqs.filter((m) => m.difficulty === 'Moderate').length;
+    const hardCount = allTypeMcqs.filter((m) => m.difficulty === 'Hard').length;
 
     return (
       <div className="space-y-6">
@@ -194,7 +215,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
         <div className="p-5 sm:p-7 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
-              Chapter {String(selectedChapter.number).padStart(2, '0')} · {selectedChapter.types.length} Question Types · {selectedChapter.types.length * 25} MCQs
+              Chapter {String(selectedChapter.number).padStart(2, '0')} · {selectedChapter.types.length} Question Types · {selectedChapter.types.length * 250} MCQs
             </span>
             <span className="text-xs font-mono text-[var(--text-muted)]">
               CAT · CLAT · CUET · IBPS · SSC · CSAT · Judiciary
@@ -218,6 +239,8 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                 type="button"
                 onClick={() => {
                   setActiveTypeId(t.id);
+                  setDifficultyFilter('All');
+                  setBatchIdx(0);
                   setCurrentIdx(0);
                 }}
                 className={`p-3.5 rounded-2xl text-left border transition-all btn-tactile cursor-pointer ${
@@ -226,7 +249,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                     : 'bg-[var(--bg-surface)] text-[var(--text-secondary)] border-[var(--border-subtle)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
                 }`}
               >
-                <div className="text-[10px] font-mono opacity-80">Type {t.number} · {t.mcqCount} MCQs</div>
+                <div className="text-[10px] font-mono opacity-80">Type {t.number} · {t.mcqCount * 10} MCQs</div>
                 <div className="text-xs font-bold mt-1 leading-snug">{t.title}</div>
               </button>
             );
@@ -413,7 +436,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                 Type {activeType.number} Practice Bank
               </div>
               <h3 className="text-lg font-bold text-[var(--text-primary)]">
-                25 Exam-Grade MCQs
+                {allTypeMcqs.length} Exam-Grade MCQs
               </h3>
             </div>
 
@@ -431,6 +454,47 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                 <span>Reset</span>
               </button>
             </div>
+          </div>
+
+          {/* Difficulty Filter + 25-MCQ Batch Selector */}
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <SlidingSegmentedControl
+              layoutGroupId={`diff-filter-${activeType.id}`}
+              value={difficultyFilter}
+              onChange={(d) => {
+                setDifficultyFilter(d);
+                setBatchIdx(0);
+                setCurrentIdx(0);
+              }}
+              options={[
+                { id: 'All', label: 'All', count: allTypeMcqs.length },
+                { id: 'Easy', label: 'Easy', count: easyCount },
+                { id: 'Moderate', label: 'Medium', count: modCount },
+                { id: 'Hard', label: 'Hard', count: hardCount },
+              ]}
+            />
+
+            {totalBatches > 1 && (
+              <div className="flex flex-wrap items-center gap-1.5">
+                {Array.from({ length: totalBatches }, (_, bIdx) => (
+                  <button
+                    key={bIdx}
+                    type="button"
+                    onClick={() => {
+                      setBatchIdx(bIdx);
+                      setCurrentIdx(0);
+                    }}
+                    className={`px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold border cursor-pointer ${
+                      bIdx === safeBatchIdx
+                        ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]'
+                        : 'bg-[var(--bg-base)] text-[var(--text-muted)] border-[var(--border-subtle)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    B{bIdx + 1} ({bIdx * BATCH_SIZE + 1}–{Math.min((bIdx + 1) * BATCH_SIZE, filteredTypeMcqs.length)})
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
           <div className="w-full h-1.5 rounded-full bg-[var(--bg-base)] overflow-hidden border border-[var(--border-subtle)]">
@@ -482,7 +546,15 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
           )}
 
           {currentMcq && (
-            <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-4">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={currentMcq.id}
+                variants={drawerRevealVariants}
+                initial="initial"
+                animate="animate"
+                exit="exit"
+                className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-4"
+              >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs font-mono font-bold text-[var(--accent)]">
                   Question {currentIdx + 1} of {typeMcqs.length}
@@ -537,21 +609,24 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   }
 
                   return (
-                    <button
+                    <motion.button
                       key={optIdx}
                       type="button"
                       disabled={isAnswered}
+                      whileHover={!isAnswered ? { x: 2 } : undefined}
+                      whileTap={!isAnswered ? { scale: 0.99 } : undefined}
+                      transition={EDITORIAL_SPRING}
                       onClick={() => handleSelectOption(currentMcq, optIdx)}
-                      className={`w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm flex items-center justify-between gap-3 transition-all ${
-                        !isAnswered ? 'cursor-pointer btn-tactile' : 'cursor-default'
-                      } ${style}`}
+                      className={`w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm flex items-center justify-between gap-3 transition-colors ${
+                        !isAnswered ? 'cursor-pointer' : 'cursor-default'
+                      } ${isAnswered && isSelected && !isRight ? 'animate-shake' : ''} ${style}`}
                     >
                       <span>{opt}</span>
                       {isAnswered && isRight && <CheckCircle2 className="w-4 h-4 shrink-0" />}
                       {isAnswered && isSelected && !isRight && (
                         <XCircle className="w-4 h-4 shrink-0" />
                       )}
-                    </button>
+                    </motion.button>
                   );
                 })}
               </div>
@@ -586,7 +661,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   type="button"
                   disabled={currentIdx === 0}
                   onClick={() => setCurrentIdx((i) => Math.max(0, i - 1))}
-                  className="px-3.5 py-2 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)] disabled:opacity-40 cursor-pointer"
+                  className="px-3.5 py-2 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)] disabled:opacity-40 cursor-pointer btn-tactile"
                 >
                   ← Previous
                 </button>
@@ -594,12 +669,13 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   type="button"
                   disabled={currentIdx >= typeMcqs.length - 1}
                   onClick={() => setCurrentIdx((i) => Math.min(typeMcqs.length - 1, i + 1))}
-                  className="px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold disabled:opacity-40 cursor-pointer"
+                  className="px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold disabled:opacity-40 cursor-pointer btn-tactile"
                 >
                   Next →
                 </button>
               </div>
-            </div>
+              </motion.div>
+            </AnimatePresence>
           )}
         </div>
       </div>
@@ -668,7 +744,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
         {filteredChapters.map((ch) => {
           const isOpen = !!expandedChapters[ch.id];
           const isSaved = bookmarkedTopics.includes(ch.id);
-          const totalMcqs = ch.types.length * 25;
+          const totalMcqs = ch.types.length * 250;
 
           return (
             <EditorialHoverCard
@@ -741,14 +817,16 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                 </div>
               </div>
 
-              <AnimatePresence>
+              <AnimatePresence initial={false}>
                 {isOpen && (
                   <motion.div
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    exit={{ opacity: 0 }}
-                    className="px-4 sm:px-5 pb-4 pt-2 border-t border-[var(--border-subtle)] space-y-2"
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: 'auto', opacity: 1 }}
+                    exit={{ height: 0, opacity: 0 }}
+                    transition={EDITORIAL_SPRING}
+                    className="overflow-hidden"
                   >
+                    <div className="px-4 sm:px-5 pb-4 pt-2 border-t border-[var(--border-subtle)] space-y-2">
                     <div className="text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)]">
                       All Possible Question Types Asked in Exams
                     </div>
@@ -764,6 +842,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                           <span>{qt}</span>
                         </div>
                       ))}
+                    </div>
                     </div>
                   </motion.div>
                 )}

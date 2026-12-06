@@ -7,8 +7,6 @@ import { getStudyActivitySnapshot } from '../../services/studyActivityService';
 import { getReadinessIndex } from '../../services/readinessService';
 import {
   EditorialHoverCard,
-  StudyTelemetryCard,
-  StreakMatrixCard,
   UpNextHeroQueue,
   type UpNextQueueItem,
 } from '../Common/EditorialMotionCards';
@@ -233,17 +231,9 @@ export const OverviewView: React.FC = () => {
         ))}
       </motion.section>
 
-      {/* Telemetry, Streak Matrix & Up Next Queue */}
-      <motion.section variants={staggerItemVariants} className="grid grid-cols-1 lg:grid-cols-12 gap-4">
-        <div className="lg:col-span-5">
-          <StudyTelemetryCard snapshot={snapshot} />
-        </div>
-        <div className="lg:col-span-3">
-          <StreakMatrixCard snapshot={snapshot} />
-        </div>
-        <div className="lg:col-span-4">
-          <UpNextHeroQueue items={queueItems} />
-        </div>
+      {/* Up Next Queue (Study Time & Streak moved to Header Focus Popover) */}
+      <motion.section variants={staggerItemVariants}>
+        <UpNextHeroQueue items={queueItems} />
       </motion.section>
     </motion.div>
   );

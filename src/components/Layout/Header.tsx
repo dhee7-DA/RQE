@@ -1,10 +1,10 @@
 import React from 'react';
-import { Menu, Search, Database, Flame, ChevronDown } from 'lucide-react';
+import { Menu, Search, Database, ChevronDown } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { ThemeSelector } from './ThemeSelector';
+import { HeaderFocusPopover } from './HeaderFocusPopover';
 import { EXAM_PROFILES } from '../../data/examProfiles';
 import type { ExamTrackId } from '../../types/rqe';
-import { getStudyActivitySnapshot } from '../../services/studyActivityService';
 
 export const Header: React.FC = () => {
   const {
@@ -14,8 +14,6 @@ export const Header: React.FC = () => {
     setSearchOpen,
     setVaultModalOpen,
   } = useTheme();
-
-  const snapshot = getStudyActivitySnapshot();
 
   return (
     <header className="sticky top-0 z-30 h-16 px-3 sm:px-6 border-b border-[var(--border-subtle)] bg-[var(--bg-base)]/85 backdrop-blur-xl flex items-center justify-between gap-2">
@@ -64,17 +62,8 @@ export const Header: React.FC = () => {
           <ChevronDown className="w-3.5 h-3.5 text-[var(--text-muted)] pointer-events-none absolute right-2 top-1/2 -translate-y-1/2" />
         </div>
 
-        {/* Clean Inline Telemetry (Zero-seeded) */}
-        <div className="hidden md:flex items-center gap-3 px-3 h-10 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono">
-          <span className="flex items-center gap-1 text-[var(--text-secondary)] tabular-nums">
-            <Flame className="w-3.5 h-3.5 text-[var(--accent)]" />
-            {snapshot.streakDays}d
-          </span>
-          <span className="text-[var(--border-strong)]">|</span>
-          <span className="text-[var(--text-primary)] font-bold tabular-nums">
-            {snapshot.xp} XP
-          </span>
-        </div>
+        {/* Hidden-by-default Study Time & Streak Popover Trigger */}
+        <HeaderFocusPopover />
 
         {/* Search Trigger */}
         <button

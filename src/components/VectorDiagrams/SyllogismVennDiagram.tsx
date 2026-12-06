@@ -17,7 +17,7 @@ export const SyllogismConceptSVG: React.FC<ConceptDiagramProps> = ({ typeId }) =
       </div>
 
       {typeId === 'syl-type-1' && (
-        <svg viewBox="0 0 420 190" className="w-full h-auto" role="img" aria-label="Nested All and No Barrier Venn Diagram">
+        <svg viewBox="0 0 420 185" className="w-full max-w-[420px] mx-auto h-auto" role="img" aria-label="Nested All and No Barrier Venn Diagram">
           {/* Outer C */}
           <g className="vector-node">
             <circle cx="115" cy="95" r="76" fill="var(--accent-subtle)" stroke="var(--border-strong)" strokeWidth="1.5" />
@@ -52,7 +52,7 @@ export const SyllogismConceptSVG: React.FC<ConceptDiagramProps> = ({ typeId }) =
       )}
 
       {typeId === 'syl-type-2' && (
-        <svg viewBox="0 0 420 190" className="w-full h-auto" role="img" aria-label="Either-Or Complementary Pair Venn Diagram">
+        <svg viewBox="0 0 420 185" className="w-full max-w-[420px] mx-auto h-auto" role="img" aria-label="Either-Or Complementary Pair Venn Diagram">
           {/* Diagram 1: Minimum Overlap (No A is C) */}
           <text x="105" y="18" textAnchor="middle" fill="var(--text-muted)" fontSize="10" fontFamily="var(--font-code)">Case 1: Minimum Overlap</text>
           <circle cx="58" cy="88" r="32" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.8" />
@@ -83,7 +83,7 @@ export const SyllogismConceptSVG: React.FC<ConceptDiagramProps> = ({ typeId }) =
       )}
 
       {typeId === 'syl-type-3' && (
-        <svg viewBox="0 0 420 190" className="w-full h-auto" role="img" aria-label="Possibility and One-Way Gate Diagram">
+        <svg viewBox="0 0 420 185" className="w-full max-w-[420px] mx-auto h-auto" role="img" aria-label="Possibility and One-Way Gate Diagram">
           {/* Large A */}
           <circle cx="135" cy="92" r="70" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.8" />
           <text x="92" y="48" fill="var(--text-primary)" fontSize="11" fontFamily="var(--font-code)" fontWeight="700">A</text>
@@ -112,7 +112,7 @@ export const SyllogismConceptSVG: React.FC<ConceptDiagramProps> = ({ typeId }) =
       )}
 
       {typeId === 'syl-type-4' && (
-        <svg viewBox="0 0 420 190" className="w-full h-auto" role="img" aria-label="Only a Few and Only Exclusive Lock Diagram">
+        <svg viewBox="0 0 420 185" className="w-full max-w-[420px] mx-auto h-auto" role="img" aria-label="Only a Few and Only Exclusive Lock Diagram">
           {/* Left: Only a Few */}
           <text x="105" y="18" textAnchor="middle" fill="var(--text-muted)" fontSize="10" fontFamily="var(--font-code)">Only a few A are B</text>
           <circle cx="80" cy="88" r="46" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.8" />
@@ -140,7 +140,7 @@ export const SyllogismConceptSVG: React.FC<ConceptDiagramProps> = ({ typeId }) =
       )}
 
       {typeId === 'syl-type-5' && (
-        <svg viewBox="0 0 420 190" className="w-full h-auto" role="img" aria-label="Reverse and Coded Syllogism Pipeline">
+        <svg viewBox="0 0 440 175" className="w-full max-w-[420px] mx-auto h-auto" role="img" aria-label="Reverse and Coded Syllogism Pipeline">
           <rect x="20" y="34" width="110" height="46" rx="10" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.6" />
           <text x="75" y="54" textAnchor="middle" fill="var(--accent)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">CONCLUSIONS</text>
           <text x="75" y="69" textAnchor="middle" fill="var(--text-muted)" fontSize="9.5" fontFamily="var(--font-code)">Check Pos / Neg</text>
@@ -160,12 +160,12 @@ export const SyllogismConceptSVG: React.FC<ConceptDiagramProps> = ({ typeId }) =
           <text x="358" y="69" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)">1 Final Venn</text>
 
           {/* Coded legend strip */}
-          <rect x="20" y="106" width="382" height="52" rx="12" fill="var(--bg-surface)" stroke="var(--border-subtle)" strokeWidth="1.2" />
-          <text x="211" y="126" textAnchor="middle" fill="var(--text-primary)" fontSize="10.5" fontFamily="var(--font-code)" fontWeight="700">
-            Coded Key: @ = All   |   # = Some   |   $ = No   |   % = Some Not
+          <rect x="20" y="106" width="400" height="52" rx="12" fill="var(--bg-surface)" stroke="var(--border-subtle)" strokeWidth="1.2" />
+          <text x="220" y="126" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">
+            Key: @ = All  |  # = Some  |  $ = No  |  % = Some Not
           </text>
-          <text x="211" y="145" textAnchor="middle" fill="var(--text-muted)" fontSize="9.5" fontFamily="var(--font-code)">
-            Decode symbols → plain English first, then draw the minimal Venn diagram
+          <text x="220" y="144" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Decode symbols to English first, then draw minimal Venn
           </text>
         </svg>
       )}

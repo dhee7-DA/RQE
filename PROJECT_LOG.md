@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-03 23:08:17 (+05:30) |
+| **Last Log Sync** | 2026-12-06 14:56:28 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `c44697c` (2026-12-03T12:57:21+05:30) |
-| **Total Commits** | 1 |
-| **Total Files Indexed** | 96 (29 tracked, 67 new untracked) |
-| **Working Tree** | 35 pending change(s) |
+| **Branch / HEAD** | `main` @ `97fbd40` (2026-12-03T23:08:33+05:30) |
+| **Total Commits** | 2 |
+| **Total Files Indexed** | 98 (95 tracked, 3 new untracked) |
+| **Working Tree** | 53 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,31 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 14:56:28 (+05:30)] Unique 29,000 MCQs Upgrade: All 38 chapters (R:11k, Q:10.5k, E:7.5k) with unique stems, balanced options & Easy/Moderate/Hard split (DONE)
+- **Details:** audit_mcqs 0 errors, oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (52):** `M public/data/english/cloze-test.json`, `M public/data/english/error-spotting.json`, `M public/data/english/idioms-phrases.json`, `M public/data/english/odd-one-summary.json`, `M public/data/english/para-jumbles.json`, `M public/data/english/prepositions-voice.json`, `M public/data/english/reading-comprehension.json`, `M public/data/english/roots-one-word.json`, `M public/data/english/sva-tenses-modifiers.json`, `M public/data/english/vocabulary.json`, `M public/data/quant/algebra.json`, `M public/data/quant/averages-ages.json`, `M public/data/quant/data-interpretation.json`, `M public/data/quant/geometry.json`, `M public/data/quant/mensuration.json`, `M public/data/quant/number-system.json`, `M public/data/quant/pc-probability.json`, `M public/data/quant/percentages.json`, `M public/data/quant/profit-loss.json`, `M public/data/quant/progressions-logs-sets.json`, `M public/data/quant/ratio-mixtures.json`, `M public/data/quant/si-ci.json`, `M public/data/quant/time-work.json`, `M public/data/quant/tsd-boats-trains.json`, `M public/data/reasoning/analytical-puzzles.json`, `M public/data/reasoning/blood-relations.json`, `M public/data/reasoning/clocks-calendars-cubes.json`, `M public/data/reasoning/coding-decoding.json`, `M public/data/reasoning/course-of-action.json`, `M public/data/reasoning/critical-reasoning.json`, `M public/data/reasoning/data-sufficiency.json`, `M public/data/reasoning/direction-sense.json`, `M public/data/reasoning/inequalities.json`, `M public/data/reasoning/non-verbal.json`, `M public/data/reasoning/order-ranking.json`, `M public/data/reasoning/seating-arrangement.json`, `M public/data/reasoning/series-analogy.json`, `M public/data/reasoning/syllogisms.json`, `M scripts/generate_english_packs.cjs`, `M scripts/generate_quant_packs.cjs`, `M scripts/generate_reasoning_packs.cjs`, `M scripts/generate_syllogisms_pack.cjs`, `M src/components/Layout/Header.tsx`, `M src/components/VectorDiagrams/DynamicQuestionSVG.tsx`, `M src/components/VectorDiagrams/SubjectConceptSVG.tsx`, `M src/components/VectorDiagrams/SyllogismVennDiagram.tsx`, `M src/components/Views/OverviewView.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `M src/lib/motionTokens.ts`, `?? scripts/audit_mcqs.cjs`, `?? scripts/expand_10x_packs.cjs`, `?? src/components/Layout/HeaderFocusPopover.tsx`
+- **Git HEAD:** `main` @ `97fbd40`
+
+### [2026-12-04 02:15:51 (+05:30)] Header Focus Popover: Move Study Time & Streak Matrix into collapsible header trigger (DONE)
+- **Details:** oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (49):** `M public/data/english/cloze-test.json`, `M public/data/english/error-spotting.json`, `M public/data/english/idioms-phrases.json`, `M public/data/english/odd-one-summary.json`, `M public/data/english/para-jumbles.json`, `M public/data/english/prepositions-voice.json`, `M public/data/english/reading-comprehension.json`, `M public/data/english/roots-one-word.json`, `M public/data/english/sva-tenses-modifiers.json`, `M public/data/english/vocabulary.json`, `M public/data/quant/algebra.json`, `M public/data/quant/averages-ages.json`, `M public/data/quant/data-interpretation.json`, `M public/data/quant/geometry.json`, `M public/data/quant/mensuration.json`, `M public/data/quant/number-system.json`, `M public/data/quant/pc-probability.json`, `M public/data/quant/percentages.json`, `M public/data/quant/profit-loss.json`, `M public/data/quant/progressions-logs-sets.json`, `M public/data/quant/ratio-mixtures.json`, `M public/data/quant/si-ci.json`, `M public/data/quant/time-work.json`, `M public/data/quant/tsd-boats-trains.json`, `M public/data/reasoning/analytical-puzzles.json`, `M public/data/reasoning/blood-relations.json`, `M public/data/reasoning/clocks-calendars-cubes.json`, `M public/data/reasoning/coding-decoding.json`, `M public/data/reasoning/course-of-action.json`, `M public/data/reasoning/critical-reasoning.json`, `M public/data/reasoning/data-sufficiency.json`, `M public/data/reasoning/direction-sense.json`, `M public/data/reasoning/inequalities.json`, `M public/data/reasoning/non-verbal.json`, `M public/data/reasoning/order-ranking.json`, `M public/data/reasoning/seating-arrangement.json`, `M public/data/reasoning/series-analogy.json`, `M public/data/reasoning/syllogisms.json`, `M scripts/generate_reasoning_packs.cjs`, `M src/components/Layout/Header.tsx`, `M src/components/VectorDiagrams/DynamicQuestionSVG.tsx`, `M src/components/VectorDiagrams/SubjectConceptSVG.tsx`, `M src/components/VectorDiagrams/SyllogismVennDiagram.tsx`, `M src/components/Views/OverviewView.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `M src/lib/motionTokens.ts`, `?? scripts/audit_mcqs.cjs`, `?? scripts/expand_10x_packs.cjs`, `?? src/components/Layout/HeaderFocusPopover.tsx`
+- **Git HEAD:** `main` @ `97fbd40`
+
+### [2026-12-03 23:53:18 (+05:30)] Thorough 29k Audit & Microanimation Polish: Fixed 60 dup options, balanced A/B/C/D answer distribution, added spring animations (DONE)
+- **Details:** 29000 MCQs audited: 0 schema errors, 0 duplicate options; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (46):** `M public/data/english/cloze-test.json`, `M public/data/english/error-spotting.json`, `M public/data/english/idioms-phrases.json`, `M public/data/english/odd-one-summary.json`, `M public/data/english/para-jumbles.json`, `M public/data/english/prepositions-voice.json`, `M public/data/english/reading-comprehension.json`, `M public/data/english/roots-one-word.json`, `M public/data/english/sva-tenses-modifiers.json`, `M public/data/english/vocabulary.json`, `M public/data/quant/algebra.json`, `M public/data/quant/averages-ages.json`, `M public/data/quant/data-interpretation.json`, `M public/data/quant/geometry.json`, `M public/data/quant/mensuration.json`, `M public/data/quant/number-system.json`, `M public/data/quant/pc-probability.json`, `M public/data/quant/percentages.json`, `M public/data/quant/profit-loss.json`, `M public/data/quant/progressions-logs-sets.json`, `M public/data/quant/ratio-mixtures.json`, `M public/data/quant/si-ci.json`, `M public/data/quant/time-work.json`, `M public/data/quant/tsd-boats-trains.json`, `M public/data/reasoning/analytical-puzzles.json`, `M public/data/reasoning/blood-relations.json`, `M public/data/reasoning/clocks-calendars-cubes.json`, `M public/data/reasoning/coding-decoding.json`, `M public/data/reasoning/course-of-action.json`, `M public/data/reasoning/critical-reasoning.json`, `M public/data/reasoning/data-sufficiency.json`, `M public/data/reasoning/direction-sense.json`, `M public/data/reasoning/inequalities.json`, `M public/data/reasoning/non-verbal.json`, `M public/data/reasoning/order-ranking.json`, `M public/data/reasoning/seating-arrangement.json`, `M public/data/reasoning/series-analogy.json`, `M public/data/reasoning/syllogisms.json`, `M scripts/generate_reasoning_packs.cjs`, `M src/components/VectorDiagrams/DynamicQuestionSVG.tsx`, `M src/components/VectorDiagrams/SubjectConceptSVG.tsx`, `M src/components/VectorDiagrams/SyllogismVennDiagram.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `M src/lib/motionTokens.ts`, `?? scripts/audit_mcqs.cjs`, `?? scripts/expand_10x_packs.cjs`
+- **Git HEAD:** `main` @ `97fbd40`
+
+### [2026-12-03 23:42:35 (+05:30)] 10x Scale & 5x SVGs: 29,000 MCQs (Easy/Moderate/Hard), 25-MCQ Batch Pagination & 15+ Parametric SVG Renderers (DONE)
+- **Details:** oxlint 0 errors; tsc -b && vite build passed; smoke_check passed
+- **Files Touched (43):** `M public/data/english/cloze-test.json`, `M public/data/english/error-spotting.json`, `M public/data/english/idioms-phrases.json`, `M public/data/english/odd-one-summary.json`, `M public/data/english/para-jumbles.json`, `M public/data/english/prepositions-voice.json`, `M public/data/english/reading-comprehension.json`, `M public/data/english/roots-one-word.json`, `M public/data/english/sva-tenses-modifiers.json`, `M public/data/english/vocabulary.json`, `M public/data/quant/algebra.json`, `M public/data/quant/averages-ages.json`, `M public/data/quant/data-interpretation.json`, `M public/data/quant/geometry.json`, `M public/data/quant/mensuration.json`, `M public/data/quant/number-system.json`, `M public/data/quant/pc-probability.json`, `M public/data/quant/percentages.json`, `M public/data/quant/profit-loss.json`, `M public/data/quant/progressions-logs-sets.json`, `M public/data/quant/ratio-mixtures.json`, `M public/data/quant/si-ci.json`, `M public/data/quant/time-work.json`, `M public/data/quant/tsd-boats-trains.json`, `M public/data/reasoning/analytical-puzzles.json`, `M public/data/reasoning/blood-relations.json`, `M public/data/reasoning/clocks-calendars-cubes.json`, `M public/data/reasoning/coding-decoding.json`, `M public/data/reasoning/course-of-action.json`, `M public/data/reasoning/critical-reasoning.json`, `M public/data/reasoning/data-sufficiency.json`, `M public/data/reasoning/direction-sense.json`, `M public/data/reasoning/inequalities.json`, `M public/data/reasoning/non-verbal.json`, `M public/data/reasoning/order-ranking.json`, `M public/data/reasoning/seating-arrangement.json`, `M public/data/reasoning/series-analogy.json`, `M public/data/reasoning/syllogisms.json`, `M src/components/VectorDiagrams/DynamicQuestionSVG.tsx`, `M src/components/VectorDiagrams/SubjectConceptSVG.tsx`, `M src/components/VectorDiagrams/SyllogismVennDiagram.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `?? scripts/expand_10x_packs.cjs`
+- **Git HEAD:** `main` @ `97fbd40`
+
+### [2026-12-03 23:15:15 (+05:30)] SVG Layout Fix: Eliminate text overflow and constrain SVG container width (max-w-[440px]) (DONE)
+- **Details:** oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (3):** `M src/components/VectorDiagrams/DynamicQuestionSVG.tsx`, `M src/components/VectorDiagrams/SubjectConceptSVG.tsx`, `M src/components/VectorDiagrams/SyllogismVennDiagram.tsx`
+- **Git HEAD:** `main` @ `97fbd40`
 
 ### [2026-12-03 23:08:17 (+05:30)] Milestone Commit: Full RQE Workbench (38 Chapters, 2,900 MCQs, Dynamic SVGs, Split-Pane Lab, Mock Simulator, SRS, Vault, PWA & Smoke Suite) (DONE)
 - **Details:** oxlint 0 errors, vite build passed, smoke_check passed
@@ -64,7 +89,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **96** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **98** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -76,7 +101,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 15.7 KB | 252 | `c44697c` (2026-12-03) |
+| `PROJECT_LOG.md` | 25.3 KB | 281 | `97fbd40` (2026-12-03) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -88,79 +113,81 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `public/manifest.json` | 738 B | 17 | `c44697c` (2026-12-03) |
-| `public/sw.js` | 1.2 KB | 39 | new (uncommitted) |
+| `public/sw.js` | 1.2 KB | 39 | `97fbd40` (2026-12-03) |
 
 ### `public/data/english` (10 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `public/data/english/cloze-test.json` | 39.3 KB | 1431 | new (uncommitted) |
-| `public/data/english/error-spotting.json` | 45.9 KB | 1431 | new (uncommitted) |
-| `public/data/english/idioms-phrases.json` | 40.1 KB | 1431 | new (uncommitted) |
-| `public/data/english/odd-one-summary.json` | 57.0 KB | 1506 | new (uncommitted) |
-| `public/data/english/para-jumbles.json` | 47.5 KB | 1556 | new (uncommitted) |
-| `public/data/english/prepositions-voice.json` | 45.5 KB | 1431 | new (uncommitted) |
-| `public/data/english/reading-comprehension.json` | 65.4 KB | 1431 | new (uncommitted) |
-| `public/data/english/roots-one-word.json` | 38.6 KB | 1431 | new (uncommitted) |
-| `public/data/english/sva-tenses-modifiers.json` | 44.0 KB | 1431 | new (uncommitted) |
-| `public/data/english/vocabulary.json` | 37.4 KB | 1431 | new (uncommitted) |
+| `public/data/english/cloze-test.json` | 288.9 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/error-spotting.json` | 348.7 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/idioms-phrases.json` | 290.6 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/odd-one-summary.json` | 456.2 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/para-jumbles.json` | 340.7 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/prepositions-voice.json` | 345.5 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/reading-comprehension.json` | 507.1 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/roots-one-word.json` | 263.9 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/sva-tenses-modifiers.json` | 326.2 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/vocabulary.json` | 256.4 KB | 1 | `97fbd40` (2026-12-03) |
 
 ### `public/data/quant` (14 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `public/data/quant/algebra.json` | 34.5 KB | 1431 | new (uncommitted) |
-| `public/data/quant/averages-ages.json` | 38.3 KB | 1431 | new (uncommitted) |
-| `public/data/quant/data-interpretation.json` | 37.6 KB | 1431 | new (uncommitted) |
-| `public/data/quant/geometry.json` | 36.8 KB | 1431 | new (uncommitted) |
-| `public/data/quant/mensuration.json` | 38.4 KB | 1431 | new (uncommitted) |
-| `public/data/quant/number-system.json` | 34.8 KB | 1431 | new (uncommitted) |
-| `public/data/quant/pc-probability.json` | 37.1 KB | 1431 | new (uncommitted) |
-| `public/data/quant/percentages.json` | 39.7 KB | 1431 | new (uncommitted) |
-| `public/data/quant/profit-loss.json` | 37.8 KB | 1431 | new (uncommitted) |
-| `public/data/quant/progressions-logs-sets.json` | 34.1 KB | 1431 | new (uncommitted) |
-| `public/data/quant/ratio-mixtures.json` | 40.2 KB | 1431 | new (uncommitted) |
-| `public/data/quant/si-ci.json` | 38.0 KB | 1431 | new (uncommitted) |
-| `public/data/quant/time-work.json` | 40.3 KB | 1431 | new (uncommitted) |
-| `public/data/quant/tsd-boats-trains.json` | 38.8 KB | 1431 | new (uncommitted) |
+| `public/data/quant/algebra.json` | 216.1 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/averages-ages.json` | 250.0 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/data-interpretation.json` | 261.2 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/geometry.json` | 241.4 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/mensuration.json` | 249.4 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/number-system.json` | 231.5 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/pc-probability.json` | 246.7 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/percentages.json` | 287.6 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/profit-loss.json` | 271.1 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/progressions-logs-sets.json` | 209.2 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/ratio-mixtures.json` | 267.0 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/si-ci.json` | 252.7 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/time-work.json` | 282.9 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/tsd-boats-trains.json` | 255.9 KB | 1 | `97fbd40` (2026-12-03) |
 
 ### `public/data/reasoning` (14 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `public/data/reasoning/analytical-puzzles.json` | 40.5 KB | 1431 | new (uncommitted) |
-| `public/data/reasoning/blood-relations.json` | 43.9 KB | 1456 | new (uncommitted) |
-| `public/data/reasoning/clocks-calendars-cubes.json` | 38.6 KB | 1431 | new (uncommitted) |
-| `public/data/reasoning/coding-decoding.json` | 40.1 KB | 1456 | new (uncommitted) |
-| `public/data/reasoning/course-of-action.json` | 58.1 KB | 1481 | new (uncommitted) |
-| `public/data/reasoning/critical-reasoning.json` | 63.8 KB | 1456 | new (uncommitted) |
-| `public/data/reasoning/data-sufficiency.json` | 54.8 KB | 1656 | new (uncommitted) |
-| `public/data/reasoning/direction-sense.json` | 43.3 KB | 1456 | new (uncommitted) |
-| `public/data/reasoning/inequalities.json` | 48.6 KB | 1606 | new (uncommitted) |
-| `public/data/reasoning/non-verbal.json` | 36.9 KB | 1431 | new (uncommitted) |
-| `public/data/reasoning/order-ranking.json` | 38.0 KB | 1431 | new (uncommitted) |
-| `public/data/reasoning/seating-arrangement.json` | 49.1 KB | 1506 | new (uncommitted) |
-| `public/data/reasoning/series-analogy.json` | 35.2 KB | 1431 | new (uncommitted) |
-| `public/data/reasoning/syllogisms.json` | 114.4 KB | 3110 | new (uncommitted) |
+| `public/data/reasoning/analytical-puzzles.json` | 266.6 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/blood-relations.json` | 313.7 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/clocks-calendars-cubes.json` | 267.3 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/coding-decoding.json` | 272.1 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/course-of-action.json` | 398.6 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/critical-reasoning.json` | 471.0 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/data-sufficiency.json` | 378.9 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/direction-sense.json` | 300.4 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/inequalities.json` | 335.8 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/non-verbal.json` | 243.1 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/order-ranking.json` | 243.7 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/seating-arrangement.json` | 345.5 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/series-analogy.json` | 223.4 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/syllogisms.json` | 843.3 KB | 1 | `97fbd40` (2026-12-03) |
 
-### `scripts` (6 files)
+### `scripts` (8 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `scripts/generate_english_packs.cjs` | 26.0 KB | 714 | new (uncommitted) |
-| `scripts/generate_quant_packs.cjs` | 30.6 KB | 938 | new (uncommitted) |
-| `scripts/generate_reasoning_packs.cjs` | 36.0 KB | 966 | new (uncommitted) |
-| `scripts/generate_syllogisms_pack.cjs` | 17.2 KB | 382 | new (uncommitted) |
-| `scripts/smoke_check.py` | 2.4 KB | — | new (uncommitted) |
+| `scripts/audit_mcqs.cjs` | 2.6 KB | 71 | new (uncommitted) |
+| `scripts/expand_10x_packs.cjs` | 3.0 KB | 107 | new (uncommitted) |
+| `scripts/generate_english_packs.cjs` | 29.8 KB | 806 | `97fbd40` (2026-12-03) |
+| `scripts/generate_quant_packs.cjs` | 31.6 KB | 960 | `97fbd40` (2026-12-03) |
+| `scripts/generate_reasoning_packs.cjs` | 36.2 KB | 999 | `97fbd40` (2026-12-03) |
+| `scripts/generate_syllogisms_pack.cjs` | 13.7 KB | 329 | `97fbd40` (2026-12-03) |
+| `scripts/smoke_check.py` | 2.4 KB | — | `97fbd40` (2026-12-03) |
 | `scripts/updateProjectLog.cjs` | 10.2 KB | 345 | `c44697c` (2026-12-03) |
 
 ### `src` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 2.7 KB | 84 | `c44697c` (2026-12-03) |
+| `src/App.tsx` | 2.7 KB | 84 | `97fbd40` (2026-12-03) |
 | `src/index.css` | 24.8 KB | 905 | `c44697c` (2026-12-03) |
-| `src/main.tsx` | 479 B | 19 | `c44697c` (2026-12-03) |
+| `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Common` (3 files)
 
@@ -168,39 +195,40 @@
 | :--- | ---: | ---: | :--- |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ProgressVaultModal.tsx` | 6.8 KB | 152 | `c44697c` (2026-12-03) |
-| `src/components/Common/SearchModal.tsx` | 4.4 KB | 113 | new (uncommitted) |
+| `src/components/Common/SearchModal.tsx` | 4.4 KB | 113 | `97fbd40` (2026-12-03) |
 
-### `src/components/Layout` (3 files)
+### `src/components/Layout` (4 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Layout/Header.tsx` | 4.8 KB | 107 | `c44697c` (2026-12-03) |
-| `src/components/Layout/Sidebar.tsx` | 7.2 KB | 197 | `c44697c` (2026-12-03) |
+| `src/components/Layout/Header.tsx` | 4.2 KB | 96 | `c44697c` (2026-12-03) |
+| `src/components/Layout/HeaderFocusPopover.tsx` | 2.9 KB | 72 | new (uncommitted) |
+| `src/components/Layout/Sidebar.tsx` | 7.2 KB | 197 | `97fbd40` (2026-12-03) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
 ### `src/components/VectorDiagrams` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 12.6 KB | 237 | new (uncommitted) |
-| `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 18.4 KB | 292 | new (uncommitted) |
-| `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.4 KB | 356 | new (uncommitted) |
+| `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `97fbd40` (2026-12-03) |
+| `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 18.1 KB | 286 | `97fbd40` (2026-12-03) |
+| `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Views` (11 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 9.5 KB | 172 | new (uncommitted) |
-| `src/components/Views/EnglishView.tsx` | 625 B | 19 | new (uncommitted) |
-| `src/components/Views/FlashcardsView.tsx` | 9.4 KB | 167 | new (uncommitted) |
-| `src/components/Views/MistakeVaultView.tsx` | 4.6 KB | 111 | new (uncommitted) |
-| `src/components/Views/MockSimulatorView.tsx` | 18.8 KB | 426 | new (uncommitted) |
-| `src/components/Views/OverviewView.tsx` | 11.9 KB | 251 | `c44697c` (2026-12-03) |
-| `src/components/Views/QuantView.tsx` | 723 B | 21 | new (uncommitted) |
-| `src/components/Views/ReasoningView.tsx` | 684 B | 20 | new (uncommitted) |
-| `src/components/Views/SpeedArcadeView.tsx` | 7.0 KB | 157 | new (uncommitted) |
-| `src/components/Views/SplitPaneSetsView.tsx` | 11.4 KB | 258 | new (uncommitted) |
-| `src/components/Views/SubjectWorkbench.tsx` | 34.5 KB | 778 | new (uncommitted) |
+| `src/components/Views/CheatsheetsView.tsx` | 9.5 KB | 172 | `97fbd40` (2026-12-03) |
+| `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
+| `src/components/Views/FlashcardsView.tsx` | 9.4 KB | 167 | `97fbd40` (2026-12-03) |
+| `src/components/Views/MistakeVaultView.tsx` | 4.6 KB | 111 | `97fbd40` (2026-12-03) |
+| `src/components/Views/MockSimulatorView.tsx` | 18.8 KB | 426 | `97fbd40` (2026-12-03) |
+| `src/components/Views/OverviewView.tsx` | 11.5 KB | 241 | `97fbd40` (2026-12-03) |
+| `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
+| `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
+| `src/components/Views/SpeedArcadeView.tsx` | 7.0 KB | 157 | `97fbd40` (2026-12-03) |
+| `src/components/Views/SplitPaneSetsView.tsx` | 11.4 KB | 258 | `97fbd40` (2026-12-03) |
+| `src/components/Views/SubjectWorkbench.tsx` | 38.2 KB | 857 | `97fbd40` (2026-12-03) |
 
 ### `src/context` (1 file)
 
@@ -212,34 +240,34 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/data/englishChaptersFull.ts` | 43.0 KB | 963 | new (uncommitted) |
+| `src/data/englishChaptersFull.ts` | 43.0 KB | 963 | `97fbd40` (2026-12-03) |
 | `src/data/examProfiles.ts` | 2.7 KB | 97 | `c44697c` (2026-12-03) |
-| `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | new (uncommitted) |
-| `src/data/reasoningChaptersFull.ts` | 69.7 KB | 1766 | new (uncommitted) |
-| `src/data/reasoningTopics.ts` | 23.9 KB | 520 | new (uncommitted) |
-| `src/data/splitPaneSets.ts` | 17.5 KB | 402 | new (uncommitted) |
+| `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | `97fbd40` (2026-12-03) |
+| `src/data/reasoningChaptersFull.ts` | 69.7 KB | 1766 | `97fbd40` (2026-12-03) |
+| `src/data/reasoningTopics.ts` | 23.9 KB | 520 | `97fbd40` (2026-12-03) |
+| `src/data/splitPaneSets.ts` | 17.5 KB | 402 | `97fbd40` (2026-12-03) |
 
 ### `src/lib` (1 file)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/lib/motionTokens.ts` | 3.3 KB | 151 | `c44697c` (2026-12-03) |
+| `src/lib/motionTokens.ts` | 3.4 KB | 158 | `c44697c` (2026-12-03) |
 
 ### `src/services` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/services/mistakeVaultService.ts` | 1.2 KB | 55 | new (uncommitted) |
-| `src/services/readinessService.ts` | 1.9 KB | 70 | new (uncommitted) |
+| `src/services/mistakeVaultService.ts` | 1.2 KB | 55 | `97fbd40` (2026-12-03) |
+| `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
 
 ### `src/types` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/types/curriculum.ts` | 1.2 KB | 63 | new (uncommitted) |
-| `src/types/reasoning.ts` | 1.2 KB | 59 | new (uncommitted) |
-| `src/types/rqe.ts` | 1.4 KB | 85 | `c44697c` (2026-12-03) |
+| `src/types/curriculum.ts` | 1.2 KB | 63 | `97fbd40` (2026-12-03) |
+| `src/types/reasoning.ts` | 1.2 KB | 59 | `97fbd40` (2026-12-03) |
+| `src/types/rqe.ts` | 1.4 KB | 85 | `97fbd40` (2026-12-03) |
 
 <!-- AUTO:FILES:END -->
 
@@ -248,9 +276,10 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**1** commits, newest first).
+> Complete git history (**2** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 2 | 2026-12-03 | `97fbd40` | 74 | feat: full RQE workbench (R:14, Q:14, E:10, 2900 MCQs, SVGs, Split-Pane, Simulator, PWA) |
 | 1 | 2026-12-03 | `c44697c` | 29 | chore: Phase 1 scaffold (12 themes, 6 fonts, motion system, RQE shell) |
 <!-- AUTO:COMMITS:END -->

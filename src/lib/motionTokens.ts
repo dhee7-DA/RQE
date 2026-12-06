@@ -31,6 +31,13 @@ export const motionTokens = {
   }
 } as const;
 
+export const EDITORIAL_SPRING: Transition = {
+  type: 'spring',
+  stiffness: 380,
+  damping: 30,
+  mass: 0.8,
+};
+
 export const springs: Record<'snappy' | 'gentle' | 'bouncy' | 'cardFlip', Transition> = {
   snappy: { type: 'spring', stiffness: 480, damping: 36, mass: 0.85 },
   gentle: { type: 'spring', stiffness: 280, damping: 30, mass: 1 },

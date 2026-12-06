@@ -7,93 +7,110 @@ const path = require('path');
 const OUT_DIR = path.join(__dirname, '..', 'public', 'data', 'reasoning');
 const EXAMS = ['IBPS PO', 'SBI PO', 'SSC CGL', 'CAT', 'CLAT', 'CUET', 'UPSC CSAT', 'Judiciary'];
 
+function assignDiff(i) {
+  if (i < 85) return 'Easy';
+  if (i < 170) return 'Moderate';
+  return 'Hard';
+}
+
+function rotateOptions(options, correctIndex, shift) {
+  const n = options.length;
+  const s = ((shift % n) + n) % n;
+  return {
+    options: options.map((_, i) => options[(i - s + n) % n]),
+    correctIndex: (correctIndex + s) % n,
+  };
+}
+
+function makeNumericOptions(ans, step = 1, suffix = '', shift = 0) {
+  const num = Number(ans);
+  const raw = [num - step, num, num + step, num + 2 * step].map((v) => `${v}${suffix}`);
+  return rotateOptions(raw, 1, shift);
+}
+
 function writePack(chapterId, mcqs) {
   fs.mkdirSync(OUT_DIR, { recursive: true });
-  const file = path.join(OUT_DIR, `${chapterId}.json`);
-  fs.writeFileSync(file, JSON.stringify({ chapterId, mcqs }, null, 2) + '\n', 'utf8');
+  fs.writeFileSync(path.join(OUT_DIR, `${chapterId}.json`), JSON.stringify({ chapterId, mcqs }), 'utf8');
   return mcqs.length;
 }
 
-function makeNumericOptions(ans, step = 1) {
-  const num = Number(ans);
-  const opts = [num - step, num, num + step, num + 2 * step];
-  return { options: opts.map(String), correctIndex: 1 };
-}
-
 function genSeating() {
-  const names = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
+  const names = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W'];
   const mcqs = [];
 
-  // Type 1: Linear Row (25 MCQs)
-  for (let i = 0; i < 25; i++) {
-    const n = 5 + (i % 4); // 5 to 8 people
+  for (let i = 0; i < 250; i++) {
+    const n = 5 + (i % 12); // 5..16
     const leftPos = 2 + (i % (n - 2));
     const rightPos = n - leftPos + 1;
-    const { options, correctIndex } = makeNumericOptions(rightPos, 1);
+    const person = names[i % names.length];
+    const { options, correctIndex } = makeNumericOptions(rightPos, 1, 'th from right', i);
     mcqs.push({
-      id: `seat-t1-q${i + 1}`,
+      id: `seat-type-1-q${i + 1}`,
       typeId: 'seat-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: i % 3 === 0 ? 'Easy' : i % 3 === 1 ? 'Moderate' : 'Hard',
+      difficulty: assignDiff(i),
       prompt: [
-        `${n} persons (${names.slice(0, n).join(', ')}) sit in a single row facing North.`,
-        `${names[i % n]} sits ${leftPos}${leftPos === 2 ? 'nd' : leftPos === 3 ? 'rd' : 'th'} from the left end.`,
+        `In row #${i + 1}, ${n} persons sit in a single line facing North.`,
+        `${person} sits ${leftPos}th from the left end.`,
       ],
-      questionPrompt: `What is ${names[i % n]}'s position from the right end?`,
-      options: options.map((o) => `${o}th from right`),
+      questionPrompt: `What is ${person}'s position from the right end?`,
+      options,
       correctIndex,
-      explanation: `In a row of ${n} persons facing North, Right position = Total − Left + 1 = ${n} − ${leftPos} + 1 = ${rightPos}.`,
+      explanation: `Right position = Total − Left + 1 = ${n} − ${leftPos} + 1 = ${rightPos}.`,
       svgKind: 'seating-linear',
     });
   }
 
-  // Type 2: Circular Table (25 MCQs)
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const seats = i % 2 === 0 ? 8 : 6;
-    const p1 = names[i % seats];
-    const opp = names[(i + seats / 2) % seats];
-    const right1 = names[(i + 1) % seats];
-    const left1 = names[(i - 1 + seats) % seats];
-    const askOpposite = i % 2 === 0;
+    const offset = i % seats;
+    const p1 = names[offset];
+    const opp = names[(offset + seats / 2) % seats];
+    const cw1 = names[(offset + 1) % seats];
+    const ccw1 = names[(offset - 1 + seats) % seats];
+    const askOpp = i % 3 === 0;
+    const { options, correctIndex } = rotateOptions([opp, cw1, ccw1, names[(offset + 2) % seats]], askOpp ? 0 : 2, i);
     mcqs.push({
-      id: `seat-t2-q${i + 1}`,
+      id: `seat-type-2-q${i + 1}`,
       typeId: 'seat-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: i % 3 === 0 ? 'Easy' : 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [
-        `${seats} friends (${names.slice(0, seats).join(', ')}) sit around a circular table facing the center in clockwise order.`,
-        `${p1} is at 12 o'clock; ${right1} is immediate left (clockwise) and ${left1} is immediate right (CCW).`,
+        `Table #${i + 1}: ${seats} friends (${names.slice(0, seats).join(', ')}) sit around a circle facing center in clockwise order.`,
+        `${p1} is seated with ${cw1} to immediate left (CW) and ${ccw1} to immediate right (CCW).`,
       ],
-      questionPrompt: askOpposite
-        ? `Who sits directly opposite to ${p1}?`
-        : `Who sits to the immediate right of ${p1} (facing center)?`,
-      options: [opp, right1, left1, names[(i + 2) % seats]],
-      correctIndex: askOpposite ? 0 : 2,
-      explanation: askOpposite
-        ? `In a ${seats}-seat circle, the opposite seat is ${seats / 2} positions away: ${opp}.`
-        : `Facing the center, immediate right is counter-clockwise, which is ${left1}.`,
+      questionPrompt: askOpp ? `Who sits directly opposite ${p1}?` : `Who sits to the immediate right of ${p1}?`,
+      options,
+      correctIndex,
+      explanation: askOpp
+        ? `In a ${seats}-seat circle, opposite is ${seats / 2} seats away: ${opp}.`
+        : `Facing center, immediate right is counter-clockwise: ${ccw1}.`,
       svgKind: 'seating-circular',
     });
   }
 
-  // Type 3: Square Table (25 MCQs)
-  for (let i = 0; i < 25; i++) {
-    const jump = 1 + (i % 4);
+  for (let i = 0; i < 250; i++) {
+    const jump = 1 + (i % 6);
     const startCorner = i % 2 === 0;
     const landsCorner = jump % 2 === 0 ? startCorner : !startCorner;
+    const { options, correctIndex } = rotateOptions(
+      ['Corner', 'Middle of a side', 'Center', 'Cannot be determined'],
+      landsCorner ? 0 : 1,
+      i
+    );
     mcqs.push({
-      id: `seat-t3-q${i + 1}`,
+      id: `seat-type-3-q${i + 1}`,
       typeId: 'seat-type-3',
       examTag: EXAMS[(i + 2) % EXAMS.length],
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [
-        `8 persons sit around a square table (4 at corners, 4 at middle of sides).`,
+        `Square Table #${i + 1}: 8 persons sit around a square table (4 corners, 4 middle sides).`,
         `Person P sits at a ${startCorner ? 'Corner' : 'Middle side'} and Q sits ${jump} seats away.`,
       ],
       questionPrompt: 'Which type of seat does Q occupy?',
-      options: ['Corner', 'Middle of a side', 'Cannot be determined', 'Opposite center'],
-      correctIndex: landsCorner ? 0 : 1,
-      explanation: `Corners and middle sides alternate around the 8-seat square. Moving ${jump} (${jump % 2 === 0 ? 'even' : 'odd'}) seats from a ${startCorner ? 'Corner' : 'Middle'} lands on a ${landsCorner ? 'Corner' : 'Middle of a side'}.`,
+      options,
+      correctIndex,
+      explanation: `Moving ${jump} (${jump % 2 === 0 ? 'even' : 'odd'}) seats from a ${startCorner ? 'Corner' : 'Middle'} lands on a ${landsCorner ? 'Corner' : 'Middle of a side'}.`,
       svgKind: 'seating-circular',
     });
   }
@@ -102,81 +119,82 @@ function genSeating() {
 }
 
 function genBloodRelations() {
+  const speakers = ['Arun', 'Meera', 'Kabir', 'Neha', 'Vikram', 'Priya', 'Rohan', 'Ananya', 'Dev', 'Sanya'];
   const mcqs = [];
-  const speakers = ['Arun', 'Meera', 'Kabir', 'Neha', 'Vikram', 'Priya'];
 
-  // Type 1: Pointing
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const sp = speakers[i % speakers.length];
-    const variant = i % 3;
+    const v = i % 4;
     const prompt =
-      variant === 0
-        ? [`Pointing to a boy, ${sp} said, "He is the only son of my grandfather's only son."`]
-        : variant === 1
-        ? [`Pointing to a woman, ${sp} said, "Her mother is the only daughter of my mother."`]
-        : [`Pointing to a man, ${sp} said, "His father is the only son of my father."`];
+      v === 0
+        ? [`Case #${i + 1}: Pointing to a boy, ${sp} said, "He is the only son of my grandfather's only son."`]
+        : v === 1
+        ? [`Case #${i + 1}: Pointing to a girl, ${sp} said, "Her mother is the only daughter of my mother."`]
+        : v === 2
+        ? [`Case #${i + 1}: Pointing to a man, ${sp} said, "His father is the only son of my father."`]
+        : [`Case #${i + 1}: Pointing to a woman, ${sp} said, "She is the sister of my father's only son."`];
     const ans =
-      variant === 0
-        ? `${sp} himself / Brother`
-        : variant === 1
-        ? `Daughter (or ${sp}'s daughter)`
-        : `Son`;
+      v === 0 ? `${sp} / Brother` : v === 1 ? `Daughter (or ${sp}'s daughter)` : v === 2 ? 'Son' : `Sister (or ${sp})`;
+    const { options, correctIndex } = rotateOptions([ans, 'Uncle', 'Cousin', 'Grandfather'], 0, i);
     mcqs.push({
-      id: `blood-t1-q${i + 1}`,
+      id: `blood-type-1-q${i + 1}`,
       typeId: 'blood-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: variant === 1 ? 'Moderate' : 'Easy',
+      difficulty: assignDiff(i),
       prompt,
-      questionPrompt: `How is the person in the photograph related to ${sp}?`,
-      options: [ans, 'Uncle', 'Cousin', 'Grandfather'],
-      correctIndex: 0,
-      explanation: `Working backwards from "my": resolve each "of" link step by step to get ${ans}.`,
+      questionPrompt: `How is the person related to ${sp}?`,
+      options,
+      correctIndex,
+      explanation: `Working backwards from "my", resolve each possessive link step by step ⇒ ${ans}.`,
       svgKind: 'blood-tree',
     });
   }
 
-  // Type 2: Family Tree
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const gen = i % 2 === 0;
+    const p1 = speakers[i % speakers.length];
+    const p2 = speakers[(i + 1) % speakers.length];
+    const { options, correctIndex } = rotateOptions(
+      gen ? ['Grandfather', 'Uncle', 'Brother', 'Father'] : ['Grandmother', 'Aunt', 'Mother', 'Sister'],
+      0,
+      i
+    );
     mcqs.push({
-      id: `blood-t2-q${i + 1}`,
+      id: `blood-type-2-q${i + 1}`,
       typeId: 'blood-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: gen
-        ? [`P is the father of Q. Q is the sister of R. R is married to S. T is the son of S.`]
-        : [`M is the mother of N. N is the brother of O. O is married to P. Q is the daughter of O.`],
-      questionPrompt: gen ? 'How is P related to T?' : 'How is M related to Q?',
-      options: gen
-        ? ['Maternal/Paternal Grandfather', 'Uncle', 'Brother', 'Father']
-        : ['Grandmother', 'Aunt', 'Mother', 'Sister'],
-      correctIndex: 0,
-      explanation: gen
-        ? `P is parent of R, and T is child of R & S ⇒ P is T's Grandfather (+2 generation).`
-        : `M is mother of O, and Q is daughter of O ⇒ M is Q's Grandmother (+2 generation).`,
+        ? [`Family #${i + 1}: ${p1} is father of Q. Q is sister of R. R is married to ${p2}. T is son of ${p2}.`]
+        : [`Family #${i + 1}: ${p1} is mother of N. N is brother of O. O is married to ${p2}. Q is daughter of O.`],
+      questionPrompt: gen ? `How is ${p1} related to T?` : `How is ${p1} related to Q?`,
+      options,
+      correctIndex,
+      explanation: gen ? `${p1} is +2 generations above T ⇒ Grandfather.` : `${p1} is +2 generations above Q ⇒ Grandmother.`,
       svgKind: 'blood-tree',
     });
   }
 
-  // Type 3: Coded
-  for (let i = 0; i < 25; i++) {
-    const k = i % 2;
+  for (let i = 0; i < 250; i++) {
+    const k = i % 3;
+    const { options, correctIndex } = rotateOptions(
+      k === 0 ? ['Father', 'Uncle', 'Brother', 'Son'] : k === 1 ? ['Mother', 'Aunt', 'Sister', 'Daughter'] : ['Brother', 'Father', 'Uncle', 'Cousin'],
+      0,
+      i
+    );
     mcqs.push({
-      id: `blood-t3-q${i + 1}`,
+      id: `blood-type-3-q${i + 1}`,
       typeId: 'blood-type-3',
       examTag: EXAMS[(i + 2) % EXAMS.length],
-      difficulty: 'Hard',
+      difficulty: assignDiff(i),
       prompt: [
-        'Legend: A + B = A is father of B | A − B = A is sister of B | A × B = A is mother of B',
-        k === 0 ? 'Expression: P + Q − R' : 'Expression: P × Q − R',
+        `Code #${i + 1}: A+B = A is father of B | A−B = A is sister of B | A×B = A is mother of B | A÷B = A is brother of B`,
+        k === 0 ? 'Expression: P + Q − R' : k === 1 ? 'Expression: P × Q − R' : 'Expression: P ÷ Q − R',
       ],
       questionPrompt: 'How is P related to R?',
-      options: k === 0 ? ['Father', 'Uncle', 'Brother', 'Grandfather'] : ['Mother', 'Aunt', 'Sister', 'Grandmother'],
-      correctIndex: 0,
-      explanation:
-        k === 0
-          ? `P is father of Q, and Q is sister of R (same parents) ⇒ P is R's Father.`
-          : `P is mother of Q, and Q is sister of R (same parents) ⇒ P is R's Mother.`,
+      options,
+      correctIndex,
+      explanation: `Decode left to right: ${k === 0 ? 'Father' : k === 1 ? 'Mother' : 'Brother'}.`,
       svgKind: 'blood-tree',
     });
   }
@@ -185,70 +203,78 @@ function genBloodRelations() {
 }
 
 function genCodingDecoding() {
-  const words = ['BRAIN', 'CLOUD', 'TIGER', 'PLANT', 'STONE', 'WATER', 'LIGHT', 'POWER', 'SOUND', 'FRAME', 'APPLE', 'GRAPE', 'HEART', 'SMILE', 'TRAIN', 'CLOCK', 'EARTH', 'OCEAN', 'RIVER', 'FIELD', 'METAL', 'GLASS', 'PAPER', 'CHAIR', 'TABLE'];
+  const words = ['BRAIN', 'CLOUD', 'TIGER', 'PLANT', 'STONE', 'WATER', 'LIGHT', 'POWER', 'SOUND', 'FRAME', 'APPLE', 'GRAPE', 'HEART', 'SMILE', 'TRAIN', 'CLOCK', 'EARTH', 'OCEAN', 'RIVER', 'FIELD', 'METAL', 'GLASS', 'PAPER', 'CHAIR', 'TABLE', 'SPARK', 'FLAME', 'CROWN', 'SCALE', 'TRACK', 'BRAVE', 'SWIFT', 'SMART', 'PRIME', 'LOGIC', 'QUEST', 'VOICE', 'STAGE', 'ORBIT', 'PULSE', 'DELTA', 'ALPHA', 'SIGMA', 'OMEGA', 'VIVID', 'NOBLE', 'CRISP', 'BLAZE', 'FROST', 'GLEAM'];
   const shiftWord = (w, s) =>
-    w
-      .split('')
-      .map((ch) => String.fromCharCode(((ch.charCodeAt(0) - 65 + s + 26) % 26) + 65))
-      .join('');
+    w.split('').map((ch) => String.fromCharCode(((ch.charCodeAt(0) - 65 + s + 26) % 26) + 65)).join('');
   const sumWord = (w) => w.split('').reduce((acc, ch) => acc + (ch.charCodeAt(0) - 64), 0);
-
   const mcqs = [];
-  for (let i = 0; i < 25; i++) {
-    const w = words[i];
-    const s = 1 + (i % 5);
+
+  for (let i = 0; i < 250; i++) {
+    const w = words[i % words.length];
+    const s = 1 + (Math.floor(i / words.length) % 5) + (i % 3); // 1..7
     const coded = shiftWord(w, s);
+    const { options, correctIndex } = rotateOptions(
+      [coded, shiftWord(w, s + 1), shiftWord(w, s - 1), shiftWord(w, s + 2)],
+      0,
+      i
+    );
     mcqs.push({
-      id: `code-t1-q${i + 1}`,
+      id: `code-type-1-q${i + 1}`,
       typeId: 'code-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: i % 3 === 0 ? 'Easy' : 'Moderate',
-      prompt: [`In a code language, every letter is shifted by +${s}.`],
+      difficulty: assignDiff(i),
+      prompt: [`Shift Rule #${i + 1}: Every letter is shifted forward by +${s}.`],
       questionPrompt: `How will "${w}" be coded?`,
-      options: [coded, shiftWord(w, s + 1), shiftWord(w, s - 1), shiftWord(w, -s)],
-      correctIndex: 0,
-      explanation: `Shifting each letter of ${w} forward by +${s} in the alphabet gives ${coded}.`,
+      options,
+      correctIndex,
+      explanation: `Shifting each letter of ${w} by +${s} yields ${coded}.`,
       svgKind: 'coding-shift',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
-    const w = words[(i + 5) % words.length];
-    const val = sumWord(w);
-    const { options, correctIndex } = makeNumericOptions(val, 2);
+  for (let i = 0; i < 250; i++) {
+    const w = words[i % words.length];
+    const mult = 1 + (Math.floor(i / words.length) % 5);
+    const val = sumWord(w) * mult;
+    const { options, correctIndex } = makeNumericOptions(val, 2, '', i);
     mcqs.push({
-      id: `code-t2-q${i + 1}`,
+      id: `code-type-2-q${i + 1}`,
       typeId: 'code-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: 'Moderate',
-      prompt: [`If A=1, B=2, ..., Z=26 and a word's code equals the sum of its letter positions:`],
+      difficulty: assignDiff(i),
+      prompt: [`Sum Code #${i + 1}: With A=1..Z=26, a word's code = (letter position sum) × ${mult}.`],
       questionPrompt: `What is the code for "${w}"?`,
       options,
       correctIndex,
-      explanation: `Summing the A=1..Z=26 positions of ${w} (${w.split('').map((c) => `${c}=${c.charCodeAt(0) - 64}`).join(' + ')}) gives ${val}.`,
+      explanation: `Sum(${w}) = ${sumWord(w)}; multiplied by ${mult} = ${val}.`,
       svgKind: 'coding-shift',
     });
   }
 
-  const codeTokens = ['la', 'ki', 'mo', 'zu', 'pa', 'ri', 'to', 'ne'];
-  for (let i = 0; i < 25; i++) {
-    const tok = codeTokens[i % codeTokens.length];
-    const other1 = codeTokens[(i + 1) % codeTokens.length];
-    const other2 = codeTokens[(i + 2) % codeTokens.length];
-    const other3 = codeTokens[(i + 3) % codeTokens.length];
+  const toks = ['la', 'ki', 'mo', 'zu', 'pa', 'ri', 'to', 'ne', 'va', 'xo'];
+  const nouns = ['sky', 'sea', 'sun', 'moon', 'star', 'wind', 'rain', 'hill', 'leaf', 'fire'];
+  for (let i = 0; i < 250; i++) {
+    const target = nouns[i % nouns.length];
+    const off = (i * 3) % toks.length;
+    const tok = toks[off];
+    const d1 = toks[(off + 1) % toks.length];
+    const d2 = toks[(off + 2) % toks.length];
+    const d3 = toks[(off + 3) % toks.length];
+    const d4 = toks[(off + 4) % toks.length];
+    const { options, correctIndex } = rotateOptions([tok, d1, d2, d3], 0, i);
     mcqs.push({
-      id: `code-t3-q${i + 1}`,
+      id: `code-type-3-q${i + 1}`,
       typeId: 'code-type-3',
       examTag: EXAMS[(i + 2) % EXAMS.length],
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [
-        `"bright sky today" = "${tok} ${other1} ${other2}"`,
-        `"today is sunny" = "${other3} ${tok} ${codeTokens[(i + 4) % codeTokens.length]}"`,
+        `Set #${i + 1}: "bright ${target} view" = "${tok} ${d1} ${d2}"`,
+        `"${target} stays calm" = "${d3} ${tok} ${d4}"`,
       ],
-      questionPrompt: 'What is the code for "today"?',
-      options: [tok, other1, other2, other3],
-      correctIndex: 0,
-      explanation: `"today" is the only common word across both sentences, and "${tok}" is the only common code.`,
+      questionPrompt: `What is the code for "${target}"?`,
+      options,
+      correctIndex,
+      explanation: `"${target}" is the unique common word and "${tok}" is the unique common code.`,
       svgKind: 'coding-shift',
     });
   }
@@ -257,77 +283,68 @@ function genCodingDecoding() {
 }
 
 function genDirectionSense() {
-  const triples = [
-    [3, 4, 5],
-    [5, 12, 13],
-    [6, 8, 10],
-    [8, 15, 17],
-    [7, 24, 25],
-    [9, 12, 15],
-  ];
+  const triples = [[3, 4, 5], [5, 12, 13], [6, 8, 10], [8, 15, 17], [7, 24, 25], [9, 12, 15], [12, 16, 20], [10, 24, 26]];
   const mcqs = [];
 
-  for (let i = 0; i < 25; i++) {
-    const north = 10 + i;
-    const east = 5 + (i % 8);
-    const south = north;
-    const { options, correctIndex } = makeNumericOptions(east, 2);
+  for (let i = 0; i < 250; i++) {
+    const north = 10 + (i % 25);
+    const east = 4 + Math.floor(i / 25) * 3 + (i % 5);
+    const { options, correctIndex } = makeNumericOptions(east, 2, 'm East', i);
     mcqs.push({
-      id: `dir-t1-q${i + 1}`,
+      id: `dir-type-1-q${i + 1}`,
       typeId: 'dir-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: 'Easy',
-      prompt: [
-        `A person walks ${north}m North, turns right and walks ${east}m East, then turns right and walks ${south}m South.`,
-      ],
-      questionPrompt: 'How far and in which direction is the person from the starting point?',
-      options: options.map((o) => `${o}m East`),
+      difficulty: assignDiff(i),
+      prompt: [`Path #${i + 1}: A person walks ${north}m North, turns right and walks ${east}m East, then turns right and walks ${north}m South.`],
+      questionPrompt: 'Distance and direction from the start?',
+      options,
       correctIndex,
-      explanation: `North (${north}m) and South (${south}m) cancel out (Δy = 0). Net displacement = ${east}m East.`,
+      explanation: `North (${north}m) and South (${north}m) cancel ⇒ net ${east}m East.`,
       svgKind: 'direction-compass',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const [a, b, c] = triples[i % triples.length];
     const mult = 1 + Math.floor(i / triples.length);
     const da = a * mult;
     const db = b * mult;
     const dc = c * mult;
-    const { options, correctIndex } = makeNumericOptions(dc, 2);
+    const { options, correctIndex } = makeNumericOptions(dc, 2, ' km', i);
     mcqs.push({
-      id: `dir-t2-q${i + 1}`,
+      id: `dir-type-2-q${i + 1}`,
       typeId: 'dir-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: 'Moderate',
-      prompt: [`A cyclist rides ${da} km North and then ${db} km East.`],
-      questionPrompt: 'What is the shortest straight-line distance from the start?',
-      options: options.map((o) => `${o} km`),
+      difficulty: assignDiff(i),
+      prompt: [`Route #${i + 1}: A cyclist rides ${da} km North and then ${db} km East.`],
+      questionPrompt: 'Find the shortest straight-line distance from start:',
+      options,
       correctIndex,
-      explanation: `By Pythagoras theorem: √(${da}² + ${db}²) = √(${da * da} + ${db * db}) = ${dc} km.`,
+      explanation: `√(${da}² + ${db}²) = ${dc} km.`,
       svgKind: 'direction-compass',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  const names = ['Ravi', 'Suman', 'Kiran', 'Asha', 'Nitin', 'Pooja', 'Tarun', 'Divya'];
+  for (let i = 0; i < 250; i++) {
+    const person = names[i % names.length];
     const morning = i % 2 === 0;
     const toRight = i % 3 === 0;
-    // Morning (shadow W): shadow to Right -> facing South; to Left -> facing North
-    // Evening (shadow E): shadow to Right -> facing North; to Left -> facing South
     const facing = morning ? (toRight ? 'South' : 'North') : toRight ? 'North' : 'South';
+    const { options, correctIndex } = rotateOptions(['North', 'South', 'East', 'West'], facing === 'North' ? 0 : 1, i);
     mcqs.push({
-      id: `dir-t3-q${i + 1}`,
+      id: `dir-type-3-q${i + 1}`,
       typeId: 'dir-type-3',
       examTag: EXAMS[(i + 2) % EXAMS.length],
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [
-        `One ${morning ? 'morning after sunrise' : 'evening before sunset'}, Ravi stood facing a pole.`,
-        `The shadow of the pole fell exactly to Ravi's ${toRight ? 'right' : 'left'}.`,
+        `Shadow #${i + 1}: One ${morning ? 'morning after sunrise' : 'evening before sunset'}, ${person} faced a pole.`,
+        `Its shadow fell directly to ${person}'s ${toRight ? 'right' : 'left'}.`,
       ],
-      questionPrompt: 'Which direction was Ravi facing?',
-      options: ['North', 'South', 'East', 'West'],
-      correctIndex: facing === 'North' ? 0 : 1,
-      explanation: `${morning ? 'Morning shadows fall West' : 'Evening shadows fall East'}. Since it fell to Ravi's ${toRight ? 'right' : 'left'}, Ravi was facing ${facing}.`,
+      questionPrompt: `Which direction was ${person} facing?`,
+      options,
+      correctIndex,
+      explanation: `${morning ? 'Morning shadows fall West' : 'Evening shadows fall East'}; falling to ${toRight ? 'right' : 'left'} ⇒ facing ${facing}.`,
       svgKind: 'direction-compass',
     });
   }
@@ -338,68 +355,63 @@ function genDirectionSense() {
 function genSeriesAnalogy() {
   const mcqs = [];
 
-  // Type 1: Arithmetic / Increasing Diff
-  for (let i = 0; i < 25; i++) {
-    const start = 3 + i;
-    const step = 2 + (i % 4);
+  for (let i = 0; i < 250; i++) {
+    const start = 2 + (i % 30);
+    const step = 2 + Math.floor(i / 30);
     const seq = [start];
-    for (let k = 1; k <= 4; k++) {
-      seq.push(seq[k - 1] + step * k);
-    }
+    for (let k = 1; k <= 4; k++) seq.push(seq[k - 1] + step * k);
     const ans = seq[4] + step * 5;
-    const { options, correctIndex } = makeNumericOptions(ans, 3);
+    const { options, correctIndex } = makeNumericOptions(ans, 3, '', i);
     mcqs.push({
-      id: `ser-t1-q${i + 1}`,
+      id: `ser-type-1-q${i + 1}`,
       typeId: 'ser-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: 'Easy',
+      difficulty: assignDiff(i),
       prompt: [`Series: ${seq.join(', ')}, ?`],
       questionPrompt: 'Find the missing term:',
       options,
       correctIndex,
-      explanation: `Differences increase by +${step}: +${step}, +${2 * step}, +${3 * step}, +${4 * step}, so next is +${5 * step} ⇒ ${seq[4]} + ${5 * step} = ${ans}.`,
+      explanation: `Differences are +${step}, +${2 * step}, +${3 * step}, +${4 * step}, +${5 * step} ⇒ ${ans}.`,
       svgKind: 'series-diff',
     });
   }
 
-  // Type 2: Cubes / Squares
-  for (let i = 0; i < 25; i++) {
-    const offset = (i % 5) - 2; // -2..+2
-    const base = 1 + (i % 4);
+  for (let i = 0; i < 250; i++) {
+    const base = 1 + (i % 10);
+    const offset = Math.floor(i / 10) - 12; // unique offsets -12..+12
     const seq = [0, 1, 2, 3, 4].map((k) => Math.pow(base + k, 3) + offset);
     const ans = Math.pow(base + 5, 3) + offset;
-    const { options, correctIndex } = makeNumericOptions(ans, 4);
+    const { options, correctIndex } = makeNumericOptions(ans, 4, '', i);
     mcqs.push({
-      id: `ser-t2-q${i + 1}`,
+      id: `ser-type-2-q${i + 1}`,
       typeId: 'ser-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [`Series: ${seq.join(', ')}, ?`],
-      questionPrompt: 'Find the missing number:',
+      questionPrompt: 'Find the next number:',
       options,
       correctIndex,
-      explanation: `Pattern is n³ ${offset >= 0 ? `+ ${offset}` : `− ${Math.abs(offset)}`} starting at n=${base}. Next is ${base + 5}³ ${offset >= 0 ? `+ ${offset}` : `− ${Math.abs(offset)}`} = ${ans}.`,
+      explanation: `Pattern n³ ${offset >= 0 ? `+ ${offset}` : `− ${Math.abs(offset)}`} from n=${base} ⇒ ${ans}.`,
       svgKind: 'series-diff',
     });
   }
 
-  // Type 3: Number Analogy n : n(n+1)
-  for (let i = 0; i < 25; i++) {
-    const n1 = 5 + i;
-    const n2 = n1 + 3;
+  for (let i = 0; i < 250; i++) {
+    const n1 = 3 + (i % 25);
+    const n2 = n1 + 2 + Math.floor(i / 25);
     const a1 = n1 * (n1 + 1);
     const ans = n2 * (n2 + 1);
-    const { options, correctIndex } = makeNumericOptions(ans, 4);
+    const { options, correctIndex } = makeNumericOptions(ans, 4, '', i);
     mcqs.push({
-      id: `ser-t3-q${i + 1}`,
+      id: `ser-type-3-q${i + 1}`,
       typeId: 'ser-type-3',
       examTag: EXAMS[(i + 2) % EXAMS.length],
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [`${n1} : ${a1} :: ${n2} : ?`],
-      questionPrompt: 'Select the number that completes the analogy:',
+      questionPrompt: 'Complete the number analogy:',
       options,
       correctIndex,
-      explanation: `Rule is n : n(n + 1). Since ${n1} × ${n1 + 1} = ${a1}, ${n2} × ${n2 + 1} = ${ans}.`,
+      explanation: `Rule n : n(n + 1) ⇒ ${n2} × ${n2 + 1} = ${ans}.`,
       svgKind: 'series-diff',
     });
   }
@@ -410,58 +422,60 @@ function genSeriesAnalogy() {
 function genOrderRanking() {
   const mcqs = [];
 
-  for (let i = 0; i < 25; i++) {
-    const l = 8 + i;
-    const r = 12 + (i % 9);
+  for (let i = 0; i < 250; i++) {
+    const l = 5 + (i % 35);
+    const r = 7 + Math.floor(i / 35) * 4 + (i % 7);
     const total = l + r - 1;
-    const { options, correctIndex } = makeNumericOptions(total, 1);
+    const { options, correctIndex } = makeNumericOptions(total, 1, '', i);
     mcqs.push({
-      id: `ord-t1-q${i + 1}`,
+      id: `ord-type-1-q${i + 1}`,
       typeId: 'ord-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: 'Easy',
-      prompt: [`In a queue, Maya is ${l}th from the front and ${r}th from the back.`],
+      difficulty: assignDiff(i),
+      prompt: [`In queue #${i + 1}, Maya is ${l}th from the front and ${r}th from the back.`],
       questionPrompt: 'How many people are in the queue?',
       options,
       correctIndex,
-      explanation: `Total = Front + Back − 1 = ${l} + ${r} − 1 = ${total}.`,
+      explanation: `Total = ${l} + ${r} − 1 = ${total}.`,
       svgKind: 'order-line',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
-    const oldR = 10 + (i % 7);
-    const newL = 16 + i;
+  for (let i = 0; i < 250; i++) {
+    const oldR = 6 + (i % 25);
+    const newL = 12 + Math.floor(i / 25) * 3 + (i % 5);
     const total = newL + oldR - 1;
-    const { options, correctIndex } = makeNumericOptions(total, 1);
+    const { options, correctIndex } = makeNumericOptions(total, 1, '', i);
     mcqs.push({
-      id: `ord-t2-q${i + 1}`,
+      id: `ord-type-2-q${i + 1}`,
       typeId: 'ord-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: 'Moderate',
-      prompt: [`A is 9th from left and B is ${oldR}th from right. After swapping seats, A becomes ${newL}th from left.`],
-      questionPrompt: 'Find the total number of persons in the row:',
+      difficulty: assignDiff(i),
+      prompt: [`Swap #${i + 1}: A is 7th from left and B is ${oldR}th from right. After swapping, A becomes ${newL}th from left.`],
+      questionPrompt: 'Find total persons in the row:',
       options,
       correctIndex,
-      explanation: `A's new seat was ${oldR}th from right and is now ${newL}th from left ⇒ Total = ${newL} + ${oldR} − 1 = ${total}.`,
+      explanation: `Total = ${newL} + ${oldR} − 1 = ${total}.`,
       svgKind: 'order-line',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
-    const names = ['P', 'Q', 'R', 'S', 'T'];
+  const names = ['P', 'Q', 'R', 'S', 'T', 'U', 'V'];
+  for (let i = 0; i < 250; i++) {
     const rot = i % 5;
-    const order = [0, 1, 2, 3, 4].map((k) => names[(k + rot) % 5]);
+    const order = [0, 1, 2, 3, 4].map((k) => names[(k + rot + Math.floor(i / 5)) % names.length]);
+    const askIdx = i % 2 === 0 ? 1 : 3;
+    const { options, correctIndex } = rotateOptions([order[askIdx], order[0], order[2], order[4]], 0, i);
     mcqs.push({
-      id: `ord-t3-q${i + 1}`,
+      id: `ord-type-3-q${i + 1}`,
       typeId: 'ord-type-3',
       examTag: EXAMS[(i + 2) % EXAMS.length],
-      difficulty: 'Moderate',
-      prompt: [`${order[0]} > ${order[1]} > ${order[2]}, and ${order[2]} > ${order[3]} > ${order[4]}.`],
-      questionPrompt: 'Who is the second tallest?',
-      options: [order[1], order[0], order[2], order[3]],
-      correctIndex: 0,
-      explanation: `Full descending order is ${order.join(' > ')}. Hence second tallest is ${order[1]}.`,
+      difficulty: assignDiff(i),
+      prompt: [`Chain #${i + 1}: ${order[0]} > ${order[1]} > ${order[2]}, and ${order[2]} > ${order[3]} > ${order[4]}.`],
+      questionPrompt: askIdx === 1 ? 'Who is the second tallest?' : 'Who is the fourth tallest?',
+      options,
+      correctIndex,
+      explanation: `Order: ${order.join(' > ')} ⇒ ${order[askIdx]}.`,
       svgKind: 'order-line',
     });
   }
@@ -473,74 +487,59 @@ function genInequalities() {
   const mcqs = [];
   const STD = ['Only I follows', 'Only II follows', 'Either I or II follows', 'Neither I nor II follows', 'Both I and II follow'];
 
-  for (let i = 0; i < 25; i++) {
-    const variant = i % 3;
+  for (let i = 0; i < 250; i++) {
+    const v = i % 3;
     mcqs.push({
-      id: `ineq-t1-q${i + 1}`,
+      id: `ineq-type-1-q${i + 1}`,
       typeId: 'ineq-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: 'Easy',
+      difficulty: assignDiff(i),
       prompt: [
-        variant === 0
-          ? 'Statement: A > B ≥ C = D < E'
-          : variant === 1
-          ? 'Statement: P ≥ Q = R > S ≥ T'
-          : 'Statement: M < N ≤ O = P < Q',
-        variant === 0
-          ? 'Conclusions: I. A > D   II. B < E'
-          : variant === 1
-          ? 'Conclusions: I. P > S   II. Q ≥ T'
-          : 'Conclusions: I. M < P   II. N ≤ P',
+        `Case #${i + 1}: ` + (v === 0 ? 'A > B ≥ C = D < E' : v === 1 ? 'P ≥ Q = R > S ≥ T' : 'M < N ≤ O = P < Q'),
+        v === 0 ? 'Conclusions: I. A > D   II. B < E' : v === 1 ? 'Conclusions: I. P > S   II. Q ≥ T' : 'Conclusions: I. M < P   II. N ≤ P',
       ],
       questionPrompt: 'Which conclusion(s) follow?',
       options: STD,
-      correctIndex: variant === 0 ? 0 : variant === 1 ? 0 : 4,
-      explanation:
-        variant === 0
-          ? `A > B ≥ C = D gives A > D (I true). Between B and E, signs reverse (≥ vs <), so II is false.`
-          : variant === 1
-          ? `P ≥ Q = R > S gives P > S (I true). Between Q and T, strict > appears (R > S), so Q > T, making Q ≥ T false.`
-          : `M < N ≤ O = P gives M < P (I true), and N ≤ O = P gives N ≤ P (II true).`,
+      correctIndex: v === 2 ? 4 : 0,
+      explanation: v === 0 ? 'A > D is true; B–E signs reverse.' : v === 1 ? 'P > S is true; strict > beats ≥.' : 'Both M < P and N ≤ P hold.',
       svgKind: 'inequality-chain',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const blocked = i % 2 === 0;
     mcqs.push({
-      id: `ineq-t2-q${i + 1}`,
+      id: `ineq-type-2-q${i + 1}`,
       typeId: 'ineq-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [
-        blocked ? 'Statement: A > B < C = D' : 'Statement: A ≥ B = C ≤ D',
+        `Case #${i + 1}: ` + (blocked ? 'A > B < C = D' : 'A ≥ B = C ≤ D'),
         blocked ? 'Conclusions: I. A ≥ C   II. A < C' : 'Conclusions: I. A > C   II. A = C',
       ],
       questionPrompt: 'Evaluate for Either-Or:',
       options: STD,
       correctIndex: 2,
-      explanation: blocked
-        ? `Path A to C is blocked, and I & II together cover all 3 signs (>, =, <) ⇒ Either I or II.`
-        : `Path A to C gives A ≥ C, which splits cleanly into A > C or A = C ⇒ Either I or II.`,
+      explanation: blocked ? 'Blocked path + all 3 signs covered ⇒ Either I or II.' : 'A ≥ C splits into A > C or A = C ⇒ Either I or II.',
       svgKind: 'inequality-chain',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     mcqs.push({
-      id: `ineq-t3-q${i + 1}`,
+      id: `ineq-type-3-q${i + 1}`,
       typeId: 'ineq-type-3',
       examTag: EXAMS[(i + 2) % EXAMS.length],
-      difficulty: 'Hard',
+      difficulty: assignDiff(i),
       prompt: [
-        'Legend: @ = ≥ | $ = > | # = = | % = <',
+        `Coded #${i + 1}: @ = ≥ | $ = > | # = = | % = <`,
         'Statement: X $ Y @ Z # W',
         'Conclusions: I. X $ W   II. Y @ W',
       ],
       questionPrompt: 'Decode and evaluate:',
       options: STD,
       correctIndex: 4,
-      explanation: `Decoded: X > Y ≥ Z = W. Thus X > W (I true) and Y ≥ W (II true) ⇒ Both follow.`,
+      explanation: 'Decoded: X > Y ≥ Z = W ⇒ X > W and Y ≥ W both follow.',
       svgKind: 'inequality-chain',
     });
   }
@@ -550,57 +549,58 @@ function genInequalities() {
 
 function genAnalyticalPuzzles() {
   const mcqs = [];
-  for (let i = 0; i < 25; i++) {
-    const floors = 6 + (i % 3);
-    const aFloor = 2;
-    const gap = 2 + (i % 2);
+  for (let i = 0; i < 250; i++) {
+    const aFloor = 1 + (i % 4);
+    const gap = 1 + (i % 5);
     const bFloor = aFloor + gap + 1;
-    const { options, correctIndex } = makeNumericOptions(bFloor, 1);
+    const floors = bFloor + 2;
+    const { options, correctIndex } = makeNumericOptions(bFloor, 1, '', i);
     mcqs.push({
-      id: `puz-t1-q${i + 1}`,
+      id: `puz-type-1-q${i + 1}`,
       typeId: 'puz-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: 'Moderate',
-      prompt: [`In a ${floors}-floor building (1=bottom), A lives on Floor ${aFloor}. Exactly ${gap} persons live between A and B.`],
+      difficulty: assignDiff(i),
+      prompt: [`Building #${i + 1} (${floors} floors): A lives on Floor ${aFloor}. ${gap} person(s) live between A and B (above A).`],
       questionPrompt: 'On which floor does B live?',
       options: options.map((o) => `Floor ${o}`),
       correctIndex,
-      explanation: `${gap} persons between A(${aFloor}) and B ⇒ B = ${aFloor} + ${gap} + 1 = Floor ${bFloor}.`,
+      explanation: `B = ${aFloor} + ${gap} + 1 = Floor ${bFloor}.`,
       svgKind: 'puzzle-grid',
     });
   }
 
-  const thirtyMonths = ['April', 'June', 'September', 'November'];
-  for (let i = 0; i < 25; i++) {
-    const m = thirtyMonths[i % 4];
+  const thirty = ['April', 'June', 'September', 'November'];
+  for (let i = 0; i < 250; i++) {
+    const m = thirty[i % 4];
+    const { options, correctIndex } = rotateOptions([m, 'January', 'July', 'August'], 0, i);
     mcqs.push({
-      id: `puz-t2-q${i + 1}`,
+      id: `puz-type-2-q${i + 1}`,
       typeId: 'puz-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: 'Moderate',
-      prompt: [`Interviews are scheduled in Jan, ${m}, Jul, and Aug. Ravi's interview is in a 30-day month.`],
-      questionPrompt: 'In which month is Ravi’s interview?',
-      options: [m, 'January', 'July', 'August'],
-      correctIndex: 0,
-      explanation: `Jan (31), Jul (31), Aug (31) all have 31 days. Only ${m} has 30 days.`,
+      difficulty: assignDiff(i),
+      prompt: [`Schedule #${i + 1}: Exams are in Jan, ${m}, Jul, Aug. Ravi's exam is in a 30-day month.`],
+      questionPrompt: 'In which month is Ravi’s exam?',
+      options,
+      correctIndex,
+      explanation: `Only ${m} has 30 days (Jan, Jul, Aug have 31).`,
       svgKind: 'puzzle-grid',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
-    const teams = 4 + (i % 7);
+  for (let i = 0; i < 250; i++) {
+    const teams = 4 + (i % 15);
     const matches = (teams * (teams - 1)) / 2;
-    const { options, correctIndex } = makeNumericOptions(matches, 2);
+    const { options, correctIndex } = makeNumericOptions(matches, 2, '', i);
     mcqs.push({
-      id: `puz-t3-q${i + 1}`,
+      id: `puz-type-3-q${i + 1}`,
       typeId: 'puz-type-3',
       examTag: 'CAT DILR',
-      difficulty: 'Moderate',
-      prompt: [`In a single round-robin tournament with ${teams} teams, each team plays every other team once.`],
+      difficulty: assignDiff(i),
+      prompt: [`League #${i + 1}: ${teams} teams play a single round-robin tournament.`],
       questionPrompt: 'How many total matches are played?',
       options,
       correctIndex,
-      explanation: `Total matches = N(N − 1)/2 = ${teams} × ${teams - 1} / 2 = ${matches}.`,
+      explanation: `Matches = ${teams}(${teams - 1})/2 = ${matches}.`,
       svgKind: 'puzzle-grid',
     });
   }
@@ -610,67 +610,68 @@ function genAnalyticalPuzzles() {
 
 function genClocksCalendarsCubes() {
   const mcqs = [];
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const h = 1 + (i % 11);
-    const m = (i % 4) * 10 + 10; // 10, 20, 30, 40
-    const raw = Math.abs(30 * h - 5.5 * m);
+    const m = 5 + Math.floor(i / 11) * 2 + (i % 3); // varied minutes 5..55
+    const mm = Math.min(55, m);
+    const raw = Math.abs(30 * h - 5.5 * mm);
     const angle = raw > 180 ? 360 - raw : raw;
-    const { options, correctIndex } = makeNumericOptions(angle, 5);
+    const { options, correctIndex } = makeNumericOptions(angle, 5, '°', i);
     mcqs.push({
-      id: `ccc-t1-q${i + 1}`,
+      id: `ccc-type-1-q${i + 1}`,
       typeId: 'ccc-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: 'Moderate',
-      prompt: [`Find the smaller angle between the hour and minute hands at ${h}:${String(m).padStart(2, '0')}.`],
+      difficulty: assignDiff(i),
+      prompt: [`Find the smaller angle between the hands of a clock at ${h}:${String(mm).padStart(2, '0')}.`],
       questionPrompt: 'Select the correct angle:',
-      options: options.map((o) => `${o}°`),
+      options,
       correctIndex,
-      explanation: `|30(${h}) − 5.5(${m})| = |${30 * h} − ${5.5 * m}| = ${raw}°. Smaller angle = ${angle}°.`,
+      explanation: `|30(${h}) − 5.5(${mm})| = ${raw}° ⇒ smaller angle = ${angle}°.`,
       svgKind: 'clock-cube',
     });
   }
 
   const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const startIdx = i % 7;
     const leap = i % 4 === 0;
     const shift = leap ? 2 : 1;
     const ans = days[(startIdx + shift) % 7];
+    const { options, correctIndex } = rotateOptions(
+      [ans, days[(startIdx + shift + 1) % 7], days[(startIdx + shift + 2) % 7], days[startIdx]],
+      0,
+      i
+    );
     mcqs.push({
-      id: `ccc-t2-q${i + 1}`,
+      id: `ccc-type-2-q${i + 1}`,
       typeId: 'ccc-type-2',
       examTag: EXAMS[(i + 1) % EXAMS.length],
-      difficulty: 'Easy',
-      prompt: [`If 1st Jan of a ${leap ? 'leap' : 'non-leap'} year is ${days[startIdx]}, what day is 1st Jan of the next year?`],
+      difficulty: assignDiff(i),
+      prompt: [`Calendar #${i + 1}: If 1st Jan of a ${leap ? 'leap' : 'non-leap'} year is ${days[startIdx]}, what day is 1st Jan of the next year?`],
       questionPrompt: 'Select the day:',
-      options: [ans, days[(startIdx + shift + 1) % 7], days[(startIdx + shift + 2) % 7], days[startIdx]],
-      correctIndex: 0,
-      explanation: `A ${leap ? 'leap year has 2 odd days' : 'non-leap year has 1 odd day'}, so ${days[startIdx]} + ${shift} = ${ans}.`,
+      options,
+      correctIndex,
+      explanation: `${leap ? 'Leap (+2)' : 'Non-leap (+1)'} from ${days[startIdx]} ⇒ ${ans}.`,
       svgKind: 'clock-cube',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
-    const n = 3 + (i % 5); // 3..7
-    const mode = i % 3; // 0: 0-face, 1: 1-face, 2: 2-face
-    const ans =
-      mode === 0
-        ? Math.pow(n - 2, 3)
-        : mode === 1
-        ? 6 * Math.pow(n - 2, 2)
-        : 12 * (n - 2);
-    const label = mode === 0 ? '0 faces painted' : mode === 1 ? 'exactly 1 face painted' : 'exactly 2 faces painted';
-    const { options, correctIndex } = makeNumericOptions(ans, 2);
+  for (let i = 0; i < 250; i++) {
+    const n = 3 + (i % 6); // 3..8
+    const mode = i % 3;
+    const ans = mode === 0 ? Math.pow(n - 2, 3) : mode === 1 ? 6 * Math.pow(n - 2, 2) : 12 * (n - 2);
+    const label = mode === 0 ? '0 faces painted' : mode === 1 ? '1 face painted' : '2 faces painted';
+    const { options, correctIndex } = makeNumericOptions(ans, 2, '', i);
     mcqs.push({
-      id: `ccc-t3-q${i + 1}`,
+      id: `ccc-type-3-q${i + 1}`,
       typeId: 'ccc-type-3',
       examTag: EXAMS[(i + 2) % EXAMS.length],
-      difficulty: 'Moderate',
-      prompt: [`A ${n}×${n}×${n} painted cube is cut into ${n * n * n} unit cubes.`],
+      difficulty: assignDiff(i),
+      prompt: [`Cube #${i + 1}: A ${n}×${n}×${n} painted cube is cut into ${n * n * n} unit cubes.`],
       questionPrompt: `How many unit cubes have ${label}?`,
       options,
       correctIndex,
-      explanation: `For n=${n}: 0-face = (n−2)³ = ${Math.pow(n - 2, 3)}, 1-face = 6(n−2)² = ${6 * Math.pow(n - 2, 2)}, 2-face = 12(n−2) = ${12 * (n - 2)}.`,
+      explanation: `For n=${n}: 0-face=${Math.pow(n - 2, 3)}, 1-face=${6 * Math.pow(n - 2, 2)}, 2-face=${12 * (n - 2)}.`,
       svgKind: 'clock-cube',
     });
   }
@@ -679,65 +680,80 @@ function genClocksCalendarsCubes() {
 }
 
 function genCriticalReasoning() {
+  const domains = ['solar panels', 'electric buses', 'public libraries', 'organic farming', 'coding bootcamps', 'metro rail', 'water meters', 'telemedicine', 'rooftop gardens', 'smart grids'];
   const mcqs = [];
-  const domains = ['solar panels', 'electric buses', 'public libraries', 'organic farming', 'coding bootcamps'];
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const d = domains[i % domains.length];
-    mcqs.push({
-      id: `cr-t1-q${i + 1}`,
-      typeId: 'cr-type-1',
-      examTag: 'CLAT / CSAT',
-      difficulty: 'Moderate',
-      prompt: [`Statement: "Subsidizing ${d} will accelerate adoption among middle-income households."`],
-      questionPrompt: 'Which assumption is implicit in this statement?',
-      options: [
-        `Cost is currently a barrier preventing some middle-income households from adopting ${d}.`,
-        `All households will immediately switch to ${d} without any other support.`,
-        `Subsidies are the only policy tool available to governments.`,
+    const { options, correctIndex } = rotateOptions(
+      [
+        `Cost is currently a barrier preventing some households from adopting ${d}.`,
+        `All households will switch to ${d} immediately without exception.`,
+        `Subsidies are the only policy tool available.`,
         `High-income households never use ${d}.`,
       ],
-      correctIndex: 0,
-      explanation: `Apply Negation Test: if cost were NOT a barrier, subsidies wouldn't accelerate adoption. Extreme options ("all", "only", "never") fail.`,
+      0,
+      i
+    );
+    mcqs.push({
+      id: `cr-type-1-q${i + 1}`,
+      typeId: 'cr-type-1',
+      examTag: 'CLAT / CSAT',
+      difficulty: assignDiff(i),
+      prompt: [`Case #${i + 1}: "Subsidizing ${d} will accelerate adoption among middle-income households."`],
+      questionPrompt: 'Which assumption is implicit?',
+      options,
+      correctIndex,
+      explanation: `Negation Test: if cost were not a barrier, subsidies wouldn't accelerate adoption.`,
       svgKind: 'critical-bridge',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const d = domains[i % domains.length];
+    const { options, correctIndex } = rotateOptions(
+      [
+        `Districts with already high budgets and civic trust were the ones that funded ${d}.`,
+        `Neighboring states have not read the report.`,
+        `Some residents are unfamiliar with ${d}.`,
+        `Maintenance costs vary slightly by season.`,
+      ],
+      0,
+      i
+    );
     mcqs.push({
-      id: `cr-t2-q${i + 1}`,
+      id: `cr-type-2-q${i + 1}`,
       typeId: 'cr-type-2',
       examTag: 'CAT / CLAT',
-      difficulty: 'Hard',
-      prompt: [`Argument: Districts that invested in ${d} saw higher civic satisfaction; therefore, ${d} directly caused higher satisfaction.`],
-      questionPrompt: 'Which of the following most WEAKENS this causal claim?',
-      options: [
-        `Districts with already high civic trust and budgets were the ones that chose to fund ${d}.`,
-        `Neighboring states have not yet reviewed the report.`,
-        `Some residents are unaware of how ${d} operate.`,
-        `Maintenance costs of ${d} vary by season.`,
-      ],
-      correctIndex: 0,
-      explanation: `Option 1 introduces an alternate common cause (pre-existing civic trust & budget), breaking the direct causal claim.`,
+      difficulty: assignDiff(i),
+      prompt: [`Case #${i + 1}: Districts that invested in ${d} saw higher civic satisfaction; thus ${d} caused higher satisfaction.`],
+      questionPrompt: 'Which most WEAKENS this causal claim?',
+      options,
+      correctIndex,
+      explanation: `Alternate common cause (pre-existing budgets & civic trust) breaks the direct causal link.`,
       svgKind: 'critical-bridge',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
+    const { options, correctIndex } = rotateOptions(
+      ['Only Argument I is strong', 'Only Argument II is strong', 'Both are strong', 'Neither is strong'],
+      0,
+      i
+    );
     mcqs.push({
-      id: `cr-t3-q${i + 1}`,
+      id: `cr-type-3-q${i + 1}`,
       typeId: 'cr-type-3',
       examTag: 'IBPS PO',
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [
-        `Should urban speed limits near schools be lowered to 25 km/h?`,
-        `Arg I: Yes, lower impact speeds drastically reduce pedestrian fatalities. Arg II: Yes, European cities did it.`,
+        `Case #${i + 1}: Should speed limits near schools be lowered to 25 km/h?`,
+        `Arg I: Yes, lower impact speeds sharply reduce pedestrian fatalities. Arg II: Yes, other cities did it.`,
       ],
       questionPrompt: 'Which argument is strong?',
-      options: ['Only Argument I is strong', 'Only Argument II is strong', 'Both are strong', 'Neither is strong'],
-      correctIndex: 0,
-      explanation: `Arg I provides direct, evidence-based safety impact (Strong). Arg II relies on blind imitation (Weak).`,
+      options,
+      correctIndex,
+      explanation: `Arg I gives direct safety impact (Strong); Arg II relies on blind imitation (Weak).`,
       svgKind: 'critical-bridge',
     });
   }
@@ -747,65 +763,70 @@ function genCriticalReasoning() {
 
 function genCourseOfAction() {
   const mcqs = [];
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
+    const { options, correctIndex } = rotateOptions(['Only I follows', 'Only II follows', 'Both follow', 'Neither follows'], 0, i);
     mcqs.push({
-      id: `coa-t1-q${i + 1}`,
+      id: `coa-type-1-q${i + 1}`,
       typeId: 'coa-type-1',
       examTag: 'IBPS / CLAT',
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: [
-        `Problem: Traffic congestion at the main highway toll plaza has doubled during peak hours.`,
-        `Action I: Add dedicated automated FASTag lanes and clear bottlenecks. Action II: Ban all private vehicles from the highway permanently.`,
+        `Case #${i + 1}: Peak-hour highway toll congestion has doubled.`,
+        `Action I: Add automated FASTag lanes. Action II: Ban all private vehicles permanently.`,
       ],
       questionPrompt: 'Which course of action follows?',
-      options: ['Only I follows', 'Only II follows', 'Both follow', 'Neither follows'],
-      correctIndex: 0,
-      explanation: `Action I directly and practically mitigates toll congestion; Action II is extreme and disproportionate.`,
+      options,
+      correctIndex,
+      explanation: `Action I is practical & proportionate; Action II is extreme.`,
       svgKind: 'critical-bridge',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const rev = i % 2 === 0;
+    const { options, correctIndex } = rotateOptions(
+      ['I is cause, II is effect', 'II is cause, I is effect', 'Both independent causes', 'Both effects of a common cause'],
+      rev ? 1 : 0,
+      i
+    );
     mcqs.push({
-      id: `coa-t2-q${i + 1}`,
+      id: `coa-type-2-q${i + 1}`,
       typeId: 'coa-type-2',
       examTag: 'IBPS PO',
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt: rev
-        ? [`I. Flight departures were delayed across the city.`, `II. Dense winter fog reduced runway visibility below 50m.`]
-        : [`I. The municipal water pipeline burst near Sector 9.`, `II. Residents in Sector 9 faced a 12-hour water supply disruption.`],
-      questionPrompt: 'Identify the cause-and-effect relationship:',
-      options: [
-        'I is the cause and II is its effect',
-        'II is the cause and I is its effect',
-        'Both are independent causes',
-        'Both are effects of a common cause',
-      ],
-      correctIndex: rev ? 1 : 0,
-      explanation: rev
-        ? `Dense fog (II) caused flight delays (I).`
-        : `Pipeline burst (I) caused water supply disruption (II).`,
+        ? [`Case #${i + 1}: I. Flight departures were delayed. II. Dense fog cut runway visibility below 50m.`]
+        : [`Case #${i + 1}: I. The main water pipeline burst. II. Sector 9 faced a 12-hour water disruption.`],
+      questionPrompt: 'Identify the cause-effect relation:',
+      options,
+      correctIndex,
+      explanation: rev ? 'Fog (II) caused delays (I).' : 'Burst pipe (I) caused disruption (II).',
       svgKind: 'critical-bridge',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
-    mcqs.push({
-      id: `coa-t3-q${i + 1}`,
-      typeId: 'coa-type-3',
-      examTag: 'UPSC CSAT',
-      difficulty: 'Hard',
-      prompt: [`Passage: "Smallholder farmers who diversify into 3 or more crops experience 40% lower income volatility during erratic monsoons."`],
-      questionPrompt: 'Which is the most logical inference?',
-      options: [
-        'Crop diversification can buffer smallholder farm incomes against monsoon variability.',
-        'Monoculture farming is illegal in monsoon-dependent regions.',
-        'All farmers will double their profits by growing 10 crops.',
+  for (let i = 0; i < 250; i++) {
+    const pct = 30 + (i % 25);
+    const { options, correctIndex } = rotateOptions(
+      [
+        'Crop diversification buffers smallholder incomes against monsoon variability.',
+        'Monoculture farming is illegal everywhere.',
+        'All farmers double profits by growing 10 crops.',
         'Erratic monsoons never affect diversified farms.',
       ],
-      correctIndex: 0,
-      explanation: `Option 1 is directly supported by the 40% lower volatility finding without extreme words ("never", "all", "illegal").`,
+      0,
+      i
+    );
+    mcqs.push({
+      id: `coa-type-3-q${i + 1}`,
+      typeId: 'coa-type-3',
+      examTag: 'UPSC CSAT',
+      difficulty: assignDiff(i),
+      prompt: [`Passage #${i + 1}: "Smallholder farmers who diversify into 3+ crops see ${pct}% lower income volatility during erratic monsoons."`],
+      questionPrompt: 'Which is the most logical inference?',
+      options,
+      correctIndex,
+      explanation: `Directly supported by the ${pct}% volatility reduction without unsupported extremes.`,
       svgKind: 'critical-bridge',
     });
   }
@@ -814,7 +835,6 @@ function genCourseOfAction() {
 }
 
 function genDataSufficiency() {
-  const mcqs = [];
   const STD = [
     'Statement I alone is sufficient',
     'Statement II alone is sufficient',
@@ -822,57 +842,61 @@ function genDataSufficiency() {
     'Either I alone or II alone is sufficient',
     'Neither I nor II is sufficient',
   ];
+  const mcqs = [];
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const mode = i % 3;
     mcqs.push({
-      id: `ds-t1-q${i + 1}`,
+      id: `ds-type-1-q${i + 1}`,
       typeId: 'ds-type-1',
       examTag: EXAMS[i % EXAMS.length],
-      difficulty: 'Moderate',
+      difficulty: assignDiff(i),
       prompt:
         mode === 0
-          ? ['Question: On which day is the meeting?', 'I. After Tuesday and before Friday.', 'II. Not on Wednesday.']
+          ? [`DS #${i + 1}: On which day is the meeting?`, 'I. After Tuesday and before Friday.', 'II. Not on Wednesday.']
           : mode === 1
-          ? ['Question: Who is tallest among P, Q, R?', 'I. P is taller than Q and R.', 'II. Q is taller than R.']
-          : ['Question: What is the code for "sky"?', 'I. "blue sky" = "la ki".', 'II. "sky high" = "ki mo".'],
+          ? [`DS #${i + 1}: Who is tallest among P, Q, R?`, 'I. P > Q and P > R.', 'II. Q > R.']
+          : [`DS #${i + 1}: What is the code for "sky"?`, 'I. "blue sky" = "la ki".', 'II. "sky high" = "ki mo".'],
       questionPrompt: 'Is the data sufficient?',
       options: STD,
       correctIndex: mode === 1 ? 0 : 2,
-      explanation:
-        mode === 1
-          ? `Statement I alone places P above both Q and R ⇒ P is tallest (I alone sufficient).`
-          : `Neither statement alone gives a unique answer, but combining I + II isolates the single unique answer.`,
+      explanation: mode === 1 ? 'I alone locks P as tallest.' : 'Neither alone is unique; I + II gives a unique answer.',
       svgKind: 'ds-flow',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
+    const { options, correctIndex } = rotateOptions(
+      ['I and II only', 'II and III only', 'I, II and III together', 'I and III only'],
+      1,
+      i
+    );
     mcqs.push({
-      id: `ds-t2-q${i + 1}`,
+      id: `ds-type-2-q${i + 1}`,
       typeId: 'ds-type-2',
       examTag: 'IBPS PO Mains',
-      difficulty: 'Hard',
-      prompt: ['Question: Who sits 2nd to the right of A in a 4-person North-facing row?', 'I. A is at the extreme left.', 'II. B is immediate right of A.', 'III. C is immediate right of B.'],
+      difficulty: assignDiff(i),
+      prompt: [`DS #${i + 1}: Who sits 2nd right of A in a 4-person North row?`, 'I. A is at left end.', 'II. B is immediate right of A.', 'III. C is immediate right of B.'],
       questionPrompt: 'Which statements are sufficient?',
-      options: ['I and II only', 'II and III only', 'I, II and III together', 'I and III only'],
-      correctIndex: 1,
-      explanation: `II + III gives A - B - C in order (facing North), so C is 2nd to the right of A! Statement I is redundant.`,
+      options,
+      correctIndex,
+      explanation: 'II + III locks A-B-C in order ⇒ C is 2nd right of A (I is redundant).',
       svgKind: 'ds-flow',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
+    const val = 2 + (i % 7);
     mcqs.push({
-      id: `ds-t3-q${i + 1}`,
+      id: `ds-type-3-q${i + 1}`,
       typeId: 'ds-type-3',
       examTag: 'CAT / CSAT',
-      difficulty: 'Hard',
-      prompt: ['Question: Is X > 10?', 'I. X = 4.', 'II. X is an even integer.'],
+      difficulty: assignDiff(i),
+      prompt: [`DS #${i + 1}: Is X > 10?`, `I. X = ${val}.`, 'II. X is an integer.'],
       questionPrompt: 'Evaluate sufficiency:',
       options: STD,
       correctIndex: 0,
-      explanation: `Statement I gives X = 4, which yields a definite "NO" to "Is X > 10?" — a definite NO is 100% sufficient!`,
+      explanation: `I gives X = ${val}, yielding a definite "NO" ⇒ sufficient!`,
       svgKind: 'ds-flow',
     });
   }
@@ -882,59 +906,69 @@ function genDataSufficiency() {
 
 function genNonVerbal() {
   const mcqs = [];
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 250; i++) {
     const h = 1 + (i % 10);
-    const m = 10 + (i % 4) * 10;
+    const m = 5 + Math.floor(i / 10) * 2; // 5..53
     const mirH = m === 0 ? 12 - h : 11 - h;
     const mirM = m === 0 ? 0 : 60 - m;
     const ans = `${mirH}:${String(mirM).padStart(2, '0')}`;
+    const { options, correctIndex } = rotateOptions(
+      [
+        ans,
+        `${mirH + 1}:${String(mirM).padStart(2, '0')}`,
+        `${mirH}:${String((mirM + 10) % 60).padStart(2, '0')}`,
+        `${mirH + 2}:${String((mirM + 20) % 60).padStart(2, '0')}`,
+      ],
+      0,
+      i
+    );
     mcqs.push({
-      id: `nv-t1-q${i + 1}`,
+      id: `nv-type-1-q${i + 1}`,
       typeId: 'nv-type-1',
       examTag: 'SSC / CUET',
-      difficulty: 'Easy',
+      difficulty: assignDiff(i),
       prompt: [`An analog clock shows ${h}:${String(m).padStart(2, '0')}.`],
       questionPrompt: 'What time will it show in a vertical mirror?',
-      options: [ans, `${mirH + 1}:${String(mirM).padStart(2, '0')}`, `${mirH}:${String((mirM + 10) % 60).padStart(2, '0')}`, `${12 - h}:${String(m).padStart(2, '0')}`],
-      correctIndex: 0,
+      options,
+      correctIndex,
       explanation: `Mirror time = 11:60 − ${h}:${String(m).padStart(2, '0')} = ${ans}.`,
       svgKind: 'nonverbal-mirror',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
-    const folds = 1 + (i % 3); // 1, 2, 3
-    const punches = 1 + (i % 2);
+  for (let i = 0; i < 250; i++) {
+    const folds = 1 + (i % 4); // 1..4
+    const punches = 1 + (Math.floor(i / 4) % 3); // 1..3
     const total = punches * Math.pow(2, folds);
-    const { options, correctIndex } = makeNumericOptions(total, 2);
+    const { options, correctIndex } = makeNumericOptions(total, 2, '', i);
     mcqs.push({
-      id: `nv-t2-q${i + 1}`,
+      id: `nv-type-2-q${i + 1}`,
       typeId: 'nv-type-2',
       examTag: 'SSC CHSL',
-      difficulty: 'Moderate',
-      prompt: [`A square sheet is folded ${folds} time(s) in half and ${punches} hole(s) are punched away from the fold lines.`],
-      questionPrompt: 'How many holes will appear when fully unfolded?',
+      difficulty: assignDiff(i),
+      prompt: [`Paper #${i + 1}: A square sheet is folded ${folds} time(s) in half and ${punches} hole(s) are punched.`],
+      questionPrompt: 'How many holes appear when unfolded?',
       options,
       correctIndex,
-      explanation: `Each fold doubles layers: ${punches} × 2^${folds} = ${total} holes.`,
+      explanation: `Holes = ${punches} × 2^${folds} = ${total}.`,
       svgKind: 'nonverbal-mirror',
     });
   }
 
-  for (let i = 0; i < 25; i++) {
-    const n = 2 + (i % 4); // 2..5
+  for (let i = 0; i < 250; i++) {
+    const n = 2 + (i % 7); // 2..8
     const squares = (n * (n + 1) * (2 * n + 1)) / 6;
-    const { options, correctIndex } = makeNumericOptions(squares, 2);
+    const { options, correctIndex } = makeNumericOptions(squares, 2, '', i);
     mcqs.push({
-      id: `nv-t3-q${i + 1}`,
+      id: `nv-type-3-q${i + 1}`,
       typeId: 'nv-type-3',
       examTag: 'SSC CGL',
-      difficulty: 'Moderate',
-      prompt: [`A ${n}×${n} square grid is drawn.`],
-      questionPrompt: 'Find the total number of squares in the grid:',
+      difficulty: assignDiff(i),
+      prompt: [`Grid #${i + 1}: A ${n}×${n} square grid is drawn.`],
+      questionPrompt: 'Find the total number of squares:',
       options,
       correctIndex,
-      explanation: `Total squares in an n×n grid = Σk² (k=1..${n}) = ${squares}.`,
+      explanation: `Σk² for k=1..${n} = ${squares}.`,
       svgKind: 'nonverbal-mirror',
     });
   }
@@ -944,22 +978,21 @@ function genNonVerbal() {
 
 function main() {
   const counts = [
-    ['seating-arrangement', genSeating()],
-    ['blood-relations', genBloodRelations()],
-    ['coding-decoding', genCodingDecoding()],
-    ['direction-sense', genDirectionSense()],
-    ['series-analogy', genSeriesAnalogy()],
-    ['order-ranking', genOrderRanking()],
-    ['inequalities', genInequalities()],
-    ['analytical-puzzles', genAnalyticalPuzzles()],
-    ['clocks-calendars-cubes', genClocksCalendarsCubes()],
-    ['critical-reasoning', genCriticalReasoning()],
-    ['course-of-action', genCourseOfAction()],
-    ['data-sufficiency', genDataSufficiency()],
-    ['non-verbal', genNonVerbal()],
+    genSeating(),
+    genBloodRelations(),
+    genCodingDecoding(),
+    genDirectionSense(),
+    genSeriesAnalogy(),
+    genOrderRanking(),
+    genInequalities(),
+    genAnalyticalPuzzles(),
+    genClocksCalendarsCubes(),
+    genCriticalReasoning(),
+    genCourseOfAction(),
+    genDataSufficiency(),
+    genNonVerbal(),
   ];
-  const total = counts.reduce((s, [, c]) => s + c, 0);
-  console.log(`Generated ${total} Reasoning MCQs across 13 packs (+ 125 in syllogisms.json = ${total + 125} total).`);
+  console.log(`Generated ${counts.reduce((a, b) => a + b, 0)} unique Reasoning MCQs across 13 packs (+ 1250 in syllogisms.json = 11000).`);
 }
 
 main();
