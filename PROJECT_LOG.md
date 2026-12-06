@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 14:56:28 (+05:30) |
+| **Last Log Sync** | 2026-12-06 15:31:12 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `97fbd40` (2026-12-03T23:08:33+05:30) |
-| **Total Commits** | 2 |
-| **Total Files Indexed** | 98 (95 tracked, 3 new untracked) |
-| **Working Tree** | 53 pending change(s) |
+| **Branch / HEAD** | `main` @ `87c9717` (2026-12-06T14:59:48+05:30) |
+| **Total Commits** | 3 |
+| **Total Files Indexed** | 99 (98 tracked, 1 new untracked) |
+| **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 15:31:12 (+05:30)] Step 2: True Section-Locked Exam Mocks across all 38 chapters with exam blueprints, difficulty filter & per-question time analytics (DONE)
+- **Details:** Added src/services/mockEngine.ts and upgraded MockSimulatorView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (2):** `M src/components/Views/MockSimulatorView.tsx`, `?? src/services/mockEngine.ts`
+- **Git HEAD:** `main` @ `87c9717`
 
 ### [2026-12-06 14:56:28 (+05:30)] Unique 29,000 MCQs Upgrade: All 38 chapters (R:11k, Q:10.5k, E:7.5k) with unique stems, balanced options & Easy/Moderate/Hard split (DONE)
 - **Details:** audit_mcqs 0 errors, oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -89,7 +94,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **98** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **99** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -101,7 +106,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 25.3 KB | 281 | `97fbd40` (2026-12-03) |
+| `PROJECT_LOG.md` | 27.9 KB | 286 | `87c9717` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -119,65 +124,65 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `public/data/english/cloze-test.json` | 288.9 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/error-spotting.json` | 348.7 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/idioms-phrases.json` | 290.6 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/odd-one-summary.json` | 456.2 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/para-jumbles.json` | 340.7 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/prepositions-voice.json` | 345.5 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/reading-comprehension.json` | 507.1 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/roots-one-word.json` | 263.9 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/sva-tenses-modifiers.json` | 326.2 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/english/vocabulary.json` | 256.4 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/english/cloze-test.json` | 288.9 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/error-spotting.json` | 348.7 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/idioms-phrases.json` | 290.6 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/odd-one-summary.json` | 456.2 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/para-jumbles.json` | 340.7 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/prepositions-voice.json` | 345.5 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/reading-comprehension.json` | 507.1 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/roots-one-word.json` | 263.9 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/sva-tenses-modifiers.json` | 326.2 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/english/vocabulary.json` | 256.4 KB | 1 | `87c9717` (2026-12-06) |
 
 ### `public/data/quant` (14 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `public/data/quant/algebra.json` | 216.1 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/averages-ages.json` | 250.0 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/data-interpretation.json` | 261.2 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/geometry.json` | 241.4 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/mensuration.json` | 249.4 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/number-system.json` | 231.5 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/pc-probability.json` | 246.7 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/percentages.json` | 287.6 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/profit-loss.json` | 271.1 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/progressions-logs-sets.json` | 209.2 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/ratio-mixtures.json` | 267.0 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/si-ci.json` | 252.7 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/time-work.json` | 282.9 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/quant/tsd-boats-trains.json` | 255.9 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/quant/algebra.json` | 216.1 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/averages-ages.json` | 250.0 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/data-interpretation.json` | 261.2 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/geometry.json` | 241.4 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/mensuration.json` | 249.4 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/number-system.json` | 231.5 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/pc-probability.json` | 246.7 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/percentages.json` | 287.6 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/profit-loss.json` | 271.1 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/progressions-logs-sets.json` | 209.2 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/ratio-mixtures.json` | 267.0 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/si-ci.json` | 252.7 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/time-work.json` | 282.9 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/quant/tsd-boats-trains.json` | 255.9 KB | 1 | `87c9717` (2026-12-06) |
 
 ### `public/data/reasoning` (14 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `public/data/reasoning/analytical-puzzles.json` | 266.6 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/blood-relations.json` | 313.7 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/clocks-calendars-cubes.json` | 267.3 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/coding-decoding.json` | 272.1 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/course-of-action.json` | 398.6 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/critical-reasoning.json` | 471.0 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/data-sufficiency.json` | 378.9 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/direction-sense.json` | 300.4 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/inequalities.json` | 335.8 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/non-verbal.json` | 243.1 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/order-ranking.json` | 243.7 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/seating-arrangement.json` | 345.5 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/series-analogy.json` | 223.4 KB | 1 | `97fbd40` (2026-12-03) |
-| `public/data/reasoning/syllogisms.json` | 843.3 KB | 1 | `97fbd40` (2026-12-03) |
+| `public/data/reasoning/analytical-puzzles.json` | 266.6 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/blood-relations.json` | 313.7 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/clocks-calendars-cubes.json` | 267.3 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/coding-decoding.json` | 272.1 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/course-of-action.json` | 398.6 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/critical-reasoning.json` | 471.0 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/data-sufficiency.json` | 378.9 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/direction-sense.json` | 300.4 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/inequalities.json` | 335.8 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/non-verbal.json` | 243.1 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/order-ranking.json` | 243.7 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/seating-arrangement.json` | 345.5 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/series-analogy.json` | 223.4 KB | 1 | `87c9717` (2026-12-06) |
+| `public/data/reasoning/syllogisms.json` | 843.3 KB | 1 | `87c9717` (2026-12-06) |
 
 ### `scripts` (8 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `scripts/audit_mcqs.cjs` | 2.6 KB | 71 | new (uncommitted) |
-| `scripts/expand_10x_packs.cjs` | 3.0 KB | 107 | new (uncommitted) |
-| `scripts/generate_english_packs.cjs` | 29.8 KB | 806 | `97fbd40` (2026-12-03) |
-| `scripts/generate_quant_packs.cjs` | 31.6 KB | 960 | `97fbd40` (2026-12-03) |
-| `scripts/generate_reasoning_packs.cjs` | 36.2 KB | 999 | `97fbd40` (2026-12-03) |
-| `scripts/generate_syllogisms_pack.cjs` | 13.7 KB | 329 | `97fbd40` (2026-12-03) |
+| `scripts/audit_mcqs.cjs` | 2.6 KB | 71 | `87c9717` (2026-12-06) |
+| `scripts/expand_10x_packs.cjs` | 3.0 KB | 107 | `87c9717` (2026-12-06) |
+| `scripts/generate_english_packs.cjs` | 29.8 KB | 806 | `87c9717` (2026-12-06) |
+| `scripts/generate_quant_packs.cjs` | 31.6 KB | 960 | `87c9717` (2026-12-06) |
+| `scripts/generate_reasoning_packs.cjs` | 36.2 KB | 999 | `87c9717` (2026-12-06) |
+| `scripts/generate_syllogisms_pack.cjs` | 13.7 KB | 329 | `87c9717` (2026-12-06) |
 | `scripts/smoke_check.py` | 2.4 KB | — | `97fbd40` (2026-12-03) |
 | `scripts/updateProjectLog.cjs` | 10.2 KB | 345 | `c44697c` (2026-12-03) |
 
@@ -201,8 +206,8 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Layout/Header.tsx` | 4.2 KB | 96 | `c44697c` (2026-12-03) |
-| `src/components/Layout/HeaderFocusPopover.tsx` | 2.9 KB | 72 | new (uncommitted) |
+| `src/components/Layout/Header.tsx` | 4.2 KB | 96 | `87c9717` (2026-12-06) |
+| `src/components/Layout/HeaderFocusPopover.tsx` | 2.9 KB | 72 | `87c9717` (2026-12-06) |
 | `src/components/Layout/Sidebar.tsx` | 7.2 KB | 197 | `97fbd40` (2026-12-03) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
@@ -210,9 +215,9 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `97fbd40` (2026-12-03) |
-| `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 18.1 KB | 286 | `97fbd40` (2026-12-03) |
-| `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `97fbd40` (2026-12-03) |
+| `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `87c9717` (2026-12-06) |
+| `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 18.1 KB | 286 | `87c9717` (2026-12-06) |
+| `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
 
 ### `src/components/Views` (11 files)
 
@@ -222,13 +227,13 @@
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 9.4 KB | 167 | `97fbd40` (2026-12-03) |
 | `src/components/Views/MistakeVaultView.tsx` | 4.6 KB | 111 | `97fbd40` (2026-12-03) |
-| `src/components/Views/MockSimulatorView.tsx` | 18.8 KB | 426 | `97fbd40` (2026-12-03) |
-| `src/components/Views/OverviewView.tsx` | 11.5 KB | 241 | `97fbd40` (2026-12-03) |
+| `src/components/Views/MockSimulatorView.tsx` | 35.9 KB | 826 | `97fbd40` (2026-12-03) |
+| `src/components/Views/OverviewView.tsx` | 11.5 KB | 241 | `87c9717` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 7.0 KB | 157 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 11.4 KB | 258 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SubjectWorkbench.tsx` | 38.2 KB | 857 | `97fbd40` (2026-12-03) |
+| `src/components/Views/SubjectWorkbench.tsx` | 38.2 KB | 857 | `87c9717` (2026-12-06) |
 
 ### `src/context` (1 file)
 
@@ -251,13 +256,14 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/lib/motionTokens.ts` | 3.4 KB | 158 | `c44697c` (2026-12-03) |
+| `src/lib/motionTokens.ts` | 3.4 KB | 158 | `87c9717` (2026-12-06) |
 
-### `src/services` (3 files)
+### `src/services` (4 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/services/mistakeVaultService.ts` | 1.2 KB | 55 | `97fbd40` (2026-12-03) |
+| `src/services/mockEngine.ts` | 5.7 KB | 157 | new (uncommitted) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
 
@@ -276,10 +282,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**2** commits, newest first).
+> Complete git history (**3** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 3 | 2026-12-06 | `87c9717` | 53 | feat: 29k unique MCQs across 38 chapters, 5x parametric SVGs, header focus widget & audit |
 | 2 | 2026-12-03 | `97fbd40` | 74 | feat: full RQE workbench (R:14, Q:14, E:10, 2900 MCQs, SVGs, Split-Pane, Simulator, PWA) |
 | 1 | 2026-12-03 | `c44697c` | 29 | chore: Phase 1 scaffold (12 themes, 6 fonts, motion system, RQE shell) |
 <!-- AUTO:COMMITS:END -->
