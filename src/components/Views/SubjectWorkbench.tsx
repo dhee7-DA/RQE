@@ -48,6 +48,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
   );
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [topicQuery, setTopicQuery] = useState<string>('');
+  const [viewMode, setViewMode] = useState<'list' | 'path'>('list');
 
   const [activeTypeId, setActiveTypeId] = useState<string>('');
   const [packs, setPacks] = useState<Record<string, ChapterPack>>({});
@@ -752,21 +753,41 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
               </span>
             </div>
 
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={() => toggleAllChapters(true)}
-                className="px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
-              >
-                Expand All
-              </button>
-              <button
-                type="button"
-                onClick={() => toggleAllChapters(false)}
-                className="px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
-              >
-                Collapse All
-              </button>
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex p-0.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[11px] font-mono">
+                {(['list', 'path'] as const).map((m) => (
+                  <button
+                    key={m}
+                    type="button"
+                    onClick={() => setViewMode(m)}
+                    className={`px-2.5 py-1 rounded-lg capitalize cursor-pointer ${
+                      viewMode === m
+                        ? 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold'
+                        : 'text-[var(--text-secondary)]'
+                    }`}
+                  >
+                    {m}
+                  </button>
+                ))}
+              </div>
+              {viewMode === 'list' && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => toggleAllChapters(true)}
+                    className="px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
+                  >
+                    Expand All
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => toggleAllChapters(false)}
+                    className="px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
+                  >
+                    Collapse All
+                  </button>
+                </>
+              )}
             </div>
           </div>
         </div>
@@ -795,7 +816,53 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
         </div>
       </div>
 
-      <div className="space-y-3">
+      {viewMode === 'path' ? (
+        /* Skill-Tree Connected Path View */
+        <div className="relative pl-6 sm:pl-8 space-y-4">
+          <div className="absolute left-3 sm:left-4 top-3 bottom-3 w-0.5 bg-[var(--border-strong)]" />
+          {filteredChapters.map((ch, idx) => {
+            const totalMcqs = ch.types.length * 250;
+            const isFirst = idx === 0;
+            return (
+              <div key={ch.id} className="relative">
+                <span
+                  className={`absolute -left-6 sm:-left-7 top-5 w-4 h-4 rounded-full border-2 flex items-center justify-center ${
+                    isFirst
+                      ? 'bg-[var(--accent)] border-[var(--accent)] ring-4 ring-[var(--accent)]/25'
+                      : 'bg-[var(--bg-base)] border-[var(--border-strong)]'
+                  }`}
+                />
+                <button
+                  type="button"
+                  onClick={() => handleOpenChapter(ch)}
+                  className="w-full p-4 sm:p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent)] surface-specular flex flex-wrap items-center justify-between gap-3 text-left card-interactive cursor-pointer"
+                >
+                  <div className="space-y-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="text-[10px] font-mono font-bold text-[var(--accent)] uppercase">
+                        Step {String(ch.number).padStart(2, '0')} · {ch.category}
+                      </span>
+                      <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--text-muted)]">
+                        {totalMcqs} MCQs
+                      </span>
+                    </div>
+                    <div className="text-sm sm:text-base font-bold text-[var(--text-primary)]">
+                      {ch.title}
+                    </div>
+                    <div className="text-[11px] font-mono text-[var(--text-muted)]">
+                      {ch.questionTypesList.slice(0, 3).join(' · ')}
+                    </div>
+                  </div>
+                  <span className="px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold shrink-0">
+                    Start →
+                  </span>
+                </button>
+              </div>
+            );
+          })}
+        </div>
+      ) : (
+        <div className="space-y-3">
         {filteredChapters.map((ch) => {
           const isOpen = !!expandedChapters[ch.id];
           const isSaved = bookmarkedTopics.includes(ch.id);
@@ -913,7 +980,8 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
             </EditorialHoverCard>
           );
         })}
-      </div>
+        </div>
+      )}
     </div>
   );
 };

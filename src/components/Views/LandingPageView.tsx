@@ -195,8 +195,13 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
           {/* HERO SECTION */}
           <motion.section
             variants={staggerItemVariants}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"
+            className="relative grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"
           >
+            {/* Subtle Ambient Mesh Orb */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -top-16 right-8 w-72 h-72 rounded-full bg-[var(--accent)]/10 blur-3xl -z-10"
+            />
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[11px] font-mono text-[var(--accent)]">
                 <Sparkles className="w-3.5 h-3.5" />
@@ -344,6 +349,31 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
               </div>
             </div>
           </motion.section>
+
+          {/* LIVING EXAM TICKER */}
+          <motion.div
+            variants={staggerItemVariants}
+            className="py-3 px-4 rounded-2xl bg-[var(--bg-surface)]/80 border border-[var(--border-subtle)] flex flex-wrap items-center justify-center sm:justify-between gap-3 text-[11px] font-mono text-[var(--text-muted)]"
+          >
+            <span className="text-[var(--accent)] font-bold uppercase tracking-wider">
+              Supported Exams
+            </span>
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[var(--text-secondary)]">
+              <span>CAT (+3/-1)</span>
+              <span>·</span>
+              <span>CLAT (+1/-0.25)</span>
+              <span>·</span>
+              <span>CUET (+5/-1)</span>
+              <span>·</span>
+              <span>IBPS / SBI (+1/-0.25)</span>
+              <span>·</span>
+              <span>SSC (+2/-0.5)</span>
+              <span>·</span>
+              <span>UPSC CSAT (+2.5/-0.83)</span>
+              <span>·</span>
+              <span>Judiciary</span>
+            </div>
+          </motion.div>
 
           {/* 3 CORE PILLARS */}
           <motion.section

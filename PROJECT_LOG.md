@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 20:45:22 (+05:30) |
+| **Last Log Sync** | 2026-12-06 21:20:23 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `4e1e757` (2026-12-06T20:42:20+05:30) |
-| **Total Commits** | 13 |
-| **Total Files Indexed** | 113 (111 tracked, 2 new untracked) |
-| **Working Tree** | 8 pending change(s) |
+| **Branch / HEAD** | `main` @ `8aa4206` (2026-12-06T20:45:48+05:30) |
+| **Total Commits** | 14 |
+| **Total Files Indexed** | 114 (113 tracked, 1 new untracked) |
+| **Working Tree** | 6 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 21:20:23 (+05:30)] Inspiration-Driven UI Magic: RQE Competency Radar SVG, Mock Zen Focus Mode, Skill-Tree Path View, Confetti Burst & Exam Ticker (DONE)
+- **Details:** Added CompetencyRadarSVG.tsx; upgraded CelebrationPopup.tsx, OverviewView.tsx, MockSimulatorView.tsx, SubjectWorkbench.tsx, LandingPageView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (6):** `M src/components/Common/CelebrationPopup.tsx`, `M src/components/Views/LandingPageView.tsx`, `M src/components/Views/MockSimulatorView.tsx`, `M src/components/Views/OverviewView.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `?? src/components/Common/CompetencyRadarSVG.tsx`
+- **Git HEAD:** `main` @ `8aa4206`
 
 ### [2026-12-06 20:45:22 (+05:30)] Cute Spring Celebration Pop-Ups & Bouncy Toast Progress Bars across Practice Views (DONE)
 - **Details:** Added celebrationService.ts, CelebrationPopup.tsx; upgraded ToastHost.tsx; wired App.tsx, SubjectWorkbench.tsx, SpeedArcadeView.tsx, FlashcardsView.tsx, SplitPaneSetsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -149,7 +154,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **113** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **114** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -161,7 +166,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 36.5 KB | 364 | `4e1e757` (2026-12-06) |
+| `PROJECT_LOG.md` | 37.5 KB | 372 | `8aa4206` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -245,18 +250,19 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 4.1 KB | 122 | `4e1e757` (2026-12-06) |
+| `src/App.tsx` | 4.1 KB | 122 | `8aa4206` (2026-12-06) |
 | `src/index.css` | 25.4 KB | 926 | `3d2c1a7` (2026-12-06) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
-### `src/components/Common` (12 files)
+### `src/components/Common` (13 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Common/ActivitySparkline.tsx` | 2.9 KB | 68 | `4e1e757` (2026-12-06) |
 | `src/components/Common/AnimatedTelemetry.tsx` | 2.2 KB | 78 | `26ecce5` (2026-12-06) |
 | `src/components/Common/BackToTopButton.tsx` | 1.4 KB | 37 | `26ecce5` (2026-12-06) |
-| `src/components/Common/CelebrationPopup.tsx` | 2.0 KB | 52 | new (uncommitted) |
+| `src/components/Common/CelebrationPopup.tsx` | 3.1 KB | 79 | `8aa4206` (2026-12-06) |
+| `src/components/Common/CompetencyRadarSVG.tsx` | 3.7 KB | 106 | new (uncommitted) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 8.6 KB | 236 | `1e2c247` (2026-12-06) |
 | `src/components/Common/ProgressVaultModal.tsx` | 6.8 KB | 152 | `c44697c` (2026-12-03) |
@@ -264,7 +270,7 @@
 | `src/components/Common/SearchModal.tsx` | 7.5 KB | 171 | `3d2c1a7` (2026-12-06) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
 | `src/components/Common/SkeletonCard.tsx` | 954 B | 25 | `1e2c247` (2026-12-06) |
-| `src/components/Common/ToastHost.tsx` | 2.4 KB | 60 | `3d2c1a7` (2026-12-06) |
+| `src/components/Common/ToastHost.tsx` | 2.4 KB | 60 | `8aa4206` (2026-12-06) |
 
 ### `src/components/Layout` (5 files)
 
@@ -290,16 +296,16 @@
 | :--- | ---: | ---: | :--- |
 | `src/components/Views/CheatsheetsView.tsx` | 15.1 KB | 298 | `3d2c1a7` (2026-12-06) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
-| `src/components/Views/FlashcardsView.tsx` | 16.1 KB | 351 | `0d0546e` (2026-12-06) |
-| `src/components/Views/LandingPageView.tsx` | 27.4 KB | 617 | `1e2c247` (2026-12-06) |
+| `src/components/Views/FlashcardsView.tsx` | 16.1 KB | 351 | `8aa4206` (2026-12-06) |
+| `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `1e2c247` (2026-12-06) |
 | `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
-| `src/components/Views/MockSimulatorView.tsx` | 36.0 KB | 828 | `3d2c1a7` (2026-12-06) |
-| `src/components/Views/OverviewView.tsx` | 12.5 KB | 298 | `4e1e757` (2026-12-06) |
+| `src/components/Views/MockSimulatorView.tsx` | 38.0 KB | 872 | `3d2c1a7` (2026-12-06) |
+| `src/components/Views/OverviewView.tsx` | 13.5 KB | 322 | `4e1e757` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `a31d45b` (2026-12-06) |
-| `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `ff0a693` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 42.4 KB | 920 | `1e2c247` (2026-12-06) |
+| `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `8aa4206` (2026-12-06) |
+| `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
+| `src/components/Views/SubjectWorkbench.tsx` | 45.7 KB | 988 | `8aa4206` (2026-12-06) |
 
 ### `src/context` (1 file)
 
@@ -328,7 +334,7 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/services/celebrationService.ts` | 865 B | 28 | new (uncommitted) |
+| `src/services/celebrationService.ts` | 865 B | 28 | `8aa4206` (2026-12-06) |
 | `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `0d0546e` (2026-12-06) |
 | `src/services/mockEngine.ts` | 5.7 KB | 157 | `8b4c5d2` (2026-12-06) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
@@ -351,10 +357,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**13** commits, newest first).
+> Complete git history (**14** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 14 | 2026-12-06 | `8aa4206` | 9 | ui(celebrations): cute spring XP/combo pop-ups & bouncy toast progress bars |
 | 13 | 2026-12-06 | `4e1e757` | 6 | ui(studio): Pomodoro focus timer, ShortcutsModal (? key) & ActivitySparkline |
 | 12 | 2026-12-06 | `1e2c247` | 7 | ui(studio): exam calculator & scratchpad drawer, MCQ skeletons & landing highlights |
 | 11 | 2026-12-06 | `26ecce5` | 8 | ui(motion): ReadinessRing, AnimatedCounter, ScrollProgressBar, BackToTopButton & sliding type pills |

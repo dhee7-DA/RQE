@@ -11,7 +11,11 @@ import {
   Clock,
   ArrowRight,
   Eraser,
+  Maximize2,
+  Minimize2,
 } from 'lucide-react';
+import { triggerCelebration } from '../../services/celebrationService';
+import { CompetencyRadarSVG } from '../Common/CompetencyRadarSVG';
 import { useTheme } from '../../context/ThemeContext';
 import { EXAM_PROFILES, getExamProfile } from '../../data/examProfiles';
 import type { ExamTrackId } from '../../types/rqe';
@@ -39,6 +43,7 @@ export const MockSimulatorView: React.FC = () => {
   const [phase, setPhase] = useState<'setup' | 'running' | 'result'>('setup');
   const [scale, setScale] = useState<MockScale>('half');
   const [difficulty, setDifficulty] = useState<DifficultyFilter>('Mixed');
+  const [zenMode, setZenMode] = useState(false);
   const [sectionLockOverride, setSectionLockOverride] = useState<boolean | null>(null);
   const sectionLocked = sectionLockOverride ?? defaultSectionLocked(examTrack);
 
@@ -114,8 +119,12 @@ export const MockSimulatorView: React.FC = () => {
     recordMockResult({ examId: profile.id, netScore: net, maxScore: max, accuracy: acc });
     recordStudySession(minsSpent, attempted, correct, correct * 15);
     setReviewFilter('all');
+    setZenMode(false);
     setPhase('result');
     showToast(`${profile.shortName} Mock scored (${net}/${max})`, 'success');
+    if (acc >= 70) {
+      triggerCelebration('🎉', `${acc}% Mock Accuracy!`, `${net}/${max} Net`);
+    }
   };
 
   const advanceSectionOrFinish = () => {
@@ -453,8 +462,9 @@ export const MockSimulatorView: React.FC = () => {
           </div>
         </div>
 
-        {/* Section-wise Breakdown */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        {/* Section-wise Breakdown + Radar */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+          <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-3">
           {activeBlueprints.map((bp, secIdx) => {
             const secQs = questions.filter((q) => q.sectionIndex === secIdx);
             const secCorrect = secQs.filter((q) => answers[q.id] === q.correctIndex).length;
@@ -483,6 +493,25 @@ export const MockSimulatorView: React.FC = () => {
               </div>
             );
           })}
+          </div>
+          <div className="lg:col-span-4">
+            {(() => {
+              const secPct = (pil: 'reasoning' | 'quant' | 'english') => {
+                const sq = questions.filter((x) => x.pillar === pil);
+                const att = sq.filter((x) => answers[x.id] !== undefined).length;
+                const corr = sq.filter((x) => answers[x.id] === x.correctIndex).length;
+                return att > 0 ? Math.round((corr / att) * 100) : 0;
+              };
+              return (
+                <CompetencyRadarSVG
+                  title="Mock Section Radar"
+                  reasoningPct={secPct('reasoning')}
+                  quantPct={secPct('quant')}
+                  englishPct={secPct('english')}
+                />
+              );
+            })()}
+          </div>
         </div>
 
         {/* Filterable Question-by-Question Review */}
@@ -592,7 +621,13 @@ export const MockSimulatorView: React.FC = () => {
   const isLowTime = secondsLeft <= 60;
 
   return (
-    <div className="space-y-4">
+    <div
+      className={
+        zenMode
+          ? 'fixed inset-0 z-40 bg-[var(--bg-base)] overflow-y-auto p-4 sm:p-8 space-y-4'
+          : 'space-y-4'
+      }
+    >
       {/* Section Tabs + Timer Strip */}
       <div className="p-4 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -601,6 +636,15 @@ export const MockSimulatorView: React.FC = () => {
             {profile.negativeMark}
           </div>
           <div className="flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => setZenMode((z) => !z)}
+              title={zenMode ? 'Exit Zen Mode' : 'Distraction-Free Zen Mode'}
+              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
+            >
+              {zenMode ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
+              <span className="hidden sm:inline">{zenMode ? 'Exit Zen' : 'Zen'}</span>
+            </button>
             <span
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border font-mono text-sm font-black tabular-nums ${
                 isLowTime

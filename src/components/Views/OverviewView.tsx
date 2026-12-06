@@ -24,6 +24,8 @@ import {
 } from '../Common/EditorialMotionCards';
 import { AnimatedCounter, ReadinessRing } from '../Common/AnimatedTelemetry';
 import { ActivitySparkline } from '../Common/ActivitySparkline';
+import { CompetencyRadarSVG } from '../Common/CompetencyRadarSVG';
+import { getMistakes } from '../../services/mistakeVaultService';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
 export const OverviewView: React.FC = () => {
@@ -32,6 +34,7 @@ export const OverviewView: React.FC = () => {
   const snapshot = getStudyActivitySnapshot();
   const readiness = getReadinessIndex();
   const mockHistory = getMockHistory();
+  const mistakes = getMistakes();
 
   const accuracy =
     snapshot.totalSolved > 0
@@ -288,9 +291,30 @@ export const OverviewView: React.FC = () => {
           </div>
         </div>
       </motion.section>
-      {/* Row 4: Mock Accuracy Sparkline */}
-      <motion.section variants={staggerItemVariants}>
-        <ActivitySparkline history={mockHistory} onStartMock={() => setActiveTab('mock-engine')} />
+      {/* Row 4: Mock Accuracy Sparkline + Competency Radar */}
+      <motion.section
+        variants={staggerItemVariants}
+        className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch"
+      >
+        <div className="lg:col-span-7">
+          <ActivitySparkline history={mockHistory} onStartMock={() => setActiveTab('mock-engine')} />
+        </div>
+        <div className="lg:col-span-5">
+          {(() => {
+            const base = accuracy;
+            const rErr = mistakes.filter((m) => m.pillar === 'reasoning').length;
+            const qErr = mistakes.filter((m) => m.pillar === 'quant').length;
+            const eErr = mistakes.filter((m) => m.pillar === 'english').length;
+            const adj = (err: number) => (snapshot.totalSolved === 0 ? 0 : Math.max(20, Math.min(100, base - err * 2)));
+            return (
+              <CompetencyRadarSVG
+                reasoningPct={adj(rErr)}
+                quantPct={adj(qErr)}
+                englishPct={adj(eErr)}
+              />
+            );
+          })()}
+        </div>
       </motion.section>
     </motion.div>
   );
