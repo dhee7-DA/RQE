@@ -8,11 +8,11 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 15:31:12 (+05:30) |
+| **Last Log Sync** | 2026-12-06 15:49:21 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `87c9717` (2026-12-06T14:59:48+05:30) |
-| **Total Commits** | 3 |
-| **Total Files Indexed** | 99 (98 tracked, 1 new untracked) |
+| **Branch / HEAD** | `main` @ `8b4c5d2` (2026-12-06T15:34:51+05:30) |
+| **Total Commits** | 4 |
+| **Total Files Indexed** | 100 (99 tracked, 1 new untracked) |
 | **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 15:49:21 (+05:30)] Step 3: Procedural Speed Arcade & Mental Math Drills with 60s/120s timed sprints, combo streaks, keyboard shortcuts & Personal Bests (DONE)
+- **Details:** Added src/services/speedDrillEngine.ts and upgraded SpeedArcadeView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (2):** `M src/components/Views/SpeedArcadeView.tsx`, `?? src/services/speedDrillEngine.ts`
+- **Git HEAD:** `main` @ `8b4c5d2`
 
 ### [2026-12-06 15:31:12 (+05:30)] Step 2: True Section-Locked Exam Mocks across all 38 chapters with exam blueprints, difficulty filter & per-question time analytics (DONE)
 - **Details:** Added src/services/mockEngine.ts and upgraded MockSimulatorView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -94,7 +99,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **99** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **100** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -106,7 +111,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 27.9 KB | 286 | `87c9717` (2026-12-06) |
+| `PROJECT_LOG.md` | 28.6 KB | 293 | `8b4c5d2` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -227,11 +232,11 @@
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 9.4 KB | 167 | `97fbd40` (2026-12-03) |
 | `src/components/Views/MistakeVaultView.tsx` | 4.6 KB | 111 | `97fbd40` (2026-12-03) |
-| `src/components/Views/MockSimulatorView.tsx` | 35.9 KB | 826 | `97fbd40` (2026-12-03) |
+| `src/components/Views/MockSimulatorView.tsx` | 35.9 KB | 826 | `8b4c5d2` (2026-12-06) |
 | `src/components/Views/OverviewView.tsx` | 11.5 KB | 241 | `87c9717` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SpeedArcadeView.tsx` | 7.0 KB | 157 | `97fbd40` (2026-12-03) |
+| `src/components/Views/SpeedArcadeView.tsx` | 19.0 KB | 473 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 11.4 KB | 258 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SubjectWorkbench.tsx` | 38.2 KB | 857 | `87c9717` (2026-12-06) |
 
@@ -258,13 +263,14 @@
 | :--- | ---: | ---: | :--- |
 | `src/lib/motionTokens.ts` | 3.4 KB | 158 | `87c9717` (2026-12-06) |
 
-### `src/services` (4 files)
+### `src/services` (5 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/services/mistakeVaultService.ts` | 1.2 KB | 55 | `97fbd40` (2026-12-03) |
-| `src/services/mockEngine.ts` | 5.7 KB | 157 | new (uncommitted) |
+| `src/services/mockEngine.ts` | 5.7 KB | 157 | `8b4c5d2` (2026-12-06) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
+| `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | new (uncommitted) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
 
 ### `src/types` (3 files)
@@ -282,10 +288,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**3** commits, newest first).
+> Complete git history (**4** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 4 | 2026-12-06 | `8b4c5d2` | 3 | feat(mock): section-locked multi-exam simulator across all 38 chapters |
 | 3 | 2026-12-06 | `87c9717` | 53 | feat: 29k unique MCQs across 38 chapters, 5x parametric SVGs, header focus widget & audit |
 | 2 | 2026-12-03 | `97fbd40` | 74 | feat: full RQE workbench (R:14, Q:14, E:10, 2900 MCQs, SVGs, Split-Pane, Simulator, PWA) |
 | 1 | 2026-12-03 | `c44697c` | 29 | chore: Phase 1 scaffold (12 themes, 6 fonts, motion system, RQE shell) |

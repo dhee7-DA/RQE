@@ -1,156 +1,472 @@
-import React, { useState } from 'react';
-import { Zap, CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import {
+  Zap,
+  CheckCircle2,
+  XCircle,
+  RotateCcw,
+  Flame,
+  Trophy,
+  Timer,
+  Play,
+  Keyboard,
+} from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
+import {
+  loadArcadePBs,
+  nextArcadeDrill,
+  saveArcadePB,
+  type ArcadeMode,
+  type ArcadePersonalBest,
+  type DrillItem,
+} from '../../services/speedDrillEngine';
 
-interface DrillItem {
+type SprintDuration = 0 | 60 | 120; // 0 = Untimed practice
+
+interface MissedEntry {
   q: string;
-  options: string[];
-  ans: number;
+  chosen: string;
+  correct: string;
   hint: string;
 }
 
-const SPEED_MATH_DRILLS: DrillItem[] = [
-  { q: '1/7 as a percentage =', options: ['14.28%', '16.67%', '12.5%', '11.11%'], ans: 0, hint: '100 / 7 = 14.28%' },
-  { q: '1/8 as a percentage =', options: ['12.5%', '11.11%', '14.28%', '8.33%'], ans: 0, hint: '100 / 8 = 12.5%' },
-  { q: '17² =', options: ['289', '279', '299', '269'], ans: 0, hint: '17 × 17 = 289' },
-  { q: '12³ =', options: ['1728', '1331', '1440', '2197'], ans: 0, hint: '12 × 12 × 12 = 1728' },
-  { q: '37.5% of 160 =', options: ['60', '56', '64', '48'], ans: 0, hint: '37.5% = 3/8 ⇒ (3/8)×160 = 60' },
-  { q: '1/12 as a percentage =', options: ['8.33%', '9.09%', '7.14%', '6.67%'], ans: 0, hint: '100 / 12 = 8.33%' },
-];
-
-const VOCAB_DRILLS: DrillItem[] = [
-  { q: 'Root "BENE" means:', options: ['Good / Well', 'Bad / Evil', 'Time', 'Speak'], ans: 0, hint: 'Benevolent, Benefit' },
-  { q: 'Root "CHRON" means:', options: ['Time', 'Place', 'Sound', 'Light'], ans: 0, hint: 'Chronology, Synchronous' },
-  { q: '"Bona fide" means:', options: ['In good faith', 'In bad faith', 'By law', 'At first sight'], ans: 0, hint: 'Genuine / Good faith' },
-  { q: '"Plutocracy" is rule by:', options: ['The wealthy', 'Religious leaders', 'One monarch', 'The military'], ans: 0, hint: 'Pluto = Wealth' },
-  { q: 'Antonym of "LUCID":', options: ['Obscure', 'Clear', 'Pellucid', 'Bright'], ans: 0, hint: 'Lucid = clear; Obscure = unclear' },
-];
-
-const SYLLOGISM_DRILLS: DrillItem[] = [
-  { q: '"All A are B. No B is C." ⇒ No A is C?', options: ['Definitely True', 'Definitely False', 'Uncertain'], ans: 0, hint: 'A ⊆ B and B ∩ C = ∅' },
-  { q: '"All A are B" + "No A is B" is an Either-Or pair?', options: ['False (Never Either-Or)', 'True (Always Either-Or)'], ans: 0, hint: 'Both can be false when Some A are B' },
-  { q: '"Only a few A are B" implies:', options: ['Some A are B AND Some A are not B', 'All A are B', 'No A is B'], ans: 0, hint: 'Twin positive + negative' },
-  { q: 'Two "Some" statements yield a definite link between extreme terms?', options: ['False', 'True'], ans: 0, hint: 'Minimum overlap can keep extremes disjoint' },
-];
-
 export const SpeedArcadeView: React.FC = () => {
-  const [mode, setMode] = useState<'math' | 'vocab' | 'logic'>('math');
-  const [idx, setIdx] = useState(0);
-  const [score, setScore] = useState(0);
+  const [mode, setMode] = useState<ArcadeMode>('math');
+  const [sprintSec, setSprintSec] = useState<SprintDuration>(60);
+  const [phase, setPhase] = useState<'ready' | 'playing' | 'summary'>('ready');
+  const [item, setItem] = useState<DrillItem>(() => nextArcadeDrill('math'));
   const [picked, setPicked] = useState<number | null>(null);
 
-  const deck = mode === 'math' ? SPEED_MATH_DRILLS : mode === 'vocab' ? VOCAB_DRILLS : SYLLOGISM_DRILLS;
-  const item = deck[idx % deck.length];
+  const [score, setScore] = useState(0);
+  const [attempted, setAttempted] = useState(0);
+  const [correctCount, setCorrectCount] = useState(0);
+  const [streak, setStreak] = useState(0);
+  const [bestStreak, setBestStreak] = useState(0);
+  const [secondsLeft, setSecondsLeft] = useState(60);
+  const [missed, setMissed] = useState<MissedEntry[]>([]);
+  const [isNewRecord, setIsNewRecord] = useState(false);
+  const [pbs, setPbs] = useState<Record<string, ArcadePersonalBest>>(() => loadArcadePBs());
 
-  const handlePick = (optIdx: number) => {
-    if (picked !== null) return;
-    setPicked(optIdx);
-    const ok = optIdx === item.ans;
-    if (ok) setScore((s) => s + 1);
-    recordStudySession(1, 1, ok ? 1 : 0, ok ? 5 : 1);
-  };
+  const autoNextTimerRef = useRef<number | null>(null);
 
-  const nextItem = () => {
+  const pbKey = `${mode}_${sprintSec || 'untimed'}`;
+  const currentPB = pbs[pbKey];
+
+  const finishSprint = useCallback(
+    (finalScore: number, finalAttempted: number, finalCorrect: number, finalBestStreak: number) => {
+      if (autoNextTimerRef.current) {
+        window.clearTimeout(autoNextTimerRef.current);
+        autoNextTimerRef.current = null;
+      }
+      const acc = finalAttempted > 0 ? Math.round((finalCorrect / finalAttempted) * 100) : 0;
+      const mins = sprintSec > 0 ? Math.max(1, Math.round(sprintSec / 60)) : 1;
+      if (finalAttempted > 0) {
+        recordStudySession(mins, finalAttempted, finalCorrect, finalScore * 5);
+      }
+      if (sprintSec > 0 && finalAttempted > 0) {
+        const beat = saveArcadePB(pbKey, finalScore, acc, finalBestStreak);
+        setIsNewRecord(beat);
+        setPbs(loadArcadePBs());
+      } else {
+        setIsNewRecord(false);
+      }
+      setPhase('summary');
+    },
+    [pbKey, sprintSec]
+  );
+
+  // Sprint countdown timer
+  useEffect(() => {
+    if (phase !== 'playing' || sprintSec === 0) return;
+    const id = window.setInterval(() => {
+      setSecondsLeft((prev) => {
+        if (prev <= 1) {
+          window.clearInterval(id);
+          window.setTimeout(
+            () => finishSprint(score, attempted, correctCount, bestStreak),
+            0
+          );
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [phase, sprintSec, score, attempted, correctCount, bestStreak, finishSprint]);
+
+  const startSession = (overrideMode?: ArcadeMode, overrideSec?: SprintDuration) => {
+    const m = overrideMode ?? mode;
+    const s = overrideSec ?? sprintSec;
+    if (autoNextTimerRef.current) {
+      window.clearTimeout(autoNextTimerRef.current);
+      autoNextTimerRef.current = null;
+    }
+    setScore(0);
+    setAttempted(0);
+    setCorrectCount(0);
+    setStreak(0);
+    setBestStreak(0);
+    setMissed([]);
     setPicked(null);
-    setIdx((i) => (i + 1) % deck.length);
+    setIsNewRecord(false);
+    setSecondsLeft(s);
+    setItem(nextArcadeDrill(m));
+    setPhase('playing');
   };
+
+  const advanceQuestion = useCallback(() => {
+    setPicked(null);
+    setItem(nextArcadeDrill(mode));
+  }, [mode]);
+
+  const handlePick = useCallback(
+    (optIdx: number) => {
+      if (phase !== 'playing' || picked !== null || optIdx >= item.options.length) return;
+      setPicked(optIdx);
+      const ok = optIdx === item.ans;
+      const nextAtt = attempted + 1;
+      const nextCorr = ok ? correctCount + 1 : correctCount;
+      const nextStr = ok ? streak + 1 : 0;
+      const nextBest = Math.max(bestStreak, nextStr);
+      // Combo bonus in timed sprint: +1 base, +1 bonus at 5+ streak
+      const pts = ok ? (sprintSec > 0 && nextStr >= 5 ? 2 : 1) : 0;
+      const nextScore = score + pts;
+
+      setAttempted(nextAtt);
+      setCorrectCount(nextCorr);
+      setStreak(nextStr);
+      setBestStreak(nextBest);
+      setScore(nextScore);
+
+      if (!ok) {
+        setMissed((prev) => [
+          ...prev,
+          {
+            q: item.q,
+            chosen: item.options[optIdx] || '',
+            correct: item.options[item.ans] || '',
+            hint: item.hint,
+          },
+        ]);
+      }
+
+      if (sprintSec === 0) {
+        recordStudySession(1, 1, ok ? 1 : 0, ok ? 5 : 1);
+      } else {
+        // Rapid-fire auto-advance after brief flash
+        autoNextTimerRef.current = window.setTimeout(() => {
+          advanceQuestion();
+        }, 320);
+      }
+    },
+    [phase, picked, item, attempted, correctCount, streak, bestStreak, score, sprintSec, advanceQuestion]
+  );
+
+  // Keyboard shortcuts: 1-4 to pick option, Enter/Space for next in untimed mode
+  useEffect(() => {
+    if (phase !== 'playing') return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      if (e.key >= '1' && e.key <= '4') {
+        handlePick(Number(e.key) - 1);
+      } else if ((e.key === 'Enter' || e.key === ' ') && picked !== null && sprintSec === 0) {
+        e.preventDefault();
+        advanceQuestion();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [phase, picked, sprintSec, handlePick, advanceQuestion]);
+
+  const accuracy = attempted > 0 ? Math.round((correctCount / attempted) * 100) : 0;
 
   return (
     <div className="space-y-6">
-      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid space-y-4">
+      {/* Header & Mode Selector */}
+      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
               <Zap className="w-3.5 h-3.5" />
-              <span>Reflex &amp; Speed Drills</span>
+              <span>Reflex &amp; Mental Math Drills</span>
             </div>
             <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
               RQE Speed Arcade
             </h1>
           </div>
-          <div className="text-xs font-mono font-bold text-[var(--text-primary)] tabular-nums">
-            Session Score: <span className="text-[var(--accent)]">{score}</span>
+
+          <div className="flex items-center gap-2.5 text-xs font-mono">
+            {currentPB && (
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-secondary)]">
+                <Trophy className="w-3.5 h-3.5 text-amber-400" />
+                <span>
+                  PB: <strong className="text-[var(--text-primary)]">{currentPB.bestScore}</strong>
+                </span>
+              </div>
+            )}
+            {phase === 'playing' && (
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-strong)] font-bold text-[var(--text-primary)] tabular-nums">
+                <span>Score: <span className="text-[var(--accent)]">{score}</span></span>
+                {streak >= 2 && (
+                  <span className="inline-flex items-center gap-0.5 text-amber-400">
+                    <Flame className="w-3.5 h-3.5" />
+                    {streak}x
+                  </span>
+                )}
+              </div>
+            )}
           </div>
         </div>
 
-        <SlidingSegmentedControl
-          layoutGroupId="arcade-mode"
-          value={mode}
-          onChange={(v) => {
-            setMode(v);
-            setIdx(0);
-            setPicked(null);
-          }}
-          options={[
-            { id: 'math', label: 'Speed Math' },
-            { id: 'vocab', label: 'Vocab & Roots' },
-            { id: 'logic', label: 'Syllogism Blitz' },
-          ]}
-        />
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <SlidingSegmentedControl
+            layoutGroupId="arcade-mode"
+            value={mode}
+            onChange={(v) => {
+              setMode(v);
+              setPhase('ready');
+            }}
+            options={[
+              { id: 'math', label: 'Speed Math' },
+              { id: 'vocab', label: 'Vocab & Roots' },
+              { id: 'logic', label: 'Logic Blitz' },
+              { id: 'mixed', label: 'Mixed Sprint' },
+            ]}
+          />
+
+          <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+            {(
+              [
+                { sec: 60, label: '60s Sprint' },
+                { sec: 120, label: '120s Sprint' },
+                { sec: 0, label: 'Untimed' },
+              ] as { sec: SprintDuration; label: string }[]
+            ).map((opt) => (
+              <button
+                key={opt.sec}
+                type="button"
+                onClick={() => {
+                  setSprintSec(opt.sec);
+                  setPhase('ready');
+                }}
+                className={`px-3 py-1.5 rounded-lg text-xs font-mono font-bold cursor-pointer transition-colors ${
+                  sprintSec === opt.sec
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                    : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                }`}
+              >
+                {opt.label}
+              </button>
+            ))}
+          </div>
+        </div>
       </div>
 
-      <div className="p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4 max-w-2xl">
-        <div className="flex items-center justify-between text-xs font-mono text-[var(--text-muted)]">
-          <span>Card {(idx % deck.length) + 1} / {deck.length}</span>
-          <button
-            type="button"
-            onClick={() => {
-              setIdx(0);
-              setScore(0);
-              setPicked(null);
-            }}
-            className="inline-flex items-center gap-1 text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
-          >
-            <RotateCcw className="w-3 h-3" /> Reset
-          </button>
-        </div>
-
-        <h2 className="text-lg sm:text-xl font-bold font-mono text-[var(--text-primary)]">
-          {item.q}
-        </h2>
-
-        <div className="space-y-2">
-          {item.options.map((opt, oIdx) => {
-            const isDone = picked !== null;
-            const isRight = oIdx === item.ans;
-            const isChosen = picked === oIdx;
-            let cls = 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--border-strong)]';
-            if (isDone) {
-              if (isRight) cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
-              else if (isChosen) cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
-            }
-            return (
-              <button
-                key={oIdx}
-                type="button"
-                disabled={isDone}
-                onClick={() => handlePick(oIdx)}
-                className={`w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm flex items-center justify-between cursor-pointer ${cls}`}
-              >
-                <span>{opt}</span>
-                {isDone && isRight && <CheckCircle2 className="w-4 h-4 shrink-0" />}
-                {isDone && isChosen && !isRight && <XCircle className="w-4 h-4 shrink-0" />}
-              </button>
-            );
-          })}
-        </div>
-
-        {picked !== null && (
-          <div className="flex items-center justify-between gap-3 pt-2">
-            <span className="text-xs font-mono text-[var(--text-secondary)]">
-              Tip: {item.hint}
+      {/* Phase 1: Ready Card */}
+      {phase === 'ready' && (
+        <div className="p-6 sm:p-7 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] max-w-2xl space-y-4">
+          <div className="text-xs font-mono uppercase text-[var(--accent)] font-bold">
+            {sprintSec > 0 ? `${sprintSec}-Second Timed Sprint` : 'Untimed Concept Practice'}
+          </div>
+          <h2 className="text-xl font-black text-[var(--text-primary)]">
+            {mode === 'math'
+              ? 'Procedural Fractions, Squares, Cubes & Mental Multiplication'
+              : mode === 'vocab'
+              ? 'High-Yield Roots, Legal Maxims, Idioms & Synonyms'
+              : mode === 'logic'
+              ? 'Syllogism Rules, Inequalities, Clocks & Cube Shortcuts'
+              : 'All-Rounder Rapid Fire across Math, Vocab & Logic'}
+          </h2>
+          <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+            {sprintSec > 0
+              ? 'Answers auto-advance in 320ms for maximum speed. Build a 5+ answer streak for 2x points per question!'
+              : 'Take your time on each card and review shortcut hints after every answer.'}
+          </p>
+          <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[var(--text-muted)]">
+              <Keyboard className="w-3.5 h-3.5" />
+              <span>Tip: Press keys 1–4 for instant selection</span>
             </span>
             <button
               type="button"
-              onClick={nextItem}
-              className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer shrink-0"
+              onClick={() => startSession()}
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold btn-tactile cursor-pointer"
             >
-              Next →
+              <Play className="w-4 h-4" />
+              <span>{sprintSec > 0 ? `Start ${sprintSec}s Sprint` : 'Start Practice'}</span>
             </button>
           </div>
-        )}
-      </div>
+        </div>
+      )}
+
+      {/* Phase 2: Active Drill Card */}
+      {phase === 'playing' && (
+        <div className="p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4 max-w-2xl">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-[var(--text-muted)]">
+            <div className="flex items-center gap-2">
+              <span className="px-2 py-0.5 rounded-md bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)] font-bold">
+                {item.tag}
+              </span>
+              <span>
+                #{attempted + 1} · {accuracy}% acc
+              </span>
+            </div>
+            <div className="flex items-center gap-3">
+              {sprintSec > 0 && (
+                <span
+                  className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border font-bold tabular-nums ${
+                    secondsLeft <= 10
+                      ? 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]'
+                      : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)]'
+                  }`}
+                >
+                  <Timer className="w-3.5 h-3.5" />
+                  <span>{secondsLeft}s</span>
+                </span>
+              )}
+              <button
+                type="button"
+                onClick={() => finishSprint(score, attempted, correctCount, bestStreak)}
+                className="inline-flex items-center gap-1 text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <RotateCcw className="w-3 h-3" /> End
+              </button>
+            </div>
+          </div>
+
+          <h2 className="text-lg sm:text-xl font-bold font-mono text-[var(--text-primary)]">
+            {item.q}
+          </h2>
+
+          <div className="space-y-2">
+            {item.options.map((opt, oIdx) => {
+              const isDone = picked !== null;
+              const isRight = oIdx === item.ans;
+              const isChosen = picked === oIdx;
+              let cls =
+                'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--border-strong)]';
+              if (isDone) {
+                if (isRight)
+                  cls =
+                    'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                else if (isChosen)
+                  cls =
+                    'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+              }
+              return (
+                <button
+                  key={oIdx}
+                  type="button"
+                  disabled={isDone}
+                  onClick={() => handlePick(oIdx)}
+                  className={`w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm flex items-center justify-between cursor-pointer ${cls}`}
+                >
+                  <span className="flex items-center gap-2.5">
+                    <span className="text-[10px] font-mono opacity-60 px-1.5 py-0.5 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
+                      {oIdx + 1}
+                    </span>
+                    <span>{opt}</span>
+                  </span>
+                  {isDone && isRight && <CheckCircle2 className="w-4 h-4 shrink-0" />}
+                  {isDone && isChosen && !isRight && <XCircle className="w-4 h-4 shrink-0" />}
+                </button>
+              );
+            })}
+          </div>
+
+          {picked !== null && sprintSec === 0 && (
+            <div className="flex items-center justify-between gap-3 pt-2">
+              <span className="text-xs font-mono text-[var(--text-secondary)]">
+                Tip: {item.hint}
+              </span>
+              <button
+                type="button"
+                onClick={advanceQuestion}
+                className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer shrink-0"
+              >
+                Next →
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Phase 3: Summary */}
+      {phase === 'summary' && (
+        <div className="p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] max-w-2xl space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5">
+              <Trophy className="w-6 h-6 text-amber-400" />
+              <div>
+                <h2 className="text-xl font-black text-[var(--text-primary)]">
+                  Sprint Complete!
+                </h2>
+                {isNewRecord && (
+                  <div className="text-xs font-mono font-bold text-amber-400">
+                    New Personal Best!
+                  </div>
+                )}
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={() => startSession()}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold btn-tactile cursor-pointer"
+            >
+              <RotateCcw className="w-3.5 h-3.5" />
+              <span>Play Again</span>
+            </button>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+              <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Score</div>
+              <div className="text-2xl font-black font-mono text-[var(--accent)] tabular-nums">
+                {score}
+              </div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+              <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Correct</div>
+              <div className="text-2xl font-black font-mono text-[var(--success-text)] tabular-nums">
+                {correctCount}/{attempted}
+              </div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+              <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Accuracy</div>
+              <div className="text-2xl font-black font-mono text-[var(--text-primary)] tabular-nums">
+                {accuracy}%
+              </div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+              <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Best Streak</div>
+              <div className="text-2xl font-black font-mono text-amber-400 tabular-nums">
+                {bestStreak}x
+              </div>
+            </div>
+          </div>
+
+          {missed.length > 0 && (
+            <div className="space-y-2 pt-1">
+              <div className="text-xs font-mono font-bold uppercase text-[var(--text-muted)]">
+                Missed Cards ({missed.length})
+              </div>
+              {missed.map((m, i) => (
+                <div
+                  key={i}
+                  className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs space-y-1"
+                >
+                  <div className="font-mono font-bold text-[var(--text-primary)]">{m.q}</div>
+                  <div className="text-[var(--error-text)]">
+                    Your Answer: <strong>{m.chosen}</strong> · Correct:{' '}
+                    <strong className="text-[var(--success-text)]">{m.correct}</strong>
+                  </div>
+                  <div className="text-[var(--text-muted)]">{m.hint}</div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 };
