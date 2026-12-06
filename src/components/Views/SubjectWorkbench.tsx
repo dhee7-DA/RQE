@@ -20,6 +20,7 @@ import { useTheme } from '../../context/ThemeContext';
 import type { ChapterMeta, ChapterPack, CurriculumMCQ } from '../../types/curriculum';
 import { SlidingSegmentedControl, EditorialHoverCard } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
+import { ScrollProgressBar } from '../Common/ScrollProgressBar';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
 import { showToast } from '../../services/toastService';
@@ -194,6 +195,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
 
     return (
       <div className="space-y-6">
+        <ScrollProgressBar />
         <div className="sticky top-16 z-20 glass-header -mx-3 sm:-mx-6 lg:-mx-8 px-3 sm:px-6 lg:px-8 py-2.5 border-b border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
             <button
@@ -253,14 +255,21 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   setBatchIdx(0);
                   setCurrentIdx(0);
                 }}
-                className={`p-3.5 rounded-2xl text-left border transition-all btn-tactile cursor-pointer ${
+                className={`relative p-3.5 rounded-2xl text-left border transition-colors btn-tactile cursor-pointer ${
                   active
-                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] shadow-sm'
+                    ? 'text-[var(--accent-contrast)] border-[var(--accent)] shadow-sm'
                     : 'bg-[var(--bg-surface)] text-[var(--text-secondary)] border-[var(--border-subtle)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
                 }`}
               >
-                <div className="text-[10px] font-mono opacity-80">Type {t.number} · {t.mcqCount * 10} MCQs</div>
-                <div className="text-xs font-bold mt-1 leading-snug">{t.title}</div>
+                {active && (
+                  <motion.span
+                    layoutId={`chapter-type-pill-${selectedChapter.id}`}
+                    transition={EDITORIAL_SPRING}
+                    className="absolute inset-0 rounded-2xl bg-[var(--accent)] -z-0"
+                  />
+                )}
+                <div className="relative z-10 text-[10px] font-mono opacity-80">Type {t.number} · {t.mcqCount * 10} MCQs</div>
+                <div className="relative z-10 text-xs font-bold mt-1 leading-snug">{t.title}</div>
               </button>
             );
           })}

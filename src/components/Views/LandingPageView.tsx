@@ -22,6 +22,7 @@ import { EXAM_PROFILES } from '../../data/examProfiles';
 import { ThemeSelector } from '../Layout/ThemeSelector';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { EditorialHoverCard } from '../Common/EditorialMotionCards';
+import { ScrollProgressBar } from '../Common/ScrollProgressBar';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 import type { ActiveViewTab, ExamTrackId } from '../../types/rqe';
 
@@ -142,6 +143,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
 
   return (
     <div className="min-h-screen flex flex-col bg-[var(--bg-base)] workspace-ambient-bg text-[var(--text-primary)]">
+      <ScrollProgressBar />
       {/* Top Floating Landing Navbar */}
       <header className="sticky top-0 z-30 h-16 px-4 sm:px-8 border-b border-[var(--border-subtle)] glass-header flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">

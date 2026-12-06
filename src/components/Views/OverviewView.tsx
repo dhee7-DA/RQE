@@ -22,6 +22,7 @@ import {
   UpNextHeroQueue,
   type UpNextQueueItem,
 } from '../Common/EditorialMotionCards';
+import { AnimatedCounter, ReadinessRing } from '../Common/AnimatedTelemetry';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
 export const OverviewView: React.FC = () => {
@@ -171,48 +172,42 @@ export const OverviewView: React.FC = () => {
 
         {/* Right Telemetry Bento Card */}
         <div className="lg:col-span-4 p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular flex flex-col justify-between gap-4">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
-              Session Snapshot
-            </span>
-            <span className="text-xs font-mono font-black text-[var(--accent)] tabular-nums">
-              {readiness}% Ready
-            </span>
+          <div className="flex items-center justify-between gap-3">
+            <div>
+              <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
+                Session Snapshot
+              </span>
+              <div className="text-xs font-mono font-bold text-[var(--accent)] mt-0.5">
+                Readiness Index
+              </div>
+            </div>
+            <ReadinessRing percent={readiness} size={56} />
           </div>
 
           <div className="grid grid-cols-2 gap-2.5">
             <div className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
               <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Solved</div>
               <div className="text-lg font-black font-mono text-[var(--text-primary)] tabular-nums mt-0.5">
-                {snapshot.totalSolved}
+                <AnimatedCounter value={snapshot.totalSolved} />
               </div>
             </div>
             <div className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
               <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Accuracy</div>
               <div className="text-lg font-black font-mono text-[var(--text-primary)] tabular-nums mt-0.5">
-                {accuracy}%
+                <AnimatedCounter value={accuracy} suffix="%" />
               </div>
             </div>
             <div className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
               <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Streak</div>
               <div className="text-lg font-black font-mono text-[var(--text-primary)] tabular-nums mt-0.5">
-                {snapshot.streakDays}d
+                <AnimatedCounter value={snapshot.streakDays} suffix="d" />
               </div>
             </div>
             <div className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
               <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">XP</div>
               <div className="text-lg font-black font-mono text-[var(--accent)] tabular-nums mt-0.5">
-                {snapshot.xp}
+                <AnimatedCounter value={snapshot.xp} />
               </div>
-            </div>
-          </div>
-
-          <div className="space-y-1">
-            <div className="h-1.5 w-full rounded-full bg-[var(--bg-base)] border border-[var(--border-subtle)] overflow-hidden">
-              <div
-                className="h-full bg-[var(--accent)] transition-all duration-300"
-                style={{ width: `${Math.max(4, readiness)}%` }}
-              />
             </div>
           </div>
         </div>

@@ -18,6 +18,7 @@ import { CheatsheetsView } from './components/Views/CheatsheetsView';
 import { LandingPageView } from './components/Views/LandingPageView';
 import { MobileBottomDock } from './components/Layout/MobileBottomDock';
 import { ToastHost } from './components/Common/ToastHost';
+import { BackToTopButton } from './components/Common/BackToTopButton';
 import { viewTransitionVariants } from './lib/motionTokens';
 import type { ActiveViewTab } from './types/rqe';
 
@@ -61,6 +62,7 @@ const WorkspaceShell: React.FC = () => {
         />
         <ProgressVaultModal />
         <SearchModal />
+        <BackToTopButton />
         <ToastHost />
       </>
     );
@@ -88,6 +90,7 @@ const WorkspaceShell: React.FC = () => {
       <MobileBottomDock />
       <ProgressVaultModal />
       <SearchModal />
+      <BackToTopButton />
       <ToastHost />
     </div>
   );
