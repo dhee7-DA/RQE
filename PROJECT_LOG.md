@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 18:50:28 (+05:30) |
+| **Last Log Sync** | 2026-12-06 18:55:51 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `f647579` (2026-12-06T18:39:40+05:30) |
-| **Total Commits** | 8 |
-| **Total Files Indexed** | 101 (100 tracked, 1 new untracked) |
-| **Working Tree** | 4 pending change(s) |
+| **Branch / HEAD** | `main` @ `c859f07` (2026-12-06T18:50:49+05:30) |
+| **Total Commits** | 9 |
+| **Total Files Indexed** | 104 (101 tracked, 3 new untracked) |
+| **Working Tree** | 10 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 18:55:51 (+05:30)] UI Polish Suite: Interactive Landing Hero Demo, 2-col SubjectWorkbench Palette, Mobile Bottom Dock, Keyboard Search & Toast System (DONE)
+- **Details:** Added MobileBottomDock.tsx, ToastHost.tsx, toastService.ts; upgraded LandingPageView.tsx, SubjectWorkbench.tsx, SearchModal.tsx, App.tsx, index.css; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (10):** `M src/App.tsx`, `M src/components/Common/SearchModal.tsx`, `M src/components/Views/CheatsheetsView.tsx`, `M src/components/Views/LandingPageView.tsx`, `M src/components/Views/MockSimulatorView.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `M src/index.css`, `?? src/components/Common/ToastHost.tsx`, `?? src/components/Layout/MobileBottomDock.tsx`, `?? src/services/toastService.ts`
+- **Git HEAD:** `main` @ `c859f07`
 
 ### [2026-12-06 18:50:28 (+05:30)] Added dedicated LandingPageView with interactive SVG preview, 3 Pillars, 7 Exam Tracks & 6 Studio modules (DONE)
 - **Details:** Created LandingPageView.tsx, wired App.tsx & Header.tsx, updated smoke_check.py; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -124,7 +129,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **101** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **104** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -136,7 +141,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 31.6 KB | 323 | `f647579` (2026-12-06) |
+| `PROJECT_LOG.md` | 32.3 KB | 330 | `c859f07` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -213,31 +218,33 @@
 | `scripts/generate_quant_packs.cjs` | 31.6 KB | 960 | `87c9717` (2026-12-06) |
 | `scripts/generate_reasoning_packs.cjs` | 36.2 KB | 999 | `87c9717` (2026-12-06) |
 | `scripts/generate_syllogisms_pack.cjs` | 13.7 KB | 329 | `87c9717` (2026-12-06) |
-| `scripts/smoke_check.py` | 2.6 KB | — | `97fbd40` (2026-12-03) |
+| `scripts/smoke_check.py` | 2.6 KB | — | `c859f07` (2026-12-06) |
 | `scripts/updateProjectLog.cjs` | 10.2 KB | 345 | `c44697c` (2026-12-03) |
 
 ### `src` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 3.3 KB | 102 | `f647579` (2026-12-06) |
-| `src/index.css` | 25.3 KB | 920 | `f647579` (2026-12-06) |
+| `src/App.tsx` | 3.5 KB | 107 | `c859f07` (2026-12-06) |
+| `src/index.css` | 25.4 KB | 926 | `f647579` (2026-12-06) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
-### `src/components/Common` (3 files)
+### `src/components/Common` (4 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ProgressVaultModal.tsx` | 6.8 KB | 152 | `c44697c` (2026-12-03) |
-| `src/components/Common/SearchModal.tsx` | 4.4 KB | 113 | `97fbd40` (2026-12-03) |
+| `src/components/Common/SearchModal.tsx` | 7.5 KB | 171 | `97fbd40` (2026-12-03) |
+| `src/components/Common/ToastHost.tsx` | 1.9 KB | 49 | new (uncommitted) |
 
-### `src/components/Layout` (4 files)
+### `src/components/Layout` (5 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Layout/Header.tsx` | 6.2 KB | 142 | `f647579` (2026-12-06) |
+| `src/components/Layout/Header.tsx` | 6.2 KB | 142 | `c859f07` (2026-12-06) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 2.9 KB | 72 | `87c9717` (2026-12-06) |
+| `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | new (uncommitted) |
 | `src/components/Layout/Sidebar.tsx` | 7.5 KB | 204 | `f647579` (2026-12-06) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
@@ -253,18 +260,18 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 15.0 KB | 296 | `ff0a693` (2026-12-06) |
+| `src/components/Views/CheatsheetsView.tsx` | 15.1 KB | 298 | `ff0a693` (2026-12-06) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 15.9 KB | 347 | `0d0546e` (2026-12-06) |
-| `src/components/Views/LandingPageView.tsx` | 20.4 KB | 444 | new (uncommitted) |
+| `src/components/Views/LandingPageView.tsx` | 24.9 KB | 565 | `c859f07` (2026-12-06) |
 | `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
-| `src/components/Views/MockSimulatorView.tsx` | 35.9 KB | 826 | `8b4c5d2` (2026-12-06) |
+| `src/components/Views/MockSimulatorView.tsx` | 36.0 KB | 828 | `8b4c5d2` (2026-12-06) |
 | `src/components/Views/OverviewView.tsx` | 12.2 KB | 297 | `f647579` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.0 KB | 473 | `a31d45b` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.1 KB | 385 | `ff0a693` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 40.6 KB | 893 | `f647579` (2026-12-06) |
+| `src/components/Views/SubjectWorkbench.tsx` | 41.9 KB | 911 | `f647579` (2026-12-06) |
 
 ### `src/context` (1 file)
 
@@ -289,7 +296,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/lib/motionTokens.ts` | 3.4 KB | 158 | `87c9717` (2026-12-06) |
 
-### `src/services` (5 files)
+### `src/services` (6 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -298,6 +305,7 @@
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
 | `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | `a31d45b` (2026-12-06) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
+| `src/services/toastService.ts` | 823 B | 27 | new (uncommitted) |
 
 ### `src/types` (3 files)
 
@@ -314,10 +322,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**8** commits, newest first).
+> Complete git history (**9** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 9 | 2026-12-06 | `c859f07` | 5 | feat(landing): dedicated LandingPageView with live SVG preview, 7 exams & studio showcase |
 | 8 | 2026-12-06 | `f647579` | 7 | ui(modernize): glass header command bar, sliding sidebar, bento overview & sticky workbench |
 | 7 | 2026-12-06 | `ff0a693` | 3 | feat(sets-sheets): Split-Pane timers & highlighter + Cheatsheets search, export & print |
 | 6 | 2026-12-06 | `0d0546e` | 4 | feat(srs-vault): Mistake Vault re-practice & notes + 5-Box SRS due queues |

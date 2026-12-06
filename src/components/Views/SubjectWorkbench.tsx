@@ -22,6 +22,7 @@ import { SlidingSegmentedControl, EditorialHoverCard } from '../Common/Editorial
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
+import { showToast } from '../../services/toastService';
 import { drawerRevealVariants, EDITORIAL_SPRING } from '../../lib/motionTokens';
 
 interface SubjectWorkbenchProps {
@@ -156,6 +157,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
         correctOption: mcq.options[mcq.correctIndex] || '',
         explanation: mcq.explanation,
       });
+      showToast('Saved miss to Mistake Vault', 'warning');
     }
   };
 
@@ -512,35 +514,6 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
             />
           </div>
 
-          {typeMcqs.length > 0 && (
-            <div className="flex flex-wrap gap-1.5">
-              {typeMcqs.map((m, idx) => {
-                const chosen = answers[m.id];
-                const isCurrent = idx === currentIdx;
-                let cls =
-                  'bg-[var(--bg-base)] text-[var(--text-muted)] border-[var(--border-subtle)]';
-                if (chosen !== undefined) {
-                  cls =
-                    chosen === m.correctIndex
-                      ? 'bg-[var(--success-bg)] text-[var(--success-text)] border-[var(--success-border)]'
-                      : 'bg-[var(--error-bg)] text-[var(--error-text)] border-[var(--error-border)]';
-                }
-                return (
-                  <button
-                    key={m.id}
-                    type="button"
-                    onClick={() => setCurrentIdx(idx)}
-                    className={`w-8 h-8 rounded-lg text-xs font-mono font-bold border transition-all cursor-pointer tabular-nums ${cls} ${
-                      isCurrent ? 'ring-2 ring-[var(--accent)]' : ''
-                    }`}
-                  >
-                    {idx + 1}
-                  </button>
-                );
-              })}
-            </div>
-          )}
-
           {loadingPack && (
             <div className="p-8 text-center text-xs font-mono text-[var(--text-muted)]">
               Loading chapter question pack...
@@ -554,15 +527,17 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
           )}
 
           {currentMcq && (
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={currentMcq.id}
-                variants={drawerRevealVariants}
-                initial="initial"
-                animate="animate"
-                exit="exit"
-                className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-4"
-              >
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+              <div className="lg:col-span-8">
+                <AnimatePresence mode="wait">
+                  <motion.div
+                    key={currentMcq.id}
+                    variants={drawerRevealVariants}
+                    initial="initial"
+                    animate="animate"
+                    exit="exit"
+                    className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-4"
+                  >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs font-mono font-bold text-[var(--accent)]">
                   Question {currentIdx + 1} of {typeMcqs.length}
@@ -682,8 +657,51 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   Next →
                 </button>
               </div>
-              </motion.div>
-            </AnimatePresence>
+                  </motion.div>
+                </AnimatePresence>
+              </div>
+
+              {/* Sticky Right Palette & Telemetry */}
+              <div className="lg:col-span-4 lg:sticky lg:top-32 p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-3">
+                <div className="flex items-center justify-between text-[11px] font-mono">
+                  <span className="font-bold uppercase text-[var(--text-muted)]">
+                    Batch Palette
+                  </span>
+                  <span className="text-[var(--accent)] font-bold tabular-nums">
+                    {typeMcqs.filter((m) => answers[m.id] !== undefined).length}/{typeMcqs.length} done
+                  </span>
+                </div>
+                <div className="grid grid-cols-5 gap-1.5">
+                  {typeMcqs.map((m, idx) => {
+                    const chosen = answers[m.id];
+                    const isCurrent = idx === currentIdx;
+                    let cls =
+                      'bg-[var(--bg-surface)] text-[var(--text-muted)] border-[var(--border-subtle)]';
+                    if (chosen !== undefined) {
+                      cls =
+                        chosen === m.correctIndex
+                          ? 'bg-[var(--success-bg)] text-[var(--success-text)] border-[var(--success-border)]'
+                          : 'bg-[var(--error-bg)] text-[var(--error-text)] border-[var(--error-border)]';
+                    }
+                    return (
+                      <button
+                        key={m.id}
+                        type="button"
+                        onClick={() => setCurrentIdx(idx)}
+                        className={`h-8 rounded-lg text-xs font-mono font-bold border transition-all cursor-pointer tabular-nums ${cls} ${
+                          isCurrent ? 'ring-2 ring-[var(--accent)]' : ''
+                        }`}
+                      >
+                        {idx + 1}
+                      </button>
+                    );
+                  })}
+                </div>
+                <div className="text-[10px] font-mono text-[var(--text-muted)] pt-1 border-t border-[var(--border-subtle)]">
+                  Keys: ← / → to switch questions
+                </div>
+              </div>
+            </div>
           )}
         </div>
       </div>

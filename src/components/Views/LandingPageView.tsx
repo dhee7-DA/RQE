@@ -13,7 +13,9 @@ import {
   FileSpreadsheet,
   Sparkles,
   CheckCircle2,
+  XCircle,
   Award,
+  RotateCcw,
 } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { EXAM_PROFILES } from '../../data/examProfiles';
@@ -27,9 +29,60 @@ interface LandingPageViewProps {
   onEnterWorkbench: (tab?: ActiveViewTab) => void;
 }
 
+type DemoPillar = 'reasoning' | 'quant' | 'english';
+
+const HERO_DEMOS: Record<
+  DemoPillar,
+  {
+    label: string;
+    svgKind: 'syl-type-4' | 'quant-geo' | 'english-pj';
+    stem: string;
+    options: string[];
+    correctIndex: number;
+    explanation: string;
+  }
+> = {
+  reasoning: {
+    label: 'Reasoning',
+    svgKind: 'syl-type-4',
+    stem: 'Statements: Only a few Sparks are Flames. No Flame is Cold. Does "Some Sparks are not Cold" follow?',
+    options: [
+      'Definitely Follows',
+      'Does Not Follow',
+      'Either-Or',
+    ],
+    correctIndex: 0,
+    explanation: 'The overlapping Sparks inside Flames can never touch Cold ⇒ Definitely Follows.',
+  },
+  quant: {
+    label: 'Quant',
+    svgKind: 'quant-geo',
+    stem: 'Two similar triangles have sides in ratio 3 : 5. What is the ratio of their areas?',
+    options: ['9 : 25', '3 : 5', '6 : 10'],
+    correctIndex: 0,
+    explanation: 'Area scales with the square of corresponding sides: 3² : 5² = 9 : 25.',
+  },
+  english: {
+    label: 'English',
+    svgKind: 'english-pj',
+    stem: 'Spot the correct sentence:',
+    options: [
+      'Neither the mentor nor the students were late.',
+      'Neither the mentor nor the students was late.',
+      'Neither the mentor or the students were late.',
+    ],
+    correctIndex: 0,
+    explanation: 'With "Neither...nor", the verb agrees with the nearest subject ("students" → were).',
+  },
+};
+
 export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkbench }) => {
   const { examTrack, setExamTrack } = useTheme();
-  const [previewKind, setPreviewKind] = useState<'syl-type-4' | 'quant-geo' | 'english-pj'>('syl-type-4');
+  const [demoPillar, setDemoPillar] = useState<DemoPillar>('reasoning');
+  const [demoAnswers, setDemoAnswers] = useState<Partial<Record<DemoPillar, number>>>({});
+
+  const activeDemo = HERO_DEMOS[demoPillar];
+  const demoChoice = demoAnswers[demoPillar];
 
   const selectExamAndEnter = (id: ExamTrackId) => {
     setExamTrack(id);
@@ -202,52 +255,103 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
               </div>
             </div>
 
-            {/* Interactive Blueprint Preview Card */}
-            <div className="lg:col-span-5 p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
+            {/* Interactive Playable Hero Demo + Live SVG */}
+            <div className="lg:col-span-5 p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid border-gradient-hairline space-y-3.5">
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
-                  Live Visual Blueprint Preview
+                  Try a Live Question
                 </span>
                 <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[10px] font-mono">
-                  {(
-                    [
-                      { id: 'syl-type-4', label: 'Reasoning' },
-                      { id: 'quant-geo', label: 'Quant' },
-                      { id: 'english-pj', label: 'English' },
-                    ] as const
-                  ).map((item) => (
+                  {(['reasoning', 'quant', 'english'] as const).map((p) => (
                     <button
-                      key={item.id}
+                      key={p}
                       type="button"
-                      onClick={() => setPreviewKind(item.id)}
+                      onClick={() => setDemoPillar(p)}
                       className={`px-2.5 py-1 rounded-lg cursor-pointer transition-colors ${
-                        previewKind === item.id
+                        demoPillar === p
                           ? 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold'
                           : 'text-[var(--text-secondary)]'
                       }`}
                     >
-                      {item.label}
+                      {HERO_DEMOS[p].label}
                     </button>
                   ))}
                 </div>
               </div>
 
-              <div className="rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] p-3">
-                <SubjectConceptSVG svgKind={previewKind} title="Concept Blueprint" />
+              <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2.5">
+                <div className="text-xs font-mono text-[var(--text-primary)] leading-relaxed">
+                  {activeDemo.stem}
+                </div>
+                <div className="space-y-1.5">
+                  {activeDemo.options.map((opt, idx) => {
+                    const isAnswered = demoChoice !== undefined;
+                    const isRight = idx === activeDemo.correctIndex;
+                    const isPicked = demoChoice === idx;
+                    let cls =
+                      'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]';
+                    if (isAnswered) {
+                      if (isRight)
+                        cls =
+                          'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                      else if (isPicked)
+                        cls =
+                          'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                    }
+                    return (
+                      <button
+                        key={idx}
+                        type="button"
+                        disabled={isAnswered}
+                        onClick={() =>
+                          setDemoAnswers((prev) => ({ ...prev, [demoPillar]: idx }))
+                        }
+                        className={`w-full text-left px-3 py-2 rounded-xl border text-[11px] font-mono flex items-center justify-between gap-2 cursor-pointer transition-colors ${cls}`}
+                      >
+                        <span>{opt}</span>
+                        {isAnswered && isRight && <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />}
+                        {isAnswered && isPicked && !isRight && (
+                          <XCircle className="w-3.5 h-3.5 shrink-0" />
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+                {demoChoice !== undefined && (
+                  <div className="flex items-center justify-between gap-2 pt-1 text-[11px] text-[var(--text-secondary)]">
+                    <span>{activeDemo.explanation}</span>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setDemoAnswers((prev) => {
+                          const copy = { ...prev };
+                          delete copy[demoPillar];
+                          return copy;
+                        })
+                      }
+                      className="inline-flex items-center gap-1 text-[10px] font-mono text-[var(--accent)] shrink-0 cursor-pointer"
+                    >
+                      <RotateCcw className="w-3 h-3" /> Reset
+                    </button>
+                  </div>
+                )}
               </div>
 
-              <div className="flex items-center justify-between text-[11px] font-mono text-[var(--text-muted)] pt-1">
-                <span className="inline-flex items-center gap-1.5 text-[var(--success-text)]">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  <span>0 duplicate prompts audited</span>
-                </span>
-                <span>Easy · Moderate · Hard</span>
+              <div className="rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] p-2.5">
+                <SubjectConceptSVG svgKind={activeDemo.svgKind} title="Concept Blueprint" />
               </div>
             </div>
           </motion.section>
 
           {/* 3 CORE PILLARS */}
-          <motion.section id="pillars" variants={staggerItemVariants} className="space-y-5">
+          <motion.section
+            id="pillars"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.35 }}
+            className="space-y-5"
+          >
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
                 <div className="text-[11px] font-mono uppercase text-[var(--accent)]">
@@ -321,7 +425,14 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
           </motion.section>
 
           {/* 7 TARGET EXAMS */}
-          <motion.section id="exams" variants={staggerItemVariants} className="space-y-4">
+          <motion.section
+            id="exams"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.35 }}
+            className="space-y-4"
+          >
             <div>
               <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
                 <Award className="w-3.5 h-3.5" />
@@ -367,7 +478,14 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
           </motion.section>
 
           {/* 6 PRACTICE STUDIO MODULES */}
-          <motion.section id="studio" variants={staggerItemVariants} className="space-y-5">
+          <motion.section
+            id="studio"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.35 }}
+            className="space-y-5"
+          >
             <div>
               <div className="text-[11px] font-mono uppercase text-[var(--accent)]">
                 Built-In Training Studio
@@ -412,8 +530,11 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
 
           {/* FINAL CTA BANNER */}
           <motion.section
-            variants={staggerItemVariants}
-            className="p-7 sm:p-10 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-strong)] bg-editorial-grid surface-specular flex flex-col md:flex-row md:items-center justify-between gap-6"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.35 }}
+            className="p-7 sm:p-10 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-strong)] bg-editorial-grid border-gradient-hairline flex flex-col md:flex-row md:items-center justify-between gap-6"
           >
             <div className="space-y-2 max-w-xl">
               <h2 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">

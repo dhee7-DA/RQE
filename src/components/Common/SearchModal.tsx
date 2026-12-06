@@ -6,10 +6,29 @@ import { REASONING_FULL_CHAPTERS } from '../../data/reasoningChaptersFull';
 import { QUANT_FULL_CHAPTERS } from '../../data/quantChaptersFull';
 import { ENGLISH_FULL_CHAPTERS } from '../../data/englishChaptersFull';
 import { modalBackdropVariants, modalPanelVariants } from '../../lib/motionTokens';
+import type { ActiveViewTab } from '../../types/rqe';
+
+interface SearchEntry {
+  key: string;
+  title: string;
+  subtitle: string;
+  tab: ActiveViewTab;
+  searchBlob: string;
+}
+
+const STUDIO_ENTRIES: SearchEntry[] = [
+  { key: 'tool-mock', title: 'Exam Simulator', subtitle: 'Tool · Section-Locked Multi-Exam Mocks', tab: 'mock-engine', searchBlob: 'exam simulator mock test cat ibps ssc clat' },
+  { key: 'tool-arcade', title: 'Speed Arcade', subtitle: 'Tool · 60s/120s Mental Math & Vocab Sprints', tab: 'speed-arcade', searchBlob: 'speed arcade math sprint vocab logic' },
+  { key: 'tool-sets', title: 'Passages & DI Sets', subtitle: 'Tool · Split-Screen RC & DI Lab', tab: 'passages-sets', searchBlob: 'passages di sets reading comprehension' },
+  { key: 'tool-srs', title: '5-Box SRS Flashcards', subtitle: 'Tool · Leitner Spaced Repetition', tab: 'flashcards', searchBlob: 'flashcards 5-box srs spaced repetition' },
+  { key: 'tool-vault', title: 'Mistake Vault', subtitle: 'Tool · Error Log & Re-Practice', tab: 'mistake-vault', searchBlob: 'mistake vault errors notes' },
+  { key: 'tool-sheets', title: 'Master Cheatsheets', subtitle: 'Tool · Formulas, Search & PDF Export', tab: 'cheatsheets', searchBlob: 'cheatsheets formulas pdf export' },
+];
 
 export const SearchModal: React.FC = () => {
   const { searchOpen, setSearchOpen, setActiveTab } = useTheme();
   const [query, setQuery] = useState('');
+  const [selectedIdx, setSelectedIdx] = useState(0);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -24,23 +43,31 @@ export const SearchModal: React.FC = () => {
     return () => document.removeEventListener('keydown', onKey);
   }, [setSearchOpen]);
 
-  const allChapters = useMemo(
-    () => [...REASONING_FULL_CHAPTERS, ...QUANT_FULL_CHAPTERS, ...ENGLISH_FULL_CHAPTERS],
-    []
-  );
+  const allEntries = useMemo<SearchEntry[]>(() => {
+    const chapters = [...REASONING_FULL_CHAPTERS, ...QUANT_FULL_CHAPTERS, ...ENGLISH_FULL_CHAPTERS].map(
+      (ch) => ({
+        key: `${ch.pillar}-${ch.id}`,
+        title: ch.title,
+        subtitle: `${ch.pillar} · ${ch.category} · ${ch.types.length * 250} MCQs`,
+        tab: ch.pillar as ActiveViewTab,
+        searchBlob: `${ch.title} ${ch.category} ${ch.pillar} ${ch.questionTypesList.join(' ')}`.toLowerCase(),
+      })
+    );
+    return [...STUDIO_ENTRIES, ...chapters];
+  }, []);
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return allChapters.slice(0, 8);
-    return allChapters
-      .filter(
-        (ch) =>
-          ch.title.toLowerCase().includes(q) ||
-          ch.category.toLowerCase().includes(q) ||
-          ch.questionTypesList.some((qt) => qt.toLowerCase().includes(q))
-      )
-      .slice(0, 12);
-  }, [query, allChapters]);
+    if (!q) return allEntries.slice(0, 10);
+    return allEntries.filter((item) => item.searchBlob.includes(q)).slice(0, 12);
+  }, [query, allEntries]);
+
+  const safeIdx = results.length > 0 ? Math.min(selectedIdx, results.length - 1) : 0;
+
+  const pickEntry = (entry: SearchEntry) => {
+    setActiveTab(entry.tab);
+    setSearchOpen(false);
+  };
 
   return (
     <AnimatePresence>
@@ -67,8 +94,23 @@ export const SearchModal: React.FC = () => {
                 type="text"
                 autoFocus
                 value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search 38 chapters across Reasoning, Quant & English..."
+                onChange={(e) => {
+                  setQuery(e.target.value);
+                  setSelectedIdx(0);
+                }}
+                onKeyDown={(e) => {
+                  if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    setSelectedIdx((i) => Math.min(results.length - 1, i + 1));
+                  } else if (e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    setSelectedIdx((i) => Math.max(0, i - 1));
+                  } else if (e.key === 'Enter' && results[safeIdx]) {
+                    e.preventDefault();
+                    pickEntry(results[safeIdx]);
+                  }
+                }}
+                placeholder="Search 38 chapters, tools, shortcuts..."
                 className="flex-1 bg-transparent text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
               />
               <button
@@ -82,27 +124,43 @@ export const SearchModal: React.FC = () => {
             </div>
 
             <div className="max-h-80 overflow-y-auto p-2 space-y-1">
-              {results.map((ch) => (
-                <button
-                  key={`${ch.pillar}-${ch.id}`}
-                  type="button"
-                  onClick={() => {
-                    setActiveTab(ch.pillar);
-                    setSearchOpen(false);
-                  }}
-                  className="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-[var(--bg-base)] flex items-center justify-between gap-3 cursor-pointer"
-                >
-                  <div className="min-w-0">
-                    <div className="text-xs font-bold text-[var(--text-primary)] truncate">
-                      {ch.title}
-                    </div>
-                    <div className="text-[10px] font-mono text-[var(--text-muted)] uppercase">
-                      {ch.pillar} · {ch.category} · {ch.types.length * 25} MCQs
-                    </div>
-                  </div>
-                  <ArrowRight className="w-3.5 h-3.5 text-[var(--text-muted)] shrink-0" />
-                </button>
-              ))}
+              {results.length === 0 ? (
+                <div className="py-8 text-center text-xs font-mono text-[var(--text-muted)]">
+                  No matching chapters or tools
+                </div>
+              ) : (
+                results.map((item, idx) => {
+                  const active = idx === safeIdx;
+                  return (
+                    <button
+                      key={item.key}
+                      type="button"
+                      onMouseEnter={() => setSelectedIdx(idx)}
+                      onClick={() => pickEntry(item)}
+                      className={`w-full text-left px-3.5 py-2.5 rounded-xl flex items-center justify-between gap-3 cursor-pointer transition-colors ${
+                        active
+                          ? 'bg-[var(--bg-base)] border border-[var(--accent)]/40'
+                          : 'hover:bg-[var(--bg-base)] border border-transparent'
+                      }`}
+                    >
+                      <div className="min-w-0">
+                        <div className="text-xs font-bold text-[var(--text-primary)] truncate">
+                          {item.title}
+                        </div>
+                        <div className="text-[10px] font-mono text-[var(--text-muted)] uppercase truncate">
+                          {item.subtitle}
+                        </div>
+                      </div>
+                      <ArrowRight className="w-3.5 h-3.5 text-[var(--text-muted)] shrink-0" />
+                    </button>
+                  );
+                })
+              )}
+            </div>
+
+            <div className="px-4 py-2 border-t border-[var(--border-subtle)] flex items-center justify-between text-[10px] font-mono text-[var(--text-muted)]">
+              <span>↑↓ Navigate · Enter Open</span>
+              <span>Esc Close</span>
             </div>
           </motion.div>
         </div>

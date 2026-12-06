@@ -18,6 +18,7 @@ import type { ExamTrackId } from '../../types/rqe';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
 import { getMockHistory, recordMockResult } from '../../services/readinessService';
+import { showToast } from '../../services/toastService';
 import {
   buildSectionBlueprints,
   defaultSectionLocked,
@@ -114,6 +115,7 @@ export const MockSimulatorView: React.FC = () => {
     recordStudySession(minsSpent, attempted, correct, correct * 15);
     setReviewFilter('all');
     setPhase('result');
+    showToast(`${profile.shortName} Mock scored (${net}/${max})`, 'success');
   };
 
   const advanceSectionOrFinish = () => {

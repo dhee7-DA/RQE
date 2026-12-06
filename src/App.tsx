@@ -16,6 +16,8 @@ import { FlashcardsView } from './components/Views/FlashcardsView';
 import { MistakeVaultView } from './components/Views/MistakeVaultView';
 import { CheatsheetsView } from './components/Views/CheatsheetsView';
 import { LandingPageView } from './components/Views/LandingPageView';
+import { MobileBottomDock } from './components/Layout/MobileBottomDock';
+import { ToastHost } from './components/Common/ToastHost';
 import { viewTransitionVariants } from './lib/motionTokens';
 import type { ActiveViewTab } from './types/rqe';
 
@@ -59,6 +61,7 @@ const WorkspaceShell: React.FC = () => {
         />
         <ProgressVaultModal />
         <SearchModal />
+        <ToastHost />
       </>
     );
   }
@@ -68,7 +71,7 @@ const WorkspaceShell: React.FC = () => {
       <Header onReturnHome={() => setShowLanding(true)} />
       <div className="flex flex-1 min-w-0">
         <Sidebar />
-        <main className="flex-1 min-w-0 p-3 sm:p-6 lg:p-8 max-w-7xl mx-auto w-full">
+        <main className="flex-1 min-w-0 p-3 pb-24 sm:p-6 md:pb-8 lg:p-8 max-w-7xl mx-auto w-full">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeTab}
@@ -82,8 +85,10 @@ const WorkspaceShell: React.FC = () => {
           </AnimatePresence>
         </main>
       </div>
+      <MobileBottomDock />
       <ProgressVaultModal />
       <SearchModal />
+      <ToastHost />
     </div>
   );
 };

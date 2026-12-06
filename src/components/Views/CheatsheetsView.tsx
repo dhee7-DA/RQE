@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { FileSpreadsheet, Printer, Download, Search } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
+import { showToast } from '../../services/toastService';
 
 const CHEATSHEET_MARKDOWN = `# PRELIMS (RQE) Master Cheatsheets
 
@@ -53,6 +54,7 @@ export const CheatsheetsView: React.FC = () => {
     a.download = 'prelims-rqe-cheatsheets.md';
     a.click();
     URL.revokeObjectURL(url);
+    showToast('Exported prelims-rqe-cheatsheets.md', 'success');
   };
 
   const quantVisible = {
