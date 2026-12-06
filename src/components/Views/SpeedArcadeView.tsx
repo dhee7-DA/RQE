@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
+import { triggerCelebration } from '../../services/celebrationService';
 import {
   loadArcadePBs,
   nextArcadeDrill,
@@ -137,6 +138,10 @@ export const SpeedArcadeView: React.FC = () => {
       setStreak(nextStr);
       setBestStreak(nextBest);
       setScore(nextScore);
+
+      if (ok && (nextStr === 5 || nextStr === 10 || nextStr === 15)) {
+        triggerCelebration('🔥', `${nextStr}x Combo!`, '2x Sprint Bonus');
+      }
 
       if (!ok) {
         setMissed((prev) => [

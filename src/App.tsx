@@ -18,6 +18,7 @@ import { CheatsheetsView } from './components/Views/CheatsheetsView';
 import { LandingPageView } from './components/Views/LandingPageView';
 import { MobileBottomDock } from './components/Layout/MobileBottomDock';
 import { ToastHost } from './components/Common/ToastHost';
+import { CelebrationPopup } from './components/Common/CelebrationPopup';
 import { BackToTopButton } from './components/Common/BackToTopButton';
 import { ExamScratchpadDrawer } from './components/Common/ExamScratchpadDrawer';
 import { ShortcutsModal } from './components/Common/ShortcutsModal';
@@ -67,6 +68,7 @@ const WorkspaceShell: React.FC = () => {
         <SearchModal />
         <BackToTopButton />
         <ShortcutsModal />
+        <CelebrationPopup />
         <ToastHost />
       </>
     );
@@ -100,6 +102,7 @@ const WorkspaceShell: React.FC = () => {
       <ExamScratchpadDrawer open={calcOpen} onClose={() => setCalcOpen(false)} />
       <BackToTopButton />
       <ShortcutsModal />
+      <CelebrationPopup />
       <ToastHost />
     </div>
   );

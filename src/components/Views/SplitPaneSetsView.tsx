@@ -13,6 +13,7 @@ import { SPLIT_PANE_SETS } from '../../data/splitPaneSets';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
+import { triggerCelebration } from '../../services/celebrationService';
 
 export const SplitPaneSetsView: React.FC = () => {
   const [kindFilter, setKindFilter] = useState<'all' | 'rc-passage' | 'di-chart' | 'dilr-puzzle'>('all');
@@ -58,7 +59,9 @@ export const SplitPaneSetsView: React.FC = () => {
     setAnswers((prev) => ({ ...prev, [qId]: optIdx }));
     const ok = optIdx === correctIdx;
     recordStudySession(1, 1, ok ? 1 : 0, ok ? 10 : 2);
-    if (!ok) {
+    if (ok) {
+      triggerCelebration('🎯', '+10 XP', activeSet.title);
+    } else {
       recordMistake({
         id: qId,
         pillar: activeSet.pillar,

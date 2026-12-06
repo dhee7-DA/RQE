@@ -25,6 +25,7 @@ import { SkeletonCard } from '../Common/SkeletonCard';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
 import { showToast } from '../../services/toastService';
+import { triggerCelebration } from '../../services/celebrationService';
 import { drawerRevealVariants, EDITORIAL_SPRING } from '../../lib/motionTokens';
 
 interface SubjectWorkbenchProps {
@@ -148,7 +149,9 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
     setAnswers((prev) => ({ ...prev, [mcq.id]: optionIdx }));
     const isCorrect = optionIdx === mcq.correctIndex;
     recordStudySession(1, 1, isCorrect ? 1 : 0, isCorrect ? 10 : 2);
-    if (!isCorrect) {
+    if (isCorrect) {
+      triggerCelebration('✨', '+10 XP', selectedChapter.title);
+    } else {
       recordMistake({
         id: mcq.id,
         pillar: selectedChapter.pillar,

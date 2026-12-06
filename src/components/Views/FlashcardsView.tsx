@@ -3,6 +3,7 @@ import { Layers, RotateCw, Check, X, Clock, Keyboard } from 'lucide-react';
 import { motion } from 'motion/react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
+import { triggerCelebration } from '../../services/celebrationService';
 
 interface SRSCard {
   id: string;
@@ -150,6 +151,9 @@ export const FlashcardsView: React.FC = () => {
       }
 
       recordStudySession(1, 1, known ? 1 : 0, known ? 8 : 2);
+      if (nextBox === 5 && currentBox < 5) {
+        triggerCelebration('🏆', 'Box 5 Mastered!', card.front.slice(0, 32));
+      }
       setFlipped(false);
       setIdx((i) => (deck.length > 0 ? (i + 1) % deck.length : 0));
     },
