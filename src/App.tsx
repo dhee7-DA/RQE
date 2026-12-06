@@ -19,12 +19,14 @@ import { LandingPageView } from './components/Views/LandingPageView';
 import { MobileBottomDock } from './components/Layout/MobileBottomDock';
 import { ToastHost } from './components/Common/ToastHost';
 import { BackToTopButton } from './components/Common/BackToTopButton';
+import { ExamScratchpadDrawer } from './components/Common/ExamScratchpadDrawer';
 import { viewTransitionVariants } from './lib/motionTokens';
 import type { ActiveViewTab } from './types/rqe';
 
 const WorkspaceShell: React.FC = () => {
   const { activeTab, setActiveTab } = useTheme();
   const [showLanding, setShowLanding] = useState(true);
+  const [calcOpen, setCalcOpen] = useState(false);
 
   const renderView = () => {
     switch (activeTab) {
@@ -70,7 +72,10 @@ const WorkspaceShell: React.FC = () => {
 
   return (
     <div className="min-h-screen flex flex-col bg-[var(--bg-base)] workspace-ambient-bg text-[var(--text-primary)]">
-      <Header onReturnHome={() => setShowLanding(true)} />
+      <Header
+        onReturnHome={() => setShowLanding(true)}
+        onOpenCalc={() => setCalcOpen(true)}
+      />
       <div className="flex flex-1 min-w-0">
         <Sidebar />
         <main className="flex-1 min-w-0 p-3 pb-24 sm:p-6 md:pb-8 lg:p-8 max-w-7xl mx-auto w-full">
@@ -90,6 +95,7 @@ const WorkspaceShell: React.FC = () => {
       <MobileBottomDock />
       <ProgressVaultModal />
       <SearchModal />
+      <ExamScratchpadDrawer open={calcOpen} onClose={() => setCalcOpen(false)} />
       <BackToTopButton />
       <ToastHost />
     </div>

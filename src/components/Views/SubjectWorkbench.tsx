@@ -21,6 +21,7 @@ import type { ChapterMeta, ChapterPack, CurriculumMCQ } from '../../types/curric
 import { SlidingSegmentedControl, EditorialHoverCard } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { ScrollProgressBar } from '../Common/ScrollProgressBar';
+import { SkeletonCard } from '../Common/SkeletonCard';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
 import { showToast } from '../../services/toastService';
@@ -523,11 +524,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
             />
           </div>
 
-          {loadingPack && (
-            <div className="p-8 text-center text-xs font-mono text-[var(--text-muted)]">
-              Loading chapter question pack...
-            </div>
-          )}
+          {loadingPack && <SkeletonCard />}
 
           {packError && (
             <div className="p-4 rounded-2xl bg-[var(--error-bg)] border border-[var(--error-border)] text-xs text-[var(--error-text)]">

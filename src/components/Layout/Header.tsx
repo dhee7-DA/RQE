@@ -1,5 +1,5 @@
 import React from 'react';
-import { Menu, Search, Database, ChevronDown } from 'lucide-react';
+import { Menu, Search, Database, ChevronDown, Calculator } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { ThemeSelector } from './ThemeSelector';
 import { HeaderFocusPopover } from './HeaderFocusPopover';
@@ -21,9 +21,10 @@ const TAB_LABELS: Record<ActiveViewTab, string> = {
 
 interface HeaderProps {
   onReturnHome?: () => void;
+  onOpenCalc?: () => void;
 }
 
-export const Header: React.FC<HeaderProps> = ({ onReturnHome }) => {
+export const Header: React.FC<HeaderProps> = ({ onReturnHome, onOpenCalc }) => {
   const {
     activeTab,
     setActiveTab,
@@ -121,6 +122,19 @@ export const Header: React.FC<HeaderProps> = ({ onReturnHome }) => {
         >
           <Search className="w-4 h-4" />
         </button>
+
+        {/* Exam Calculator & Rough Pad */}
+        {onOpenCalc && (
+          <button
+            type="button"
+            onClick={onOpenCalc}
+            title="Calculator & Scratchpad"
+            aria-label="Calculator and Scratchpad"
+            className="w-9 h-9 rounded-xl bg-[var(--bg-surface)] hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] btn-tactile cursor-pointer"
+          >
+            <Calculator className="w-4 h-4" />
+          </button>
+        )}
 
         {/* Progress Vault Trigger */}
         <button

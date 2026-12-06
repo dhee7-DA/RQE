@@ -530,6 +530,44 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
             </div>
           </motion.section>
 
+          {/* PLATFORM HIGHLIGHTS STRIP */}
+          <motion.section
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.35 }}
+            className="grid grid-cols-1 md:grid-cols-3 gap-4"
+          >
+            {[
+              {
+                label: 'Zero Repetition',
+                title: 'Audited 29,000 Unique Bank',
+                body: 'Every chapter generates 250 unique-parameter items per Question Type across Easy, Moderate & Hard.',
+              },
+              {
+                label: 'Visual Learning',
+                title: '15+ Parametric SVG Engines',
+                body: 'Live Syllogism Venns, Clock dials, Geometry diagrams, Bar charts & Seating grids rendered per question.',
+              },
+              {
+                label: 'Adaptive Craft',
+                title: '12 Themes · 6 Editorial Fonts',
+                body: 'Monochrome dark & archival light palettes, local Progress Vault backups & built-in Exam Calculator.',
+              },
+            ].map((item) => (
+              <div
+                key={item.label}
+                className="p-5 rounded-3xl bg-[var(--bg-surface)]/80 border border-[var(--border-subtle)] surface-specular space-y-1.5"
+              >
+                <div className="text-[10px] font-mono uppercase tracking-wider text-[var(--accent)] font-bold">
+                  {item.label}
+                </div>
+                <div className="text-sm font-bold text-[var(--text-primary)]">{item.title}</div>
+                <p className="text-xs text-[var(--text-secondary)] leading-relaxed">{item.body}</p>
+              </div>
+            ))}
+          </motion.section>
+
           {/* FINAL CTA BANNER */}
           <motion.section
             initial={{ opacity: 0, y: 16 }}
@@ -558,8 +596,20 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
         </motion.div>
       </main>
 
-      <footer className="border-t border-[var(--border-subtle)] py-6 px-4 sm:px-8 text-center text-xs font-mono text-[var(--text-muted)]">
-        PRELIMS (RQE) · 29,000 Unique MCQs across Reasoning, Quantitative Aptitude &amp; English
+      <footer className="border-t border-[var(--border-subtle)] py-6 px-4 sm:px-8">
+        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs font-mono text-[var(--text-muted)]">
+          <span>PRELIMS (RQE) · 29,000 Unique MCQs · 38 Chapters</span>
+          <span className="flex flex-wrap items-center gap-2">
+            <kbd className="px-1.5 py-0.5 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)]">Ctrl K</kbd>
+            <span>Search</span>
+            <span>·</span>
+            <kbd className="px-1.5 py-0.5 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)]">← / →</kbd>
+            <span>Navigate</span>
+            <span>·</span>
+            <kbd className="px-1.5 py-0.5 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)]">1–4</kbd>
+            <span>Arcade</span>
+          </span>
+        </div>
       </footer>
     </div>
   );

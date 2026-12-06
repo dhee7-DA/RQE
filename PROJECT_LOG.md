@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-06 20:25:16 (+05:30) |
+| **Last Log Sync** | 2026-12-06 20:30:38 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `3d2c1a7` (2026-12-06T18:56:10+05:30) |
-| **Total Commits** | 10 |
-| **Total Files Indexed** | 107 (104 tracked, 3 new untracked) |
-| **Working Tree** | 7 pending change(s) |
+| **Branch / HEAD** | `main` @ `26ecce5` (2026-12-06T20:26:19+05:30) |
+| **Total Commits** | 11 |
+| **Total Files Indexed** | 109 (107 tracked, 2 new untracked) |
+| **Working Tree** | 6 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-06 20:30:38 (+05:30)] Studio Polish: On-screen Exam Calculator & Scratchpad Drawer, Loading Skeletons & Landing Platform Highlights (DONE)
+- **Details:** Added ExamScratchpadDrawer.tsx and SkeletonCard.tsx; wired Header.tsx, App.tsx, SubjectWorkbench.tsx, LandingPageView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (6):** `M src/App.tsx`, `M src/components/Layout/Header.tsx`, `M src/components/Views/LandingPageView.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `?? src/components/Common/ExamScratchpadDrawer.tsx`, `?? src/components/Common/SkeletonCard.tsx`
+- **Git HEAD:** `main` @ `26ecce5`
 
 ### [2026-12-06 20:25:16 (+05:30)] Micro-Animations & Telemetry Components: ReadinessRing, AnimatedCounter, ScrollProgressBar, BackToTopButton & sliding type pills (DONE)
 - **Details:** Added AnimatedTelemetry.tsx, BackToTopButton.tsx, ScrollProgressBar.tsx; updated OverviewView.tsx, SubjectWorkbench.tsx, LandingPageView.tsx, App.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -134,7 +139,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **107** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **109** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -146,7 +151,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 33.5 KB | 339 | `3d2c1a7` (2026-12-06) |
+| `PROJECT_LOG.md` | 34.7 KB | 348 | `26ecce5` (2026-12-06) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -230,27 +235,29 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 3.6 KB | 110 | `3d2c1a7` (2026-12-06) |
+| `src/App.tsx` | 3.9 KB | 116 | `26ecce5` (2026-12-06) |
 | `src/index.css` | 25.4 KB | 926 | `3d2c1a7` (2026-12-06) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
-### `src/components/Common` (7 files)
+### `src/components/Common` (9 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Common/AnimatedTelemetry.tsx` | 2.2 KB | 78 | new (uncommitted) |
-| `src/components/Common/BackToTopButton.tsx` | 1.4 KB | 37 | new (uncommitted) |
+| `src/components/Common/AnimatedTelemetry.tsx` | 2.2 KB | 78 | `26ecce5` (2026-12-06) |
+| `src/components/Common/BackToTopButton.tsx` | 1.4 KB | 37 | `26ecce5` (2026-12-06) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
+| `src/components/Common/ExamScratchpadDrawer.tsx` | 8.6 KB | 236 | new (uncommitted) |
 | `src/components/Common/ProgressVaultModal.tsx` | 6.8 KB | 152 | `c44697c` (2026-12-03) |
-| `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | new (uncommitted) |
+| `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
 | `src/components/Common/SearchModal.tsx` | 7.5 KB | 171 | `3d2c1a7` (2026-12-06) |
+| `src/components/Common/SkeletonCard.tsx` | 954 B | 25 | new (uncommitted) |
 | `src/components/Common/ToastHost.tsx` | 1.9 KB | 49 | `3d2c1a7` (2026-12-06) |
 
 ### `src/components/Layout` (5 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Layout/Header.tsx` | 6.2 KB | 142 | `c859f07` (2026-12-06) |
+| `src/components/Layout/Header.tsx` | 6.9 KB | 156 | `c859f07` (2026-12-06) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 2.9 KB | 72 | `87c9717` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
 | `src/components/Layout/Sidebar.tsx` | 7.5 KB | 204 | `f647579` (2026-12-06) |
@@ -271,15 +278,15 @@
 | `src/components/Views/CheatsheetsView.tsx` | 15.1 KB | 298 | `3d2c1a7` (2026-12-06) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 15.9 KB | 347 | `0d0546e` (2026-12-06) |
-| `src/components/Views/LandingPageView.tsx` | 25.0 KB | 567 | `3d2c1a7` (2026-12-06) |
+| `src/components/Views/LandingPageView.tsx` | 27.4 KB | 617 | `26ecce5` (2026-12-06) |
 | `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
 | `src/components/Views/MockSimulatorView.tsx` | 36.0 KB | 828 | `3d2c1a7` (2026-12-06) |
-| `src/components/Views/OverviewView.tsx` | 12.1 KB | 292 | `f647579` (2026-12-06) |
+| `src/components/Views/OverviewView.tsx` | 12.1 KB | 292 | `26ecce5` (2026-12-06) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.0 KB | 473 | `a31d45b` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.1 KB | 385 | `ff0a693` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 42.3 KB | 920 | `3d2c1a7` (2026-12-06) |
+| `src/components/Views/SubjectWorkbench.tsx` | 42.2 KB | 917 | `26ecce5` (2026-12-06) |
 
 ### `src/context` (1 file)
 
@@ -330,10 +337,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**10** commits, newest first).
+> Complete git history (**11** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 11 | 2026-12-06 | `26ecce5` | 8 | ui(motion): ReadinessRing, AnimatedCounter, ScrollProgressBar, BackToTopButton & sliding type pills |
 | 10 | 2026-12-06 | `3d2c1a7` | 11 | ui(polish): interactive landing demo, 2-col practice palette, mobile dock, keyboard search & toasts |
 | 9 | 2026-12-06 | `c859f07` | 5 | feat(landing): dedicated LandingPageView with live SVG preview, 7 exams & studio showcase |
 | 8 | 2026-12-06 | `f647579` | 7 | ui(modernize): glass header command bar, sliding sidebar, bento overview & sticky workbench |
