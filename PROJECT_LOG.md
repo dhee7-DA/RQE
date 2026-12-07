@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-07 21:04:48 (+05:30) |
+| **Last Log Sync** | 2026-12-07 21:11:42 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `7b91c52` (2026-12-07T21:01:58+05:30) |
-| **Total Commits** | 20 |
-| **Total Files Indexed** | 122 (121 tracked, 1 new untracked) |
-| **Working Tree** | 2 pending change(s) |
+| **Branch / HEAD** | `main` @ `ebdc0ac` (2026-12-07T21:05:16+05:30) |
+| **Total Commits** | 21 |
+| **Total Files Indexed** | 123 (122 tracked, 1 new untracked) |
+| **Working Tree** | 3 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-07 21:11:42 (+05:30)] Deep Learning Playbooks & Bespoke Concept SVGs across all 38 Chapters (DONE)
+- **Details:** Expanded SubjectConceptSVG.tsx with 8 bespoke SVG diagrams, created chapterDeepDives.ts for all 38 chapters, wired into SubjectWorkbench.tsx; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (3):** `M src/components/VectorDiagrams/SubjectConceptSVG.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `?? src/data/chapterDeepDives.ts`
+- **Git HEAD:** `main` @ `ebdc0ac`
 
 ### [2026-12-07 21:04:48 (+05:30)] Added Chapter Big-Picture Guides (Big Picture, Type Connections, Golden Rule, Pitfall) across all 38 chapters (DONE)
 - **Details:** Created chapterOverviews.ts covering all 38 R+Q+E chapters, rendered inside SubjectWorkbench.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -184,7 +189,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **122** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **123** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -196,7 +201,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 42.4 KB | 416 | `7b91c52` (2026-12-07) |
+| `PROJECT_LOG.md` | 43.1 KB | 423 | `ebdc0ac` (2026-12-07) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -318,7 +323,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `87c9717` (2026-12-06) |
-| `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 18.1 KB | 286 | `87c9717` (2026-12-06) |
+| `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 29.8 KB | 438 | `87c9717` (2026-12-06) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
 
 ### `src/components/Views` (12 files)
@@ -336,7 +341,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 55.0 KB | 1163 | `7b91c52` (2026-12-07) |
+| `src/components/Views/SubjectWorkbench.tsx` | 57.0 KB | 1203 | `ebdc0ac` (2026-12-07) |
 
 ### `src/context` (1 file)
 
@@ -344,11 +349,12 @@
 | :--- | ---: | ---: | :--- |
 | `src/context/ThemeContext.tsx` | 4.2 KB | 163 | `7b91c52` (2026-12-07) |
 
-### `src/data` (11 files)
+### `src/data` (12 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/data/chapterOverviews.ts` | 24.0 KB | 405 | new (uncommitted) |
+| `src/data/chapterDeepDives.ts` | 23.6 KB | 477 | new (uncommitted) |
+| `src/data/chapterOverviews.ts` | 24.0 KB | 405 | `ebdc0ac` (2026-12-07) |
 | `src/data/englishChaptersFull.ts` | 43.0 KB | 963 | `97fbd40` (2026-12-03) |
 | `src/data/examProfiles.ts` | 2.7 KB | 97 | `c44697c` (2026-12-03) |
 | `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | `97fbd40` (2026-12-03) |
@@ -395,10 +401,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**20** commits, newest first).
+> Complete git history (**21** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 21 | 2026-12-07 | `ebdc0ac` | 3 | content(chapters): Big-Picture Guides, Type Connections, Golden Rule & Pitfalls for all 38 chapters |
 | 20 | 2026-12-07 | `7b91c52` | 7 | feat(custom-mock): Custom Chapters Mock Builder, direct Search chapter jump, Saved filter & Copy Q |
 | 19 | 2026-12-07 | `4485a3c` | 4 | feat(daily): Daily 10 Mixed RQE Challenge modal & adaptive Weak Topic recommendations |
 | 18 | 2026-12-07 | `7f78b1f` | 4 | feat(progress-sets): persistent chapter MCQ progress badges & 12 Split-Pane RC/DI/DILR sets |

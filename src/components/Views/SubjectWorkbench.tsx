@@ -29,6 +29,7 @@ import { showToast } from '../../services/toastService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { getSimpleGuide } from '../../data/simpleExplanations';
 import { getChapterOverview } from '../../data/chapterOverviews';
+import { getChapterDeepDive } from '../../data/chapterDeepDives';
 import {
   getAnswerMap,
   getChapterStatsMap,
@@ -301,6 +302,45 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                     Beginner Mistake to Avoid
                   </div>
                   <p className="text-xs text-[var(--text-primary)] leading-relaxed">{ov.beginnerPitfall}</p>
+                </div>
+              </div>
+            );
+          })()}
+
+          {(() => {
+            const deep = getChapterDeepDive(selectedChapter.id);
+            if (!deep) return null;
+            return (
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 pt-2 items-center">
+                <div className="lg:col-span-5">
+                  <SubjectConceptSVG
+                    svgKind={deep.secondarySvgKind}
+                    title={deep.secondarySvgTitle}
+                  />
+                </div>
+                <div className="lg:col-span-7 p-4 rounded-2xl bg-[var(--bg-base)]/95 border border-[var(--border-subtle)] space-y-2.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+                      {deep.mentalTraceTitle}
+                    </span>
+                    <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--text-secondary)]">
+                      {deep.targetPace}
+                    </span>
+                  </div>
+                  <ol className="space-y-1 text-xs text-[var(--text-secondary)] leading-relaxed">
+                    {deep.mentalTraceSteps.map((step, sIdx) => (
+                      <li key={sIdx} className="flex items-start gap-2">
+                        <span className="font-mono font-bold text-[var(--accent)] shrink-0">
+                          {sIdx + 1}.
+                        </span>
+                        <span>{step}</span>
+                      </li>
+                    ))}
+                  </ol>
+                  <div className="pt-2 border-t border-[var(--border-subtle)] text-[11px] font-mono text-[var(--success-text)]">
+                    <strong>Pro Tip: </strong>
+                    {deep.proTip}
+                  </div>
                 </div>
               </div>
             );

@@ -158,12 +158,8 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
         </svg>
       )}
 
-      {/* REASONING: Puzzles, Clocks/Cubes, Critical Reasoning, Data Sufficiency, Non-Verbal */}
-      {(svgKind === 'puzzle-grid' ||
-        svgKind === 'clock-cube' ||
-        svgKind === 'critical-bridge' ||
-        svgKind === 'ds-flow' ||
-        svgKind === 'nonverbal-mirror') && (
+      {/* REASONING: Puzzles & Critical Reasoning */}
+      {(svgKind === 'puzzle-grid' || svgKind === 'critical-bridge') && (
         <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Analytical Logic Blueprint">
           <rect x="24" y="24" width="118" height="50" rx="10" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.6" />
           <text x="83" y="46" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">PREMISE / CLUES</text>
@@ -189,8 +185,76 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
         </svg>
       )}
 
+      {/* REASONING: Clocks & Painted Cubes */}
+      {svgKind === 'clock-cube' && (
+        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Clock Angle and Painted Cube Visual">
+          {/* Clock dial */}
+          <circle cx="115" cy="70" r="46" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.8" />
+          <line x1="115" y1="70" x2="115" y2="34" stroke="var(--text-primary)" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="115" y1="70" x2="147" y2="70" stroke="var(--emerald)" strokeWidth="2.4" strokeLinecap="round" />
+          <circle cx="115" cy="70" r="3" fill="var(--accent)" />
+          <text x="115" y="134" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            θ = |30H − 5.5M|
+          </text>
+
+          {/* Painted 3x3 cube face */}
+          <rect x="255" y="24" width="90" height="90" rx="6" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.6" />
+          <line x1="285" y1="24" x2="285" y2="114" stroke="var(--border-strong)" strokeWidth="1.2" />
+          <line x1="315" y1="24" x2="315" y2="114" stroke="var(--border-strong)" strokeWidth="1.2" />
+          <line x1="255" y1="54" x2="345" y2="54" stroke="var(--border-strong)" strokeWidth="1.2" />
+          <line x1="255" y1="84" x2="345" y2="84" stroke="var(--border-strong)" strokeWidth="1.2" />
+          <rect x="285" y="54" width="30" height="30" fill="var(--success-bg)" stroke="var(--success-border)" strokeWidth="1.2" />
+          <text x="300" y="72" textAnchor="middle" fill="var(--success-text)" fontSize="8.5" fontFamily="var(--font-code)" fontWeight="700">1-Face</text>
+          <text x="300" y="134" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Corners = 8 (3-face) · Core = (n−2)³
+          </text>
+        </svg>
+      )}
+
+      {/* REASONING: Data Sufficiency Flowchart */}
+      {svgKind === 'ds-flow' && (
+        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Data Sufficiency Decision Flow">
+          <rect x="20" y="22" width="120" height="46" rx="10" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.6" />
+          <text x="80" y="43" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">CHECK (I) ALONE</text>
+          <text x="80" y="58" textAnchor="middle" fill="var(--text-muted)" fontSize="8" fontFamily="var(--font-code)">Hide Statement II</text>
+
+          <line x1="140" y1="45" x2="165" y2="45" stroke="var(--accent)" strokeWidth="1.5" />
+          <rect x="165" y="22" width="120" height="46" rx="10" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.6" />
+          <text x="225" y="43" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">CHECK (II) ALONE</text>
+          <text x="225" y="58" textAnchor="middle" fill="var(--text-muted)" fontSize="8" fontFamily="var(--font-code)">Forget Statement I</text>
+
+          <line x1="285" y1="45" x2="310" y2="45" stroke="var(--emerald)" strokeWidth="1.5" />
+          <rect x="310" y="22" width="130" height="46" rx="10" fill="var(--success-bg)" stroke="var(--success-border)" strokeWidth="1.6" />
+          <text x="375" y="43" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">COMBINE I + II</text>
+          <text x="375" y="58" textAnchor="middle" fill="var(--success-text)" fontSize="8" fontFamily="var(--font-code)">Only if both failed</text>
+
+          <text x="230" y="106" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Goal: 1 UNIQUE answer (x² = 9 fails: +3 vs −3!)
+          </text>
+        </svg>
+      )}
+
+      {/* REASONING: Non-Verbal Mirror & Paper Unfolding */}
+      {svgKind === 'nonverbal-mirror' && (
+        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Mirror Reflection and Paper Fold">
+          <text x="85" y="72" textAnchor="middle" fill="var(--text-primary)" fontSize="34" fontFamily="var(--font-code)" fontWeight="800">b</text>
+          <line x1="128" y1="24" x2="128" y2="104" stroke="var(--accent)" strokeWidth="2.2" strokeDasharray="5 3" />
+          <text x="171" y="72" textAnchor="middle" fill="var(--accent)" fontSize="34" fontFamily="var(--font-code)" fontWeight="800">d</text>
+          <text x="128" y="124" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">Mirror swaps L↔R</text>
+
+          <rect x="275" y="22" width="84" height="84" rx="8" fill="var(--bg-surface)" stroke="var(--border-strong)" strokeWidth="1.5" />
+          <line x1="317" y1="22" x2="317" y2="106" stroke="var(--accent)" strokeDasharray="3 3" />
+          <line x1="275" y1="64" x2="359" y2="64" stroke="var(--accent)" strokeDasharray="3 3" />
+          <circle cx="296" cy="43" r="5" fill="var(--emerald)" />
+          <circle cx="338" cy="43" r="5" fill="var(--emerald)" />
+          <circle cx="296" cy="85" r="5" fill="var(--emerald)" />
+          <circle cx="338" cy="85" r="5" fill="var(--emerald)" />
+          <text x="317" y="124" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">2 folds ⇒ 4 symmetric holes</text>
+        </svg>
+      )}
+
       {/* QUANT: Arithmetic Bar Model */}
-      {(svgKind === 'quant-bar' || svgKind === 'quant-tsd' || svgKind === 'quant-work') && (
+      {svgKind === 'quant-bar' && (
         <svg viewBox="0 0 460 135" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Quantitative Ratio and Rate Blueprint">
           <rect x="20" y="22" width="200" height="36" rx="9" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.6" />
           <text x="120" y="44" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">
@@ -204,21 +268,93 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
 
           <rect x="20" y="76" width="420" height="38" rx="9" fill="var(--bg-surface)" stroke="var(--border-subtle)" />
           <text x="230" y="99" textAnchor="middle" fill="var(--text-secondary)" fontSize="9" fontFamily="var(--font-code)">
-            Multiplier = (1 ± r/100)  |  Work = Rate × Time  |  D = S × T
+            Multiplier = (1 ± r/100)  |  +1/n more ⇒ −1/(n+1) less
           </text>
         </svg>
       )}
 
-      {/* QUANT: Geometry, Mensuration, Algebra, Number System, P&C, DI */}
+      {/* QUANT: Time & Work LCM Visual */}
+      {svgKind === 'quant-work' && (
+        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Time and Work LCM Bar Visual">
+          <rect x="24" y="18" width="412" height="28" rx="7" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.5" />
+          <text x="230" y="36" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">
+            Total Work = LCM(10, 15) = 30 Chocolate Units
+          </text>
+          <rect x="24" y="56" width="248" height="26" rx="7" fill="var(--accent-subtle)" stroke="var(--border-strong)" />
+          <text x="148" y="73" textAnchor="middle" fill="var(--text-primary)" fontSize="9" fontFamily="var(--font-code)">
+            Worker A (10d) → 3 units/day
+          </text>
+          <rect x="278" y="56" width="158" height="26" rx="7" fill="var(--success-bg)" stroke="var(--success-border)" />
+          <text x="357" y="73" textAnchor="middle" fill="var(--success-text)" fontSize="9" fontFamily="var(--font-code)">
+            Worker B (15d) → 2/day
+          </text>
+          <text x="230" y="114" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Combined Rate = 3 + 2 = 5 units/day ⇒ 30 ÷ 5 = 6 days
+          </text>
+        </svg>
+      )}
+
+      {/* QUANT: TSD Trains & Boats Relative Speed */}
+      {svgKind === 'quant-tsd' && (
+        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Trains and Boats Relative Speed">
+          <rect x="24" y="20" width="195" height="54" rx="10" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.5" />
+          <text x="121" y="42" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">OPPOSITE → ← ADD</text>
+          <text x="121" y="59" textAnchor="middle" fill="var(--text-secondary)" fontSize="8.5" fontFamily="var(--font-code)">v₁ + v₂  |  Down = b + s</text>
+
+          <rect x="241" y="20" width="195" height="54" rx="10" fill="var(--bg-surface)" stroke="var(--border-strong)" strokeWidth="1.5" />
+          <text x="338" y="42" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">SAME → → SUBTRACT</text>
+          <text x="338" y="59" textAnchor="middle" fill="var(--text-secondary)" fontSize="8.5" fontFamily="var(--font-code)">|v₁ − v₂|  |  Up = b − s</text>
+
+          <text x="230" y="108" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            km/h × 5/18 = m/s  |  Avg Speed (equal dist) = 2uv / (u + v)
+          </text>
+        </svg>
+      )}
+
+      {/* QUANT: Algebra & Progressions */}
+      {svgKind === 'quant-algebra' && (
+        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Algebra Quadratics and Identities">
+          <line x1="35" y1="88" x2="185" y2="88" stroke="var(--border-strong)" strokeWidth="1.4" />
+          <path d="M 55 24 Q 110 130 165 24" fill="none" stroke="var(--accent)" strokeWidth="2.2" />
+          <circle cx="77" cy="88" r="4" fill="var(--emerald)" />
+          <circle cx="143" cy="88" r="4" fill="var(--emerald)" />
+          <text x="110" y="114" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">α+β = −b/a · αβ = c/a</text>
+
+          <rect x="220" y="24" width="215" height="66" rx="10" fill="var(--bg-surface)" stroke="var(--border-subtle)" />
+          <text x="327" y="48" textAnchor="middle" fill="var(--accent)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">
+            x + 1/x = k ⇒ x² + 1/x² = k² − 2
+          </text>
+          <text x="327" y="69" textAnchor="middle" fill="var(--text-secondary)" fontSize="9" fontFamily="var(--font-code)">
+            AP: a + (n−1)d  |  S∞ = a / (1−r)
+          </text>
+        </svg>
+      )}
+
+      {/* QUANT: P&C and Probability */}
+      {svgKind === 'quant-pc' && (
+        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Permutation vs Combination Blueprint">
+          <rect x="24" y="24" width="196" height="54" rx="10" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
+          <text x="122" y="46" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">nPr — ORDER MATTERS</text>
+          <text x="122" y="63" textAnchor="middle" fill="var(--text-secondary)" fontSize="8.5" fontFamily="var(--font-code)">AB ≠ BA  |  Circular = (n−1)!</text>
+
+          <rect x="240" y="24" width="196" height="54" rx="10" fill="var(--success-bg)" stroke="var(--success-border)" strokeWidth="1.5" />
+          <text x="338" y="46" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">nCr — TEAM SELECTION</text>
+          <text x="338" y="63" textAnchor="middle" fill="var(--success-text)" fontSize="8.5" fontFamily="var(--font-code)">AB = BA  |  Handshakes = n(n−1)/2</text>
+
+          <text x="230" y="112" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Probability: P(At least 1) = 1 − P(None)
+          </text>
+        </svg>
+      )}
+
+      {/* QUANT: Geometry, Mensuration, Number System, DI */}
       {(svgKind === 'quant-geo' ||
-        svgKind === 'quant-algebra' ||
         svgKind === 'quant-number' ||
-        svgKind === 'quant-pc' ||
         svgKind === 'quant-di') && (
-        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Geometry Algebra and DI Blueprint">
+        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Geometry Number System and DI Blueprint">
           <polygon points="50,115 160,115 105,28" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.8" />
           <circle cx="105" cy="84" r="22" fill="none" stroke="var(--emerald)" strokeWidth="1.5" strokeDasharray="3 3" />
-          <text x="105" y="135" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">Area = ½bh = rs</text>
+          <text x="105" y="135" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">Area = ½bh | Cone = ⅓πr²h</text>
 
           {[36, 62, 48, 80].map((h, i) => (
             <rect
@@ -234,14 +370,30 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
             />
           ))}
           <line x1="230" y1="115" x2="410" y2="115" stroke="var(--border-strong)" strokeWidth="1.5" />
-          <text x="320" y="135" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">% Change = (Δ / Base) × 100</text>
+          <text x="320" y="135" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">360° = 100% Pie · First×Sec = HCF×LCM</text>
         </svg>
       )}
 
-      {/* ENGLISH: RC, Para-Jumbles, Cloze, Grammar, Vocabulary */}
+      {/* ENGLISH: Grammar SVA & Preposition Rules */}
+      {svgKind === 'english-grammar' && (
+        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="English Subject Verb Agreement Diagram">
+          <rect x="24" y="22" width="200" height="52" rx="10" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
+          <text x="124" y="44" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">Along with / As well as</text>
+          <text x="124" y="60" textAnchor="middle" fill="var(--text-secondary)" fontSize="8.5" fontFamily="var(--font-code)">Verb matches 1st Subject</text>
+
+          <rect x="236" y="22" width="200" height="52" rx="10" fill="var(--success-bg)" stroke="var(--success-border)" strokeWidth="1.5" />
+          <text x="336" y="44" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">Neither...nor / Either...or</text>
+          <text x="336" y="60" textAnchor="middle" fill="var(--success-text)" fontSize="8.5" fontFamily="var(--font-code)">Verb matches Nearest Subject</text>
+
+          <text x="230" y="108" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            One of the + Plural Noun + Singular Verb  |  Senior / Prefer → TO
+          </text>
+        </svg>
+      )}
+
+      {/* ENGLISH: RC, Para-Jumbles, Vocabulary */}
       {(svgKind === 'english-rc' ||
         svgKind === 'english-pj' ||
-        svgKind === 'english-grammar' ||
         svgKind === 'english-vocab') && (
         <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="English Verbal Structure Blueprint">
           <rect x="24" y="24" width="118" height="48" rx="10" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
