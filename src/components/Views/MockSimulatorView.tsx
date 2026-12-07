@@ -26,7 +26,9 @@ import { showToast } from '../../services/toastService';
 import {
   buildSectionBlueprints,
   defaultSectionLocked,
+  generateCustomChapterMock,
   generateMockQuestions,
+  getAllChaptersByPillar,
   type DifficultyFilter,
   type MockQuestion,
   type MockScale,
@@ -41,9 +43,18 @@ export const MockSimulatorView: React.FC = () => {
   const profile = getExamProfile(examTrack);
 
   const [phase, setPhase] = useState<'setup' | 'running' | 'result'>('setup');
+  const [builderMode, setBuilderMode] = useState<'blueprint' | 'custom'>('blueprint');
+  const [customCount, setCustomCount] = useState<15 | 30 | 45>(15);
+  const [selectedChapters, setSelectedChapters] = useState<string[]>([
+    'syllogisms',
+    'percentages',
+    'error-spotting',
+  ]);
   const [scale, setScale] = useState<MockScale>('half');
   const [difficulty, setDifficulty] = useState<DifficultyFilter>('Mixed');
   const [zenMode, setZenMode] = useState(false);
+
+  const chaptersByPillar = useMemo(() => getAllChaptersByPillar(), []);
   const [sectionLockOverride, setSectionLockOverride] = useState<boolean | null>(null);
   const sectionLocked = sectionLockOverride ?? defaultSectionLocked(examTrack);
 
@@ -171,8 +182,16 @@ export const MockSimulatorView: React.FC = () => {
     setLoading(true);
     finishCalledRef.current = false;
     try {
-      const bps = buildSectionBlueprints(examTrack, scale);
-      const pool = await generateMockQuestions(bps, difficulty);
+      let bps: MockSectionBlueprint[];
+      let pool: MockQuestion[];
+      if (builderMode === 'custom') {
+        const res = await generateCustomChapterMock(selectedChapters, customCount, difficulty);
+        bps = res.blueprints;
+        pool = res.questions;
+      } else {
+        bps = buildSectionBlueprints(examTrack, scale);
+        pool = await generateMockQuestions(bps, difficulty);
+      }
       setActiveBlueprints(bps);
       setQuestions(pool);
       setAnswers({});
@@ -210,14 +229,40 @@ export const MockSimulatorView: React.FC = () => {
             <Timer className="w-3.5 h-3.5" />
             <span>Section-Locked Multi-Exam Engine · All 38 Chapters (29,000 MCQs)</span>
           </div>
-          <div>
-            <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
-              Prelims (RQE) Mock Engine
-            </h1>
-            <p className="text-xs sm:text-sm text-[var(--text-secondary)] max-w-2xl leading-relaxed mt-1.5">
-              Draws across all 38 Reasoning, Quant, and English chapters with authentic section order,
-              negative marking, and optional strict section timers.
-            </p>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
+                Prelims (RQE) Mock Engine
+              </h1>
+              <p className="text-xs sm:text-sm text-[var(--text-secondary)] max-w-2xl leading-relaxed mt-1.5">
+                Choose an authentic Exam Blueprint or pick specific weak chapters across all 38 chapters.
+              </p>
+            </div>
+
+            <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono">
+              <button
+                type="button"
+                onClick={() => setBuilderMode('blueprint')}
+                className={`px-3 py-1.5 rounded-lg font-bold cursor-pointer ${
+                  builderMode === 'blueprint'
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                    : 'text-[var(--text-secondary)]'
+                }`}
+              >
+                Exam Blueprint
+              </button>
+              <button
+                type="button"
+                onClick={() => setBuilderMode('custom')}
+                className={`px-3 py-1.5 rounded-lg font-bold cursor-pointer ${
+                  builderMode === 'custom'
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                    : 'text-[var(--text-secondary)]'
+                }`}
+              >
+                Custom Chapters
+              </button>
+            </div>
           </div>
 
           {/* Exam Track Picker */}
@@ -250,28 +295,47 @@ export const MockSimulatorView: React.FC = () => {
           {/* Controls Row: Scale, Difficulty, Section Lock */}
           <div className="flex flex-wrap items-center gap-3">
             {/* Length */}
-            <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
-              {(
-                [
-                  { id: 'mini', label: 'Mini (15 Qs)' },
-                  { id: 'half', label: 'Half (30 Qs)' },
-                  { id: 'full', label: `Full (${totalBlueprintQs} Qs)` },
-                ] as { id: MockScale; label: string }[]
-              ).map((opt) => (
-                <button
-                  key={opt.id}
-                  type="button"
-                  onClick={() => setScale(opt.id)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-mono font-bold cursor-pointer transition-colors ${
-                    scale === opt.id
-                      ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
-                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
-                  }`}
-                >
-                  {opt.label}
-                </button>
-              ))}
-            </div>
+            {builderMode === 'blueprint' ? (
+              <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+                {(
+                  [
+                    { id: 'mini', label: 'Mini (15 Qs)' },
+                    { id: 'half', label: 'Half (30 Qs)' },
+                    { id: 'full', label: `Full (${totalBlueprintQs} Qs)` },
+                  ] as { id: MockScale; label: string }[]
+                ).map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => setScale(opt.id)}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-mono font-bold cursor-pointer transition-colors ${
+                      scale === opt.id
+                        ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                        : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+                {([15, 30, 45] as const).map((cnt) => (
+                  <button
+                    key={cnt}
+                    type="button"
+                    onClick={() => setCustomCount(cnt)}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-mono font-bold cursor-pointer transition-colors ${
+                      customCount === cnt
+                        ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                        : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    {cnt} Qs ({cnt}m)
+                  </button>
+                ))}
+              </div>
+            )}
 
             {/* Difficulty */}
             <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
@@ -306,45 +370,126 @@ export const MockSimulatorView: React.FC = () => {
             </button>
           </div>
 
-          {/* Section Blueprint Preview */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-            {blueprints.map((bp, idx) => (
-              <div
-                key={`${bp.pillar}-${idx}`}
-                className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-between gap-2"
-              >
-                <div>
-                  <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">
-                    Section {idx + 1} · {bp.pillar}
+          {/* Section Blueprint OR Custom Chapter Picker */}
+          {builderMode === 'blueprint' ? (
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              {blueprints.map((bp, idx) => (
+                <div
+                  key={`${bp.pillar}-${idx}`}
+                  className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-between gap-2"
+                >
+                  <div>
+                    <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">
+                      Section {idx + 1} · {bp.pillar}
+                    </div>
+                    <div className="text-xs font-bold text-[var(--text-primary)] mt-0.5">
+                      {bp.label}
+                    </div>
                   </div>
-                  <div className="text-xs font-bold text-[var(--text-primary)] mt-0.5">
-                    {bp.label}
+                  <div className="text-right font-mono">
+                    <div className="text-xs font-bold text-[var(--accent)]">{bp.questionCount} Qs</div>
+                    <div className="text-[10px] text-[var(--text-muted)]">
+                      {sectionLocked ? `${Math.round(bp.durationSeconds / 60)}m lock` : 'Composite'}
+                    </div>
                   </div>
                 </div>
-                <div className="text-right font-mono">
-                  <div className="text-xs font-bold text-[var(--accent)]">{bp.questionCount} Qs</div>
-                  <div className="text-[10px] text-[var(--text-muted)]">
-                    {sectionLocked ? `${Math.round(bp.durationSeconds / 60)}m lock` : 'Composite'}
+              ))}
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+              {(['reasoning', 'quant', 'english'] as const).map((pil) => {
+                const list = chaptersByPillar[pil];
+                const pilIds = list.map((c) => c.id);
+                const selectedCount = pilIds.filter((id) => selectedChapters.includes(id)).length;
+                return (
+                  <div
+                    key={pil}
+                    className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2"
+                  >
+                    <div className="flex items-center justify-between text-[11px] font-mono">
+                      <span className="uppercase font-bold text-[var(--accent)]">
+                        {pil} ({selectedCount}/{list.length})
+                      </span>
+                      <div className="flex items-center gap-2 text-[10px]">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setSelectedChapters((prev) => Array.from(new Set([...prev, ...pilIds])))
+                          }
+                          className="text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+                        >
+                          All
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setSelectedChapters((prev) => prev.filter((id) => !pilIds.includes(id)))
+                          }
+                          className="text-[var(--text-muted)] hover:text-[var(--error-text)] cursor-pointer"
+                        >
+                          Clear
+                        </button>
+                      </div>
+                    </div>
+                    <div className="max-h-44 overflow-y-auto space-y-1 pr-1">
+                      {list.map((ch) => {
+                        const checked = selectedChapters.includes(ch.id);
+                        return (
+                          <label
+                            key={ch.id}
+                            className={`flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-[11px] cursor-pointer transition-colors ${
+                              checked
+                                ? 'bg-[var(--badge-bg)] text-[var(--text-primary)] font-semibold'
+                                : 'text-[var(--text-secondary)] hover:bg-[var(--bg-surface)]'
+                            }`}
+                          >
+                            <input
+                              type="checkbox"
+                              checked={checked}
+                              onChange={() =>
+                                setSelectedChapters((prev) =>
+                                  checked ? prev.filter((id) => id !== ch.id) : [...prev, ch.id]
+                                )
+                              }
+                              className="accent-[var(--accent)]"
+                            />
+                            <span className="truncate">{ch.title}</span>
+                          </label>
+                        );
+                      })}
+                    </div>
                   </div>
-                </div>
-              </div>
-            ))}
-          </div>
+                );
+              })}
+            </div>
+          )}
 
           <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
             <div className="text-xs font-mono text-[var(--text-muted)]">
-              Total: <strong className="text-[var(--text-primary)]">{totalBlueprintQs} Qs</strong> ·{' '}
-              <strong className="text-[var(--text-primary)]">{totalBlueprintMins} min</strong> ·
-              Marking +{profile.positiveMark} / -{profile.negativeMark}
+              Total:{' '}
+              <strong className="text-[var(--text-primary)]">
+                {builderMode === 'custom' ? customCount : totalBlueprintQs} Qs
+              </strong>{' '}
+              ·{' '}
+              <strong className="text-[var(--text-primary)]">
+                {builderMode === 'custom' ? customCount : totalBlueprintMins} min
+              </strong>{' '}
+              · Marking +{profile.positiveMark} / -{profile.negativeMark}
             </div>
             <button
               type="button"
-              disabled={loading}
+              disabled={loading || (builderMode === 'custom' && selectedChapters.length === 0)}
               onClick={startMock}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold btn-tactile cursor-pointer disabled:opacity-60"
             >
               <Play className="w-4 h-4" />
-              <span>{loading ? 'Sampling 38 Chapters...' : `Start ${profile.shortName} Mock`}</span>
+              <span>
+                {loading
+                  ? 'Preparing Questions...'
+                  : builderMode === 'custom'
+                  ? `Start Custom (${selectedChapters.length} ch)`
+                  : `Start ${profile.shortName} Mock`}
+              </span>
             </button>
           </div>
         </div>

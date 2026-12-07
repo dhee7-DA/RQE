@@ -93,15 +93,15 @@ function shuffleInPlace<T>(arr: T[]): T[] {
   return arr;
 }
 
-async function samplePillarQuestions(
-  pillar: PillarId,
+async function pickRoundRobinFromChapters(
+  chapters: ChapterMeta[],
   count: number,
   sectionIndex: number,
   difficulty: DifficultyFilter
 ): Promise<MockQuestion[]> {
-  const chapters = shuffleInPlace([...getChaptersForPillar(pillar)]);
+  const shuffled = shuffleInPlace([...chapters]);
   const packs = await Promise.all(
-    chapters.map(async (ch) => {
+    shuffled.map(async (ch) => {
       try {
         const res = await fetch(ch.packUrl);
         if (!res.ok) return { ch, mcqs: [] as CurriculumMCQ[] };
@@ -132,7 +132,7 @@ async function samplePillarQuestions(
         const m = bucket.pool[bucket.cursor++];
         picked.push({
           ...m,
-          pillar,
+          pillar: bucket.ch.pillar,
           chapterId: bucket.ch.id,
           chapterTitle: bucket.ch.title,
           sectionIndex,
@@ -145,6 +145,15 @@ async function samplePillarQuestions(
   return picked;
 }
 
+async function samplePillarQuestions(
+  pillar: PillarId,
+  count: number,
+  sectionIndex: number,
+  difficulty: DifficultyFilter
+): Promise<MockQuestion[]> {
+  return pickRoundRobinFromChapters(getChaptersForPillar(pillar), count, sectionIndex, difficulty);
+}
+
 export async function generateMockQuestions(
   blueprints: MockSectionBlueprint[],
   difficulty: DifficultyFilter
@@ -153,4 +162,53 @@ export async function generateMockQuestions(
     blueprints.map((bp, idx) => samplePillarQuestions(bp.pillar, bp.questionCount, idx, difficulty))
   );
   return perSection.flat();
+}
+
+export function getAllChaptersByPillar(): Record<PillarId, ChapterMeta[]> {
+  return {
+    reasoning: REASONING_FULL_CHAPTERS,
+    quant: QUANT_FULL_CHAPTERS,
+    english: ENGLISH_FULL_CHAPTERS,
+  };
+}
+
+export async function generateCustomChapterMock(
+  selectedChapterIds: string[],
+  totalQuestions: number,
+  difficulty: DifficultyFilter
+): Promise<{ blueprints: MockSectionBlueprint[]; questions: MockQuestion[] }> {
+  const all = [...REASONING_FULL_CHAPTERS, ...QUANT_FULL_CHAPTERS, ...ENGLISH_FULL_CHAPTERS];
+  const selected = all.filter((c) => selectedChapterIds.includes(c.id));
+  const target = selected.length > 0 ? selected : [REASONING_FULL_CHAPTERS[0], QUANT_FULL_CHAPTERS[0], ENGLISH_FULL_CHAPTERS[0]];
+
+  // Group into ordered pillar sections so the Scorecard & Radar still break down by R/Q/E cleanly
+  const pillars: PillarId[] = ['reasoning', 'quant', 'english'].filter((p) =>
+    target.some((c) => c.pillar === p)
+  ) as PillarId[];
+
+  const baseCount = Math.floor(totalQuestions / pillars.length);
+  const rem = totalQuestions % pillars.length;
+
+  const blueprints: MockSectionBlueprint[] = pillars.map((pillar, idx) => {
+    const qCount = baseCount + (idx < rem ? 1 : 0);
+    return {
+      pillar,
+      label: pillar === 'reasoning' ? 'Custom Reasoning' : pillar === 'quant' ? 'Custom Quant' : 'Custom English',
+      questionCount: qCount,
+      durationSeconds: qCount * 60,
+    };
+  });
+
+  const perSection = await Promise.all(
+    blueprints.map((bp, idx) =>
+      pickRoundRobinFromChapters(
+        target.filter((c) => c.pillar === bp.pillar),
+        bp.questionCount,
+        idx,
+        difficulty
+      )
+    )
+  );
+
+  return { blueprints, questions: perSection.flat() };
 }

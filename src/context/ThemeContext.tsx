@@ -20,6 +20,8 @@ interface ThemeContextType {
   setVaultModalOpen: (open: boolean) => void;
   bookmarkedTopics: string[];
   toggleBookmark: (topicId: string) => void;
+  pendingChapterId: string | null;
+  setPendingChapterId: (id: string | null) => void;
 }
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
@@ -105,6 +107,8 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     }
   }, [sidebarCollapsed]);
 
+  const [pendingChapterId, setPendingChapterId] = useState<string | null>(null);
+
   const toggleBookmark = (topicId: string) => {
     setBookmarkedTopics((prev) => {
       const next = prev.includes(topicId)
@@ -140,6 +144,8 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         setVaultModalOpen,
         bookmarkedTopics,
         toggleBookmark,
+        pendingChapterId,
+        setPendingChapterId,
       }}
     >
       {children}

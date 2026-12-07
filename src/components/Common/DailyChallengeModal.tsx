@@ -25,20 +25,26 @@ export const DailyChallengeModal: React.FC<DailyChallengeModalProps> = ({
   onCompleted,
 }) => {
   const [items, setItems] = useState<DailyChallengeItem[]>([]);
-  const [loading, setLoading] = useState(false);
+  const [loadFailed, setLoadFailed] = useState(false);
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [finished, setFinished] = useState(false);
 
+  const loading = open && items.length === 0 && !loadFailed;
+
   useEffect(() => {
     if (!open || items.length > 0) return;
-    setLoading(true);
+    let active = true;
     loadTodayDailyChallenge()
       .then((res) => {
-        setItems(res);
-        setLoading(false);
+        if (active) setItems(res);
       })
-      .catch(() => setLoading(false));
+      .catch(() => {
+        if (active) setLoadFailed(true);
+      });
+    return () => {
+      active = false;
+    };
   }, [open, items.length]);
 
   const current = items[idx];

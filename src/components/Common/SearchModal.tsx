@@ -13,6 +13,7 @@ interface SearchEntry {
   title: string;
   subtitle: string;
   tab: ActiveViewTab;
+  chapterId?: string;
   searchBlob: string;
 }
 
@@ -26,7 +27,7 @@ const STUDIO_ENTRIES: SearchEntry[] = [
 ];
 
 export const SearchModal: React.FC = () => {
-  const { searchOpen, setSearchOpen, setActiveTab } = useTheme();
+  const { searchOpen, setSearchOpen, setActiveTab, setPendingChapterId } = useTheme();
   const [query, setQuery] = useState('');
   const [selectedIdx, setSelectedIdx] = useState(0);
 
@@ -50,6 +51,7 @@ export const SearchModal: React.FC = () => {
         title: ch.title,
         subtitle: `${ch.pillar} · ${ch.category} · ${ch.types.length * 250} MCQs`,
         tab: ch.pillar as ActiveViewTab,
+        chapterId: ch.id,
         searchBlob: `${ch.title} ${ch.category} ${ch.pillar} ${ch.questionTypesList.join(' ')}`.toLowerCase(),
       })
     );
@@ -65,6 +67,7 @@ export const SearchModal: React.FC = () => {
   const safeIdx = results.length > 0 ? Math.min(selectedIdx, results.length - 1) : 0;
 
   const pickEntry = (entry: SearchEntry) => {
+    setPendingChapterId(entry.chapterId || null);
     setActiveTab(entry.tab);
     setSearchOpen(false);
   };

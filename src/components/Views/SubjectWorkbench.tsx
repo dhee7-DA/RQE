@@ -15,6 +15,7 @@ import {
   AlertTriangle,
   XCircle,
   RotateCcw,
+  Copy,
 } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import type { ChapterMeta, ChapterPack, CurriculumMCQ } from '../../types/curriculum';
@@ -48,13 +49,14 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
   chapters,
   categoryOptions,
 }) => {
-  const { examTrack, bookmarkedTopics, toggleBookmark } = useTheme();
+  const { examTrack, bookmarkedTopics, toggleBookmark, pendingChapterId, setPendingChapterId } = useTheme();
   const [selectedChapterId, setSelectedChapterId] = useState<string | null>(null);
   const [expandedChapters, setExpandedChapters] = useState<Record<string, boolean>>(() =>
     chapters[0] ? { [chapters[0].id]: true } : {}
   );
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [topicQuery, setTopicQuery] = useState<string>('');
+  const [savedOnly, setSavedOnly] = useState(false);
   const [viewMode, setViewMode] = useState<'list' | 'path'>('list');
 
   const [activeTypeId, setActiveTypeId] = useState<string>('');
@@ -80,9 +82,10 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
         !q ||
         ch.title.toLowerCase().includes(q) ||
         ch.questionTypesList.some((qt) => qt.toLowerCase().includes(q));
-      return matchesExam && matchesCat && matchesQuery;
+      const matchesSaved = !savedOnly || bookmarkedTopics.includes(ch.id);
+      return matchesExam && matchesCat && matchesQuery && matchesSaved;
     });
-  }, [chapters, examTrack, categoryFilter, topicQuery]);
+  }, [chapters, examTrack, categoryFilter, topicQuery, savedOnly, bookmarkedTopics]);
 
   const selectedChapter = useMemo(
     () => chapters.find((c) => c.id === selectedChapterId) || null,
@@ -113,6 +116,15 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
         });
     }
   };
+
+  useEffect(() => {
+    if (!pendingChapterId) return;
+    const match = chapters.find((c) => c.id === pendingChapterId);
+    if (match) {
+      setPendingChapterId(null);
+      window.setTimeout(() => handleOpenChapter(match), 0);
+    }
+  });
 
   const activeType = useMemo(() => {
     if (!selectedChapter) return null;
@@ -650,6 +662,19 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   Question {currentIdx + 1} of {typeMcqs.length}
                 </span>
                 <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const txt = [...currentMcq.prompt, currentMcq.questionPrompt, ...currentMcq.options.map((o, i) => `${String.fromCharCode(65 + i)}) ${o}`)].join('\n');
+                      navigator.clipboard?.writeText(txt);
+                      showToast('Question copied to clipboard', 'info');
+                    }}
+                    title="Copy question"
+                    aria-label="Copy question"
+                    className="p-1.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer"
+                  >
+                    <Copy className="w-3 h-3" />
+                  </button>
                   <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--text-muted)]">
                     {currentMcq.examTag}
                   </span>
@@ -867,6 +892,18 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   </button>
                 ))}
               </div>
+              <button
+                type="button"
+                onClick={() => setSavedOnly((s) => !s)}
+                className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-mono cursor-pointer ${
+                  savedOnly
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                    : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
+                }`}
+              >
+                <Bookmark className="w-3 h-3" />
+                <span>Saved</span>
+              </button>
               {viewMode === 'list' && (
                 <>
                   <button
