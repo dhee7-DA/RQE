@@ -28,6 +28,7 @@ import { recordMistake } from '../../services/mistakeVaultService';
 import { showToast } from '../../services/toastService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { getSimpleGuide } from '../../data/simpleExplanations';
+import { getChapterOverview } from '../../data/chapterOverviews';
 import {
   getAnswerMap,
   getChapterStatsMap,
@@ -271,6 +272,39 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
           <p className="text-xs sm:text-sm text-[var(--text-secondary)] max-w-3xl leading-relaxed">
             {activeType.summary}
           </p>
+
+          {(() => {
+            const ov = getChapterOverview(selectedChapter.id);
+            if (!ov) return null;
+            return (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
+                <div className="p-3.5 rounded-2xl bg-[var(--bg-base)]/90 border border-[var(--border-subtle)] space-y-1">
+                  <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+                    Chapter Big Picture
+                  </div>
+                  <p className="text-xs text-[var(--text-primary)] leading-relaxed">{ov.bigPicture}</p>
+                </div>
+                <div className="p-3.5 rounded-2xl bg-[var(--bg-base)]/90 border border-[var(--border-subtle)] space-y-1">
+                  <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+                    How Question Types Fit Together
+                  </div>
+                  <p className="text-xs text-[var(--text-secondary)] leading-relaxed">{ov.howTypesConnect}</p>
+                </div>
+                <div className="p-3.5 rounded-2xl bg-[var(--success-bg)]/40 border border-[var(--success-border)]/40 space-y-1">
+                  <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--success-text)]">
+                    Golden Rule
+                  </div>
+                  <p className="text-xs text-[var(--text-primary)] leading-relaxed">{ov.goldenRule}</p>
+                </div>
+                <div className="p-3.5 rounded-2xl bg-[var(--error-bg)]/40 border border-[var(--error-border)]/40 space-y-1">
+                  <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--error-text)]">
+                    Beginner Mistake to Avoid
+                  </div>
+                  <p className="text-xs text-[var(--text-primary)] leading-relaxed">{ov.beginnerPitfall}</p>
+                </div>
+              </div>
+            );
+          })()}
         </div>
 
         {/* Question Type Switcher */}

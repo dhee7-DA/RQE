@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-07 20:57:25 (+05:30) |
+| **Last Log Sync** | 2026-12-07 21:04:48 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `4485a3c` (2026-12-07T20:49:01+05:30) |
-| **Total Commits** | 19 |
-| **Total Files Indexed** | 121 (121 tracked, 0 new untracked) |
-| **Working Tree** | 6 pending change(s) |
+| **Branch / HEAD** | `main` @ `7b91c52` (2026-12-07T21:01:58+05:30) |
+| **Total Commits** | 20 |
+| **Total Files Indexed** | 122 (121 tracked, 1 new untracked) |
+| **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-07 21:04:48 (+05:30)] Added Chapter Big-Picture Guides (Big Picture, Type Connections, Golden Rule, Pitfall) across all 38 chapters (DONE)
+- **Details:** Created chapterOverviews.ts covering all 38 R+Q+E chapters, rendered inside SubjectWorkbench.tsx; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (2):** `M src/components/Views/SubjectWorkbench.tsx`, `?? src/data/chapterOverviews.ts`
+- **Git HEAD:** `main` @ `7b91c52`
 
 ### [2026-12-07 20:57:25 (+05:30)] Custom Chapter Mock Builder, Direct Search Chapter Jump, Saved Filter & Copy Question (DONE)
 - **Details:** Upgraded mockEngine.ts, MockSimulatorView.tsx, ThemeContext.tsx, SearchModal.tsx, SubjectWorkbench.tsx, DailyChallengeModal.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -179,7 +184,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **121** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **122** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -191,7 +196,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 41.7 KB | 410 | `4485a3c` (2026-12-07) |
+| `PROJECT_LOG.md` | 42.4 KB | 416 | `7b91c52` (2026-12-07) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -288,12 +293,12 @@
 | `src/components/Common/BackToTopButton.tsx` | 1.4 KB | 37 | `26ecce5` (2026-12-06) |
 | `src/components/Common/CelebrationPopup.tsx` | 3.1 KB | 79 | `bd9b325` (2026-12-06) |
 | `src/components/Common/CompetencyRadarSVG.tsx` | 3.7 KB | 106 | `bd9b325` (2026-12-06) |
-| `src/components/Common/DailyChallengeModal.tsx` | 9.9 KB | 242 | `4485a3c` (2026-12-07) |
+| `src/components/Common/DailyChallengeModal.tsx` | 9.9 KB | 242 | `7b91c52` (2026-12-07) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 8.6 KB | 236 | `1e2c247` (2026-12-06) |
 | `src/components/Common/ProgressVaultModal.tsx` | 6.8 KB | 152 | `c44697c` (2026-12-03) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
-| `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `3d2c1a7` (2026-12-06) |
+| `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `7b91c52` (2026-12-07) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
 | `src/components/Common/SkeletonCard.tsx` | 954 B | 25 | `1e2c247` (2026-12-06) |
 | `src/components/Common/ToastHost.tsx` | 2.4 KB | 60 | `8aa4206` (2026-12-06) |
@@ -325,24 +330,25 @@
 | `src/components/Views/FlashcardsView.tsx` | 16.1 KB | 351 | `8aa4206` (2026-12-06) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
 | `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
-| `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `bd9b325` (2026-12-06) |
+| `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
 | `src/components/Views/OverviewView.tsx` | 15.3 KB | 362 | `4485a3c` (2026-12-07) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 53.0 KB | 1129 | `7f78b1f` (2026-12-07) |
+| `src/components/Views/SubjectWorkbench.tsx` | 55.0 KB | 1163 | `7b91c52` (2026-12-07) |
 
 ### `src/context` (1 file)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/context/ThemeContext.tsx` | 4.2 KB | 163 | `c44697c` (2026-12-03) |
+| `src/context/ThemeContext.tsx` | 4.2 KB | 163 | `7b91c52` (2026-12-07) |
 
-### `src/data` (10 files)
+### `src/data` (11 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
+| `src/data/chapterOverviews.ts` | 24.0 KB | 405 | new (uncommitted) |
 | `src/data/englishChaptersFull.ts` | 43.0 KB | 963 | `97fbd40` (2026-12-03) |
 | `src/data/examProfiles.ts` | 2.7 KB | 97 | `c44697c` (2026-12-03) |
 | `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | `97fbd40` (2026-12-03) |
@@ -368,7 +374,7 @@
 | `src/services/chapterProgressService.ts` | 1.6 KB | 59 | `7f78b1f` (2026-12-07) |
 | `src/services/dailyChallengeService.ts` | 2.6 KB | 80 | `4485a3c` (2026-12-07) |
 | `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `0d0546e` (2026-12-06) |
-| `src/services/mockEngine.ts` | 7.6 KB | 215 | `8b4c5d2` (2026-12-06) |
+| `src/services/mockEngine.ts` | 7.6 KB | 215 | `7b91c52` (2026-12-07) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
 | `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | `a31d45b` (2026-12-06) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
@@ -389,10 +395,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**19** commits, newest first).
+> Complete git history (**20** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 20 | 2026-12-07 | `7b91c52` | 7 | feat(custom-mock): Custom Chapters Mock Builder, direct Search chapter jump, Saved filter & Copy Q |
 | 19 | 2026-12-07 | `4485a3c` | 4 | feat(daily): Daily 10 Mixed RQE Challenge modal & adaptive Weak Topic recommendations |
 | 18 | 2026-12-07 | `7f78b1f` | 4 | feat(progress-sets): persistent chapter MCQ progress badges & 12 Split-Pane RC/DI/DILR sets |
 | 17 | 2026-12-07 | `3748b7d` | 5 | content(english): plain-English explanations, whyItWorks & 90 easy examples across all 30 English types |
