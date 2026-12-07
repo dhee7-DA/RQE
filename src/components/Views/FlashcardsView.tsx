@@ -1,15 +1,17 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Layers, RotateCw, Check, X, Clock, Keyboard } from 'lucide-react';
+import { Layers, RotateCw, Check, X, Clock, Keyboard, Plus, Trash2, Search } from 'lucide-react';
 import { motion } from 'motion/react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
+import { showToast } from '../../services/toastService';
 
 interface SRSCard {
   id: string;
   pillar: 'R' | 'Q' | 'E';
   front: string;
   back: string;
+  isCustom?: boolean;
 }
 
 interface SRSMetaEntry {
@@ -57,6 +59,7 @@ const SRS_DECK: SRSCard[] = [
 
 const SRS_KEY = 'rqe_srs_boxes_v1';
 const SRS_META_KEY = 'rqe_srs_meta_v1';
+const CUSTOM_CARDS_KEY = 'rqe_custom_srs_cards_v1';
 const BOX_INTERVAL_DAYS: Record<number, number> = { 1: 0, 2: 1, 3: 3, 4: 7, 5: 14 };
 const BOX_LABELS: Record<number, string> = {
   1: 'Now',
@@ -84,6 +87,20 @@ export const FlashcardsView: React.FC = () => {
     }
   });
 
+  const [customCards, setCustomCards] = useState<SRSCard[]>(() => {
+    try {
+      const raw = localStorage.getItem(CUSTOM_CARDS_KEY);
+      return raw ? (JSON.parse(raw) as SRSCard[]) : [];
+    } catch {
+      return [];
+    }
+  });
+  const [composerOpen, setComposerOpen] = useState(false);
+  const [newPillar, setNewPillar] = useState<'R' | 'Q' | 'E'>('Q');
+  const [newFront, setNewFront] = useState('');
+  const [newBack, setNewBack] = useState('');
+  const [searchQuery, setSearchQuery] = useState('');
+
   const [pillarFilter, setPillarFilter] = useState<'ALL' | 'R' | 'Q' | 'E'>('ALL');
   const [boxFilter, setBoxFilter] = useState<number | null>(null);
   const [dueOnly, setDueOnly] = useState(false);
@@ -91,17 +108,20 @@ export const FlashcardsView: React.FC = () => {
   const [flipped, setFlipped] = useState(false);
   const [nowTs, setNowTs] = useState(() => Date.now());
 
+  const allCards = useMemo(() => [...customCards, ...SRS_DECK], [customCards]);
+
   const dueCount = useMemo(
     () =>
-      SRS_DECK.filter((c) => {
+      allCards.filter((c) => {
         const m = meta[c.id];
         return !m || m.nextDueAt <= nowTs;
       }).length,
-    [meta, nowTs]
+    [allCards, meta, nowTs]
   );
 
   const deck = useMemo(() => {
-    return SRS_DECK.filter((c) => {
+    const q = searchQuery.trim().toLowerCase();
+    return allCards.filter((c) => {
       if (pillarFilter !== 'ALL' && c.pillar !== pillarFilter) return false;
       const b = boxes[c.id] || 1;
       if (boxFilter !== null && b !== boxFilter) return false;
@@ -109,19 +129,62 @@ export const FlashcardsView: React.FC = () => {
         const m = meta[c.id];
         if (m && m.nextDueAt > nowTs) return false;
       }
+      if (q && !c.front.toLowerCase().includes(q) && !c.back.toLowerCase().includes(q)) {
+        return false;
+      }
       return true;
     });
-  }, [pillarFilter, boxFilter, dueOnly, boxes, meta, nowTs]);
+  }, [allCards, pillarFilter, boxFilter, dueOnly, boxes, meta, nowTs, searchQuery]);
 
   const card = deck.length > 0 ? deck[idx % deck.length] : null;
   const boxNum = card ? boxes[card.id] || 1 : 1;
-  const masteredCount = SRS_DECK.filter((c) => (boxes[c.id] || 1) >= 5).length;
-  const masteryPct = Math.round((masteredCount / SRS_DECK.length) * 100);
+  const masteredCount = allCards.filter((c) => (boxes[c.id] || 1) >= 5).length;
+  const masteryPct = Math.round((masteredCount / Math.max(1, allCards.length)) * 100);
 
   const boxCounts = [1, 2, 3, 4, 5].map((b) => ({
     box: b,
-    count: SRS_DECK.filter((c) => (boxes[c.id] || 1) === b).length,
+    count: allCards.filter((c) => (boxes[c.id] || 1) === b).length,
   }));
+
+  const handleAddCustomCard = (e: React.FormEvent) => {
+    e.preventDefault();
+    const front = newFront.trim();
+    const back = newBack.trim();
+    if (!front || !back) return;
+    const entry: SRSCard = {
+      id: `custom-${Date.now()}`,
+      pillar: newPillar,
+      front,
+      back,
+      isCustom: true,
+    };
+    const next = [entry, ...customCards];
+    setCustomCards(next);
+    try {
+      localStorage.setItem(CUSTOM_CARDS_KEY, JSON.stringify(next));
+    } catch {
+      // ignore storage errors
+    }
+    setNewFront('');
+    setNewBack('');
+    setComposerOpen(false);
+    setIdx(0);
+    setFlipped(false);
+    showToast('Custom flashcard added to Box 1', 'success');
+  };
+
+  const handleDeleteCustomCard = (id: string) => {
+    const next = customCards.filter((c) => c.id !== id);
+    setCustomCards(next);
+    try {
+      localStorage.setItem(CUSTOM_CARDS_KEY, JSON.stringify(next));
+    } catch {
+      // ignore
+    }
+    setFlipped(false);
+    setIdx(0);
+    showToast('Custom flashcard removed', 'info');
+  };
 
   const gradeCard = useCallback(
     (known: boolean) => {
@@ -187,18 +250,81 @@ export const FlashcardsView: React.FC = () => {
               <span>5-Box Leitner Spaced Repetition</span>
             </div>
             <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-              RQE Flashcards ({SRS_DECK.length} High-Yield Cards)
+              RQE Flashcards ({allCards.length} Cards)
             </h1>
           </div>
-          <div className="flex items-center gap-3 text-xs font-mono text-[var(--text-secondary)] tabular-nums">
+          <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-[var(--text-secondary)] tabular-nums">
             <span>
               Due Today: <strong className="text-[var(--accent)]">{dueCount}</strong>
             </span>
             <span>
-              Mastered: <strong className="text-[var(--success-text)]">{masteredCount}/{SRS_DECK.length}</strong> ({masteryPct}%)
+              Mastered: <strong className="text-[var(--success-text)]">{masteredCount}/{allCards.length}</strong> ({masteryPct}%)
             </span>
+            <button
+              type="button"
+              onClick={() => setComposerOpen((o) => !o)}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
+            >
+              <Plus className="w-3.5 h-3.5" />
+              <span>{composerOpen ? 'Close' : 'Add Card'}</span>
+            </button>
           </div>
         </div>
+
+        {composerOpen && (
+          <form
+            onSubmit={handleAddCustomCard}
+            className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-3"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-xs font-mono font-bold text-[var(--accent)]">
+                Create Custom SRS Card
+              </span>
+              <div className="flex items-center gap-1.5">
+                {(['R', 'Q', 'E'] as const).map((p) => (
+                  <button
+                    key={p}
+                    type="button"
+                    onClick={() => setNewPillar(p)}
+                    className={`px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold border cursor-pointer ${
+                      newPillar === p
+                        ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]'
+                        : 'bg-[var(--bg-surface)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+                    }`}
+                  >
+                    {p === 'R' ? 'Reasoning' : p === 'Q' ? 'Quant' : 'English'}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <input
+                type="text"
+                value={newFront}
+                onChange={(e) => setNewFront(e.target.value)}
+                placeholder="Front prompt or formula name..."
+                required
+                className="px-3 py-2 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]"
+              />
+              <input
+                type="text"
+                value={newBack}
+                onChange={(e) => setNewBack(e.target.value)}
+                placeholder="Back answer or rule..."
+                required
+                className="px-3 py-2 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]"
+              />
+            </div>
+            <div className="flex justify-end">
+              <button
+                type="submit"
+                className="px-4 py-1.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer"
+              >
+                Save to Box 1
+              </button>
+            </div>
+          </form>
+        )}
 
         {/* Mastery Progress Bar */}
         <div className="h-1.5 w-full rounded-full bg-[var(--bg-base)] overflow-hidden border border-[var(--border-subtle)]">
@@ -218,29 +344,46 @@ export const FlashcardsView: React.FC = () => {
               setFlipped(false);
             }}
             options={[
-              { id: 'ALL', label: 'All', count: SRS_DECK.length },
-              { id: 'R', label: 'Reasoning', count: 10 },
-              { id: 'Q', label: 'Quant', count: 10 },
-              { id: 'E', label: 'English', count: 10 },
+              { id: 'ALL', label: 'All', count: allCards.length },
+              { id: 'R', label: 'Reasoning', count: allCards.filter((c) => c.pillar === 'R').length },
+              { id: 'Q', label: 'Quant', count: allCards.filter((c) => c.pillar === 'Q').length },
+              { id: 'E', label: 'English', count: allCards.filter((c) => c.pillar === 'E').length },
             ]}
           />
 
-          <button
-            type="button"
-            onClick={() => {
-              setDueOnly((d) => !d);
-              setIdx(0);
-              setFlipped(false);
-            }}
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-mono font-bold cursor-pointer transition-colors ${
-              dueOnly
-                ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]'
-                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-            }`}
-          >
-            <Clock className="w-3.5 h-3.5" />
-            <span>Due Only ({dueCount})</span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="relative">
+              <Search className="w-3.5 h-3.5 text-[var(--text-muted)] absolute left-2.5 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => {
+                  setSearchQuery(e.target.value);
+                  setIdx(0);
+                  setFlipped(false);
+                }}
+                placeholder="Search cards..."
+                className="pl-8 pr-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)] w-44"
+              />
+            </div>
+
+            <button
+              type="button"
+              onClick={() => {
+                setDueOnly((d) => !d);
+                setIdx(0);
+                setFlipped(false);
+              }}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-mono font-bold cursor-pointer transition-colors ${
+                dueOnly
+                  ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]'
+                  : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+              }`}
+            >
+              <Clock className="w-3.5 h-3.5" />
+              <span>Due Only ({dueCount})</span>
+            </button>
+          </div>
         </div>
 
         {/* Leitner Box Filter Strip */}
@@ -259,7 +402,7 @@ export const FlashcardsView: React.FC = () => {
             }`}
           >
             <div>All Boxes</div>
-            <div className="text-xs font-black">{SRS_DECK.length}</div>
+            <div className="text-xs font-black">{allCards.length}</div>
           </button>
           {boxCounts.map(({ box, count }) => (
             <button
@@ -306,9 +449,25 @@ export const FlashcardsView: React.FC = () => {
                 Pillar {card.pillar} · Box {boxNum}/5 ({BOX_LABELS[boxNum]}) · Card{' '}
                 {(idx % deck.length) + 1}/{deck.length}
               </span>
-              <span className="inline-flex items-center gap-1">
-                <RotateCw className="w-3 h-3" /> Tap or Space
-              </span>
+              <div className="flex items-center gap-2">
+                {card.isCustom && (
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handleDeleteCustomCard(card.id);
+                    }}
+                    title="Delete custom card"
+                    aria-label="Delete custom card"
+                    className="p-1 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[var(--error-text)] cursor-pointer"
+                  >
+                    <Trash2 className="w-3.5 h-3.5" />
+                  </button>
+                )}
+                <span className="inline-flex items-center gap-1">
+                  <RotateCw className="w-3 h-3" /> Tap or Space
+                </span>
+              </div>
             </div>
 
             <div className="py-6 text-center text-base sm:text-lg font-bold text-[var(--text-primary)] leading-relaxed">

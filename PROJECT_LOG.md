@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-07 23:23:01 (+05:30) |
+| **Last Log Sync** | 2026-12-07 23:39:20 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `35951ad` (2026-12-07T22:52:00+05:30) |
-| **Total Commits** | 24 |
-| **Total Files Indexed** | 127 (124 tracked, 3 new untracked) |
-| **Working Tree** | 4 pending change(s) |
+| **Branch / HEAD** | `main` @ `9fbe00b` (2026-12-07T23:23:13+05:30) |
+| **Total Commits** | 25 |
+| **Total Files Indexed** | 127 (127 tracked, 0 new untracked) |
+| **Working Tree** | 1 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-07 23:39:20 (+05:30)] Custom SRS Flashcards Builder & Card Search (DONE)
+- **Details:** Added custom flashcard creation/deletion (rqe_custom_srs_cards_v1) and live keyword search in FlashcardsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (1):** `M src/components/Views/FlashcardsView.tsx`
+- **Git HEAD:** `main` @ `9fbe00b`
 
 ### [2026-12-07 23:23:01 (+05:30)] Overview UI Expansion: 8-Week Heatmap, Pillar Mastery Matrix & Formula Spotlight (DONE)
 - **Details:** Added StudyHeatmapCard.tsx, PillarMasteryCard.tsx, and DailyFormulaCard.tsx to OverviewView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -216,7 +221,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 45.2 KB | 443 | `35951ad` (2026-12-07) |
+| `PROJECT_LOG.md` | 46.1 KB | 452 | `9fbe00b` (2026-12-07) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -314,16 +319,16 @@
 | `src/components/Common/CelebrationPopup.tsx` | 3.1 KB | 79 | `bd9b325` (2026-12-06) |
 | `src/components/Common/CompetencyRadarSVG.tsx` | 3.7 KB | 106 | `bd9b325` (2026-12-06) |
 | `src/components/Common/DailyChallengeModal.tsx` | 9.9 KB | 242 | `7b91c52` (2026-12-07) |
-| `src/components/Common/DailyFormulaCard.tsx` | 4.0 KB | 97 | new (uncommitted) |
+| `src/components/Common/DailyFormulaCard.tsx` | 4.0 KB | 97 | `9fbe00b` (2026-12-07) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 8.6 KB | 236 | `1e2c247` (2026-12-06) |
-| `src/components/Common/PillarMasteryCard.tsx` | 5.3 KB | 122 | new (uncommitted) |
+| `src/components/Common/PillarMasteryCard.tsx` | 5.3 KB | 122 | `9fbe00b` (2026-12-07) |
 | `src/components/Common/ProgressVaultModal.tsx` | 9.5 KB | 224 | `4e1804e` (2026-12-07) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
 | `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `7b91c52` (2026-12-07) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
 | `src/components/Common/SkeletonCard.tsx` | 954 B | 25 | `1e2c247` (2026-12-06) |
-| `src/components/Common/StudyHeatmapCard.tsx` | 6.0 KB | 157 | new (uncommitted) |
+| `src/components/Common/StudyHeatmapCard.tsx` | 6.0 KB | 157 | `9fbe00b` (2026-12-07) |
 | `src/components/Common/ToastHost.tsx` | 2.4 KB | 60 | `8aa4206` (2026-12-06) |
 
 ### `src/components/Layout` (5 files)
@@ -350,11 +355,11 @@
 | :--- | ---: | ---: | :--- |
 | `src/components/Views/CheatsheetsView.tsx` | 23.1 KB | 451 | `35951ad` (2026-12-07) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
-| `src/components/Views/FlashcardsView.tsx` | 16.1 KB | 351 | `8aa4206` (2026-12-06) |
+| `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `8aa4206` (2026-12-06) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
 | `src/components/Views/MistakeVaultView.tsx` | 14.2 KB | 343 | `0d0546e` (2026-12-06) |
 | `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
-| `src/components/Views/OverviewView.tsx` | 16.0 KB | 383 | `4485a3c` (2026-12-07) |
+| `src/components/Views/OverviewView.tsx` | 16.0 KB | 383 | `9fbe00b` (2026-12-07) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `8aa4206` (2026-12-06) |
@@ -420,10 +425,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**24** commits, newest first).
+> Complete git history (**25** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 25 | 2026-12-07 | `9fbe00b` | 5 | feat(ui): add StudyHeatmapCard, PillarMasteryCard, and DailyFormulaCard to Overview |
 | 24 | 2026-12-07 | `35951ad` | 4 | feat(practice-sheets): MCQ Flag-for-Review filter & all-subject Cheatsheets Self-Test |
 | 23 | 2026-12-07 | `4e1804e` | 3 | feat(vault-sheets): Progress Vault full JSON backup/restore & Cheatsheets Self-Test mode |
 | 22 | 2026-12-07 | `0743c86` | 4 | content(deep-dive): bespoke Concept SVGs & 38-chapter Topper Playbooks |
