@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-08 00:01:29 (+05:30) |
+| **Last Log Sync** | 2026-12-08 00:49:16 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `7a177ce` (2026-12-07T23:47:33+05:30) |
-| **Total Commits** | 27 |
-| **Total Files Indexed** | 129 (128 tracked, 1 new untracked) |
-| **Working Tree** | 4 pending change(s) |
+| **Branch / HEAD** | `main` @ `e5b92b9` (2026-12-08T00:01:38+05:30) |
+| **Total Commits** | 28 |
+| **Total Files Indexed** | 130 (129 tracked, 1 new untracked) |
+| **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-08 00:49:16 (+05:30)] Game-Anything-Inspired Interactive Concept Learning Games (DONE)
+- **Details:** Added LearningGamesDeck.tsx (Seat the Table SVG circular puzzle, Ratio Match pair-linking board, Para Architect sentence sequencer) and wired Concept Games mode toggle in SpeedArcadeView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (2):** `M src/components/Views/SpeedArcadeView.tsx`, `?? src/components/Views/LearningGamesDeck.tsx`
+- **Git HEAD:** `main` @ `e5b92b9`
 
 ### [2026-12-08 00:01:29 (+05:30)] Marked.dev-Inspired Floating Command Dock & Specular Surface Craft (DONE)
 - **Details:** Added FloatingCommandDock.tsx (bottom floating command pill for Search, Quick Tabs, Calc, Mobile Preview), upgraded .surface-specular & added .glass-command-pill in index.css, added Readiness accuracy pill in OverviewView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -219,7 +224,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **129** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **130** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -231,7 +236,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 47.4 KB | 465 | `7a177ce` (2026-12-07) |
+| `PROJECT_LOG.md` | 48.2 KB | 472 | `e5b92b9` (2026-12-08) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -315,8 +320,8 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 5.3 KB | 154 | `7a177ce` (2026-12-07) |
-| `src/index.css` | 25.8 KB | 934 | `3d2c1a7` (2026-12-06) |
+| `src/App.tsx` | 5.3 KB | 154 | `e5b92b9` (2026-12-08) |
+| `src/index.css` | 25.8 KB | 934 | `e5b92b9` (2026-12-08) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Common` (18 files)
@@ -346,7 +351,7 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Layout/FloatingCommandDock.tsx` | 3.8 KB | 88 | new (uncommitted) |
+| `src/components/Layout/FloatingCommandDock.tsx` | 3.8 KB | 88 | `e5b92b9` (2026-12-08) |
 | `src/components/Layout/Header.tsx` | 7.6 KB | 174 | `7a177ce` (2026-12-07) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 6.0 KB | 140 | `4e1e757` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
@@ -361,7 +366,7 @@
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 29.8 KB | 438 | `0743c86` (2026-12-07) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
 
-### `src/components/Views` (12 files)
+### `src/components/Views` (13 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -369,12 +374,13 @@
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
+| `src/components/Views/LearningGamesDeck.tsx` | 25.7 KB | 634 | new (uncommitted) |
 | `src/components/Views/MistakeVaultView.tsx` | 15.9 KB | 381 | `7a177ce` (2026-12-07) |
 | `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
-| `src/components/Views/OverviewView.tsx` | 16.3 KB | 388 | `9fbe00b` (2026-12-07) |
+| `src/components/Views/OverviewView.tsx` | 16.3 KB | 388 | `e5b92b9` (2026-12-08) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `8aa4206` (2026-12-06) |
+| `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SubjectWorkbench.tsx` | 60.8 KB | 1280 | `35951ad` (2026-12-07) |
 
@@ -437,10 +443,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**27** commits, newest first).
+> Complete git history (**28** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 28 | 2026-12-08 | `e5b92b9` | 5 | feat(ui): add marked.dev-inspired FloatingCommandDock & specular surface craft |
 | 27 | 2026-12-07 | `7a177ce` | 5 | feat(ui): add Live Mobile Preview modal (375/390/430px) & Mistake Vault .md export |
 | 26 | 2026-12-07 | `83f6bfe` | 2 | feat(flashcards): add custom SRS card creation, deletion, and live search |
 | 25 | 2026-12-07 | `9fbe00b` | 5 | feat(ui): add StudyHeatmapCard, PillarMasteryCard, and DailyFormulaCard to Overview |

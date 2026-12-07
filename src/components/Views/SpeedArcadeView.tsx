@@ -11,6 +11,7 @@ import {
   Keyboard,
 } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { LearningGamesDeck } from './LearningGamesDeck';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import {
@@ -32,6 +33,7 @@ interface MissedEntry {
 }
 
 export const SpeedArcadeView: React.FC = () => {
+  const [arenaMode, setArenaMode] = useState<'sprint' | 'games'>('sprint');
   const [mode, setMode] = useState<ArcadeMode>('math');
   const [sprintSec, setSprintSec] = useState<SprintDuration>(60);
   const [phase, setPhase] = useState<'ready' | 'playing' | 'summary'>('ready');
@@ -200,8 +202,17 @@ export const SpeedArcadeView: React.FC = () => {
             </h1>
           </div>
 
-          <div className="flex items-center gap-2.5 text-xs font-mono">
-            {currentPB && (
+          <div className="flex flex-wrap items-center gap-2.5 text-xs font-mono">
+            <SlidingSegmentedControl
+              layoutGroupId="arcade-arena-mode"
+              value={arenaMode}
+              onChange={setArenaMode}
+              options={[
+                { id: 'sprint', label: 'Quiz Sprint' },
+                { id: 'games', label: 'Concept Games' },
+              ]}
+            />
+            {arenaMode === 'sprint' && currentPB && (
               <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-secondary)]">
                 <Trophy className="w-3.5 h-3.5 text-amber-400" />
                 <span>
@@ -209,7 +220,7 @@ export const SpeedArcadeView: React.FC = () => {
                 </span>
               </div>
             )}
-            {phase === 'playing' && (
+            {arenaMode === 'sprint' && phase === 'playing' && (
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-strong)] font-bold text-[var(--text-primary)] tabular-nums">
                 <span>Score: <span className="text-[var(--accent)]">{score}</span></span>
                 {streak >= 2 && (
@@ -223,16 +234,17 @@ export const SpeedArcadeView: React.FC = () => {
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <SlidingSegmentedControl
-            layoutGroupId="arcade-mode"
-            value={mode}
-            onChange={(v) => {
-              setMode(v);
-              setPhase('ready');
-            }}
-            options={[
-              { id: 'math', label: 'Speed Math' },
+        {arenaMode === 'sprint' && (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <SlidingSegmentedControl
+              layoutGroupId="arcade-mode"
+              value={mode}
+              onChange={(v) => {
+                setMode(v);
+                setPhase('ready');
+              }}
+              options={[
+                { id: 'math', label: 'Speed Math' },
               { id: 'vocab', label: 'Vocab & Roots' },
               { id: 'logic', label: 'Logic Blitz' },
               { id: 'mixed', label: 'Mixed Sprint' },
@@ -264,11 +276,16 @@ export const SpeedArcadeView: React.FC = () => {
               </button>
             ))}
           </div>
-        </div>
+          </div>
+        )}
       </div>
 
-      {/* Phase 1: Ready Card */}
-      {phase === 'ready' && (
+      {arenaMode === 'games' ? (
+        <LearningGamesDeck />
+      ) : (
+        <>
+          {/* Phase 1: Ready Card */}
+          {phase === 'ready' && (
         <div className="p-6 sm:p-7 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] max-w-2xl space-y-4">
           <div className="text-xs font-mono uppercase text-[var(--accent)] font-bold">
             {sprintSec > 0 ? `${sprintSec}-Second Timed Sprint` : 'Untimed Concept Practice'}
@@ -471,6 +488,8 @@ export const SpeedArcadeView: React.FC = () => {
             </div>
           )}
         </div>
+      )}
+        </>
       )}
     </div>
   );
