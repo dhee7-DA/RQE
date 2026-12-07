@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-07 21:11:42 (+05:30) |
+| **Last Log Sync** | 2026-12-07 22:45:18 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `ebdc0ac` (2026-12-07T21:05:16+05:30) |
-| **Total Commits** | 21 |
-| **Total Files Indexed** | 123 (122 tracked, 1 new untracked) |
-| **Working Tree** | 3 pending change(s) |
+| **Branch / HEAD** | `main` @ `0743c86` (2026-12-07T21:12:00+05:30) |
+| **Total Commits** | 22 |
+| **Total Files Indexed** | 123 (123 tracked, 0 new untracked) |
+| **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-07 22:45:18 (+05:30)] Progress Vault Full JSON Backup/Restore & Cheatsheets Self-Test Masking Mode (DONE)
+- **Details:** Upgraded ProgressVaultModal.tsx (10 localStorage keys export/import) and CheatsheetsView.tsx (Self-Test Values blur/reveal); oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (2):** `M src/components/Common/ProgressVaultModal.tsx`, `M src/components/Views/CheatsheetsView.tsx`
+- **Git HEAD:** `main` @ `0743c86`
 
 ### [2026-12-07 21:11:42 (+05:30)] Deep Learning Playbooks & Bespoke Concept SVGs across all 38 Chapters (DONE)
 - **Details:** Expanded SubjectConceptSVG.tsx with 8 bespoke SVG diagrams, created chapterDeepDives.ts for all 38 chapters, wired into SubjectWorkbench.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -201,7 +206,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 43.1 KB | 423 | `ebdc0ac` (2026-12-07) |
+| `PROJECT_LOG.md` | 43.8 KB | 430 | `0743c86` (2026-12-07) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -301,7 +306,7 @@
 | `src/components/Common/DailyChallengeModal.tsx` | 9.9 KB | 242 | `7b91c52` (2026-12-07) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 8.6 KB | 236 | `1e2c247` (2026-12-06) |
-| `src/components/Common/ProgressVaultModal.tsx` | 6.8 KB | 152 | `c44697c` (2026-12-03) |
+| `src/components/Common/ProgressVaultModal.tsx` | 9.5 KB | 224 | `c44697c` (2026-12-03) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
 | `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `7b91c52` (2026-12-07) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
@@ -323,14 +328,14 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `87c9717` (2026-12-06) |
-| `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 29.8 KB | 438 | `87c9717` (2026-12-06) |
+| `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 29.8 KB | 438 | `0743c86` (2026-12-07) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
 
 ### `src/components/Views` (12 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 15.1 KB | 298 | `3d2c1a7` (2026-12-06) |
+| `src/components/Views/CheatsheetsView.tsx` | 16.7 KB | 329 | `3d2c1a7` (2026-12-06) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 16.1 KB | 351 | `8aa4206` (2026-12-06) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
@@ -341,7 +346,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 57.0 KB | 1203 | `ebdc0ac` (2026-12-07) |
+| `src/components/Views/SubjectWorkbench.tsx` | 57.0 KB | 1203 | `0743c86` (2026-12-07) |
 
 ### `src/context` (1 file)
 
@@ -353,7 +358,7 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/data/chapterDeepDives.ts` | 23.6 KB | 477 | new (uncommitted) |
+| `src/data/chapterDeepDives.ts` | 23.6 KB | 477 | `0743c86` (2026-12-07) |
 | `src/data/chapterOverviews.ts` | 24.0 KB | 405 | `ebdc0ac` (2026-12-07) |
 | `src/data/englishChaptersFull.ts` | 43.0 KB | 963 | `97fbd40` (2026-12-03) |
 | `src/data/examProfiles.ts` | 2.7 KB | 97 | `c44697c` (2026-12-03) |
@@ -401,10 +406,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**21** commits, newest first).
+> Complete git history (**22** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 22 | 2026-12-07 | `0743c86` | 4 | content(deep-dive): bespoke Concept SVGs & 38-chapter Topper Playbooks |
 | 21 | 2026-12-07 | `ebdc0ac` | 3 | content(chapters): Big-Picture Guides, Type Connections, Golden Rule & Pitfalls for all 38 chapters |
 | 20 | 2026-12-07 | `7b91c52` | 7 | feat(custom-mock): Custom Chapters Mock Builder, direct Search chapter jump, Saved filter & Copy Q |
 | 19 | 2026-12-07 | `4485a3c` | 4 | feat(daily): Daily 10 Mixed RQE Challenge modal & adaptive Weak Topic recommendations |

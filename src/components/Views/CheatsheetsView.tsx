@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { FileSpreadsheet, Printer, Download, Search } from 'lucide-react';
+import { FileSpreadsheet, Printer, Download, Search, Eye, EyeOff } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { showToast } from '../../services/toastService';
@@ -42,6 +42,8 @@ const CHEATSHEET_MARKDOWN = `# PRELIMS (RQE) Master Cheatsheets
 export const CheatsheetsView: React.FC = () => {
   const [tab, setTab] = useState<'reasoning' | 'quant' | 'english'>('quant');
   const [search, setSearch] = useState('');
+  const [selfTest, setSelfTest] = useState(false);
+  const [revealedKeys, setRevealedKeys] = useState<Record<string, boolean>>({});
 
   const q = search.trim().toLowerCase();
   const matches = (text: string) => !q || text.toLowerCase().includes(q);
@@ -90,6 +92,21 @@ export const CheatsheetsView: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2 print:hidden">
+            <button
+              type="button"
+              onClick={() => {
+                setSelfTest((s) => !s);
+                setRevealedKeys({});
+              }}
+              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-mono cursor-pointer transition-colors ${
+                selfTest
+                  ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                  : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)] hover:border-[var(--border-strong)]'
+              }`}
+            >
+              {selfTest ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
+              <span>{selfTest ? 'Reveal Values' : 'Self-Test Values'}</span>
+            </button>
             <button
               type="button"
               onClick={exportMarkdown}
@@ -148,12 +165,26 @@ export const CheatsheetsView: React.FC = () => {
                   ['1/8', '12.5%'], ['1/9', '11.11%'], ['1/10', '10%'],
                   ['1/11', '9.09%'], ['1/12', '8.33%'], ['1/15', '6.67%'],
                   ['1/16', '6.25%'], ['3/8', '37.5%'], ['5/8', '62.5%'],
-                ].map(([f, p]) => (
-                  <div key={f} className="p-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex justify-between">
-                    <span className="text-[var(--accent)] font-bold">{f}</span>
-                    <span className="text-[var(--text-primary)]">{p}</span>
-                  </div>
-                ))}
+                ].map(([f, p]) => {
+                  const isHidden = selfTest && !revealedKeys[f];
+                  return (
+                    <button
+                      key={f}
+                      type="button"
+                      onClick={() =>
+                        selfTest && setRevealedKeys((prev) => ({ ...prev, [f]: !prev[f] }))
+                      }
+                      className={`p-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex justify-between text-left ${
+                        selfTest ? 'cursor-pointer hover:border-[var(--accent)]' : 'cursor-default'
+                      }`}
+                    >
+                      <span className="text-[var(--accent)] font-bold">{f}</span>
+                      <span className={isHidden ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-primary)]'}>
+                        {p}
+                      </span>
+                    </button>
+                  );
+                })}
               </div>
             </div>
           )}
