@@ -17,6 +17,7 @@ import { MistakeVaultView } from './components/Views/MistakeVaultView';
 import { CheatsheetsView } from './components/Views/CheatsheetsView';
 import { LandingPageView } from './components/Views/LandingPageView';
 import { MobileBottomDock } from './components/Layout/MobileBottomDock';
+import { FloatingCommandDock } from './components/Layout/FloatingCommandDock';
 import { ToastHost } from './components/Common/ToastHost';
 import { CelebrationPopup } from './components/Common/CelebrationPopup';
 import { BackToTopButton } from './components/Common/BackToTopButton';
@@ -108,7 +109,7 @@ const WorkspaceShell: React.FC = () => {
       />
       <div className="flex flex-1 min-w-0">
         <Sidebar />
-        <main className="flex-1 min-w-0 p-3 pb-24 sm:p-6 md:pb-8 lg:p-8 max-w-7xl mx-auto w-full">
+        <main className="flex-1 min-w-0 p-3 pb-24 sm:p-6 md:pb-24 lg:p-8 lg:pb-24 max-w-7xl mx-auto w-full">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeTab}
@@ -123,6 +124,10 @@ const WorkspaceShell: React.FC = () => {
         </main>
       </div>
       <MobileBottomDock />
+      <FloatingCommandDock
+        onOpenCalc={() => setCalcOpen(true)}
+        onOpenMobilePreview={() => setMobilePreviewOpen(true)}
+      />
       <ProgressVaultModal />
       <SearchModal />
       <ExamScratchpadDrawer open={calcOpen} onClose={() => setCalcOpen(false)} />

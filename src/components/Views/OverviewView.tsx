@@ -220,8 +220,13 @@ export const OverviewView: React.FC = () => {
               <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
                 Session Snapshot
               </span>
-              <div className="text-xs font-mono font-bold text-[var(--accent)] mt-0.5">
-                Readiness Index
+              <div className="flex items-center gap-2 mt-0.5">
+                <span className="text-xs font-mono font-bold text-[var(--accent)]">
+                  Readiness Index
+                </span>
+                <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-[var(--success-bg)] border border-[var(--success-border)] text-[var(--success-text)]">
+                  {accuracy > 0 ? `${accuracy}% acc` : 'Ready'}
+                </span>
               </div>
             </div>
             <ReadinessRing percent={readiness} size={56} />
