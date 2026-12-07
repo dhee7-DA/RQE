@@ -16,6 +16,7 @@ import {
   XCircle,
   RotateCcw,
   Copy,
+  Flag,
 } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import type { ChapterMeta, ChapterPack, CurriculumMCQ } from '../../types/curriculum';
@@ -25,6 +26,7 @@ import { ScrollProgressBar } from '../Common/ScrollProgressBar';
 import { SkeletonCard } from '../Common/SkeletonCard';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
+import { getFlaggedIds, toggleFlaggedId } from '../../services/flaggedQuestionsService';
 import { showToast } from '../../services/toastService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { getSimpleGuide } from '../../data/simpleExplanations';
@@ -68,6 +70,8 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
 
   const [currentIdx, setCurrentIdx] = useState<number>(0);
   const [difficultyFilter, setDifficultyFilter] = useState<'All' | 'Easy' | 'Moderate' | 'Hard'>('All');
+  const [flaggedIds, setFlaggedIds] = useState<string[]>(() => getFlaggedIds());
+  const [flaggedOnly, setFlaggedOnly] = useState<boolean>(false);
   const [batchIdx, setBatchIdx] = useState<number>(0);
   const [answers, setAnswers] = useState<Record<string, number>>(() => getAnswerMap());
   const [chapterStats, setChapterStats] = useState<Record<string, { solved: number; correct: number }>>(
@@ -140,10 +144,19 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
     return pack.mcqs.filter((m) => m.typeId === activeType.id);
   }, [packs, selectedChapter, activeType]);
 
+  const flaggedSet = useMemo(() => new Set(flaggedIds), [flaggedIds]);
+  const flaggedTypeCount = useMemo(
+    () => allTypeMcqs.filter((m) => flaggedSet.has(m.id)).length,
+    [allTypeMcqs, flaggedSet]
+  );
+
   const filteredTypeMcqs: CurriculumMCQ[] = useMemo(() => {
-    if (difficultyFilter === 'All') return allTypeMcqs;
-    return allTypeMcqs.filter((m) => m.difficulty === difficultyFilter);
-  }, [allTypeMcqs, difficultyFilter]);
+    return allTypeMcqs.filter((m) => {
+      if (difficultyFilter !== 'All' && m.difficulty !== difficultyFilter) return false;
+      if (flaggedOnly && !flaggedSet.has(m.id)) return false;
+      return true;
+    });
+  }, [allTypeMcqs, difficultyFilter, flaggedOnly, flaggedSet]);
 
   const BATCH_SIZE = 25;
   const totalBatches = Math.max(1, Math.ceil(filteredTypeMcqs.length / BATCH_SIZE));
@@ -663,23 +676,42 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
             </div>
           </div>
 
-          {/* Difficulty Filter + 25-MCQ Batch Selector */}
+          {/* Difficulty Filter + Flagged Filter + 25-MCQ Batch Selector */}
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <SlidingSegmentedControl
-              layoutGroupId={`diff-filter-${activeType.id}`}
-              value={difficultyFilter}
-              onChange={(d) => {
-                setDifficultyFilter(d);
-                setBatchIdx(0);
-                setCurrentIdx(0);
-              }}
-              options={[
-                { id: 'All', label: 'All', count: allTypeMcqs.length },
-                { id: 'Easy', label: 'Easy', count: easyCount },
-                { id: 'Moderate', label: 'Medium', count: modCount },
-                { id: 'Hard', label: 'Hard', count: hardCount },
-              ]}
-            />
+            <div className="flex flex-wrap items-center gap-2">
+              <SlidingSegmentedControl
+                layoutGroupId={`diff-filter-${activeType.id}`}
+                value={difficultyFilter}
+                onChange={(d) => {
+                  setDifficultyFilter(d);
+                  setBatchIdx(0);
+                  setCurrentIdx(0);
+                }}
+                options={[
+                  { id: 'All', label: 'All', count: allTypeMcqs.length },
+                  { id: 'Easy', label: 'Easy', count: easyCount },
+                  { id: 'Moderate', label: 'Medium', count: modCount },
+                  { id: 'Hard', label: 'Hard', count: hardCount },
+                ]}
+              />
+
+              <button
+                type="button"
+                onClick={() => {
+                  setFlaggedOnly((prev) => !prev);
+                  setBatchIdx(0);
+                  setCurrentIdx(0);
+                }}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-mono border cursor-pointer transition-colors ${
+                  flaggedOnly
+                    ? 'bg-amber-500/15 text-amber-500 border-amber-500/40 font-bold'
+                    : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
+                }`}
+              >
+                <Flag className="w-3.5 h-3.5" />
+                <span>Flagged ({flaggedTypeCount})</span>
+              </button>
+            </div>
 
             {totalBatches > 1 && (
               <div className="flex flex-wrap items-center gap-1.5">
@@ -719,6 +751,29 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
             </div>
           )}
 
+          {!loadingPack && !packError && filteredTypeMcqs.length === 0 && (
+            <div className="p-5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-center space-y-2">
+              <p className="text-xs font-mono text-[var(--text-secondary)]">
+                {flaggedOnly
+                  ? 'No flagged questions in this type yet. Click Flag on any question card to mark it for later review.'
+                  : 'No questions match the current filter.'}
+              </p>
+              {flaggedOnly && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setFlaggedOnly(false);
+                    setBatchIdx(0);
+                    setCurrentIdx(0);
+                  }}
+                  className="px-3 py-1.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-mono font-bold cursor-pointer"
+                >
+                  Show All Questions
+                </button>
+              )}
+            </div>
+          )}
+
           {currentMcq && (
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
               <div className="lg:col-span-8">
@@ -736,6 +791,28 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   Question {currentIdx + 1} of {typeMcqs.length}
                 </span>
                 <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const next = toggleFlaggedId(currentMcq.id);
+                      setFlaggedIds(next);
+                      const isNowFlagged = next.includes(currentMcq.id);
+                      showToast(
+                        isNowFlagged ? 'Question flagged for review' : 'Removed question flag',
+                        'info'
+                      );
+                    }}
+                    title={flaggedSet.has(currentMcq.id) ? 'Unflag question' : 'Flag for review'}
+                    aria-label={flaggedSet.has(currentMcq.id) ? 'Unflag question' : 'Flag for review'}
+                    className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-mono cursor-pointer transition-colors ${
+                      flaggedSet.has(currentMcq.id)
+                        ? 'bg-amber-500/15 border-amber-500/40 text-amber-500 font-bold'
+                        : 'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    <Flag className="w-3 h-3" />
+                    <span>{flaggedSet.has(currentMcq.id) ? 'Flagged' : 'Flag'}</span>
+                  </button>
                   <button
                     type="button"
                     onClick={() => {

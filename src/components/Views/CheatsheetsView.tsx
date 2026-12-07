@@ -195,19 +195,61 @@ export const CheatsheetsView: React.FC = () => {
                 Squares (11²–25²) &amp; Cubes (1³–12³)
               </h2>
               <div className="grid grid-cols-2 gap-2 font-mono text-xs">
-                <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1 text-[var(--text-secondary)]">
+                <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1.5 text-[var(--text-secondary)]">
                   <div className="text-[10px] uppercase text-[var(--accent)] font-bold">Squares</div>
-                  <div>11²=121 · 12²=144 · 13²=169</div>
-                  <div>14²=196 · 15²=225 · 16²=256</div>
-                  <div>17²=289 · 18²=324 · 19²=361</div>
-                  <div>21²=441 · 23²=529 · 25²=625</div>
+                  <div className="grid grid-cols-2 gap-1.5">
+                    {[
+                      ['11²', '121'], ['12²', '144'], ['13²', '169'], ['14²', '196'],
+                      ['15²', '225'], ['16²', '256'], ['17²', '289'], ['18²', '324'],
+                      ['19²', '361'], ['21²', '441'], ['23²', '529'], ['25²', '625'],
+                    ].map(([base, val]) => {
+                      const key = `sq-${base}`;
+                      const isHidden = selfTest && !revealedKeys[key];
+                      return (
+                        <button
+                          key={key}
+                          type="button"
+                          onClick={() => selfTest && setRevealedKeys((prev) => ({ ...prev, [key]: !prev[key] }))}
+                          className={`px-2 py-1 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex justify-between text-left ${
+                            selfTest ? 'cursor-pointer hover:border-[var(--accent)]' : 'cursor-default'
+                          }`}
+                        >
+                          <span className="text-[var(--accent)] font-bold">{base}</span>
+                          <span className={isHidden ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-primary)]'}>
+                            {val}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
-                <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1 text-[var(--text-secondary)]">
+                <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1.5 text-[var(--text-secondary)]">
                   <div className="text-[10px] uppercase text-[var(--accent)] font-bold">Cubes</div>
-                  <div>2³=8 · 3³=27 · 4³=64</div>
-                  <div>5³=125 · 6³=216 · 7³=343</div>
-                  <div>8³=512 · 9³=729 · 10³=1000</div>
-                  <div>11³=1331 · 12³=1728</div>
+                  <div className="grid grid-cols-2 gap-1.5">
+                    {[
+                      ['2³', '8'], ['3³', '27'], ['4³', '64'], ['5³', '125'],
+                      ['6³', '216'], ['7³', '343'], ['8³', '512'], ['9³', '729'],
+                      ['10³', '1000'], ['11³', '1331'], ['12³', '1728'],
+                    ].map(([base, val]) => {
+                      const key = `cu-${base}`;
+                      const isHidden = selfTest && !revealedKeys[key];
+                      return (
+                        <button
+                          key={key}
+                          type="button"
+                          onClick={() => selfTest && setRevealedKeys((prev) => ({ ...prev, [key]: !prev[key] }))}
+                          className={`px-2 py-1 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex justify-between text-left ${
+                            selfTest ? 'cursor-pointer hover:border-[var(--accent)]' : 'cursor-default'
+                          }`}
+                        >
+                          <span className="text-[var(--accent)] font-bold">{base}</span>
+                          <span className={isHidden ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-primary)]'}>
+                            {val}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
             </div>
@@ -247,14 +289,34 @@ export const CheatsheetsView: React.FC = () => {
               <h2 className="text-base font-bold text-[var(--text-primary)]">
                 Syllogism 100-50 &amp; Either-Or Cheat Table
               </h2>
-              <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed font-mono">
-                <li>• All A are B = (100, 50) | Some A are B = (50, 50)</li>
-                <li>• No A is B = (100, 100) | Some A not B = (50, 100)</li>
-                <li>• Only a few A are B = Some A are B + Some A are NOT B</li>
-                <li>• Only A are B = All B are A (B locked exclusively to A)</li>
-                <li>• Valid Either-Or: (Some + No) OR (All + Some Not same order)</li>
-                <li>• INVALID Either-Or: All + No (Always Neither!)</li>
-              </ul>
+              <div className="space-y-2 text-xs leading-relaxed font-mono">
+                {[
+                  ['All A are B / Some A are B', '(100, 50) / (50, 50)'],
+                  ['No A is B / Some A not B', '(100, 100) / (50, 100)'],
+                  ['Only a few A are B', 'Some A are B + Some A are NOT B'],
+                  ['Only A are B', 'All B are A (B locked exclusively to A)'],
+                  ['Valid Either-Or', '(Some + No) OR (All + Some Not same order)'],
+                  ['INVALID Either-Or', 'All + No (Always Neither!)'],
+                ].map(([prompt, rule], idx) => {
+                  const key = `syl-${idx}`;
+                  const isHidden = selfTest && !revealedKeys[key];
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => selfTest && setRevealedKeys((prev) => ({ ...prev, [key]: !prev[key] }))}
+                      className={`w-full p-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-2 text-left ${
+                        selfTest ? 'cursor-pointer hover:border-[var(--accent)]' : 'cursor-default'
+                      }`}
+                    >
+                      <span className="text-[var(--accent)] font-bold">{prompt}</span>
+                      <span className={isHidden ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-secondary)]'}>
+                        {rule}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           )}
 
@@ -263,13 +325,33 @@ export const CheatsheetsView: React.FC = () => {
               <h2 className="text-base font-bold text-[var(--text-primary)]">
                 Clocks, Calendars, Cubes &amp; EJOTY
               </h2>
-              <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed font-mono">
-                <li>• Clock Angle: θ = |30H − 5.5M| (Mirror: 11:60 − T)</li>
-                <li>• Century Odd Days: 100→5, 200→3, 300→1, 400→0</li>
-                <li>• Painted Cube (n×n×n): 3-face=8, 2-face=12(n−2), 1-face=6(n−2)², 0-face=(n−2)³</li>
-                <li>• EJOTY = 5, 10, 15, 20, 25 | Opposite Pair Sum = 27</li>
-                <li>• Inequalities: Strict (&gt;) &gt; Inclusive (≥) &gt; Equal (=)</li>
-              </ul>
+              <div className="space-y-2 text-xs leading-relaxed font-mono">
+                {[
+                  ['Clock Angle / Mirror', 'θ = |30H − 5.5M| | Mirror: 11:60 − T'],
+                  ['Century Odd Days', '100→5, 200→3, 300→1, 400→0'],
+                  ['Painted Cube (n×n×n)', '3-face=8, 2-face=12(n−2), 1-face=6(n−2)², 0-face=(n−2)³'],
+                  ['EJOTY / Opposite Pair', '5, 10, 15, 20, 25 | Opposite Pair Sum = 27'],
+                  ['Inequalities Priority', 'Strict (>) > Inclusive (≥) > Equal (=)'],
+                ].map(([prompt, rule], idx) => {
+                  const key = `clk-${idx}`;
+                  const isHidden = selfTest && !revealedKeys[key];
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => selfTest && setRevealedKeys((prev) => ({ ...prev, [key]: !prev[key] }))}
+                      className={`w-full p-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-2 text-left ${
+                        selfTest ? 'cursor-pointer hover:border-[var(--accent)]' : 'cursor-default'
+                      }`}
+                    >
+                      <span className="text-[var(--accent)] font-bold">{prompt}</span>
+                      <span className={isHidden ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-secondary)]'}>
+                        {rule}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           )}
 
@@ -289,18 +371,38 @@ export const CheatsheetsView: React.FC = () => {
               <h2 className="text-base font-bold text-[var(--text-primary)]">
                 Top 10 High-Frequency Grammar Rules
               </h2>
-              <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed">
-                <li>1. <strong>One of the + Plural Noun + Singular Verb</strong>.</li>
-                <li>2. <strong>As well as / Along with</strong> → Verb agrees with 1st Subject.</li>
-                <li>3. <strong>Neither...nor / Either...or</strong> → Verb agrees with Nearest Subject.</li>
-                <li>4. <strong>No sooner ... than</strong>; <strong>Hardly / Scarcely ... when</strong>.</li>
-                <li>5. <strong>Senior / Junior / Prefer</strong> always take <strong>to</strong> (never than).</li>
-                <li>6. <strong>Lest</strong> is always followed by <strong>should</strong> (never "not").</li>
-                <li>7. <strong>A number of</strong> = Plural verb; <strong>The number of</strong> = Singular verb.</li>
-                <li>8. <strong>Type 3 Conditional</strong>: If + had + V3 ⇒ would have + V3.</li>
-                <li>9. <strong>Dangling Modifier</strong>: Doer of opening "-ing" phrase must touch the comma.</li>
-                <li>10. <strong>Drop Redundancies</strong>: return back, repeat again, revert back, cousin brother.</li>
-              </ul>
+              <div className="space-y-2 text-xs leading-relaxed">
+                {[
+                  ['1. One of the + ...', 'Plural Noun + Singular Verb'],
+                  ['2. As well as / Along with', 'Verb agrees with 1st Subject'],
+                  ['3. Neither...nor / Either...or', 'Verb agrees with Nearest Subject'],
+                  ['4. No sooner / Hardly / Scarcely', 'No sooner ... than | Hardly / Scarcely ... when'],
+                  ['5. Senior / Junior / Prefer', 'Always take "to" (never "than")'],
+                  ['6. Lest', 'Always followed by "should" (never "not")'],
+                  ['7. A number of vs The number of', 'A number of = Plural verb; The number of = Singular verb'],
+                  ['8. Type 3 Conditional', 'If + had + V3 ⇒ would have + V3'],
+                  ['9. Dangling Modifier', 'Doer of opening "-ing" phrase must touch the comma'],
+                  ['10. Drop Redundancies', 'No "return back", "repeat again", "revert back", "cousin brother"'],
+                ].map(([cue, rule], idx) => {
+                  const key = `gram-${idx}`;
+                  const isHidden = selfTest && !revealedKeys[key];
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => selfTest && setRevealedKeys((prev) => ({ ...prev, [key]: !prev[key] }))}
+                      className={`w-full p-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-2 text-left ${
+                        selfTest ? 'cursor-pointer hover:border-[var(--accent)]' : 'cursor-default'
+                      }`}
+                    >
+                      <strong className="text-[var(--text-primary)]">{cue}</strong>
+                      <span className={isHidden ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-secondary)]'}>
+                        {rule}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           )}
 
@@ -309,15 +411,35 @@ export const CheatsheetsView: React.FC = () => {
               <h2 className="text-base font-bold text-[var(--text-primary)]">
                 Confusables, Roots &amp; Legal Maxims
               </h2>
-              <ul className="space-y-2 text-xs text-[var(--text-secondary)] leading-relaxed font-mono">
-                <li>• Affect (Verb: influence) vs Effect (Noun: result)</li>
-                <li>• Disinterested (Impartial) vs Uninterested (Bored)</li>
-                <li>• Elicit (Draw out) vs Illicit (Illegal)</li>
-                <li>• Bona fide (Good faith) vs Mala fide (Bad faith)</li>
-                <li>• De facto (In fact) vs De jure (By law)</li>
-                <li>• Prima facie (At first sight) | Ultra vires (Beyond powers)</li>
-                <li>• Roots: Bene=Good, Mal=Bad, Chron=Time, Loq=Speak, Omni=All</li>
-              </ul>
+              <div className="space-y-2 text-xs leading-relaxed font-mono">
+                {[
+                  ['Affect vs Effect', 'Affect (Verb: influence) vs Effect (Noun: result)'],
+                  ['Disinterested vs Uninterested', 'Disinterested (Impartial) vs Uninterested (Bored)'],
+                  ['Elicit vs Illicit', 'Elicit (Draw out) vs Illicit (Illegal)'],
+                  ['Bona fide vs Mala fide', 'Bona fide (Good faith) vs Mala fide (Bad faith)'],
+                  ['De facto vs De jure', 'De facto (In fact) vs De jure (By law)'],
+                  ['Prima facie / Ultra vires', 'At first sight / Beyond powers'],
+                  ['Key Roots', 'Bene=Good, Mal=Bad, Chron=Time, Loq=Speak, Omni=All'],
+                ].map(([term, meaning], idx) => {
+                  const key = `voc-${idx}`;
+                  const isHidden = selfTest && !revealedKeys[key];
+                  return (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => selfTest && setRevealedKeys((prev) => ({ ...prev, [key]: !prev[key] }))}
+                      className={`w-full p-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-2 text-left ${
+                        selfTest ? 'cursor-pointer hover:border-[var(--accent)]' : 'cursor-default'
+                      }`}
+                    >
+                      <span className="text-[var(--accent)] font-bold">{term}</span>
+                      <span className={isHidden ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-secondary)]'}>
+                        {meaning}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
               <SubjectConceptSVG svgKind="english-pj" title="Para-Jumble & RC Structure" />
             </div>
           )}
