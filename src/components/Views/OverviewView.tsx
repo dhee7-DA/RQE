@@ -28,6 +28,9 @@ import {
 import { AnimatedCounter, ReadinessRing } from '../Common/AnimatedTelemetry';
 import { ActivitySparkline } from '../Common/ActivitySparkline';
 import { CompetencyRadarSVG } from '../Common/CompetencyRadarSVG';
+import { StudyHeatmapCard } from '../Common/StudyHeatmapCard';
+import { PillarMasteryCard } from '../Common/PillarMasteryCard';
+import { DailyFormulaCard } from '../Common/DailyFormulaCard';
 import { getMistakes } from '../../services/mistakeVaultService';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
@@ -351,6 +354,24 @@ export const OverviewView: React.FC = () => {
           })()}
         </div>
       </motion.section>
+      {/* Row 5: 8-Week Study Consistency Heatmap + Pillar Mastery Matrix */}
+      <motion.section
+        variants={staggerItemVariants}
+        className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch"
+      >
+        <div className="lg:col-span-7">
+          <StudyHeatmapCard />
+        </div>
+        <div className="lg:col-span-5">
+          <PillarMasteryCard />
+        </div>
+      </motion.section>
+
+      {/* Row 6: Quick Formula & Rule Spotlight */}
+      <motion.section variants={staggerItemVariants}>
+        <DailyFormulaCard />
+      </motion.section>
+
       <DailyChallengeModal
         open={dailyOpen}
         onClose={() => setDailyOpen(false)}
