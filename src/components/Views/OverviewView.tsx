@@ -12,11 +12,14 @@ import {
   Layers,
   ShieldAlert,
   FileSpreadsheet,
+  CalendarCheck,
 } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { getExamProfile } from '../../data/examProfiles';
 import { getStudyActivitySnapshot } from '../../services/studyActivityService';
 import { getMockHistory, getReadinessIndex } from '../../services/readinessService';
+import { getDailyCompletion, type DailyCompletionRecord } from '../../services/dailyChallengeService';
+import { DailyChallengeModal } from '../Common/DailyChallengeModal';
 import {
   EditorialHoverCard,
   UpNextHeroQueue,
@@ -35,6 +38,25 @@ export const OverviewView: React.FC = () => {
   const readiness = getReadinessIndex();
   const mockHistory = getMockHistory();
   const mistakes = getMistakes();
+  const [dailyOpen, setDailyOpen] = React.useState(false);
+  const [dailyDone, setDailyDone] = React.useState<DailyCompletionRecord | null>(() =>
+    getDailyCompletion()
+  );
+
+  // Build weak-area recommendation from Mistake Vault if user has recorded mistakes
+  const topWeakMistake = mistakes[0];
+  const weakQueueItem: UpNextQueueItem[] = topWeakMistake
+    ? [
+        {
+          id: `weak-${topWeakMistake.chapterTitle}`,
+          tag: 'Weak Topic Focus',
+          subtitle: `${topWeakMistake.pillar.toUpperCase()} · ${mistakes.length} logged mistakes`,
+          title: `Revise ${topWeakMistake.chapterTitle} in Mistake Vault`,
+          ctaLabel: 'Fix Mistakes',
+          onStart: () => setActiveTab('mistake-vault'),
+        },
+      ]
+    : [];
 
   const accuracy =
     snapshot.totalSolved > 0
@@ -42,6 +64,7 @@ export const OverviewView: React.FC = () => {
       : 0;
 
   const queueItems: UpNextQueueItem[] = [
+    ...weakQueueItem,
     {
       id: 'rqe-reasoning-starter',
       tag: 'Reasoning (R)',
@@ -171,6 +194,18 @@ export const OverviewView: React.FC = () => {
             >
               <Zap className="w-4 h-4 text-[var(--accent)]" />
               <span>60s Speed Sprint</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setDailyOpen(true)}
+              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border text-xs font-mono font-semibold btn-tactile cursor-pointer ${
+                dailyDone
+                  ? 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)]'
+                  : 'bg-[var(--badge-bg)] border-[var(--badge-border)] text-[var(--accent)]'
+              }`}
+            >
+              <CalendarCheck className="w-4 h-4" />
+              <span>{dailyDone ? `Daily 10 ✓ (${dailyDone.score}/${dailyDone.total})` : 'Daily 10 Challenge'}</span>
             </button>
           </div>
         </div>
@@ -316,6 +351,11 @@ export const OverviewView: React.FC = () => {
           })()}
         </div>
       </motion.section>
+      <DailyChallengeModal
+        open={dailyOpen}
+        onClose={() => setDailyOpen(false)}
+        onCompleted={(rec) => setDailyDone(rec)}
+      />
     </motion.div>
   );
 };
