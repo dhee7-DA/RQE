@@ -27,6 +27,12 @@ import { recordMistake } from '../../services/mistakeVaultService';
 import { showToast } from '../../services/toastService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { getSimpleGuide } from '../../data/simpleExplanations';
+import {
+  getAnswerMap,
+  getChapterStatsMap,
+  recordChapterAnswer,
+  removeChapterAnswers,
+} from '../../services/chapterProgressService';
 import { drawerRevealVariants, EDITORIAL_SPRING } from '../../lib/motionTokens';
 
 interface SubjectWorkbenchProps {
@@ -59,7 +65,10 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
   const [currentIdx, setCurrentIdx] = useState<number>(0);
   const [difficultyFilter, setDifficultyFilter] = useState<'All' | 'Easy' | 'Moderate' | 'Hard'>('All');
   const [batchIdx, setBatchIdx] = useState<number>(0);
-  const [answers, setAnswers] = useState<Record<string, number>>({});
+  const [answers, setAnswers] = useState<Record<string, number>>(() => getAnswerMap());
+  const [chapterStats, setChapterStats] = useState<Record<string, { solved: number; correct: number }>>(
+    () => getChapterStatsMap()
+  );
   const practiceRef = useRef<HTMLDivElement>(null);
 
   const filteredChapters = useMemo(() => {
@@ -150,6 +159,8 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
     if (answers[mcq.id] !== undefined || !selectedChapter) return;
     setAnswers((prev) => ({ ...prev, [mcq.id]: optionIdx }));
     const isCorrect = optionIdx === mcq.correctIndex;
+    recordChapterAnswer(mcq.id, selectedChapter.id, optionIdx, isCorrect);
+    setChapterStats(getChapterStatsMap());
     recordStudySession(1, 1, isCorrect ? 1 : 0, isCorrect ? 10 : 2);
     if (isCorrect) {
       triggerCelebration('✨', '+10 XP', selectedChapter.title);
@@ -169,6 +180,9 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
   };
 
   const handleResetType = () => {
+    const idsToRemove = typeMcqs.map((m) => m.id);
+    removeChapterAnswers(idsToRemove);
+    setChapterStats(getChapterStatsMap());
     setAnswers((prev) => {
       const next = { ...prev };
       for (const m of typeMcqs) {
@@ -946,10 +960,12 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
         </div>
       ) : (
         <div className="space-y-3">
-        {filteredChapters.map((ch) => {
+          {filteredChapters.map((ch) => {
           const isOpen = !!expandedChapters[ch.id];
           const isSaved = bookmarkedTopics.includes(ch.id);
           const totalMcqs = ch.types.length * 250;
+          const st = chapterStats[ch.id];
+          const chAcc = st && st.solved > 0 ? Math.round((st.correct / st.solved) * 100) : 0;
 
           return (
             <EditorialHoverCard
@@ -975,6 +991,11 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                       <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--success-bg)] border border-[var(--success-border)] text-[var(--success-text)]">
                         {totalMcqs} MCQs + SVGs
                       </span>
+                      {st && st.solved > 0 && (
+                        <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)] font-bold">
+                          {st.solved}/{totalMcqs} done · {chAcc}% acc
+                        </span>
+                      )}
                     </div>
                     <div className="text-[11px] font-mono text-[var(--text-muted)] mt-0.5">
                       {ch.category} · {ch.questionTypesList.length} Question Types · Weightage:{' '}

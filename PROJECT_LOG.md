@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-07 20:16:53 (+05:30) |
+| **Last Log Sync** | 2026-12-07 20:29:36 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `8312986` (2026-12-06T21:28:29+05:30) |
-| **Total Commits** | 16 |
-| **Total Files Indexed** | 118 (117 tracked, 1 new untracked) |
-| **Working Tree** | 4 pending change(s) |
+| **Branch / HEAD** | `main` @ `3748b7d` (2026-12-07T20:17:19+05:30) |
+| **Total Commits** | 17 |
+| **Total Files Indexed** | 119 (118 tracked, 1 new untracked) |
+| **Working Tree** | 3 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-07 20:29:36 (+05:30)] Persistent Chapter Progress Tracking & Expanded 12 Split-Pane RC/DI/DILR Sets (DONE)
+- **Details:** Added chapterProgressService.ts, wired SubjectWorkbench.tsx progress badges, expanded splitPaneSets.ts to 12 sets; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (3):** `M src/components/Views/SubjectWorkbench.tsx`, `M src/data/splitPaneSets.ts`, `?? src/services/chapterProgressService.ts`
+- **Git HEAD:** `main` @ `3748b7d`
 
 ### [2026-12-07 20:16:53 (+05:30)] Completed 100% Simple Explanations across all 116 RQE Question Types (348 easy examples + whyItWorks) (DONE)
 - **Details:** Added simpleExplanationsEnglish.ts (30 English types x 3 examples), merged into simpleExplanations.ts, rendered whyItWorks in SubjectWorkbench.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -164,7 +169,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **118** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **119** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -176,7 +181,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 39.4 KB | 388 | `8312986` (2026-12-06) |
+| `PROJECT_LOG.md` | 40.2 KB | 395 | `3748b7d` (2026-12-07) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -315,7 +320,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.3 KB | 478 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
-| `src/components/Views/SubjectWorkbench.tsx` | 50.2 KB | 1071 | `8312986` (2026-12-06) |
+| `src/components/Views/SubjectWorkbench.tsx` | 51.2 KB | 1092 | `3748b7d` (2026-12-07) |
 
 ### `src/context` (1 file)
 
@@ -332,11 +337,11 @@
 | `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningChaptersFull.ts` | 69.7 KB | 1766 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningTopics.ts` | 23.9 KB | 520 | `97fbd40` (2026-12-03) |
-| `src/data/simpleExplanations.ts` | 586 B | 16 | `8312986` (2026-12-06) |
-| `src/data/simpleExplanationsEnglish.ts` | 38.4 KB | 877 | new (uncommitted) |
-| `src/data/simpleExplanationsQuant.ts` | 48.6 KB | 1222 | `8312986` (2026-12-06) |
+| `src/data/simpleExplanations.ts` | 586 B | 16 | `3748b7d` (2026-12-07) |
+| `src/data/simpleExplanationsEnglish.ts` | 38.4 KB | 877 | `3748b7d` (2026-12-07) |
+| `src/data/simpleExplanationsQuant.ts` | 48.6 KB | 1222 | `3748b7d` (2026-12-07) |
 | `src/data/simpleExplanationsReasoning.ts` | 51.2 KB | 1249 | `8312986` (2026-12-06) |
-| `src/data/splitPaneSets.ts` | 17.5 KB | 402 | `97fbd40` (2026-12-03) |
+| `src/data/splitPaneSets.ts` | 26.6 KB | 624 | `97fbd40` (2026-12-03) |
 
 ### `src/lib` (1 file)
 
@@ -344,11 +349,12 @@
 | :--- | ---: | ---: | :--- |
 | `src/lib/motionTokens.ts` | 3.4 KB | 158 | `87c9717` (2026-12-06) |
 
-### `src/services` (7 files)
+### `src/services` (8 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/services/celebrationService.ts` | 865 B | 28 | `8aa4206` (2026-12-06) |
+| `src/services/chapterProgressService.ts` | 1.6 KB | 59 | new (uncommitted) |
 | `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `0d0546e` (2026-12-06) |
 | `src/services/mockEngine.ts` | 5.7 KB | 157 | `8b4c5d2` (2026-12-06) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
@@ -371,10 +377,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**16** commits, newest first).
+> Complete git history (**17** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 17 | 2026-12-07 | `3748b7d` | 5 | content(english): plain-English explanations, whyItWorks & 90 easy examples across all 30 English types |
 | 16 | 2026-12-06 | `8312986` | 5 | content(rq): plain-English explanations & 258 easy examples across all 86 Quant & Reasoning types |
 | 15 | 2026-12-06 | `bd9b325` | 7 | ui(magic): CompetencyRadarSVG, Mock Zen Mode, Skill-Tree Path View, Confetti Burst & Exam Ticker |
 | 14 | 2026-12-06 | `8aa4206` | 9 | ui(celebrations): cute spring XP/combo pop-ups & bouncy toast progress bars |
