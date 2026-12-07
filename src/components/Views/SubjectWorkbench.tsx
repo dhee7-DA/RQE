@@ -365,13 +365,19 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                 </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-                  <div className="lg:col-span-6 p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                  <div className="lg:col-span-6 p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2.5">
                     <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
                       In Plain English
                     </div>
                     <p className="text-xs sm:text-sm text-[var(--text-primary)] leading-relaxed">
                       {simple.plainEnglish}
                     </p>
+                    {simple.whyItWorks && (
+                      <div className="pt-2 border-t border-[var(--border-subtle)] text-[11px] font-mono text-[var(--text-secondary)]">
+                        <strong className="text-[var(--accent)]">Why it works: </strong>
+                        {simple.whyItWorks}
+                      </div>
+                    )}
                   </div>
 
                   <div className="lg:col-span-6 p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">

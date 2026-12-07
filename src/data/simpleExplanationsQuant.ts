@@ -7,6 +7,7 @@ export interface EasyWorkedExample {
 
 export interface SimpleTopicGuide {
   plainEnglish: string;
+  whyItWorks?: string;
   quickSteps: string[];
   easyExamples: EasyWorkedExample[];
 }
