@@ -8,6 +8,7 @@ import {
   Eye,
   ArrowRight,
   StickyNote,
+  Download,
 } from 'lucide-react';
 import {
   getMistakes,
@@ -17,6 +18,7 @@ import {
   type MistakeEntry,
 } from '../../services/mistakeVaultService';
 import { recordStudySession } from '../../services/studyActivityService';
+import { showToast } from '../../services/toastService';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 
 export const MistakeVaultView: React.FC = () => {
@@ -71,6 +73,32 @@ export const MistakeVaultView: React.FC = () => {
     setItems((prev) => prev.map((m) => (m.id === id ? { ...m, note } : m)));
   };
 
+  const handleExportMarkdown = () => {
+    if (filtered.length === 0) return;
+    const lines: string[] = [
+      `# PRELIMS (RQE) — Mistake Vault Revision Sheet`,
+      `Exported: ${new Date().toLocaleString()} | Items: ${filtered.length}`,
+      '',
+    ];
+    filtered.forEach((m, i) => {
+      lines.push(`## ${i + 1}. ${m.chapterTitle} (${m.pillar.toUpperCase()} · ${m.examTag})`);
+      m.prompt.forEach((p) => lines.push(p));
+      lines.push(`- **Chosen:** ${m.chosenOption}`);
+      lines.push(`- **Correct:** ${m.correctOption}`);
+      if (m.explanation) lines.push(`- **Explanation:** ${m.explanation}`);
+      if (m.note) lines.push(`- **My Note:** ${m.note}`);
+      lines.push('');
+    });
+    const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `rqe-mistake-vault-${new Date().toISOString().slice(0, 10)}.md`;
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast(`Exported ${filtered.length} mistakes as Markdown`, 'success');
+  };
+
   const currentDrill = filtered.length > 0 ? filtered[drillIdx % filtered.length] : null;
 
   return (
@@ -104,6 +132,16 @@ export const MistakeVaultView: React.FC = () => {
               >
                 <Play className="w-3.5 h-3.5" />
                 <span>{drillMode ? 'Exit Re-Practice' : `Re-Practice (${filtered.length})`}</span>
+              </button>
+            )}
+            {filtered.length > 0 && (
+              <button
+                type="button"
+                onClick={handleExportMarkdown}
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Export .md</span>
               </button>
             )}
             {items.length > 0 && (

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Menu, Search, Database, ChevronDown, Calculator } from 'lucide-react';
+import { Menu, Search, Database, ChevronDown, Calculator, Smartphone } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { ThemeSelector } from './ThemeSelector';
 import { HeaderFocusPopover } from './HeaderFocusPopover';
@@ -22,9 +22,14 @@ const TAB_LABELS: Record<ActiveViewTab, string> = {
 interface HeaderProps {
   onReturnHome?: () => void;
   onOpenCalc?: () => void;
+  onOpenMobilePreview?: () => void;
 }
 
-export const Header: React.FC<HeaderProps> = ({ onReturnHome, onOpenCalc }) => {
+export const Header: React.FC<HeaderProps> = ({
+  onReturnHome,
+  onOpenCalc,
+  onOpenMobilePreview,
+}) => {
   const {
     activeTab,
     setActiveTab,
@@ -122,6 +127,19 @@ export const Header: React.FC<HeaderProps> = ({ onReturnHome, onOpenCalc }) => {
         >
           <Search className="w-4 h-4" />
         </button>
+
+        {/* Live Mobile Preview Trigger (Desktop/Tablet) */}
+        {onOpenMobilePreview && (
+          <button
+            type="button"
+            onClick={onOpenMobilePreview}
+            title="Live Mobile Preview"
+            aria-label="Live Mobile Preview"
+            className="hidden md:flex w-9 h-9 rounded-xl bg-[var(--bg-surface)] hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] btn-tactile cursor-pointer"
+          >
+            <Smartphone className="w-4 h-4" />
+          </button>
+        )}
 
         {/* Exam Calculator & Rough Pad */}
         {onOpenCalc && (

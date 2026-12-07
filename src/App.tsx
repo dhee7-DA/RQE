@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion, MotionConfig } from 'motion/react';
 import { ThemeProvider, useTheme } from './context/ThemeContext';
 import { Header } from './components/Layout/Header';
@@ -21,14 +21,39 @@ import { ToastHost } from './components/Common/ToastHost';
 import { CelebrationPopup } from './components/Common/CelebrationPopup';
 import { BackToTopButton } from './components/Common/BackToTopButton';
 import { ExamScratchpadDrawer } from './components/Common/ExamScratchpadDrawer';
+import { MobilePreviewModal } from './components/Common/MobilePreviewModal';
 import { ShortcutsModal } from './components/Common/ShortcutsModal';
 import { viewTransitionVariants } from './lib/motionTokens';
 import type { ActiveViewTab } from './types/rqe';
 
+const VALID_TABS: ActiveViewTab[] = [
+  'overview',
+  'reasoning',
+  'quant',
+  'english',
+  'passages-sets',
+  'mock-engine',
+  'speed-arcade',
+  'flashcards',
+  'mistake-vault',
+  'cheatsheets',
+];
+
 const WorkspaceShell: React.FC = () => {
   const { activeTab, setActiveTab } = useTheme();
-  const [showLanding, setShowLanding] = useState(true);
+  const [showLanding, setShowLanding] = useState(
+    () => new URLSearchParams(window.location.search).get('preview') !== 'mobile'
+  );
   const [calcOpen, setCalcOpen] = useState(false);
+  const [mobilePreviewOpen, setMobilePreviewOpen] = useState(false);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const tabParam = params.get('tab') as ActiveViewTab | null;
+    if (params.get('preview') === 'mobile' && tabParam && VALID_TABS.includes(tabParam)) {
+      window.setTimeout(() => setActiveTab(tabParam), 0);
+    }
+  }, [setActiveTab]);
 
   const renderView = () => {
     switch (activeTab) {
@@ -79,6 +104,7 @@ const WorkspaceShell: React.FC = () => {
       <Header
         onReturnHome={() => setShowLanding(true)}
         onOpenCalc={() => setCalcOpen(true)}
+        onOpenMobilePreview={() => setMobilePreviewOpen(true)}
       />
       <div className="flex flex-1 min-w-0">
         <Sidebar />
@@ -100,6 +126,7 @@ const WorkspaceShell: React.FC = () => {
       <ProgressVaultModal />
       <SearchModal />
       <ExamScratchpadDrawer open={calcOpen} onClose={() => setCalcOpen(false)} />
+      <MobilePreviewModal open={mobilePreviewOpen} onClose={() => setMobilePreviewOpen(false)} />
       <BackToTopButton />
       <ShortcutsModal />
       <CelebrationPopup />
