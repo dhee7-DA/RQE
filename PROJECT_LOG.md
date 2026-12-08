@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-08 00:49:16 (+05:30) |
+| **Last Log Sync** | 2026-12-08 20:54:08 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `e5b92b9` (2026-12-08T00:01:38+05:30) |
-| **Total Commits** | 28 |
-| **Total Files Indexed** | 130 (129 tracked, 1 new untracked) |
-| **Working Tree** | 2 pending change(s) |
+| **Branch / HEAD** | `main` @ `bee42d9` (2026-12-08T00:49:26+05:30) |
+| **Total Commits** | 29 |
+| **Total Files Indexed** | 130 (130 tracked, 0 new untracked) |
+| **Working Tree** | 1 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-08 20:54:08 (+05:30)] Syllogism Lab Concept Game & Puzzle Set Expansion (DONE)
+- **Details:** Added Syllogism Trap Detector (4th playable concept game with Venn SVG) and expanded Seating, Ratio Match (Squares/Cubes/Surds), and Para Architect puzzle sets in LearningGamesDeck.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (1):** `M src/components/Views/LearningGamesDeck.tsx`
+- **Git HEAD:** `main` @ `bee42d9`
 
 ### [2026-12-08 00:49:16 (+05:30)] Game-Anything-Inspired Interactive Concept Learning Games (DONE)
 - **Details:** Added LearningGamesDeck.tsx (Seat the Table SVG circular puzzle, Ratio Match pair-linking board, Para Architect sentence sequencer) and wired Concept Games mode toggle in SpeedArcadeView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -236,7 +241,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 48.2 KB | 472 | `e5b92b9` (2026-12-08) |
+| `PROJECT_LOG.md` | 49.0 KB | 479 | `bee42d9` (2026-12-08) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -374,13 +379,13 @@
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
-| `src/components/Views/LearningGamesDeck.tsx` | 25.7 KB | 634 | new (uncommitted) |
+| `src/components/Views/LearningGamesDeck.tsx` | 35.9 KB | 881 | `bee42d9` (2026-12-08) |
 | `src/components/Views/MistakeVaultView.tsx` | 15.9 KB | 381 | `7a177ce` (2026-12-07) |
 | `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
 | `src/components/Views/OverviewView.tsx` | 16.3 KB | 388 | `e5b92b9` (2026-12-08) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `8aa4206` (2026-12-06) |
+| `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SubjectWorkbench.tsx` | 60.8 KB | 1280 | `35951ad` (2026-12-07) |
 
@@ -443,10 +448,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**28** commits, newest first).
+> Complete git history (**29** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 29 | 2026-12-08 | `bee42d9` | 3 | feat(games): add Game-Anything-inspired interactive RQE concept games |
 | 28 | 2026-12-08 | `e5b92b9` | 5 | feat(ui): add marked.dev-inspired FloatingCommandDock & specular surface craft |
 | 27 | 2026-12-07 | `7a177ce` | 5 | feat(ui): add Live Mobile Preview modal (375/390/430px) & Mistake Vault .md export |
 | 26 | 2026-12-07 | `83f6bfe` | 2 | feat(flashcards): add custom SRS card creation, deletion, and live search |

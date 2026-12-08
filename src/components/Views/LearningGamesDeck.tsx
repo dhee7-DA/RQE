@@ -10,13 +10,14 @@ import {
   Percent,
   AlignLeft,
   XCircle,
+  GitBranch,
 } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
 
-type GameKind = 'seating' | 'fractions' | 'parajumble';
+type GameKind = 'seating' | 'fractions' | 'parajumble' | 'syllogism';
 
 /* ── Game 1: Circular Seating Puzzle Builder ─────────────────────────── */
 interface SeatingPuzzle {
@@ -56,12 +57,23 @@ const SEATING_PUZZLES: SeatingPuzzle[] = [
     ],
     solution: ['P', 'Q', 'R', 'S'],
     explanation:
-      'Facing center, immediate left of Top (P) is 3 o’clock (CW) = Q. R is opposite P at Bottom (6 o’clock), leaving S at 9 o’clock (opposite Q, wait: if Q is 3 o’clock, opposite Q is 9 o’clock — so S is at 9 o’clock? Wait: clue says "S is not opposite P").',
+      'Facing center, immediate left of Top (P) is 3 o’clock (CW) = Q. R is opposite P at Bottom (6 o’clock), leaving S at 9 o’clock.',
+  },
+  {
+    id: 'seat-4c',
+    title: '4-Director Strategy Table (Facing Center)',
+    people: ['M', 'N', 'O', 'K'],
+    clues: [
+      'M sits at the Bottom (6 o’clock) seat.',
+      'K sits directly opposite M.',
+      'N sits to the immediate right of K (CCW from Top = Left / 9 o’clock).',
+      'O sits to the immediate left of K.',
+    ],
+    solution: ['K', 'O', 'M', 'N'],
+    explanation:
+      'K is opposite M (so K is at Top / 12 o’clock). Facing center, immediate right of K is 9 o’clock (Left) = N, and immediate left of K is 3 o’clock (Right) = O.',
   },
 ];
-
-// Fix clue wording on seat-4b so it is 100% logically sound:
-SEATING_PUZZLES[1].clues[2] = 'S sits to the immediate right of P.';
 
 const SEAT_COORDS = [
   { x: 110, y: 28, label: 'Top' },
@@ -105,6 +117,19 @@ const RATIO_ROUNDS: RatioRound[] = [
     ],
     shuffledRight: ['87.5%', '6.25%', '28.56%', '44.44%', '9.09%', '83.33%'],
   },
+  {
+    id: 'ratio-3',
+    title: 'Squares, Cubes & Surds Speed Set (Set C)',
+    pairs: [
+      { left: '16²', right: '256' },
+      { left: '17²', right: '289' },
+      { left: '7³', right: '343' },
+      { left: '12³', right: '1728' },
+      { left: '√2', right: '1.414' },
+      { left: '√3', right: '1.732' },
+    ],
+    shuffledRight: ['343', '1.732', '256', '1728', '289', '1.414'],
+  },
 ];
 
 /* ── Game 3: Para-Jumble Sequence Architect ──────────────────────────── */
@@ -143,6 +168,81 @@ const PARA_PUZZLES: ParaPuzzle[] = [
     logicNote:
       'C introduces the subject (ride-hailing platforms); B explains how the models work; A pivots with "However"; D concludes with "therefore".',
   },
+  {
+    id: 'pj-3',
+    title: 'Grid Battery Storage',
+    sentences: [
+      { key: 'A', text: 'Consequently, excess midday solar power is often curtailed or wasted.' },
+      { key: 'B', text: 'Grid-scale lithium batteries solve this mismatch by storing daytime surpluses.' },
+      { key: 'C', text: 'Solar output peaks at noon, whereas household demand spikes in the evening.' },
+      { key: 'D', text: 'This stored energy is then dispatched cleanly during evening peak hours.' },
+    ],
+    correctOrder: ['C', 'A', 'B', 'D'],
+    logicNote:
+      'C sets up the timing mismatch; A states the consequence ("curtailed"); B introduces batteries to solve "this mismatch"; D closes with "This stored energy".',
+  },
+];
+
+/* ── Game 4: Syllogism Trap Detector ─────────────────────────────────── */
+interface SylPuzzle {
+  id: string;
+  tag: string;
+  statements: string[];
+  conclusions: [string, string];
+  verdict: 'only1' | 'only2' | 'either' | 'neither' | 'both';
+  explanation: string;
+  vennLabels: [string, string, string];
+}
+
+const SYL_VERDICTS: { id: SylPuzzle['verdict']; label: string }[] = [
+  { id: 'only1', label: 'Only I Follows' },
+  { id: 'only2', label: 'Only II Follows' },
+  { id: 'either', label: 'Either I or II' },
+  { id: 'neither', label: 'Neither I nor II' },
+  { id: 'both', label: 'Both I & II' },
+];
+
+const SYL_PUZZLES: SylPuzzle[] = [
+  {
+    id: 'syl-g1',
+    tag: 'Only a Few Trap',
+    statements: ['Only a few Pens are Books.', 'All Books are Papers.'],
+    conclusions: ['I. Some Pens are Papers.', 'II. All Pens being Books is a possibility.'],
+    verdict: 'only1',
+    explanation:
+      '"Only a few Pens are Books" means Some Pens are Books AND Some Pens are NOT Books. Thus All Pens can never be Books (II fails), while I definitely follows via Books → Papers.',
+    vennLabels: ['Pens', 'Books', 'Papers'],
+  },
+  {
+    id: 'syl-g2',
+    tag: 'Classic Either-Or Pair',
+    statements: ['Some Cats are Dogs.', 'No Dog is a Tiger.'],
+    conclusions: ['I. Some Cats are Tigers.', 'II. No Cat is a Tiger.'],
+    verdict: 'either',
+    explanation:
+      'Cats and Tigers have no direct link, so both I and II are individually uncertain. Because they form a complementary "Some + No" pair with identical terms, Either I or II follows.',
+    vennLabels: ['Cats', 'Dogs', 'Tigers'],
+  },
+  {
+    id: 'syl-g3',
+    tag: 'Exclusive "Only" Lock',
+    statements: ['Only Gold is Silver.', 'Some Gold is Bronze.'],
+    conclusions: ['I. Some Silver is Bronze.', 'II. No Silver is Bronze.'],
+    verdict: 'only2',
+    explanation:
+      '"Only Gold is Silver" = All Silver is Gold, and Silver is locked exclusively inside Gold (cannot overlap with Bronze). Hence No Silver is Bronze (II) definitely follows.',
+    vennLabels: ['Gold', 'Silver', 'Bronze'],
+  },
+  {
+    id: 'syl-g4',
+    tag: 'All + No Trap',
+    statements: ['Some Rivers are Lakes.', 'Some Lakes are Oceans.'],
+    conclusions: ['I. All Rivers are Oceans.', 'II. No River is an Ocean.'],
+    verdict: 'neither',
+    explanation:
+      '"All + No" is NEVER a valid Either-Or pair! Both can simultaneously be false (e.g., when Some Rivers are Oceans). Thus Neither I nor II follows.',
+    vennLabels: ['Rivers', 'Lakes', 'Oceans'],
+  },
 ];
 
 export const LearningGamesDeck: React.FC = () => {
@@ -165,9 +265,14 @@ export const LearningGamesDeck: React.FC = () => {
   const [pjOrder, setPjOrder] = useState<string[]>(() => PARA_PUZZLES[0].sentences.map((s) => s.key));
   const [pjResult, setPjResult] = useState<'idle' | 'win' | 'fail'>('idle');
 
+  // Syllogism Trap state
+  const [sylIdx, setSylIdx] = useState(0);
+  const [sylPick, setSylPick] = useState<SylPuzzle['verdict'] | null>(null);
+
   const seatingPuzzle = SEATING_PUZZLES[seatIdx % SEATING_PUZZLES.length];
   const ratioRound = RATIO_ROUNDS[roundIdx % RATIO_ROUNDS.length];
   const pjPuzzle = PARA_PUZZLES[pjIdx % PARA_PUZZLES.length];
+  const sylPuzzle = SYL_PUZZLES[sylIdx % SYL_PUZZLES.length];
 
   const handleSeatClick = (slotIndex: number) => {
     setSeatResult('idle');
@@ -294,6 +399,7 @@ export const LearningGamesDeck: React.FC = () => {
           onChange={setGame}
           options={[
             { id: 'seating', label: 'Seat the Table (R)' },
+            { id: 'syllogism', label: 'Syllogism Lab (R)' },
             { id: 'fractions', label: 'Ratio Match (Q)' },
             { id: 'parajumble', label: 'Para Architect (E)' },
           ]}
@@ -626,6 +732,147 @@ export const LearningGamesDeck: React.FC = () => {
               </span>
             </div>
           )}
+        </div>
+      )}
+
+      {/* GAME 4: SYLLOGISM TRAP DETECTOR */}
+      {game === 'syllogism' && (
+        <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div className="lg:col-span-7 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
+                <GitBranch className="w-4 h-4" />
+                <span>{sylPuzzle.tag}</span>
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setSylIdx((prev) => (prev + 1) % SYL_PUZZLES.length);
+                  setSylPick(null);
+                }}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[11px] font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <RefreshCw className="w-3 h-3" /> Next Trap
+              </button>
+            </div>
+
+            <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-3">
+              <div>
+                <div className="text-[10px] font-mono uppercase text-[var(--text-muted)] mb-1">
+                  Statements
+                </div>
+                {sylPuzzle.statements.map((st, i) => (
+                  <div key={i} className="text-xs sm:text-sm font-mono font-bold text-[var(--text-primary)]">
+                    {st}
+                  </div>
+                ))}
+              </div>
+              <div className="border-t border-[var(--border-subtle)] pt-2.5">
+                <div className="text-[10px] font-mono uppercase text-[var(--text-muted)] mb-1">
+                  Conclusions
+                </div>
+                {sylPuzzle.conclusions.map((c, i) => (
+                  <div key={i} className="text-xs font-mono text-[var(--text-secondary)]">
+                    {c}
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-2">
+              {SYL_VERDICTS.map((v) => {
+                const picked = sylPick === v.id;
+                const isAnswer = v.id === sylPuzzle.verdict;
+                let cls =
+                  'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+                if (sylPick) {
+                  if (isAnswer) {
+                    cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                  } else if (picked) {
+                    cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                  }
+                }
+                return (
+                  <button
+                    key={v.id}
+                    type="button"
+                    onClick={() => {
+                      if (sylPick) return;
+                      setSylPick(v.id);
+                      if (v.id === sylPuzzle.verdict) {
+                        recordStudySession(1, 1, 1, 20);
+                        triggerCelebration('🎯', 'Trap Cleared!', '+20 XP earned');
+                      } else {
+                        recordStudySession(1, 1, 0, 4);
+                      }
+                    }}
+                    className={`px-3 py-2 rounded-xl border text-xs font-mono cursor-pointer transition-colors ${cls}`}
+                  >
+                    {v.label}
+                  </button>
+                );
+              })}
+            </div>
+
+            {sylPick && (
+              <div
+                className={`p-3 rounded-xl border text-xs leading-relaxed flex items-start gap-2 ${
+                  sylPick === sylPuzzle.verdict
+                    ? 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)]'
+                    : 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]'
+                }`}
+              >
+                {sylPick === sylPuzzle.verdict ? (
+                  <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" />
+                ) : (
+                  <XCircle className="w-4 h-4 shrink-0 mt-0.5" />
+                )}
+                <span>{sylPuzzle.explanation}</span>
+              </div>
+            )}
+          </div>
+
+          {/* Schematic 3-Set Venn SVG */}
+          <div className="lg:col-span-5 flex justify-center">
+            <svg viewBox="0 0 260 180" className="w-64 h-44 select-none">
+              <circle
+                cx="90"
+                cy="92"
+                r="52"
+                fill="var(--accent)"
+                fillOpacity="0.1"
+                stroke="var(--accent)"
+                strokeWidth="1.5"
+              />
+              <circle
+                cx="145"
+                cy="92"
+                r="42"
+                fill="var(--emerald)"
+                fillOpacity="0.1"
+                stroke="var(--emerald)"
+                strokeWidth="1.5"
+              />
+              <circle
+                cx="198"
+                cy="92"
+                r="42"
+                fill="var(--gold)"
+                fillOpacity="0.1"
+                stroke="var(--gold)"
+                strokeWidth="1.5"
+              />
+              <text x="64" y="96" textAnchor="middle" fill="var(--text-primary)" fontSize="11" fontFamily="monospace" fontWeight="bold">
+                {sylPuzzle.vennLabels[0]}
+              </text>
+              <text x="145" y="96" textAnchor="middle" fill="var(--text-primary)" fontSize="11" fontFamily="monospace" fontWeight="bold">
+                {sylPuzzle.vennLabels[1]}
+              </text>
+              <text x="212" y="96" textAnchor="middle" fill="var(--text-primary)" fontSize="11" fontFamily="monospace" fontWeight="bold">
+                {sylPuzzle.vennLabels[2]}
+              </text>
+            </svg>
+          </div>
         </div>
       )}
     </div>
