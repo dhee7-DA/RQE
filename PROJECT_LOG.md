@@ -8,10 +8,10 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-08 20:54:08 (+05:30) |
+| **Last Log Sync** | 2026-12-08 21:05:28 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `bee42d9` (2026-12-08T00:49:26+05:30) |
-| **Total Commits** | 29 |
+| **Branch / HEAD** | `main` @ `ffffdc7` (2026-12-08T20:54:13+05:30) |
+| **Total Commits** | 30 |
 | **Total Files Indexed** | 130 (130 tracked, 0 new untracked) |
 | **Working Tree** | 1 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-08 21:05:28 (+05:30)] ExamScratchpadDrawer Quick Solvers & Calculation History (DONE)
+- **Details:** Added Calc & Pad / Quick Solvers tab switcher (Successive % Change, Avg Speed 2uv/(u+v) & m/s, Clock Angle |30H-5.5M|) and clickable calculation history in ExamScratchpadDrawer.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (1):** `M src/components/Common/ExamScratchpadDrawer.tsx`
+- **Git HEAD:** `main` @ `ffffdc7`
 
 ### [2026-12-08 20:54:08 (+05:30)] Syllogism Lab Concept Game & Puzzle Set Expansion (DONE)
 - **Details:** Added Syllogism Trap Detector (4th playable concept game with Venn SVG) and expanded Seating, Ratio Match (Squares/Cubes/Surds), and Para Architect puzzle sets in LearningGamesDeck.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -241,7 +246,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 49.0 KB | 479 | `bee42d9` (2026-12-08) |
+| `PROJECT_LOG.md` | 49.6 KB | 485 | `ffffdc7` (2026-12-08) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -341,7 +346,7 @@
 | `src/components/Common/DailyChallengeModal.tsx` | 9.9 KB | 242 | `7b91c52` (2026-12-07) |
 | `src/components/Common/DailyFormulaCard.tsx` | 4.0 KB | 97 | `9fbe00b` (2026-12-07) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
-| `src/components/Common/ExamScratchpadDrawer.tsx` | 8.6 KB | 236 | `1e2c247` (2026-12-06) |
+| `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `1e2c247` (2026-12-06) |
 | `src/components/Common/MobilePreviewModal.tsx` | 5.6 KB | 137 | `7a177ce` (2026-12-07) |
 | `src/components/Common/PillarMasteryCard.tsx` | 5.3 KB | 122 | `9fbe00b` (2026-12-07) |
 | `src/components/Common/ProgressVaultModal.tsx` | 9.5 KB | 224 | `4e1804e` (2026-12-07) |
@@ -379,7 +384,7 @@
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
-| `src/components/Views/LearningGamesDeck.tsx` | 35.9 KB | 881 | `bee42d9` (2026-12-08) |
+| `src/components/Views/LearningGamesDeck.tsx` | 35.9 KB | 881 | `ffffdc7` (2026-12-08) |
 | `src/components/Views/MistakeVaultView.tsx` | 15.9 KB | 381 | `7a177ce` (2026-12-07) |
 | `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
 | `src/components/Views/OverviewView.tsx` | 16.3 KB | 388 | `e5b92b9` (2026-12-08) |
@@ -448,10 +453,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**29** commits, newest first).
+> Complete git history (**30** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 30 | 2026-12-08 | `ffffdc7` | 2 | feat(games): add Syllogism Lab concept game & expand RQE puzzle sets |
 | 29 | 2026-12-08 | `bee42d9` | 3 | feat(games): add Game-Anything-inspired interactive RQE concept games |
 | 28 | 2026-12-08 | `e5b92b9` | 5 | feat(ui): add marked.dev-inspired FloatingCommandDock & specular surface craft |
 | 27 | 2026-12-07 | `7a177ce` | 5 | feat(ui): add Live Mobile Preview modal (375/390/430px) & Mistake Vault .md export |

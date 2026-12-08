@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { Calculator, X, Delete, Trash2, Copy } from 'lucide-react';
+import { Calculator, X, Delete, Trash2, Copy, Sparkles } from 'lucide-react';
 import { modalBackdropVariants, modalPanelVariants } from '../../lib/motionTokens';
 import { showToast } from '../../services/toastService';
 
@@ -12,8 +12,19 @@ interface ExamScratchpadDrawerProps {
 const SCRATCHPAD_KEY = 'rqe_scratchpad_note_v1';
 
 export const ExamScratchpadDrawer: React.FC<ExamScratchpadDrawerProps> = ({ open, onClose }) => {
+  const [drawerTab, setDrawerTab] = useState<'calc' | 'solvers'>('calc');
   const [expr, setExpr] = useState('');
   const [result, setResult] = useState('0');
+  const [history, setHistory] = useState<{ expr: string; res: string }[]>([]);
+
+  // Quick Solvers state
+  const [pctA, setPctA] = useState('10');
+  const [pctB, setPctB] = useState('-10');
+  const [spdU, setSpdU] = useState('40');
+  const [spdV, setSpdV] = useState('60');
+  const [clkH, setClkH] = useState('3');
+  const [clkM, setClkM] = useState('20');
+
   const [note, setNote] = useState<string>(() => {
     try {
       return localStorage.getItem(SCRATCHPAD_KEY) || '';
@@ -60,7 +71,10 @@ export const ExamScratchpadDrawer: React.FC<ExamScratchpadDrawerProps> = ({ open
     if (tok === '=') {
       const res = evalSafe(expr);
       setResult(res);
-      if (res !== 'Err') setExpr(res);
+      if (res !== 'Err' && expr.trim()) {
+        setHistory((prev) => [{ expr, res }, ...prev.slice(0, 3)]);
+        setExpr(res);
+      }
       return;
     }
     if (tok === '√') {
@@ -132,6 +146,150 @@ export const ExamScratchpadDrawer: React.FC<ExamScratchpadDrawerProps> = ({ open
               </button>
             </div>
 
+            {/* Mode Switcher */}
+            <div className="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+              <button
+                type="button"
+                onClick={() => setDrawerTab('calc')}
+                className={`py-1.5 rounded-lg text-xs font-mono font-bold cursor-pointer transition-colors ${
+                  drawerTab === 'calc'
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                    : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                }`}
+              >
+                Calc &amp; Pad
+              </button>
+              <button
+                type="button"
+                onClick={() => setDrawerTab('solvers')}
+                className={`py-1.5 rounded-lg text-xs font-mono font-bold inline-flex items-center justify-center gap-1 cursor-pointer transition-colors ${
+                  drawerTab === 'solvers'
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                    : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                }`}
+              >
+                <Sparkles className="w-3 h-3" />
+                <span>Quick Solvers</span>
+              </button>
+            </div>
+
+            {drawerTab === 'solvers' ? (
+              <div className="space-y-3 max-h-[68vh] overflow-y-auto pr-0.5">
+                {/* Solver 1: Successive % */}
+                <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                  <div className="text-[11px] font-mono font-bold text-[var(--accent)]">
+                    Successive % Change (a + b + ab/100)
+                  </div>
+                  <div className="grid grid-cols-2 gap-2">
+                    <input
+                      type="number"
+                      value={pctA}
+                      onChange={(e) => setPctA(e.target.value)}
+                      placeholder="A %"
+                      className="px-2.5 py-1.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)]"
+                    />
+                    <input
+                      type="number"
+                      value={pctB}
+                      onChange={(e) => setPctB(e.target.value)}
+                      placeholder="B %"
+                      className="px-2.5 py-1.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)]"
+                    />
+                  </div>
+                  <div className="text-xs font-mono text-[var(--text-secondary)]">
+                    Net Effect:{' '}
+                    <strong className="text-[var(--text-primary)]">
+                      {(() => {
+                        const a = Number(pctA) || 0;
+                        const b = Number(pctB) || 0;
+                        const net = Number((a + b + (a * b) / 100).toFixed(4));
+                        return `${net > 0 ? '+' : ''}${net}%`;
+                      })()}
+                    </strong>
+                  </div>
+                </div>
+
+                {/* Solver 2: Speed Converter & Harmonic Avg */}
+                <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                  <div className="text-[11px] font-mono font-bold text-[var(--accent)]">
+                    Avg Speed 2uv/(u+v) &amp; m/s
+                  </div>
+                  <div className="grid grid-cols-2 gap-2">
+                    <input
+                      type="number"
+                      value={spdU}
+                      onChange={(e) => setSpdU(e.target.value)}
+                      placeholder="u (km/h)"
+                      className="px-2.5 py-1.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)]"
+                    />
+                    <input
+                      type="number"
+                      value={spdV}
+                      onChange={(e) => setSpdV(e.target.value)}
+                      placeholder="v (km/h)"
+                      className="px-2.5 py-1.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)]"
+                    />
+                  </div>
+                  <div className="text-xs font-mono text-[var(--text-secondary)] space-y-0.5">
+                    <div>
+                      Avg Speed:{' '}
+                      <strong className="text-[var(--text-primary)]">
+                        {(() => {
+                          const u = Number(spdU) || 0;
+                          const v = Number(spdV) || 0;
+                          if (u + v === 0) return '0 km/h';
+                          return `${((2 * u * v) / (u + v)).toFixed(2)} km/h`;
+                        })()}
+                      </strong>
+                    </div>
+                    <div>
+                      u in m/s:{' '}
+                      <strong className="text-[var(--text-primary)]">
+                        {(((Number(spdU) || 0) * 5) / 18).toFixed(2)} m/s
+                      </strong>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Solver 3: Clock Angle */}
+                <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                  <div className="text-[11px] font-mono font-bold text-[var(--accent)]">
+                    Clock Angle |30H − 5.5M|
+                  </div>
+                  <div className="grid grid-cols-2 gap-2">
+                    <input
+                      type="number"
+                      value={clkH}
+                      onChange={(e) => setClkH(e.target.value)}
+                      placeholder="Hour (H)"
+                      className="px-2.5 py-1.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)]"
+                    />
+                    <input
+                      type="number"
+                      value={clkM}
+                      onChange={(e) => setClkM(e.target.value)}
+                      placeholder="Min (M)"
+                      className="px-2.5 py-1.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)]"
+                    />
+                  </div>
+                  <div className="text-xs font-mono text-[var(--text-secondary)]">
+                    {(() => {
+                      const h = (Number(clkH) || 0) % 12;
+                      const m = Number(clkM) || 0;
+                      const raw = Math.abs(30 * h - 5.5 * m);
+                      const minor = Math.min(raw, 360 - raw);
+                      return (
+                        <span>
+                          Minor: <strong className="text-[var(--text-primary)]">{minor.toFixed(1)}°</strong> ·
+                          Reflex: <strong className="text-[var(--text-primary)]">{(360 - minor).toFixed(1)}°</strong>
+                        </span>
+                      );
+                    })()}
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <>
             {/* Display */}
             <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1">
               <div className="text-[11px] font-mono text-[var(--text-muted)] truncate min-h-[16px]">
@@ -205,6 +363,26 @@ export const ExamScratchpadDrawer: React.FC<ExamScratchpadDrawerProps> = ({ open
               })}
             </div>
 
+            {/* Calculation History */}
+            {history.length > 0 && (
+              <div className="flex flex-wrap gap-1.5">
+                {history.map((h, i) => (
+                  <button
+                    key={i}
+                    type="button"
+                    onClick={() => {
+                      setExpr(h.res);
+                      setResult(h.res);
+                    }}
+                    className="px-2 py-0.5 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[10px] font-mono text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer truncate max-w-[140px]"
+                    title={`${h.expr} = ${h.res}`}
+                  >
+                    {h.expr} = <strong className="text-[var(--accent)]">{h.res}</strong>
+                  </button>
+                ))}
+              </div>
+            )}
+
             {/* Persistent Rough Work Note */}
             <div className="space-y-1.5 pt-1">
               <div className="flex items-center justify-between text-[10px] font-mono uppercase text-[var(--text-muted)]">
@@ -227,6 +405,8 @@ export const ExamScratchpadDrawer: React.FC<ExamScratchpadDrawerProps> = ({ open
                 className="w-full p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] focus:border-[var(--accent)] text-xs font-mono text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none resize-none"
               />
             </div>
+              </>
+            )}
           </motion.aside>
         </div>
       )}
