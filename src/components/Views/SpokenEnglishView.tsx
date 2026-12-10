@@ -23,10 +23,14 @@ import {
   SPOKEN_EXPRESSIONS,
 } from '../../data/spokenEnglishData';
 import {
-  generateExpandedCaseStudies,
-  generateExpandedFillBlanks,
-  generateExpandedSpokenMcqs,
-  generateExpandedUpgrades,
+  getCaseStudyAt,
+  getFillBlankAt,
+  getSpokenMcqAt,
+  getUpgradePage,
+  TOTAL_CASE_STUDIES,
+  TOTAL_FILL_BLANKS,
+  TOTAL_SPOKEN_MCQS,
+  TOTAL_UPGRADES,
 } from '../../services/spokenPracticeGenerator';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
@@ -34,10 +38,6 @@ import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
 
 const SPOKEN_MASTERED_KEY = 'rqe_spoken_mastered_v1';
-const ALL_FILL_BLANKS = generateExpandedFillBlanks(1400);
-const ALL_CASE_STUDIES = generateExpandedCaseStudies(320);
-const ALL_SPOKEN_MCQS = generateExpandedSpokenMcqs(960);
-const ALL_UPGRADES = generateExpandedUpgrades(480);
 
 type SpokenTab =
   | 'vocab'
@@ -172,17 +172,14 @@ export const SpokenEnglishView: React.FC = () => {
   const [revealedUpgrades, setRevealedUpgrades] = useState<Record<string, boolean>>({});
   const [upgradePage, setUpgradePage] = useState(0);
   const UPGRADES_PER_PAGE = 12;
-  const totalUpgradePages = Math.ceil(ALL_UPGRADES.length / UPGRADES_PER_PAGE);
-  const pagedUpgrades = ALL_UPGRADES.slice(
-    upgradePage * UPGRADES_PER_PAGE,
-    (upgradePage + 1) * UPGRADES_PER_PAGE
-  );
+  const totalUpgradePages = Math.ceil(TOTAL_UPGRADES / UPGRADES_PER_PAGE);
+  const pagedUpgrades = getUpgradePage(upgradePage, UPGRADES_PER_PAGE);
 
   const totalMasterable = DAILY_VOCAB_ITEMS.length + SPOKEN_EXPRESSIONS.length;
   const activePrompt = SPEAKING_PROMPTS[promptIdx % SPEAKING_PROMPTS.length];
-  const activeFb = ALL_FILL_BLANKS[fbIdx % ALL_FILL_BLANKS.length];
-  const activeCs = ALL_CASE_STUDIES[csIdx % ALL_CASE_STUDIES.length];
-  const activeMcq = ALL_SPOKEN_MCQS[mcqIdx % ALL_SPOKEN_MCQS.length];
+  const activeFb = getFillBlankAt(fbIdx);
+  const activeCs = getCaseStudyAt(csIdx);
+  const activeMcq = getSpokenMcqAt(mcqIdx);
 
   const showSearch = tab === 'vocab' || tab === 'conversations' || tab === 'expressions';
 
@@ -231,10 +228,10 @@ export const SpokenEnglishView: React.FC = () => {
             onChange={setTab}
             options={[
               { id: 'conversations', label: 'Conversations', count: CONVERSATION_SCENARIOS.length },
-              { id: 'fill-blanks', label: 'Fill Blanks', count: ALL_FILL_BLANKS.length },
-              { id: 'case-studies', label: 'Case Studies', count: ALL_CASE_STUDIES.length },
-              { id: 'mcqs', label: 'Spoken MCQs', count: ALL_SPOKEN_MCQS.length },
-              { id: 'upgrades', label: 'Say Instead', count: ALL_UPGRADES.length },
+              { id: 'fill-blanks', label: 'Fill Blanks', count: TOTAL_FILL_BLANKS },
+              { id: 'case-studies', label: 'Case Studies', count: TOTAL_CASE_STUDIES },
+              { id: 'mcqs', label: 'Spoken MCQs', count: TOTAL_SPOKEN_MCQS },
+              { id: 'upgrades', label: 'Say Instead', count: TOTAL_UPGRADES },
               { id: 'vocab', label: 'Daily Vocab', count: DAILY_VOCAB_ITEMS.length },
               { id: 'expressions', label: 'Idioms', count: SPOKEN_EXPRESSIONS.length },
               { id: 'shadow', label: 'Speaking Lab' },
@@ -371,8 +368,8 @@ export const SpokenEnglishView: React.FC = () => {
             <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
               <Puzzle className="w-4 h-4" />
               <span>
-                Conversational Fill-in-the-Blanks · {(fbIdx % ALL_FILL_BLANKS.length) + 1}/
-                {ALL_FILL_BLANKS.length}
+                Conversational Fill-in-the-Blanks · {(fbIdx % TOTAL_FILL_BLANKS) + 1}/
+                {TOTAL_FILL_BLANKS.toLocaleString()}
               </span>
             </span>
             <div className="flex items-center gap-2 text-xs font-mono">
@@ -383,7 +380,7 @@ export const SpokenEnglishView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setFbIdx(Math.floor(Math.random() * ALL_FILL_BLANKS.length));
+                  setFbIdx(Math.floor(Math.random() * TOTAL_FILL_BLANKS));
                   setFbPick(null);
                 }}
                 className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
@@ -492,7 +489,7 @@ export const SpokenEnglishView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setFbIdx((i) => (i + 1) % ALL_FILL_BLANKS.length);
+                  setFbIdx((i) => (i + 1) % TOTAL_FILL_BLANKS);
                   setFbPick(null);
                 }}
                 className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
@@ -511,13 +508,13 @@ export const SpokenEnglishView: React.FC = () => {
             <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
               <Briefcase className="w-4 h-4" />
               <span>
-                Communication Case Study · {(csIdx % ALL_CASE_STUDIES.length) + 1}/{ALL_CASE_STUDIES.length}
+                Communication Case Study · {(csIdx % TOTAL_CASE_STUDIES) + 1}/{TOTAL_CASE_STUDIES.toLocaleString()}
               </span>
             </span>
             <button
               type="button"
               onClick={() => {
-                setCsIdx((i) => (i + 1) % ALL_CASE_STUDIES.length);
+                setCsIdx((i) => (i + 1) % TOTAL_CASE_STUDIES);
                 setCsPick(null);
               }}
               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
@@ -591,7 +588,7 @@ export const SpokenEnglishView: React.FC = () => {
             <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
               <HelpCircle className="w-4 h-4" />
               <span>
-                Spoken MCQ {(mcqIdx % ALL_SPOKEN_MCQS.length) + 1}/{ALL_SPOKEN_MCQS.length} · {activeMcq.tag}
+                Spoken MCQ {(mcqIdx % TOTAL_SPOKEN_MCQS) + 1}/{TOTAL_SPOKEN_MCQS.toLocaleString()} · {activeMcq.tag}
               </span>
             </span>
             <div className="flex items-center gap-2 text-xs font-mono">
@@ -602,7 +599,7 @@ export const SpokenEnglishView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setMcqIdx(Math.floor(Math.random() * ALL_SPOKEN_MCQS.length));
+                  setMcqIdx(Math.floor(Math.random() * TOTAL_SPOKEN_MCQS));
                   setMcqPick(null);
                 }}
                 className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
@@ -688,7 +685,7 @@ export const SpokenEnglishView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setMcqIdx((i) => (i + 1) % ALL_SPOKEN_MCQS.length);
+                  setMcqIdx((i) => (i + 1) % TOTAL_SPOKEN_MCQS);
                   setMcqPick(null);
                 }}
                 className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
@@ -912,7 +909,7 @@ export const SpokenEnglishView: React.FC = () => {
         <div className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-[var(--text-secondary)]">
             <span>
-              Page {upgradePage + 1} of {totalUpgradePages} ({ALL_UPGRADES.length} total upgrades)
+              Page {upgradePage + 1} of {totalUpgradePages} ({TOTAL_UPGRADES.toLocaleString()} total upgrades)
             </span>
             <div className="flex items-center gap-2">
               <button

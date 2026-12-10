@@ -8,11 +8,11 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 13:51:56 (+05:30) |
+| **Last Log Sync** | 2026-12-10 14:10:25 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `113d4d3` (2026-12-10T13:46:21+05:30) |
-| **Total Commits** | 37 |
-| **Total Files Indexed** | 134 (133 tracked, 1 new untracked) |
+| **Branch / HEAD** | `main` @ `90ce9a8` (2026-12-10T13:52:06+05:30) |
+| **Total Commits** | 38 |
+| **Total Files Indexed** | 134 (134 tracked, 0 new untracked) |
 | **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 14:10:25 (+05:30)] 10x Spoken English Practice Volume (31,600 Items via O(1) Generator) (DONE)
+- **Details:** Upgraded spokenPracticeGenerator.ts to O(1) lazy getters (14,000 Fill-Blanks, 9,600 Spoken MCQs, 3,200 Case Studies, 4,800 Say Instead upgrades) with zero startup allocation and wired into SpokenEnglishView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (2):** `M src/components/Views/SpokenEnglishView.tsx`, `M src/services/spokenPracticeGenerator.ts`
+- **Git HEAD:** `main` @ `90ce9a8`
 
 ### [2026-12-10 13:51:56 (+05:30)] 40x Spoken English Practice Volume (3,160+ Items) (DONE)
 - **Details:** Added deterministic spokenPracticeGenerator.ts generating 1,400 Fill-in-the-Blanks, 960 Spoken MCQs, 320 Case Studies & 480 Say Instead rephrases; wired Random jump & 12-per-page pagination in SpokenEnglishView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -281,7 +286,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 54.5 KB | 530 | `113d4d3` (2026-12-10) |
+| `PROJECT_LOG.md` | 55.3 KB | 537 | `90ce9a8` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -427,7 +432,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 43.0 KB | 987 | `113d4d3` (2026-12-10) |
+| `src/components/Views/SpokenEnglishView.tsx` | 42.7 KB | 984 | `90ce9a8` (2026-12-10) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
@@ -473,7 +478,7 @@
 | `src/services/mockEngine.ts` | 7.6 KB | 215 | `7b91c52` (2026-12-07) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
 | `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | `a31d45b` (2026-12-06) |
-| `src/services/spokenPracticeGenerator.ts` | 11.8 KB | 330 | new (uncommitted) |
+| `src/services/spokenPracticeGenerator.ts` | 13.2 KB | 329 | `90ce9a8` (2026-12-10) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
 | `src/services/toastService.ts` | 823 B | 27 | `3d2c1a7` (2026-12-06) |
 
@@ -492,10 +497,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**37** commits, newest first).
+> Complete git history (**38** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 38 | 2026-12-10 | `90ce9a8` | 3 | feat(spoken-english): scale practice bank 40x to 3,160+ items via deterministic generator |
 | 37 | 2026-12-10 | `113d4d3` | 3 | feat(spoken-english): add 35 Fill-Ups, 24 MCQs, 8 Case Studies & Say Instead tab |
 | 36 | 2026-12-10 | `978c330` | 3 | feat(spoken-english): add 12 conversations, Fill-in-Blanks, Case Studies & Spoken MCQs |
 | 35 | 2026-12-10 | `643c83c` | 9 | feat(spoken-english): add Daily Vocabulary & Conversational Fluency Lab section |

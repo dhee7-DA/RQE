@@ -14,30 +14,39 @@ import {
   type SentenceUpgradeItem,
 } from '../data/spokenPracticeBank';
 
-const NAMES = ['Alex', 'Priya', 'Rohan', 'Maya', 'Jordan', 'Kabir', 'Neha', 'Sam', 'Ananya', 'Vikram'];
-const TOPICS = [
-  'the quarterly deck',
-  'the mock analysis',
-  'the budget sheet',
-  'the client pitch',
-  'the study plan',
-  'the project roadmap',
-  'the sprint notes',
-  'the reading list',
-  'the design draft',
-  'the summary memo',
+export const TOTAL_FILL_BLANKS = 14000;
+export const TOTAL_SPOKEN_MCQS = 9600;
+export const TOTAL_CASE_STUDIES = 3200;
+export const TOTAL_UPGRADES = 4800;
+
+const BASE_FILL_BLANKS = [...FILL_BLANK_DRILLS, ...EXTRA_FILL_BLANKS];
+const BASE_SPOKEN_MCQS = [...SPOKEN_MCQS, ...EXTRA_SPOKEN_MCQS];
+const BASE_CASE_STUDIES = [...CASE_STUDIES, ...EXTRA_CASE_STUDIES];
+const BASE_UPGRADES = [...SENTENCE_UPGRADES];
+
+const NAMES = [
+  'Alex', 'Priya', 'Rohan', 'Maya', 'Jordan', 'Kabir', 'Neha', 'Sam', 'Ananya', 'Vikram',
+  'Isha', 'Dev', 'Tara', 'Arjun', 'Meera', 'Noah', 'Zara', 'Siddharth', 'Elena', 'Kiran',
 ];
+
+const TOPICS = [
+  'the quarterly deck', 'the mock analysis', 'the budget sheet', 'the client pitch',
+  'the study plan', 'the project roadmap', 'the sprint notes', 'the reading list',
+  'the design draft', 'the summary memo', 'the onboarding guide', 'the sales forecast',
+  'the case brief', 'the interview prep sheet', 'the product spec', 'the research summary',
+  'the workshop agenda', 'the KPI tracker', 'the revision schedule', 'the audit checklist',
+];
+
 const TIMES = [
-  'this afternoon',
-  'tomorrow morning',
-  'at 4 PM',
-  'after lunch',
-  'before noon',
-  'on Friday',
-  'later today',
-  'first thing Monday',
-  'in ten minutes',
-  'next week',
+  'this afternoon', 'tomorrow morning', 'at 4 PM', 'after lunch', 'before noon',
+  'on Friday', 'later today', 'first thing Monday', 'in ten minutes', 'next week',
+  'around 6 PM', 'before the weekend', 'early tomorrow', 'after the standup',
+  'by end of day', 'on Wednesday',
+];
+
+const SETTINGS = [
+  'standup', '1-on-1 call', 'group discussion', 'coffee chat', 'study sync',
+  'workshop', 'review session', 'client briefing', 'prep call', 'panel Q&A',
 ];
 
 function seededShuffle<T>(arr: readonly T[], seed: number): T[] {
@@ -55,7 +64,7 @@ function seededShuffle<T>(arr: readonly T[], seed: number): T[] {
 
 interface FillSeedTemplate {
   context: string;
-  makeA: (name: string, topic: string, time: string) => string;
+  makeA: (name: string, topic: string, time: string, setting: string) => string;
   makeB: (topic: string, time: string) => string;
   answer: string;
   distractors: [string, string, string];
@@ -65,7 +74,7 @@ interface FillSeedTemplate {
 const FILL_TEMPLATES: FillSeedTemplate[] = [
   {
     context: 'Scheduling a quick sync',
-    makeA: (n, t, tm) => `Hey ${n}, do you have a minute to review ${t} ${tm}?`,
+    makeA: (n, t, tm, st) => `Hey ${n}, do you have a minute during the ${st} to review ${t} ${tm}?`,
     makeB: (_t, tm) => `I’m a bit _____ right now — could we touch base ${tm}?`,
     answer: 'swamped',
     distractors: ['concise', 'hesitant', 'spontaneous'],
@@ -73,7 +82,7 @@ const FILL_TEMPLATES: FillSeedTemplate[] = [
   },
   {
     context: 'Asking for deeper detail',
-    makeA: (_n, t) => `My main takeaway from ${t} is that we need better pacing.`,
+    makeA: (_n, t, _tm, st) => `In today’s ${st}, my main takeaway from ${t} is better pacing.`,
     makeB: () => `Interesting point — could you _____ on what you mean by pacing?`,
     answer: 'elaborate',
     distractors: ['reassure', 'wrap up', 'pass'],
@@ -105,7 +114,7 @@ const FILL_TEMPLATES: FillSeedTemplate[] = [
   },
   {
     context: 'Handing over a speaking turn',
-    makeA: (_n, t) => `Thanks for summarizing ${t} so clearly.`,
+    makeA: (_n, t, _tm, st) => `Thanks for summarizing ${t} in this ${st}.`,
     makeB: () => `My pleasure! Now I’ll _____ to my teammate for the next section.`,
     answer: 'hand it over',
     distractors: ['break the ice', 'play it by ear', 'call it a day'],
@@ -121,7 +130,7 @@ const FILL_TEMPLATES: FillSeedTemplate[] = [
   },
   {
     context: 'Encouraging steady practice',
-    makeA: () => `I keep freezing during timed speaking prompts.`,
+    makeA: (_n, _t, _tm, st) => `I keep freezing during a fast ${st}.`,
     makeB: () => `Don’t worry — practice aloud daily and you’ll _____ it fast.`,
     answer: 'get the hang of',
     distractors: ['cut to the chase', 'pass out of', 'break up'],
@@ -145,37 +154,32 @@ const FILL_TEMPLATES: FillSeedTemplate[] = [
   },
 ];
 
-export function generateExpandedFillBlanks(targetCount = 1400): FillBlankItem[] {
-  const base = [...FILL_BLANK_DRILLS, ...EXTRA_FILL_BLANKS];
-  const out: FillBlankItem[] = [...base];
-  let idx = 0;
+export function getFillBlankAt(rawIndex: number): FillBlankItem {
+  const index = ((rawIndex % TOTAL_FILL_BLANKS) + TOTAL_FILL_BLANKS) % TOTAL_FILL_BLANKS;
+  if (index < BASE_FILL_BLANKS.length) return BASE_FILL_BLANKS[index];
 
-  while (out.length < targetCount) {
-    const tpl = FILL_TEMPLATES[idx % FILL_TEMPLATES.length];
-    const name = NAMES[(idx * 3) % NAMES.length];
-    const topic = TOPICS[(idx * 7) % TOPICS.length];
-    const time = TIMES[(idx * 5) % TIMES.length];
+  const genIdx = index - BASE_FILL_BLANKS.length;
+  const tpl = FILL_TEMPLATES[genIdx % FILL_TEMPLATES.length];
+  const name = NAMES[(genIdx * 3) % NAMES.length];
+  const topic = TOPICS[(genIdx * 7) % TOPICS.length];
+  const time = TIMES[(genIdx * 5) % TIMES.length];
+  const setting = SETTINGS[(genIdx * 11) % SETTINGS.length];
 
-    const opts = seededShuffle([tpl.answer, ...tpl.distractors], idx);
-    const correctIndex = opts.indexOf(tpl.answer);
-
-    out.push({
-      id: `fb-gen-${out.length + 1}`,
-      context: `${tpl.context} · Set #${Math.floor(idx / FILL_TEMPLATES.length) + 1}`,
-      speakerA: tpl.makeA(name, topic, time),
-      speakerBTemplate: tpl.makeB(topic, time),
-      options: opts as [string, string, string, string],
-      correctIndex,
-      explanation: tpl.explanation,
-    });
-    idx++;
-  }
-  return out;
+  const opts = seededShuffle([tpl.answer, ...tpl.distractors], genIdx);
+  return {
+    id: `fb-gen-${index + 1}`,
+    context: `${tpl.context} · Drill #${index + 1}`,
+    speakerA: tpl.makeA(name, topic, time, setting),
+    speakerBTemplate: tpl.makeB(topic, time),
+    options: opts as [string, string, string, string],
+    correctIndex: opts.indexOf(tpl.answer),
+    explanation: tpl.explanation,
+  };
 }
 
 interface McqSeedTemplate {
   tag: string;
-  makeQ: (name: string, topic: string, time: string) => string;
+  makeQ: (name: string, topic: string, time: string, setting: string) => string;
   makeAnswer: (name: string, topic: string, time: string) => string;
   makeDistractors: (name: string, topic: string, time: string) => [string, string, string];
   explanation: string;
@@ -184,7 +188,7 @@ interface McqSeedTemplate {
 const MCQ_TEMPLATES: McqSeedTemplate[] = [
   {
     tag: 'Polite Availability',
-    makeQ: (n, t, tm) => `You want to check if ${n} can review ${t} ${tm}. Which sounds most natural?`,
+    makeQ: (n, t, tm, st) => `During a ${st}, you want to check if ${n} can review ${t} ${tm}. Best phrasing?`,
     makeAnswer: (_n, t, tm) => `Would you have a few minutes ${tm} to look over ${t}?`,
     makeDistractors: (_n, t, tm) => [
       `You must check ${t} ${tm} without fail.`,
@@ -206,7 +210,7 @@ const MCQ_TEMPLATES: McqSeedTemplate[] = [
   },
   {
     tag: 'Active Listening',
-    makeQ: (_n, t) => `After someone explains ${t} rapidly, how do you confirm you understood?`,
+    makeQ: (_n, t, _tm, st) => `After someone explains ${t} rapidly in a ${st}, how do you confirm understanding?`,
     makeAnswer: (_n, t) =>
       `Just to make sure I’m on the same page, the main takeaway from ${t} is X, right?`,
     makeDistractors: (_n, t) => [
@@ -230,7 +234,7 @@ const MCQ_TEMPLATES: McqSeedTemplate[] = [
   },
   {
     tag: 'Buying Time Naturally',
-    makeQ: (_n, t) => `Someone asks a tough question about ${t}. What replaces "uhhh..."?`,
+    makeQ: (_n, t, _tm, st) => `In a ${st}, someone asks a tough question about ${t}. What replaces "uhhh..."?`,
     makeAnswer: (_n, t) =>
       `That’s a great question — let me take a second to structure my thoughts on ${t}.`,
     makeDistractors: (_n, t) => [
@@ -254,76 +258,71 @@ const MCQ_TEMPLATES: McqSeedTemplate[] = [
   },
 ];
 
-export function generateExpandedSpokenMcqs(targetCount = 960): SpokenMcqItem[] {
-  const base = [...SPOKEN_MCQS, ...EXTRA_SPOKEN_MCQS];
-  const out: SpokenMcqItem[] = [...base];
-  let idx = 0;
+export function getSpokenMcqAt(rawIndex: number): SpokenMcqItem {
+  const index = ((rawIndex % TOTAL_SPOKEN_MCQS) + TOTAL_SPOKEN_MCQS) % TOTAL_SPOKEN_MCQS;
+  if (index < BASE_SPOKEN_MCQS.length) return BASE_SPOKEN_MCQS[index];
 
-  while (out.length < targetCount) {
-    const tpl = MCQ_TEMPLATES[idx % MCQ_TEMPLATES.length];
-    const name = NAMES[(idx * 5) % NAMES.length];
-    const topic = TOPICS[(idx * 3) % TOPICS.length];
-    const time = TIMES[(idx * 7) % TIMES.length];
+  const genIdx = index - BASE_SPOKEN_MCQS.length;
+  const tpl = MCQ_TEMPLATES[genIdx % MCQ_TEMPLATES.length];
+  const name = NAMES[(genIdx * 5) % NAMES.length];
+  const topic = TOPICS[(genIdx * 3) % TOPICS.length];
+  const time = TIMES[(genIdx * 7) % TIMES.length];
+  const setting = SETTINGS[(genIdx * 13) % SETTINGS.length];
 
-    const question = tpl.makeQ(name, topic, time);
-    const answer = tpl.makeAnswer(name, topic, time);
-    const distractors = tpl.makeDistractors(name, topic, time);
-    const opts = seededShuffle([answer, ...distractors], idx);
-    const correctIndex = opts.indexOf(answer);
-
-    out.push({
-      id: `sm-gen-${out.length + 1}`,
-      tag: tpl.tag,
-      question,
-      options: opts as [string, string, string, string],
-      correctIndex,
-      explanation: tpl.explanation,
-    });
-    idx++;
-  }
-  return out;
+  const question = tpl.makeQ(name, topic, time, setting);
+  const answer = tpl.makeAnswer(name, topic, time);
+  const distractors = tpl.makeDistractors(name, topic, time);
+  const opts = seededShuffle([answer, ...distractors], genIdx);
+  return {
+    id: `sm-gen-${index + 1}`,
+    tag: `${tpl.tag} · #${index + 1}`,
+    question,
+    options: opts as [string, string, string, string],
+    correctIndex: opts.indexOf(answer),
+    explanation: tpl.explanation,
+  };
 }
 
-export function generateExpandedCaseStudies(targetCount = 320): CaseStudyItem[] {
-  const base = [...CASE_STUDIES, ...EXTRA_CASE_STUDIES];
-  const out: CaseStudyItem[] = [...base];
-  let idx = 0;
+export function getCaseStudyAt(rawIndex: number): CaseStudyItem {
+  const index = ((rawIndex % TOTAL_CASE_STUDIES) + TOTAL_CASE_STUDIES) % TOTAL_CASE_STUDIES;
+  if (index < BASE_CASE_STUDIES.length) return BASE_CASE_STUDIES[index];
 
-  while (out.length < targetCount) {
-    const src = base[idx % base.length];
-    const name = NAMES[(idx * 3) % NAMES.length];
-    const topic = TOPICS[(idx * 5) % TOPICS.length];
-    const cycle = Math.floor(idx / base.length) + 2;
+  const genIdx = index - BASE_CASE_STUDIES.length;
+  const src = BASE_CASE_STUDIES[genIdx % BASE_CASE_STUDIES.length];
+  const name = NAMES[(genIdx * 3) % NAMES.length];
+  const topic = TOPICS[(genIdx * 5) % TOPICS.length];
+  const setting = SETTINGS[(genIdx * 7) % SETTINGS.length];
 
-    out.push({
-      id: `cs-gen-${out.length + 1}`,
-      title: `${src.title} (Variation ${cycle})`,
-      situation: `${src.situation} (Context: discussing ${topic} with ${name}.)`,
-      dilemma: src.dilemma,
-      choices: seededShuffle(src.choices, idx),
-      proTip: src.proTip,
-    });
-    idx++;
-  }
-  return out;
+  return {
+    id: `cs-gen-${index + 1}`,
+    title: `${src.title} (#${index + 1})`,
+    situation: `${src.situation} (Setting: ${setting} on ${topic} with ${name}.)`,
+    dilemma: src.dilemma,
+    choices: seededShuffle(src.choices, genIdx),
+    proTip: src.proTip,
+  };
 }
 
-export function generateExpandedUpgrades(targetCount = 480): SentenceUpgradeItem[] {
-  const base = [...SENTENCE_UPGRADES];
-  const out: SentenceUpgradeItem[] = [...base];
-  let idx = 0;
-
-  while (out.length < targetCount) {
-    const src = base[idx % base.length];
-    const name = NAMES[(idx * 7) % NAMES.length];
-    const cycle = Math.floor(idx / base.length) + 2;
-    out.push({
-      ...src,
-      id: `up-gen-${out.length + 1}`,
-      tag: `${src.tag} #${cycle}`,
-      awkward: idx % 2 === 0 ? src.awkward : `${name}: "${src.awkward}"`,
-    });
-    idx++;
+export function getUpgradePage(page: number, pageSize: number): SentenceUpgradeItem[] {
+  const start = page * pageSize;
+  const out: SentenceUpgradeItem[] = [];
+  for (let i = 0; i < pageSize; i++) {
+    const index = start + i;
+    if (index >= TOTAL_UPGRADES) break;
+    if (index < BASE_UPGRADES.length) {
+      out.push(BASE_UPGRADES[index]);
+    } else {
+      const genIdx = index - BASE_UPGRADES.length;
+      const src = BASE_UPGRADES[genIdx % BASE_UPGRADES.length];
+      const name = NAMES[(genIdx * 7) % NAMES.length];
+      const setting = SETTINGS[(genIdx * 3) % SETTINGS.length];
+      out.push({
+        ...src,
+        id: `up-gen-${index + 1}`,
+        tag: `${src.tag} #${index + 1}`,
+        awkward: `${name} (${setting}): "${src.awkward}"`,
+      });
+    }
   }
   return out;
 }
