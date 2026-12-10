@@ -15,6 +15,7 @@ import {
   Volume2,
   XCircle,
   Shuffle,
+  Sliders,
 } from 'lucide-react';
 import {
   CONVERSATION_SCENARIOS,
@@ -23,6 +24,11 @@ import {
   SPOKEN_EXPRESSIONS,
 } from '../../data/spokenEnglishData';
 import { EXTRA_CONVERSATION_SCENARIOS } from '../../data/spokenConversationsExtra';
+import {
+  MODAL_DRILLS,
+  MODAL_RULE_CARDS,
+  ZERO_UMM_BRIDGES,
+} from '../../data/spokenModalsData';
 import {
   getCaseStudyAt,
   getFillBlankAt,
@@ -47,9 +53,21 @@ type SpokenTab =
   | 'fill-blanks'
   | 'case-studies'
   | 'mcqs'
+  | 'modals'
   | 'upgrades'
   | 'expressions'
   | 'shadow';
+
+interface SpeechRecLike {
+  continuous: boolean;
+  interimResults: boolean;
+  lang: string;
+  onresult: ((ev: { results: ArrayLike<{ 0: { transcript: string } }> }) => void) | null;
+  onerror: (() => void) | null;
+  onend: (() => void) | null;
+  start: () => void;
+  stop: () => void;
+}
 
 export const SpokenEnglishView: React.FC = () => {
   const [tab, setTab] = useState<SpokenTab>('conversations');
@@ -81,10 +99,18 @@ export const SpokenEnglishView: React.FC = () => {
   const [mcqPick, setMcqPick] = useState<number | null>(null);
   const [mcqScore, setMcqScore] = useState({ solved: 0, correct: 0 });
 
-  // Speaking Shadow Lab timer
+  // Speaking Shadow Lab timer & live mic transcript
   const [promptIdx, setPromptIdx] = useState(0);
   const [timerSec, setTimerSec] = useState(45);
   const [timerRunning, setTimerRunning] = useState(false);
+  const [micActive, setMicActive] = useState(false);
+  const [transcript, setTranscript] = useState('');
+  const recognitionRef = React.useRef<SpeechRecLike | null>(null);
+
+  // Modals & Grammar Quick-Drill state
+  const [modalIdx, setModalIdx] = useState(0);
+  const [modalPick, setModalPick] = useState<number | null>(null);
+  const [modalScore, setModalScore] = useState({ solved: 0, correct: 0 });
 
   useEffect(() => {
     if (!timerRunning) return;
@@ -104,6 +130,52 @@ export const SpokenEnglishView: React.FC = () => {
     }, 1000);
     return () => window.clearInterval(id);
   }, [timerRunning]);
+
+  const toggleMicCheck = () => {
+    if (micActive) {
+      recognitionRef.current?.stop();
+      setMicActive(false);
+      return;
+    }
+    const win = window as unknown as {
+      SpeechRecognition?: new () => SpeechRecLike;
+      webkitSpeechRecognition?: new () => SpeechRecLike;
+    };
+    const Ctor = win.SpeechRecognition || win.webkitSpeechRecognition;
+    if (!Ctor) {
+      showToast('Live mic check requires Chrome or Edge', 'warning');
+      return;
+    }
+    const rec = new Ctor();
+    rec.continuous = true;
+    rec.interimResults = true;
+    rec.lang = 'en-US';
+    rec.onresult = (ev) => {
+      let full = '';
+      for (let i = 0; i < ev.results.length; i++) {
+        full += `${ev.results[i][0].transcript} `;
+      }
+      setTranscript(full.trim());
+    };
+    rec.onerror = () => {
+      setMicActive(false);
+      showToast('Microphone permission denied or unavailable', 'warning');
+    };
+    rec.onend = () => setMicActive(false);
+    recognitionRef.current = rec;
+    setTranscript('');
+    rec.start();
+    setMicActive(true);
+  };
+
+  const wordList = transcript.trim() ? transcript.trim().split(/\s+/) : [];
+  const fillerCount = wordList.filter((w) =>
+    /^(um+|uh+|uhh+|hmm+|like)$/i.test(w.replace(/[.,!?]/g, ''))
+  ).length;
+  const elapsedSpeakingSec = Math.max(1, 45 - timerSec);
+  const liveWpm = wordList.length > 0 ? Math.round((wordList.length / elapsedSpeakingSec) * 60) : 0;
+
+  const activeModalDrill = MODAL_DRILLS[modalIdx % MODAL_DRILLS.length];
 
   const speakText = (text: string) => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
@@ -233,6 +305,7 @@ export const SpokenEnglishView: React.FC = () => {
               { id: 'fill-blanks', label: 'Fill Blanks', count: TOTAL_FILL_BLANKS },
               { id: 'case-studies', label: 'Case Studies', count: TOTAL_CASE_STUDIES },
               { id: 'mcqs', label: 'Spoken MCQs', count: TOTAL_SPOKEN_MCQS },
+              { id: 'modals', label: 'Can / Could / Would', count: MODAL_DRILLS.length },
               { id: 'upgrades', label: 'Say Instead', count: TOTAL_UPGRADES },
               { id: 'vocab', label: 'Daily Vocab', count: DAILY_VOCAB_ITEMS.length },
               { id: 'expressions', label: 'Idioms', count: SPOKEN_EXPRESSIONS.length },
@@ -831,77 +904,308 @@ export const SpokenEnglishView: React.FC = () => {
         </div>
       )}
 
-      {/* TAB 7: 45-SECOND SPEAKING SHADOW LAB */}
+      {/* TAB 7: 45-SECOND SPEAKING SHADOW LAB & ANTI-UMM RESCUE KIT */}
       {tab === 'shadow' && (
-        <div className="p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular max-w-2xl space-y-5">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
-              <Mic className="w-4 h-4" />
-              <span>45-Second Speaking Fluency Prompt</span>
-            </span>
-            <button
-              type="button"
-              onClick={() => {
-                setPromptIdx((i) => (i + 1) % SPEAKING_PROMPTS.length);
-                setTimerRunning(false);
-                setTimerSec(45);
-              }}
-              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
-            >
-              <RotateCcw className="w-3.5 h-3.5" /> Next Prompt
-            </button>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div className="lg:col-span-7 p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
+                <Mic className="w-4 h-4" />
+                <span>45-Second Anti-&ldquo;Umm&rdquo; Speaking Lab</span>
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setPromptIdx((i) => (i + 1) % SPEAKING_PROMPTS.length);
+                  setTimerRunning(false);
+                  setTimerSec(45);
+                }}
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <RotateCcw className="w-3.5 h-3.5" /> Next Prompt
+              </button>
+            </div>
+
+            <div className="space-y-2">
+              <h2 className="text-lg font-black text-[var(--text-primary)]">{activePrompt.topic}</h2>
+              <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+                {activePrompt.cue}
+              </p>
+              <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--accent)]">
+                Starter: {activePrompt.starter}
+              </div>
+            </div>
+
+            {/* 3-Step Safe Grammar Frame */}
+            <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1.5">
+              <div className="text-[10px] font-mono uppercase text-[var(--accent)] font-bold">
+                Safe 3-Step Grammar Frame (No Complex Tenses Needed)
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs text-[var(--text-secondary)]">
+                <div><strong className="text-[var(--text-primary)]">1. Point:</strong> &ldquo;I believe...&rdquo;</div>
+                <div><strong className="text-[var(--text-primary)]">2. Example:</strong> &ldquo;For example...&rdquo;</div>
+                <div><strong className="text-[var(--text-primary)]">3. Takeaway:</strong> &ldquo;That’s why...&rdquo;</div>
+              </div>
+            </div>
+
+            <div className="space-y-1.5">
+              <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">
+                Try weaving these target words into your speech:
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {activePrompt.targetWords.map((w) => (
+                  <span
+                    key={w}
+                    className="px-2.5 py-1 rounded-xl bg-[var(--badge-bg)] border border-[var(--badge-border)] text-xs font-mono font-bold text-[var(--text-primary)]"
+                  >
+                    {w}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2.5 pt-1">
+              <div className="px-4 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-strong)] font-mono text-lg font-black text-[var(--text-primary)] tabular-nums">
+                00:{String(timerSec).padStart(2, '0')}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => {
+                  if (timerSec === 0) setTimerSec(45);
+                  setTimerRunning((r) => !r);
+                }}
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
+              >
+                {timerRunning ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
+                <span>{timerRunning ? 'Pause Timer' : timerSec === 0 ? 'Restart 45s' : 'Start Timer'}</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={toggleMicCheck}
+                className={`inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border text-xs font-mono font-bold cursor-pointer transition-colors ${
+                  micActive
+                    ? 'bg-rose-500/15 border-rose-500/40 text-rose-400'
+                    : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]'
+                }`}
+              >
+                <Mic className="w-3.5 h-3.5" />
+                <span>{micActive ? 'Stop Mic' : 'Live Mic Check'}</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => speakText(activePrompt.starter.replace(/"/g, ''))}
+                className="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <Sparkles className="w-3.5 h-3.5 text-[var(--accent)]" /> Hear Starter
+              </button>
+            </div>
+
+            {(micActive || transcript) && (
+              <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
+                  <span className="text-[var(--accent)] font-bold">
+                    {micActive ? '● Listening...' : 'Session Transcript'}
+                  </span>
+                  <div className="flex items-center gap-3 text-[var(--text-secondary)]">
+                    <span>Words: <strong>{wordList.length}</strong></span>
+                    <span>Pace: <strong>{liveWpm} WPM</strong></span>
+                    <span className={fillerCount > 0 ? 'text-[var(--warning-text)]' : 'text-[var(--success-text)]'}>
+                      Fillers (um/uh/like): <strong>{fillerCount}</strong>
+                    </span>
+                  </div>
+                </div>
+                <p className="text-xs text-[var(--text-primary)] leading-relaxed min-h-[36px]">
+                  {transcript || 'Start speaking clearly at a calm pace...'}
+                </p>
+              </div>
+            )}
           </div>
 
-          <div className="space-y-2">
-            <h2 className="text-lg font-black text-[var(--text-primary)]">{activePrompt.topic}</h2>
-            <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
-              {activePrompt.cue}
-            </p>
-            <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--accent)]">
-              Starter: {activePrompt.starter}
+          {/* Zero-Umm Bridge Phrases */}
+          <div className="lg:col-span-5 p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-3">
+            <div>
+              <div className="text-[10px] font-mono uppercase text-[var(--accent)] font-bold">
+                Zero-&ldquo;Umm&rdquo; Rescue Bridges
+              </div>
+              <p className="text-xs text-[var(--text-muted)] mt-0.5">
+                Pause silently for 1 second, then use one of these instead of saying &ldquo;umm&rdquo;:
+              </p>
             </div>
-          </div>
-
-          <div className="space-y-1.5">
-            <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">
-              Try weaving these target words into your speech:
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {activePrompt.targetWords.map((w) => (
-                <span
-                  key={w}
-                  className="px-2.5 py-1 rounded-xl bg-[var(--badge-bg)] border border-[var(--badge-border)] text-xs font-mono font-bold text-[var(--text-primary)]"
+            <div className="space-y-2">
+              {ZERO_UMM_BRIDGES.map((b) => (
+                <div
+                  key={b.situation}
+                  className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-start justify-between gap-2"
                 >
-                  {w}
-                </span>
+                  <div>
+                    <div className="text-[10px] font-mono uppercase text-[var(--accent)] font-bold">
+                      {b.situation}
+                    </div>
+                    <div className="text-xs text-[var(--text-primary)] mt-0.5">&ldquo;{b.phrase}&rdquo;</div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => speakText(b.phrase)}
+                    aria-label={`Hear ${b.situation} bridge`}
+                    className="text-[var(--text-muted)] hover:text-[var(--accent)] shrink-0 cursor-pointer"
+                  >
+                    <Volume2 className="w-3.5 h-3.5" />
+                  </button>
+                </div>
               ))}
             </div>
           </div>
+        </div>
+      )}
 
-          <div className="flex flex-wrap items-center gap-3 pt-1">
-            <div className="px-4 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-strong)] font-mono text-lg font-black text-[var(--text-primary)] tabular-nums">
-              00:{String(timerSec).padStart(2, '0')}
+      {/* TAB: CAN / COULD / WOULD / SHOULD MODAL MASTERY */}
+      {tab === 'modals' && (
+        <div className="space-y-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            {MODAL_RULE_CARDS.map((card) => (
+              <div
+                key={card.id}
+                className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-3.5"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <h2 className="text-base font-black text-[var(--text-primary)] flex items-center gap-2">
+                    <Sliders className="w-4 h-4 text-[var(--accent)]" />
+                    <span>{card.pair}</span>
+                  </h2>
+                  <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+                    {card.badge}
+                  </span>
+                </div>
+
+                <div className="space-y-2">
+                  {card.whenToUse.map((item) => (
+                    <div
+                      key={item.word}
+                      className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1"
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-xs font-mono font-black text-[var(--accent)]">
+                          {item.word}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => speakText(item.example)}
+                          aria-label={`Hear ${item.word} example`}
+                          className="text-[var(--text-muted)] hover:text-[var(--accent)] cursor-pointer"
+                        >
+                          <Volume2 className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+                      <div className="text-xs text-[var(--text-secondary)]">{item.rule}</div>
+                      <div className="text-xs font-mono text-[var(--text-primary)]">
+                        &ldquo;{item.example}&rdquo;
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="p-3 rounded-2xl bg-[var(--badge-bg)] border border-[var(--badge-border)] text-xs text-[var(--accent)]">
+                  {card.goldenTip}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Interactive Modal Quick-Drill */}
+          <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular max-w-2xl space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-xs font-mono font-bold text-[var(--accent)]">
+                Modal Quick-Drill · {(modalIdx % MODAL_DRILLS.length) + 1}/{MODAL_DRILLS.length} ·{' '}
+                {activeModalDrill.tag}
+              </span>
+              <span className="text-xs font-mono text-[var(--text-secondary)]">
+                Score: <strong>{modalScore.correct}</strong>/{modalScore.solved}
+              </span>
             </div>
 
-            <button
-              type="button"
-              onClick={() => {
-                if (timerSec === 0) setTimerSec(45);
-                setTimerRunning((r) => !r);
-              }}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
-            >
-              {timerRunning ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
-              <span>{timerRunning ? 'Pause Timer' : timerSec === 0 ? 'Restart 45s' : 'Start Speaking'}</span>
-            </button>
+            <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-sm font-bold text-[var(--text-primary)] flex items-center justify-between gap-2">
+              <span>
+                {modalPick !== null
+                  ? activeModalDrill.sentence.replace(
+                      '_____',
+                      activeModalDrill.options[activeModalDrill.correctIndex]
+                    )
+                  : activeModalDrill.sentence}
+              </span>
+              {modalPick !== null && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    speakText(
+                      activeModalDrill.sentence.replace(
+                        '_____',
+                        activeModalDrill.options[activeModalDrill.correctIndex]
+                      )
+                    )
+                  }
+                  aria-label="Hear completed modal sentence"
+                  className="text-[var(--accent)] shrink-0 cursor-pointer"
+                >
+                  <Volume2 className="w-4 h-4" />
+                </button>
+              )}
+            </div>
 
-            <button
-              type="button"
-              onClick={() => speakText(activePrompt.starter.replace(/"/g, ''))}
-              className="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
-            >
-              <Sparkles className="w-3.5 h-3.5 text-[var(--accent)]" /> Hear Starter
-            </button>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              {activeModalDrill.options.map((opt, i) => {
+                const picked = modalPick === i;
+                const isAns = i === activeModalDrill.correctIndex;
+                let cls =
+                  'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+                if (modalPick !== null) {
+                  if (isAns) {
+                    cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                  } else if (picked) {
+                    cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                  }
+                }
+                return (
+                  <button
+                    key={opt}
+                    type="button"
+                    onClick={() => {
+                      if (modalPick !== null) return;
+                      setModalPick(i);
+                      const ok = i === activeModalDrill.correctIndex;
+                      setModalScore((s) => ({
+                        solved: s.solved + 1,
+                        correct: s.correct + (ok ? 1 : 0),
+                      }));
+                      recordStudySession(1, 1, ok ? 1 : 0, ok ? 10 : 2);
+                    }}
+                    className={`py-2.5 rounded-xl border font-mono text-xs font-bold cursor-pointer transition-colors ${cls}`}
+                  >
+                    {opt}
+                  </button>
+                );
+              })}
+            </div>
+
+            {modalPick !== null && (
+              <div className="space-y-3">
+                <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs text-[var(--text-secondary)]">
+                  {activeModalDrill.explanation}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setModalIdx((i) => (i + 1) % MODAL_DRILLS.length);
+                    setModalPick(null);
+                  }}
+                  className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
+                >
+                  Next Modal Drill →
+                </button>
+              </div>
+            )}
           </div>
         </div>
       )}
