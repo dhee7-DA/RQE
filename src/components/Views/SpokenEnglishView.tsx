@@ -24,12 +24,21 @@ import {
   SPOKEN_EXPRESSIONS,
   SPOKEN_MCQS,
 } from '../../data/spokenEnglishData';
+import {
+  EXTRA_CASE_STUDIES,
+  EXTRA_FILL_BLANKS,
+  EXTRA_SPOKEN_MCQS,
+  SENTENCE_UPGRADES,
+} from '../../data/spokenPracticeBank';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
 
 const SPOKEN_MASTERED_KEY = 'rqe_spoken_mastered_v1';
+const ALL_FILL_BLANKS = [...FILL_BLANK_DRILLS, ...EXTRA_FILL_BLANKS];
+const ALL_CASE_STUDIES = [...CASE_STUDIES, ...EXTRA_CASE_STUDIES];
+const ALL_SPOKEN_MCQS = [...SPOKEN_MCQS, ...EXTRA_SPOKEN_MCQS];
 
 type SpokenTab =
   | 'vocab'
@@ -37,6 +46,7 @@ type SpokenTab =
   | 'fill-blanks'
   | 'case-studies'
   | 'mcqs'
+  | 'upgrades'
   | 'expressions'
   | 'shadow';
 
@@ -159,11 +169,14 @@ export const SpokenEnglishView: React.FC = () => {
     [q]
   );
 
+  // Sentence Upgrades reveal state
+  const [revealedUpgrades, setRevealedUpgrades] = useState<Record<string, boolean>>({});
+
   const totalMasterable = DAILY_VOCAB_ITEMS.length + SPOKEN_EXPRESSIONS.length;
   const activePrompt = SPEAKING_PROMPTS[promptIdx % SPEAKING_PROMPTS.length];
-  const activeFb = FILL_BLANK_DRILLS[fbIdx % FILL_BLANK_DRILLS.length];
-  const activeCs = CASE_STUDIES[csIdx % CASE_STUDIES.length];
-  const activeMcq = SPOKEN_MCQS[mcqIdx % SPOKEN_MCQS.length];
+  const activeFb = ALL_FILL_BLANKS[fbIdx % ALL_FILL_BLANKS.length];
+  const activeCs = ALL_CASE_STUDIES[csIdx % ALL_CASE_STUDIES.length];
+  const activeMcq = ALL_SPOKEN_MCQS[mcqIdx % ALL_SPOKEN_MCQS.length];
 
   const showSearch = tab === 'vocab' || tab === 'conversations' || tab === 'expressions';
 
@@ -212,9 +225,10 @@ export const SpokenEnglishView: React.FC = () => {
             onChange={setTab}
             options={[
               { id: 'conversations', label: 'Conversations', count: CONVERSATION_SCENARIOS.length },
-              { id: 'fill-blanks', label: 'Fill Blanks', count: FILL_BLANK_DRILLS.length },
-              { id: 'case-studies', label: 'Case Studies', count: CASE_STUDIES.length },
-              { id: 'mcqs', label: 'Spoken MCQs', count: SPOKEN_MCQS.length },
+              { id: 'fill-blanks', label: 'Fill Blanks', count: ALL_FILL_BLANKS.length },
+              { id: 'case-studies', label: 'Case Studies', count: ALL_CASE_STUDIES.length },
+              { id: 'mcqs', label: 'Spoken MCQs', count: ALL_SPOKEN_MCQS.length },
+              { id: 'upgrades', label: 'Say Instead', count: SENTENCE_UPGRADES.length },
               { id: 'vocab', label: 'Daily Vocab', count: DAILY_VOCAB_ITEMS.length },
               { id: 'expressions', label: 'Idioms', count: SPOKEN_EXPRESSIONS.length },
               { id: 'shadow', label: 'Speaking Lab' },
@@ -351,8 +365,8 @@ export const SpokenEnglishView: React.FC = () => {
             <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
               <Puzzle className="w-4 h-4" />
               <span>
-                Conversational Fill-in-the-Blanks · {(fbIdx % FILL_BLANK_DRILLS.length) + 1}/
-                {FILL_BLANK_DRILLS.length}
+                Conversational Fill-in-the-Blanks · {(fbIdx % ALL_FILL_BLANKS.length) + 1}/
+                {ALL_FILL_BLANKS.length}
               </span>
             </span>
             <div className="flex items-center gap-2 text-xs font-mono">
@@ -462,7 +476,7 @@ export const SpokenEnglishView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setFbIdx((i) => (i + 1) % FILL_BLANK_DRILLS.length);
+                  setFbIdx((i) => (i + 1) % ALL_FILL_BLANKS.length);
                   setFbPick(null);
                 }}
                 className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
@@ -481,13 +495,13 @@ export const SpokenEnglishView: React.FC = () => {
             <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
               <Briefcase className="w-4 h-4" />
               <span>
-                Communication Case Study · {(csIdx % CASE_STUDIES.length) + 1}/{CASE_STUDIES.length}
+                Communication Case Study · {(csIdx % ALL_CASE_STUDIES.length) + 1}/{ALL_CASE_STUDIES.length}
               </span>
             </span>
             <button
               type="button"
               onClick={() => {
-                setCsIdx((i) => (i + 1) % CASE_STUDIES.length);
+                setCsIdx((i) => (i + 1) % ALL_CASE_STUDIES.length);
                 setCsPick(null);
               }}
               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
@@ -561,7 +575,7 @@ export const SpokenEnglishView: React.FC = () => {
             <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
               <HelpCircle className="w-4 h-4" />
               <span>
-                Spoken MCQ {(mcqIdx % SPOKEN_MCQS.length) + 1}/{SPOKEN_MCQS.length} · {activeMcq.tag}
+                Spoken MCQ {(mcqIdx % ALL_SPOKEN_MCQS.length) + 1}/{ALL_SPOKEN_MCQS.length} · {activeMcq.tag}
               </span>
             </span>
             <div className="flex items-center gap-2 text-xs font-mono">
@@ -648,7 +662,7 @@ export const SpokenEnglishView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setMcqIdx((i) => (i + 1) % SPOKEN_MCQS.length);
+                  setMcqIdx((i) => (i + 1) % ALL_SPOKEN_MCQS.length);
                   setMcqPick(null);
                 }}
                 className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
@@ -864,6 +878,55 @@ export const SpokenEnglishView: React.FC = () => {
               <Sparkles className="w-3.5 h-3.5 text-[var(--accent)]" /> Hear Starter
             </button>
           </div>
+        </div>
+      )}
+
+      {/* TAB 8: SAY THIS INSTEAD (NATURAL REPHRASE UPGRADES) */}
+      {tab === 'upgrades' && (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {SENTENCE_UPGRADES.map((up) => {
+            const revealed = Boolean(revealedUpgrades[up.id]);
+            return (
+              <div
+                key={up.id}
+                className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-3"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+                    {up.tag}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => speakText(up.natural)}
+                    aria-label="Hear natural phrasing"
+                    className="w-8 h-8 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--accent)] flex items-center justify-center text-[var(--accent)] cursor-pointer"
+                  >
+                    <Volume2 className="w-4 h-4" />
+                  </button>
+                </div>
+
+                <div className="p-3 rounded-2xl bg-[var(--error-bg)] border border-[var(--error-border)]/40 text-xs text-[var(--error-text)]">
+                  <span className="font-mono font-bold mr-1.5">Avoid:</span>
+                  &ldquo;{up.awkward}&rdquo;
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() =>
+                    setRevealedUpgrades((prev) => ({ ...prev, [up.id]: !prev[up.id] }))
+                  }
+                  className="w-full p-3 rounded-2xl bg-[var(--success-bg)] border border-[var(--success-border)]/40 text-left text-xs text-[var(--success-text)] cursor-pointer"
+                >
+                  <span className="font-mono font-bold mr-1.5">Say Instead:</span>
+                  <span className={revealed ? 'font-semibold' : 'blur-[4px] select-none'}>
+                    &ldquo;{up.natural}&rdquo;
+                  </span>
+                </button>
+
+                <p className="text-[11px] text-[var(--text-muted)] leading-relaxed">{up.why}</p>
+              </div>
+            );
+          })}
         </div>
       )}
     </div>

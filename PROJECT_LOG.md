@@ -8,11 +8,11 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 13:36:01 (+05:30) |
+| **Last Log Sync** | 2026-12-10 13:46:11 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `643c83c` (2026-12-10T13:08:50+05:30) |
-| **Total Commits** | 35 |
-| **Total Files Indexed** | 132 (132 tracked, 0 new untracked) |
+| **Branch / HEAD** | `main` @ `978c330` (2026-12-10T13:36:15+05:30) |
+| **Total Commits** | 36 |
+| **Total Files Indexed** | 133 (132 tracked, 1 new untracked) |
 | **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 13:46:11 (+05:30)] Expanded Spoken English Practice Bank: 35 Fill-Ups, 24 MCQs, 8 Case Studies & 12 Rephrases (DONE)
+- **Details:** Created spokenPracticeBank.ts and wired 35 conversational Fill-in-the-Blanks, 24 Spoken MCQs, 8 Communication Case Studies, and new Say Instead tab (12 rephrase upgrades with audio & blur-to-reveal) in SpokenEnglishView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (2):** `M src/components/Views/SpokenEnglishView.tsx`, `?? src/data/spokenPracticeBank.ts`
+- **Git HEAD:** `main` @ `978c330`
 
 ### [2026-12-10 13:36:01 (+05:30)] Spoken English Practice Suite: 12 Conversations, Fill-in-Blanks, Case Studies & MCQs (DONE)
 - **Details:** Expanded spokenEnglishData.ts & SpokenEnglishView.tsx with 12 roleplay conversations (+ Roleplay Mask), 10 Fill-in-the-Blanks drills, 4 Communication Case Studies, 8 Spoken MCQs, 18 Daily Vocab upgrades, 12 Idioms & 5 Speaking Lab prompts; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 11 routes
@@ -259,7 +264,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **132** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **133** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -271,7 +276,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 53.1 KB | 517 | `643c83c` (2026-12-10) |
+| `PROJECT_LOG.md` | 53.8 KB | 523 | `978c330` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -417,7 +422,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 37.5 KB | 872 | `643c83c` (2026-12-10) |
+| `src/components/Views/SpokenEnglishView.tsx` | 40.5 KB | 935 | `978c330` (2026-12-10) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
@@ -426,7 +431,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/context/ThemeContext.tsx` | 4.2 KB | 163 | `7b91c52` (2026-12-07) |
 
-### `src/data` (13 files)
+### `src/data` (14 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -442,7 +447,8 @@
 | `src/data/simpleExplanationsQuant.ts` | 48.6 KB | 1222 | `3748b7d` (2026-12-07) |
 | `src/data/simpleExplanationsReasoning.ts` | 51.2 KB | 1249 | `8312986` (2026-12-06) |
 | `src/data/splitPaneSets.ts` | 26.6 KB | 624 | `7f78b1f` (2026-12-07) |
-| `src/data/spokenEnglishData.ts` | 34.2 KB | 949 | `643c83c` (2026-12-10) |
+| `src/data/spokenEnglishData.ts` | 34.2 KB | 949 | `978c330` (2026-12-10) |
+| `src/data/spokenPracticeBank.ts` | 24.8 KB | 647 | new (uncommitted) |
 
 ### `src/lib` (1 file)
 
@@ -480,10 +486,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**35** commits, newest first).
+> Complete git history (**36** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 36 | 2026-12-10 | `978c330` | 3 | feat(spoken-english): add 12 conversations, Fill-in-Blanks, Case Studies & Spoken MCQs |
 | 35 | 2026-12-10 | `643c83c` | 9 | feat(spoken-english): add Daily Vocabulary & Conversational Fluency Lab section |
 | 34 | 2026-12-10 | `7389783` | 7 | feat(vault-e2e): add Flagged Queue tab, Cross-Device Sync Token & functional E2E tests |
 | 33 | 2026-12-10 | `8880b35` | 2 | feat(games): add Number Series Decoder & Interactive Grammar Error Spotter |
