@@ -19,6 +19,7 @@ ROUTES = [
     "Reasoning (R)",
     "Quantitative (Q)",
     "English (E)",
+    "Spoken & Daily English",
     "Passages & DI Sets",
     "Exam Simulator",
     "Speed Arcade",

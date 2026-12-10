@@ -11,6 +11,7 @@ const TAB_LABELS: Record<ActiveViewTab, string> = {
   reasoning: 'Reasoning',
   quant: 'Quant',
   english: 'English',
+  'spoken-english': 'Spoken English',
   'passages-sets': 'Passages & DI',
   'mock-engine': 'Exam Mock',
   'speed-arcade': 'Speed Arcade',

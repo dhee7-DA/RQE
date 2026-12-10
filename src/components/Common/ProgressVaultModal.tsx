@@ -23,6 +23,7 @@ const BACKUP_KEYS = [
   'rqe_daily_challenge_v1',
   'rqe_daily_goal_mins_v1',
   'rqe_split_pane_answers_v1',
+  'rqe_spoken_mastered_v1',
   'rqe_scratchpad_note_v1',
 ] as const;
 

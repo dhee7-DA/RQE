@@ -14,6 +14,7 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   X,
+  MessageCircle,
 } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import type { ActiveViewTab } from '../../types/rqe';
@@ -39,6 +40,7 @@ const NAV_GROUPS: { heading: string; items: NavItem[] }[] = [
       { id: 'reasoning', label: 'Reasoning (R)', badge: 'LR·AR', icon: <Brain className="w-4 h-4" /> },
       { id: 'quant', label: 'Quantitative (Q)', badge: 'QA·DI', icon: <Calculator className="w-4 h-4" /> },
       { id: 'english', label: 'English (E)', badge: 'RC·VA', icon: <BookOpen className="w-4 h-4" /> },
+      { id: 'spoken-english', label: 'Spoken & Daily English', badge: 'Speak', icon: <MessageCircle className="w-4 h-4" /> },
       { id: 'passages-sets', label: 'Passages & DI Sets', badge: 'Split', icon: <Columns2 className="w-4 h-4" /> },
     ],
   },

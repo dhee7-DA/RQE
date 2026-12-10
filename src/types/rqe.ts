@@ -49,6 +49,7 @@ export type ActiveViewTab =
   | 'reasoning'
   | 'quant'
   | 'english'
+  | 'spoken-english'
   | 'passages-sets'
   | 'mock-engine'
   | 'speed-arcade'

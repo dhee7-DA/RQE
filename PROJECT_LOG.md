@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 12:56:40 (+05:30) |
+| **Last Log Sync** | 2026-12-10 13:08:38 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `8880b35` (2026-12-10T12:33:31+05:30) |
-| **Total Commits** | 33 |
-| **Total Files Indexed** | 130 (130 tracked, 0 new untracked) |
-| **Working Tree** | 6 pending change(s) |
+| **Branch / HEAD** | `main` @ `7389783` (2026-12-10T12:56:51+05:30) |
+| **Total Commits** | 34 |
+| **Total Files Indexed** | 132 (130 tracked, 2 new untracked) |
+| **Working Tree** | 8 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 13:08:38 (+05:30)] Spoken & Daily English Fluency Lab Section (DONE)
+- **Details:** Added spokenEnglishData.ts & SpokenEnglishView.tsx (Daily Vocab upgrades, Conversational Roleplays, Phrasal/Spoken Idioms, Web Speech API playback 0.8x/1.0x, 45s Speaking Fluency Lab), wired into Sidebar, Header, App, ProgressVaultModal & smoke_check.py (11 routes passed, 0px overflow)
+- **Files Touched (8):** `M scripts/smoke_check.py`, `M src/App.tsx`, `M src/components/Common/ProgressVaultModal.tsx`, `M src/components/Layout/Header.tsx`, `M src/components/Layout/Sidebar.tsx`, `M src/types/rqe.ts`, `?? src/components/Views/SpokenEnglishView.tsx`, `?? src/data/spokenEnglishData.ts`
+- **Git HEAD:** `main` @ `7389783`
 
 ### [2026-12-10 12:56:40 (+05:30)] Cross-Chapter Flagged Queue, Cross-Device Sync Token & Functional E2E Suite (DONE)
 - **Details:** Added Flagged Queue tab in MistakeVaultView.tsx with rich MCQ metadata in flaggedQuestionsService.ts, Cross-Device Sync Token & full BACKUP_KEYS in ProgressVaultModal.tsx, and functional E2E tests in scripts/smoke_check.py; oxlint 0 errors, vite build passed, smoke_check passed
@@ -249,7 +254,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **130** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **132** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -261,7 +266,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 51.3 KB | 503 | `8880b35` (2026-12-10) |
+| `PROJECT_LOG.md` | 52.1 KB | 509 | `7389783` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -338,14 +343,14 @@
 | `scripts/generate_quant_packs.cjs` | 31.6 KB | 960 | `87c9717` (2026-12-06) |
 | `scripts/generate_reasoning_packs.cjs` | 36.2 KB | 999 | `87c9717` (2026-12-06) |
 | `scripts/generate_syllogisms_pack.cjs` | 13.7 KB | 329 | `87c9717` (2026-12-06) |
-| `scripts/smoke_check.py` | 4.5 KB | — | `c859f07` (2026-12-06) |
+| `scripts/smoke_check.py` | 4.6 KB | — | `7389783` (2026-12-10) |
 | `scripts/updateProjectLog.cjs` | 10.2 KB | 345 | `c44697c` (2026-12-03) |
 
 ### `src` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 5.3 KB | 154 | `e5b92b9` (2026-12-08) |
+| `src/App.tsx` | 5.4 KB | 158 | `e5b92b9` (2026-12-08) |
 | `src/index.css` | 25.8 KB | 934 | `e5b92b9` (2026-12-08) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
@@ -363,8 +368,8 @@
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `53915c1` (2026-12-08) |
 | `src/components/Common/MobilePreviewModal.tsx` | 5.6 KB | 137 | `7a177ce` (2026-12-07) |
-| `src/components/Common/PillarMasteryCard.tsx` | 5.4 KB | 126 | `9fbe00b` (2026-12-07) |
-| `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 309 | `4e1804e` (2026-12-07) |
+| `src/components/Common/PillarMasteryCard.tsx` | 5.4 KB | 126 | `7389783` (2026-12-10) |
+| `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 310 | `7389783` (2026-12-10) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
 | `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `7b91c52` (2026-12-07) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
@@ -377,10 +382,10 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Layout/FloatingCommandDock.tsx` | 3.8 KB | 88 | `e5b92b9` (2026-12-08) |
-| `src/components/Layout/Header.tsx` | 7.6 KB | 174 | `7a177ce` (2026-12-07) |
+| `src/components/Layout/Header.tsx` | 7.6 KB | 175 | `7a177ce` (2026-12-07) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 6.0 KB | 140 | `4e1e757` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
-| `src/components/Layout/Sidebar.tsx` | 7.5 KB | 204 | `f647579` (2026-12-06) |
+| `src/components/Layout/Sidebar.tsx` | 7.7 KB | 206 | `f647579` (2026-12-06) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
 ### `src/components/VectorDiagrams` (3 files)
@@ -391,7 +396,7 @@
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 29.8 KB | 438 | `0743c86` (2026-12-07) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
 
-### `src/components/Views` (13 files)
+### `src/components/Views` (14 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -400,14 +405,15 @@
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
 | `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `8880b35` (2026-12-10) |
-| `src/components/Views/MistakeVaultView.tsx` | 21.5 KB | 489 | `7a177ce` (2026-12-07) |
+| `src/components/Views/MistakeVaultView.tsx` | 21.5 KB | 489 | `7389783` (2026-12-10) |
 | `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
 | `src/components/Views/OverviewView.tsx` | 16.3 KB | 388 | `e5b92b9` (2026-12-08) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `35951ad` (2026-12-07) |
+| `src/components/Views/SpokenEnglishView.tsx` | 20.4 KB | 479 | new (uncommitted) |
+| `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
 
@@ -415,7 +421,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/context/ThemeContext.tsx` | 4.2 KB | 163 | `7b91c52` (2026-12-07) |
 
-### `src/data` (12 files)
+### `src/data` (13 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -431,6 +437,7 @@
 | `src/data/simpleExplanationsQuant.ts` | 48.6 KB | 1222 | `3748b7d` (2026-12-07) |
 | `src/data/simpleExplanationsReasoning.ts` | 51.2 KB | 1249 | `8312986` (2026-12-06) |
 | `src/data/splitPaneSets.ts` | 26.6 KB | 624 | `7f78b1f` (2026-12-07) |
+| `src/data/spokenEnglishData.ts` | 11.2 KB | 347 | new (uncommitted) |
 
 ### `src/lib` (1 file)
 
@@ -445,7 +452,7 @@
 | `src/services/celebrationService.ts` | 865 B | 28 | `8aa4206` (2026-12-06) |
 | `src/services/chapterProgressService.ts` | 1.6 KB | 59 | `7f78b1f` (2026-12-07) |
 | `src/services/dailyChallengeService.ts` | 2.6 KB | 80 | `4485a3c` (2026-12-07) |
-| `src/services/flaggedQuestionsService.ts` | 1.8 KB | 70 | `35951ad` (2026-12-07) |
+| `src/services/flaggedQuestionsService.ts` | 1.8 KB | 70 | `7389783` (2026-12-10) |
 | `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `0d0546e` (2026-12-06) |
 | `src/services/mockEngine.ts` | 7.6 KB | 215 | `7b91c52` (2026-12-07) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
@@ -459,7 +466,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/types/curriculum.ts` | 1.2 KB | 63 | `97fbd40` (2026-12-03) |
 | `src/types/reasoning.ts` | 1.2 KB | 59 | `97fbd40` (2026-12-03) |
-| `src/types/rqe.ts` | 1.4 KB | 85 | `97fbd40` (2026-12-03) |
+| `src/types/rqe.ts` | 1.4 KB | 86 | `97fbd40` (2026-12-03) |
 
 <!-- AUTO:FILES:END -->
 
@@ -468,10 +475,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**33** commits, newest first).
+> Complete git history (**34** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 34 | 2026-12-10 | `7389783` | 7 | feat(vault-e2e): add Flagged Queue tab, Cross-Device Sync Token & functional E2E tests |
 | 33 | 2026-12-10 | `8880b35` | 2 | feat(games): add Number Series Decoder & Interactive Grammar Error Spotter |
 | 32 | 2026-12-10 | `aa42c16` | 2 | feat(passages-di): persist split-pane answers & add live set search |
 | 31 | 2026-12-08 | `53915c1` | 2 | feat(tools): add Quick Solvers & calculation history to ExamScratchpadDrawer |
