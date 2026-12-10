@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { Database, Download, Upload, Trash2, X, Check } from 'lucide-react';
+import { Database, Download, Upload, Trash2, X, Check, Copy } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { modalBackdropVariants, modalPanelVariants } from '../../lib/motionTokens';
 import { getStudyActivitySnapshot, resetAllActivity } from '../../services/studyActivityService';
@@ -13,11 +13,16 @@ const BACKUP_KEYS = [
   'rqe_bookmarks',
   'rqe_chapter_answers_v1',
   'rqe_mistake_vault_v1',
+  'rqe_flagged_mcqs_v1',
+  'rqe_flagged_mcqs_meta_v1',
   'rqe_srs_boxes_v1',
   'rqe_srs_meta_v1',
+  'rqe_custom_srs_cards_v1',
   'rqe_mock_history_v1',
   'rqe_speed_arcade_pb_v1',
   'rqe_daily_challenge_v1',
+  'rqe_daily_goal_mins_v1',
+  'rqe_split_pane_answers_v1',
   'rqe_scratchpad_note_v1',
 ] as const;
 
@@ -25,7 +30,55 @@ export const ProgressVaultModal: React.FC = () => {
   const { vaultModalOpen, setVaultModalOpen, bookmarkedTopics } = useTheme();
   const [confirmReset, setConfirmReset] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [syncInput, setSyncInput] = useState('');
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const buildBackupPayload = () => {
+    const store: Record<string, string> = {};
+    for (const key of BACKUP_KEYS) {
+      const val = localStorage.getItem(key);
+      if (val !== null) store[key] = val;
+    }
+    return {
+      app: 'prelims-rqe',
+      version: 3,
+      exportedAt: new Date().toISOString(),
+      store,
+    };
+  };
+
+  const handleCopySyncCode = () => {
+    try {
+      const json = JSON.stringify(buildBackupPayload());
+      const encoded = btoa(unescape(encodeURIComponent(json)));
+      navigator.clipboard?.writeText(encoded);
+      showToast('Cross-device Sync Code copied to clipboard', 'success');
+    } catch {
+      showToast('Failed to generate Sync Code', 'warning');
+    }
+  };
+
+  const handleApplySyncCode = () => {
+    const raw = syncInput.trim();
+    if (!raw) return;
+    try {
+      const decoded = decodeURIComponent(escape(atob(raw)));
+      const parsed = JSON.parse(decoded) as { app?: string; store?: Record<string, string> };
+      if (parsed.app !== 'prelims-rqe' || !parsed.store || typeof parsed.store !== 'object') {
+        showToast('Invalid Sync Code', 'warning');
+        return;
+      }
+      for (const key of BACKUP_KEYS) {
+        if (typeof parsed.store[key] === 'string') {
+          localStorage.setItem(key, parsed.store[key]);
+        }
+      }
+      showToast('Synced across devices! Reloading...', 'success');
+      window.setTimeout(() => window.location.reload(), 600);
+    } catch {
+      showToast('Could not decode Sync Code', 'warning');
+    }
+  };
 
   const activity = getStudyActivitySnapshot();
   const mistakesCount = getMistakes().length;
@@ -180,6 +233,38 @@ export const ProgressVaultModal: React.FC = () => {
                   onChange={handleImport}
                   className="hidden"
                 />
+              </div>
+
+              {/* Cross-Device Sync Code */}
+              <div className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[10px] font-mono uppercase text-[var(--text-muted)]">
+                    Cross-Device Sync Token
+                  </span>
+                  <button
+                    type="button"
+                    onClick={handleCopySyncCode}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[11px] font-mono text-[var(--accent)] cursor-pointer"
+                  >
+                    <Copy className="w-3 h-3" /> Copy Sync Code
+                  </button>
+                </div>
+                <div className="flex gap-2">
+                  <input
+                    type="text"
+                    value={syncInput}
+                    onChange={(e) => setSyncInput(e.target.value)}
+                    placeholder="Paste Sync Code from another device..."
+                    className="flex-1 px-2.5 py-1.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[11px] font-mono text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]"
+                  />
+                  <button
+                    type="button"
+                    onClick={handleApplySyncCode}
+                    className="px-3 py-1.5 rounded-lg bg-[var(--accent)] text-[var(--accent-contrast)] text-[11px] font-bold cursor-pointer"
+                  >
+                    Apply
+                  </button>
+                </div>
               </div>
 
               {!confirmReset ? (

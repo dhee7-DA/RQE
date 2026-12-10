@@ -794,7 +794,17 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   <button
                     type="button"
                     onClick={() => {
-                      const next = toggleFlaggedId(currentMcq.id);
+                      const next = toggleFlaggedId(currentMcq.id, {
+                        id: currentMcq.id,
+                        pillar: selectedChapter.pillar,
+                        chapterTitle: selectedChapter.title,
+                        examTag: currentMcq.examTag,
+                        prompt: currentMcq.prompt,
+                        questionPrompt: currentMcq.questionPrompt,
+                        options: currentMcq.options,
+                        correctAnswer: currentMcq.correctIndex,
+                        explanation: currentMcq.explanation,
+                      });
                       setFlaggedIds(next);
                       const isNowFlagged = next.includes(currentMcq.id);
                       showToast(

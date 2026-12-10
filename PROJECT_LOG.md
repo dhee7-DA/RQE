@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 12:33:22 (+05:30) |
+| **Last Log Sync** | 2026-12-10 12:56:40 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `aa42c16` (2026-12-10T12:14:32+05:30) |
-| **Total Commits** | 32 |
+| **Branch / HEAD** | `main` @ `8880b35` (2026-12-10T12:33:31+05:30) |
+| **Total Commits** | 33 |
 | **Total Files Indexed** | 130 (130 tracked, 0 new untracked) |
-| **Working Tree** | 1 pending change(s) |
+| **Working Tree** | 6 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 12:56:40 (+05:30)] Cross-Chapter Flagged Queue, Cross-Device Sync Token & Functional E2E Suite (DONE)
+- **Details:** Added Flagged Queue tab in MistakeVaultView.tsx with rich MCQ metadata in flaggedQuestionsService.ts, Cross-Device Sync Token & full BACKUP_KEYS in ProgressVaultModal.tsx, and functional E2E tests in scripts/smoke_check.py; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (6):** `M scripts/smoke_check.py`, `M src/components/Common/PillarMasteryCard.tsx`, `M src/components/Common/ProgressVaultModal.tsx`, `M src/components/Views/MistakeVaultView.tsx`, `M src/components/Views/SubjectWorkbench.tsx`, `M src/services/flaggedQuestionsService.ts`
+- **Git HEAD:** `main` @ `8880b35`
 
 ### [2026-12-10 12:33:22 (+05:30)] Number Series Pattern Decoder & Interactive Grammar Error Spotter Games (DONE)
 - **Details:** Added Game 5 (Series Decoder with Delta-layer reveal) and Game 6 (Interactive Grammar Error Spotter) to LearningGamesDeck.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -256,7 +261,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 50.7 KB | 497 | `aa42c16` (2026-12-10) |
+| `PROJECT_LOG.md` | 51.3 KB | 503 | `8880b35` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -333,7 +338,7 @@
 | `scripts/generate_quant_packs.cjs` | 31.6 KB | 960 | `87c9717` (2026-12-06) |
 | `scripts/generate_reasoning_packs.cjs` | 36.2 KB | 999 | `87c9717` (2026-12-06) |
 | `scripts/generate_syllogisms_pack.cjs` | 13.7 KB | 329 | `87c9717` (2026-12-06) |
-| `scripts/smoke_check.py` | 2.6 KB | — | `c859f07` (2026-12-06) |
+| `scripts/smoke_check.py` | 4.5 KB | — | `c859f07` (2026-12-06) |
 | `scripts/updateProjectLog.cjs` | 10.2 KB | 345 | `c44697c` (2026-12-03) |
 
 ### `src` (3 files)
@@ -358,8 +363,8 @@
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `53915c1` (2026-12-08) |
 | `src/components/Common/MobilePreviewModal.tsx` | 5.6 KB | 137 | `7a177ce` (2026-12-07) |
-| `src/components/Common/PillarMasteryCard.tsx` | 5.3 KB | 122 | `9fbe00b` (2026-12-07) |
-| `src/components/Common/ProgressVaultModal.tsx` | 9.5 KB | 224 | `4e1804e` (2026-12-07) |
+| `src/components/Common/PillarMasteryCard.tsx` | 5.4 KB | 126 | `9fbe00b` (2026-12-07) |
+| `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 309 | `4e1804e` (2026-12-07) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
 | `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `7b91c52` (2026-12-07) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
@@ -394,15 +399,15 @@
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
-| `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `ffffdc7` (2026-12-08) |
-| `src/components/Views/MistakeVaultView.tsx` | 15.9 KB | 381 | `7a177ce` (2026-12-07) |
+| `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `8880b35` (2026-12-10) |
+| `src/components/Views/MistakeVaultView.tsx` | 21.5 KB | 489 | `7a177ce` (2026-12-07) |
 | `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
 | `src/components/Views/OverviewView.tsx` | 16.3 KB | 388 | `e5b92b9` (2026-12-08) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SubjectWorkbench.tsx` | 60.8 KB | 1280 | `35951ad` (2026-12-07) |
+| `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `35951ad` (2026-12-07) |
 
 ### `src/context` (1 file)
 
@@ -440,7 +445,7 @@
 | `src/services/celebrationService.ts` | 865 B | 28 | `8aa4206` (2026-12-06) |
 | `src/services/chapterProgressService.ts` | 1.6 KB | 59 | `7f78b1f` (2026-12-07) |
 | `src/services/dailyChallengeService.ts` | 2.6 KB | 80 | `4485a3c` (2026-12-07) |
-| `src/services/flaggedQuestionsService.ts` | 533 B | 22 | `35951ad` (2026-12-07) |
+| `src/services/flaggedQuestionsService.ts` | 1.8 KB | 70 | `35951ad` (2026-12-07) |
 | `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `0d0546e` (2026-12-06) |
 | `src/services/mockEngine.ts` | 7.6 KB | 215 | `7b91c52` (2026-12-07) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
@@ -463,10 +468,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**32** commits, newest first).
+> Complete git history (**33** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 33 | 2026-12-10 | `8880b35` | 2 | feat(games): add Number Series Decoder & Interactive Grammar Error Spotter |
 | 32 | 2026-12-10 | `aa42c16` | 2 | feat(passages-di): persist split-pane answers & add live set search |
 | 31 | 2026-12-08 | `53915c1` | 2 | feat(tools): add Quick Solvers & calculation history to ExamScratchpadDrawer |
 | 30 | 2026-12-08 | `ffffdc7` | 2 | feat(games): add Syllogism Lab concept game & expand RQE puzzle sets |

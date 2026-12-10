@@ -66,6 +66,43 @@ def main():
                         ov = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
                         if ov > 0:
                             errors.append(f"[{vp_name}] Route '{label}' overflow: {ov}px")
+
+                # Functional E2E checks on desktop
+                arcade_btn = page.get_by_role("button", name="Speed Arcade").first
+                if arcade_btn.count() > 0:
+                    arcade_btn.click()
+                    page.wait_for_timeout(150)
+                    cg_btn = page.get_by_role("button", name="Concept Games").first
+                    if cg_btn.count() > 0:
+                        cg_btn.click()
+                        page.wait_for_timeout(150)
+                        for g_tab in ["Syllogism (R)", "Series (Q)", "Error Spot (E)"]:
+                            gt = page.get_by_role("button", name=g_tab).first
+                            if gt.count() > 0:
+                                gt.click()
+                                page.wait_for_timeout(80)
+                    else:
+                        errors.append("[e2e] Concept Games button not found in Speed Arcade")
+
+                vault_btn = page.get_by_role("button", name="Mistake Vault").first
+                if vault_btn.count() > 0:
+                    vault_btn.click()
+                    page.wait_for_timeout(150)
+                    fq_btn = page.get_by_role("button", name="Flagged Queue").first
+                    if fq_btn.count() > 0:
+                        fq_btn.click()
+                        page.wait_for_timeout(100)
+                    else:
+                        errors.append("[e2e] Flagged Queue tab not found in Mistake Vault")
+
+                mob_btn = page.get_by_role("button", name="Live Mobile Preview").first
+                if mob_btn.count() > 0:
+                    mob_btn.click()
+                    page.wait_for_timeout(150)
+                    if page.locator("iframe[title='PRELIMS RQE Mobile Preview']").count() == 0:
+                        errors.append("[e2e] Mobile preview iframe did not mount")
+                    page.keyboard.press("Escape")
+                    page.wait_for_timeout(100)
             page.close()
         browser.close()
 

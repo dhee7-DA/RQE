@@ -9,6 +9,8 @@ import {
   ArrowRight,
   StickyNote,
   Download,
+  Flag,
+  Eye as EyeIcon,
 } from 'lucide-react';
 import {
   getMistakes,
@@ -17,12 +19,23 @@ import {
   updateMistakeNote,
   type MistakeEntry,
 } from '../../services/mistakeVaultService';
+import {
+  clearAllFlagged,
+  getFlaggedIds,
+  getFlaggedItems,
+  toggleFlaggedId,
+  type FlaggedMcqItem,
+} from '../../services/flaggedQuestionsService';
 import { recordStudySession } from '../../services/studyActivityService';
 import { showToast } from '../../services/toastService';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 
 export const MistakeVaultView: React.FC = () => {
+  const [vaultTab, setVaultTab] = useState<'mistakes' | 'flagged'>('mistakes');
   const [items, setItems] = useState<MistakeEntry[]>(() => getMistakes());
+  const [flaggedIds, setFlaggedIds] = useState<string[]>(() => getFlaggedIds());
+  const [flaggedItems, setFlaggedItems] = useState<FlaggedMcqItem[]>(() => getFlaggedItems());
+  const [revealedFlags, setRevealedFlags] = useState<Record<string, boolean>>({});
   const [filter, setFilter] = useState<'all' | 'reasoning' | 'quant' | 'english'>('all');
   const [chapterFilter, setChapterFilter] = useState<string>('ALL');
   const [query, setQuery] = useState('');
@@ -116,7 +129,16 @@ export const MistakeVaultView: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            {filtered.length > 0 && (
+            <SlidingSegmentedControl
+              layoutGroupId="vault-main-tab"
+              value={vaultTab}
+              onChange={setVaultTab}
+              options={[
+                { id: 'mistakes', label: 'Mistakes', count: items.length },
+                { id: 'flagged', label: 'Flagged Queue', count: flaggedIds.length },
+              ]}
+            />
+            {vaultTab === 'mistakes' && filtered.length > 0 && (
               <button
                 type="button"
                 onClick={() => {
@@ -134,7 +156,7 @@ export const MistakeVaultView: React.FC = () => {
                 <span>{drillMode ? 'Exit Re-Practice' : `Re-Practice (${filtered.length})`}</span>
               </button>
             )}
-            {filtered.length > 0 && (
+            {vaultTab === 'mistakes' && filtered.length > 0 && (
               <button
                 type="button"
                 onClick={handleExportMarkdown}
@@ -144,7 +166,7 @@ export const MistakeVaultView: React.FC = () => {
                 <span>Export .md</span>
               </button>
             )}
-            {items.length > 0 && (
+            {vaultTab === 'mistakes' && items.length > 0 && (
               <button
                 type="button"
                 onClick={handleClear}
@@ -156,9 +178,10 @@ export const MistakeVaultView: React.FC = () => {
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <SlidingSegmentedControl
-            layoutGroupId="vault-filter"
+        {vaultTab === 'mistakes' && (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <SlidingSegmentedControl
+              layoutGroupId="vault-filter"
             value={filter}
             onChange={(v) => {
               setFilter(v);
@@ -202,9 +225,10 @@ export const MistakeVaultView: React.FC = () => {
             </div>
           )}
         </div>
+        )}
 
         {/* Chapter Breakdown Chips */}
-        {chapterCounts.length > 1 && (
+        {vaultTab === 'mistakes' && chapterCounts.length > 1 && (
           <div className="flex flex-wrap gap-1.5 pt-1">
             <button
               type="button"
@@ -242,7 +266,91 @@ export const MistakeVaultView: React.FC = () => {
       </div>
 
       {/* Empty State */}
-      {filtered.length === 0 ? (
+      {vaultTab === 'flagged' ? (
+        <div className="space-y-3">
+          {flaggedIds.length === 0 ? (
+            <div className="p-10 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-center space-y-2">
+              <Flag className="w-8 h-8 text-amber-500 mx-auto opacity-80" />
+              <div className="text-sm font-bold text-[var(--text-primary)]">
+                No Flagged Questions Yet
+              </div>
+              <p className="text-xs text-[var(--text-muted)] max-w-md mx-auto">
+                Click <strong>Flag</strong> on any tricky MCQ inside Reasoning, Quant, or English chapters to save it to your cross-chapter Flagged Queue.
+              </p>
+            </div>
+          ) : (
+            <>
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-mono text-[var(--text-secondary)]">
+                  {flaggedIds.length} flagged question{flaggedIds.length === 1 ? '' : 's'} saved
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    clearAllFlagged();
+                    setFlaggedIds([]);
+                    setFlaggedItems([]);
+                    showToast('Cleared all flagged questions', 'info');
+                  }}
+                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--error-text)] cursor-pointer"
+                >
+                  <Trash2 className="w-3.5 h-3.5" /> Clear Flags
+                </button>
+              </div>
+              {flaggedItems.map((f) => {
+                const isRevealed = Boolean(revealedFlags[f.id]);
+                return (
+                  <div
+                    key={f.id}
+                    className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-amber-500 uppercase">
+                        {f.pillar} · {f.chapterTitle} · {f.examTag}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const next = toggleFlaggedId(f.id);
+                          setFlaggedIds(next);
+                          setFlaggedItems(getFlaggedItems());
+                        }}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-500/40 text-amber-500 text-xs font-mono font-bold cursor-pointer"
+                      >
+                        <Flag className="w-3.5 h-3.5" /> Unflag
+                      </button>
+                    </div>
+                    <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] font-mono text-xs text-[var(--text-primary)] space-y-1">
+                      {f.prompt.map((line, i) => (
+                        <div key={i}>{line}</div>
+                      ))}
+                      {f.questionPrompt && (
+                        <div className="text-[var(--accent)] font-bold pt-1">{f.questionPrompt}</div>
+                      )}
+                    </div>
+                    {!isRevealed ? (
+                      <button
+                        type="button"
+                        onClick={() => setRevealedFlags((prev) => ({ ...prev, [f.id]: true }))}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer"
+                      >
+                        <EyeIcon className="w-3.5 h-3.5" /> Reveal Answer &amp; Explanation
+                      </button>
+                    ) : (
+                      <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--success-border)]/40 text-xs space-y-1">
+                        <div className="text-[var(--success-text)] font-bold">
+                          Correct: {String.fromCharCode(65 + f.correctAnswer)}) {f.options[f.correctAnswer]}
+                        </div>
+                        <p className="text-[var(--text-secondary)] leading-relaxed">{f.explanation}</p>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </>
+          )}
+        </div>
+      ) : filtered.length === 0 ? (
         <div className="p-8 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-center space-y-2">
           <div className="text-sm font-bold text-[var(--text-primary)]">
             {items.length === 0 ? '0 mistakes recorded here yet' : 'No matching mistakes found'}

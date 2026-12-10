@@ -86,7 +86,11 @@ export const PillarMasteryCard: React.FC = () => {
       </div>
 
       <div className="grid grid-cols-2 gap-2.5 pt-1">
-        <div className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={() => setActiveTab('mistake-vault')}
+          className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-between gap-2 text-left cursor-pointer transition-colors"
+        >
           <div className="min-w-0">
             <div className="text-[10px] font-mono uppercase text-[var(--text-muted)] flex items-center gap-1">
               <Flag className="w-3 h-3 text-amber-500" />
@@ -96,8 +100,8 @@ export const PillarMasteryCard: React.FC = () => {
               {flaggedCount}
             </div>
           </div>
-          <span className="text-[10px] font-mono text-[var(--text-muted)]">Saved</span>
-        </div>
+          <ArrowRight className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+        </button>
 
         <button
           type="button"
