@@ -14,31 +14,30 @@ import {
   Sparkles,
   Volume2,
   XCircle,
+  Shuffle,
 } from 'lucide-react';
 import {
-  CASE_STUDIES,
   CONVERSATION_SCENARIOS,
   DAILY_VOCAB_ITEMS,
-  FILL_BLANK_DRILLS,
   SPEAKING_PROMPTS,
   SPOKEN_EXPRESSIONS,
-  SPOKEN_MCQS,
 } from '../../data/spokenEnglishData';
 import {
-  EXTRA_CASE_STUDIES,
-  EXTRA_FILL_BLANKS,
-  EXTRA_SPOKEN_MCQS,
-  SENTENCE_UPGRADES,
-} from '../../data/spokenPracticeBank';
+  generateExpandedCaseStudies,
+  generateExpandedFillBlanks,
+  generateExpandedSpokenMcqs,
+  generateExpandedUpgrades,
+} from '../../services/spokenPracticeGenerator';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
 
 const SPOKEN_MASTERED_KEY = 'rqe_spoken_mastered_v1';
-const ALL_FILL_BLANKS = [...FILL_BLANK_DRILLS, ...EXTRA_FILL_BLANKS];
-const ALL_CASE_STUDIES = [...CASE_STUDIES, ...EXTRA_CASE_STUDIES];
-const ALL_SPOKEN_MCQS = [...SPOKEN_MCQS, ...EXTRA_SPOKEN_MCQS];
+const ALL_FILL_BLANKS = generateExpandedFillBlanks(1400);
+const ALL_CASE_STUDIES = generateExpandedCaseStudies(320);
+const ALL_SPOKEN_MCQS = generateExpandedSpokenMcqs(960);
+const ALL_UPGRADES = generateExpandedUpgrades(480);
 
 type SpokenTab =
   | 'vocab'
@@ -169,8 +168,15 @@ export const SpokenEnglishView: React.FC = () => {
     [q]
   );
 
-  // Sentence Upgrades reveal state
+  // Sentence Upgrades reveal + pagination state
   const [revealedUpgrades, setRevealedUpgrades] = useState<Record<string, boolean>>({});
+  const [upgradePage, setUpgradePage] = useState(0);
+  const UPGRADES_PER_PAGE = 12;
+  const totalUpgradePages = Math.ceil(ALL_UPGRADES.length / UPGRADES_PER_PAGE);
+  const pagedUpgrades = ALL_UPGRADES.slice(
+    upgradePage * UPGRADES_PER_PAGE,
+    (upgradePage + 1) * UPGRADES_PER_PAGE
+  );
 
   const totalMasterable = DAILY_VOCAB_ITEMS.length + SPOKEN_EXPRESSIONS.length;
   const activePrompt = SPEAKING_PROMPTS[promptIdx % SPEAKING_PROMPTS.length];
@@ -228,7 +234,7 @@ export const SpokenEnglishView: React.FC = () => {
               { id: 'fill-blanks', label: 'Fill Blanks', count: ALL_FILL_BLANKS.length },
               { id: 'case-studies', label: 'Case Studies', count: ALL_CASE_STUDIES.length },
               { id: 'mcqs', label: 'Spoken MCQs', count: ALL_SPOKEN_MCQS.length },
-              { id: 'upgrades', label: 'Say Instead', count: SENTENCE_UPGRADES.length },
+              { id: 'upgrades', label: 'Say Instead', count: ALL_UPGRADES.length },
               { id: 'vocab', label: 'Daily Vocab', count: DAILY_VOCAB_ITEMS.length },
               { id: 'expressions', label: 'Idioms', count: SPOKEN_EXPRESSIONS.length },
               { id: 'shadow', label: 'Speaking Lab' },
@@ -374,6 +380,16 @@ export const SpokenEnglishView: React.FC = () => {
                 Score: <strong className="text-[var(--text-primary)]">{fbScore.correct}</strong>/
                 {fbScore.solved}
               </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setFbIdx(Math.floor(Math.random() * ALL_FILL_BLANKS.length));
+                  setFbPick(null);
+                }}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <Shuffle className="w-3 h-3" /> Random
+              </button>
               <button
                 type="button"
                 onClick={() => {
@@ -583,6 +599,16 @@ export const SpokenEnglishView: React.FC = () => {
                 Score: <strong className="text-[var(--text-primary)]">{mcqScore.correct}</strong>/
                 {mcqScore.solved}
               </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setMcqIdx(Math.floor(Math.random() * ALL_SPOKEN_MCQS.length));
+                  setMcqPick(null);
+                }}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <Shuffle className="w-3 h-3" /> Random
+              </button>
               <button
                 type="button"
                 onClick={() => {
@@ -883,8 +909,33 @@ export const SpokenEnglishView: React.FC = () => {
 
       {/* TAB 8: SAY THIS INSTEAD (NATURAL REPHRASE UPGRADES) */}
       {tab === 'upgrades' && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {SENTENCE_UPGRADES.map((up) => {
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-[var(--text-secondary)]">
+            <span>
+              Page {upgradePage + 1} of {totalUpgradePages} ({ALL_UPGRADES.length} total upgrades)
+            </span>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                disabled={upgradePage === 0}
+                onClick={() => setUpgradePage((p) => Math.max(0, p - 1))}
+                className="px-3 py-1.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] disabled:opacity-40 cursor-pointer"
+              >
+                ← Prev
+              </button>
+              <button
+                type="button"
+                disabled={upgradePage + 1 >= totalUpgradePages}
+                onClick={() => setUpgradePage((p) => Math.min(totalUpgradePages - 1, p + 1))}
+                className="px-3 py-1.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] disabled:opacity-40 cursor-pointer"
+              >
+                Next →
+              </button>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {pagedUpgrades.map((up) => {
             const revealed = Boolean(revealedUpgrades[up.id]);
             return (
               <div
@@ -927,6 +978,7 @@ export const SpokenEnglishView: React.FC = () => {
               </div>
             );
           })}
+          </div>
         </div>
       )}
     </div>

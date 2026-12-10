@@ -8,11 +8,11 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 13:46:11 (+05:30) |
+| **Last Log Sync** | 2026-12-10 13:51:56 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `978c330` (2026-12-10T13:36:15+05:30) |
-| **Total Commits** | 36 |
-| **Total Files Indexed** | 133 (132 tracked, 1 new untracked) |
+| **Branch / HEAD** | `main` @ `113d4d3` (2026-12-10T13:46:21+05:30) |
+| **Total Commits** | 37 |
+| **Total Files Indexed** | 134 (133 tracked, 1 new untracked) |
 | **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 13:51:56 (+05:30)] 40x Spoken English Practice Volume (3,160+ Items) (DONE)
+- **Details:** Added deterministic spokenPracticeGenerator.ts generating 1,400 Fill-in-the-Blanks, 960 Spoken MCQs, 320 Case Studies & 480 Say Instead rephrases; wired Random jump & 12-per-page pagination in SpokenEnglishView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (2):** `M src/components/Views/SpokenEnglishView.tsx`, `?? src/services/spokenPracticeGenerator.ts`
+- **Git HEAD:** `main` @ `113d4d3`
 
 ### [2026-12-10 13:46:11 (+05:30)] Expanded Spoken English Practice Bank: 35 Fill-Ups, 24 MCQs, 8 Case Studies & 12 Rephrases (DONE)
 - **Details:** Created spokenPracticeBank.ts and wired 35 conversational Fill-in-the-Blanks, 24 Spoken MCQs, 8 Communication Case Studies, and new Say Instead tab (12 rephrase upgrades with audio & blur-to-reveal) in SpokenEnglishView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -264,7 +269,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **133** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **134** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -276,7 +281,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 53.8 KB | 523 | `978c330` (2026-12-10) |
+| `PROJECT_LOG.md` | 54.5 KB | 530 | `113d4d3` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -422,7 +427,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 40.5 KB | 935 | `978c330` (2026-12-10) |
+| `src/components/Views/SpokenEnglishView.tsx` | 43.0 KB | 987 | `113d4d3` (2026-12-10) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
@@ -448,7 +453,7 @@
 | `src/data/simpleExplanationsReasoning.ts` | 51.2 KB | 1249 | `8312986` (2026-12-06) |
 | `src/data/splitPaneSets.ts` | 26.6 KB | 624 | `7f78b1f` (2026-12-07) |
 | `src/data/spokenEnglishData.ts` | 34.2 KB | 949 | `978c330` (2026-12-10) |
-| `src/data/spokenPracticeBank.ts` | 24.8 KB | 647 | new (uncommitted) |
+| `src/data/spokenPracticeBank.ts` | 24.8 KB | 647 | `113d4d3` (2026-12-10) |
 
 ### `src/lib` (1 file)
 
@@ -456,7 +461,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/lib/motionTokens.ts` | 3.4 KB | 158 | `87c9717` (2026-12-06) |
 
-### `src/services` (10 files)
+### `src/services` (11 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -468,6 +473,7 @@
 | `src/services/mockEngine.ts` | 7.6 KB | 215 | `7b91c52` (2026-12-07) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
 | `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | `a31d45b` (2026-12-06) |
+| `src/services/spokenPracticeGenerator.ts` | 11.8 KB | 330 | new (uncommitted) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
 | `src/services/toastService.ts` | 823 B | 27 | `3d2c1a7` (2026-12-06) |
 
@@ -486,10 +492,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**36** commits, newest first).
+> Complete git history (**37** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 37 | 2026-12-10 | `113d4d3` | 3 | feat(spoken-english): add 35 Fill-Ups, 24 MCQs, 8 Case Studies & Say Instead tab |
 | 36 | 2026-12-10 | `978c330` | 3 | feat(spoken-english): add 12 conversations, Fill-in-Blanks, Case Studies & Spoken MCQs |
 | 35 | 2026-12-10 | `643c83c` | 9 | feat(spoken-english): add Daily Vocabulary & Conversational Fluency Lab section |
 | 34 | 2026-12-10 | `7389783` | 7 | feat(vault-e2e): add Flagged Queue tab, Cross-Device Sync Token & functional E2E tests |
