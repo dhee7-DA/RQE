@@ -10,6 +10,7 @@ import { ReasoningView } from './components/Views/ReasoningView';
 import { QuantView } from './components/Views/QuantView';
 import { EnglishView } from './components/Views/EnglishView';
 import { SpokenEnglishView } from './components/Views/SpokenEnglishView';
+import { GrammarLabView } from './components/Views/GrammarLabView';
 import { SplitPaneSetsView } from './components/Views/SplitPaneSetsView';
 import { MockSimulatorView } from './components/Views/MockSimulatorView';
 import { SpeedArcadeView } from './components/Views/SpeedArcadeView';
@@ -34,6 +35,7 @@ const VALID_TABS: ActiveViewTab[] = [
   'quant',
   'english',
   'spoken-english',
+  'grammar-lab',
   'passages-sets',
   'mock-engine',
   'speed-arcade',
@@ -70,6 +72,8 @@ const WorkspaceShell: React.FC = () => {
         return <EnglishView />;
       case 'spoken-english':
         return <SpokenEnglishView />;
+      case 'grammar-lab':
+        return <GrammarLabView />;
       case 'passages-sets':
         return <SplitPaneSetsView />;
       case 'mock-engine':

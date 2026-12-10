@@ -20,6 +20,7 @@ ROUTES = [
     "Quantitative (Q)",
     "English (E)",
     "Spoken & Daily English",
+    "Grammar Lab",
     "Passages & DI Sets",
     "Exam Simulator",
     "Speed Arcade",

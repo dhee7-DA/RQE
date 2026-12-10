@@ -50,6 +50,7 @@ export type ActiveViewTab =
   | 'quant'
   | 'english'
   | 'spoken-english'
+  | 'grammar-lab'
   | 'passages-sets'
   | 'mock-engine'
   | 'speed-arcade'

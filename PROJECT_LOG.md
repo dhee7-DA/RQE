@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 15:52:05 (+05:30) |
+| **Last Log Sync** | 2026-12-10 16:02:51 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `795f395` (2026-12-10T15:24:46+05:30) |
-| **Total Commits** | 42 |
-| **Total Files Indexed** | 137 (136 tracked, 1 new untracked) |
-| **Working Tree** | 2 pending change(s) |
+| **Branch / HEAD** | `main` @ `741553e` (2026-12-10T15:52:11+05:30) |
+| **Total Commits** | 43 |
+| **Total Files Indexed** | 140 (137 tracked, 3 new untracked) |
+| **Working Tree** | 8 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 16:02:51 (+05:30)] Practical Grammar Lab Section: All 12 Tenses, Used To & 500 Grammar MCQs (DONE)
+- **Details:** Added grammarLabData.ts, grammarPracticeGenerator.ts (500 O(1) MCQs across 30 distinct rules: Tenses, Modals/Used To, Prepositions, Agreement), and GrammarLabView.tsx (Visual Tenses, Core Rules, 500 Grammar MCQs, 16 Sentence Fixer drills, Sentence Builder); wired into Sidebar, Header, App & smoke_check.py (12 routes passed, 0px overflow)
+- **Files Touched (8):** `M scripts/smoke_check.py`, `M src/App.tsx`, `M src/components/Layout/Header.tsx`, `M src/components/Layout/Sidebar.tsx`, `M src/types/rqe.ts`, `?? src/components/Views/GrammarLabView.tsx`, `?? src/data/grammarLabData.ts`, `?? src/services/grammarPracticeGenerator.ts`
+- **Git HEAD:** `main` @ `741553e`
 
 ### [2026-12-10 15:52:05 (+05:30)] Spoken Modal Verbs Mastery (Can/Could/Would/Should) & Anti-Umm Live Mic Lab (DONE)
 - **Details:** Added spokenModalsData.ts (4 Modal comparison cards, 12 interactive Modal drills, 6 Zero-Umm bridges) and upgraded SpokenEnglishView.tsx with Can/Could/Would tab + Live Mic Transcript, WPM & um/uh/like filler counter in Speaking Lab; oxlint 0 errors, vite build passed, smoke_check passed
@@ -294,7 +299,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **137** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **140** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -306,7 +311,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 58.2 KB | 563 | `795f395` (2026-12-10) |
+| `PROJECT_LOG.md` | 58.9 KB | 570 | `741553e` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -390,7 +395,7 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 5.4 KB | 158 | `643c83c` (2026-12-10) |
+| `src/App.tsx` | 5.6 KB | 162 | `643c83c` (2026-12-10) |
 | `src/index.css` | 25.8 KB | 934 | `e5b92b9` (2026-12-08) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
@@ -422,10 +427,10 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Layout/FloatingCommandDock.tsx` | 3.8 KB | 88 | `e5b92b9` (2026-12-08) |
-| `src/components/Layout/Header.tsx` | 7.6 KB | 175 | `643c83c` (2026-12-10) |
+| `src/components/Layout/Header.tsx` | 7.7 KB | 176 | `643c83c` (2026-12-10) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 6.0 KB | 140 | `4e1e757` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
-| `src/components/Layout/Sidebar.tsx` | 7.7 KB | 206 | `643c83c` (2026-12-10) |
+| `src/components/Layout/Sidebar.tsx` | 7.8 KB | 208 | `643c83c` (2026-12-10) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
 ### `src/components/VectorDiagrams` (3 files)
@@ -436,13 +441,14 @@
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 29.8 KB | 438 | `0743c86` (2026-12-07) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
 
-### `src/components/Views` (14 files)
+### `src/components/Views` (15 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Views/CheatsheetsView.tsx` | 23.1 KB | 451 | `35951ad` (2026-12-07) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
+| `src/components/Views/GrammarLabView.tsx` | 27.3 KB | 629 | new (uncommitted) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
 | `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `8880b35` (2026-12-10) |
 | `src/components/Views/MistakeVaultView.tsx` | 21.5 KB | 489 | `7389783` (2026-12-10) |
@@ -452,7 +458,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 56.5 KB | 1290 | `d1134a9` (2026-12-10) |
+| `src/components/Views/SpokenEnglishView.tsx` | 56.5 KB | 1290 | `741553e` (2026-12-10) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
@@ -461,7 +467,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/context/ThemeContext.tsx` | 4.2 KB | 163 | `7b91c52` (2026-12-07) |
 
-### `src/data` (17 files)
+### `src/data` (18 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -469,6 +475,7 @@
 | `src/data/chapterOverviews.ts` | 24.0 KB | 405 | `ebdc0ac` (2026-12-07) |
 | `src/data/englishChaptersFull.ts` | 43.0 KB | 963 | `97fbd40` (2026-12-03) |
 | `src/data/examProfiles.ts` | 2.7 KB | 97 | `c44697c` (2026-12-03) |
+| `src/data/grammarLabData.ts` | 19.0 KB | 495 | new (uncommitted) |
 | `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningChaptersFull.ts` | 69.7 KB | 1766 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningTopics.ts` | 23.9 KB | 520 | `97fbd40` (2026-12-03) |
@@ -480,7 +487,7 @@
 | `src/data/spokenConversationsExtra.ts` | 9.2 KB | 218 | `d1134a9` (2026-12-10) |
 | `src/data/spokenEnglishData.ts` | 34.2 KB | 949 | `978c330` (2026-12-10) |
 | `src/data/spokenLinguisticMatrix.ts` | 23.0 KB | 151 | `795f395` (2026-12-10) |
-| `src/data/spokenModalsData.ts` | 7.1 KB | 214 | new (uncommitted) |
+| `src/data/spokenModalsData.ts` | 7.1 KB | 214 | `741553e` (2026-12-10) |
 | `src/data/spokenPracticeBank.ts` | 24.8 KB | 647 | `113d4d3` (2026-12-10) |
 
 ### `src/lib` (1 file)
@@ -489,7 +496,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/lib/motionTokens.ts` | 3.4 KB | 158 | `87c9717` (2026-12-06) |
 
-### `src/services` (11 files)
+### `src/services` (12 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -497,6 +504,7 @@
 | `src/services/chapterProgressService.ts` | 1.6 KB | 59 | `7f78b1f` (2026-12-07) |
 | `src/services/dailyChallengeService.ts` | 2.6 KB | 80 | `4485a3c` (2026-12-07) |
 | `src/services/flaggedQuestionsService.ts` | 1.8 KB | 70 | `7389783` (2026-12-10) |
+| `src/services/grammarPracticeGenerator.ts` | 11.8 KB | 327 | new (uncommitted) |
 | `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `0d0546e` (2026-12-06) |
 | `src/services/mockEngine.ts` | 7.6 KB | 215 | `7b91c52` (2026-12-07) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
@@ -511,7 +519,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/types/curriculum.ts` | 1.2 KB | 63 | `97fbd40` (2026-12-03) |
 | `src/types/reasoning.ts` | 1.2 KB | 59 | `97fbd40` (2026-12-03) |
-| `src/types/rqe.ts` | 1.4 KB | 86 | `643c83c` (2026-12-10) |
+| `src/types/rqe.ts` | 1.4 KB | 87 | `643c83c` (2026-12-10) |
 
 <!-- AUTO:FILES:END -->
 
@@ -520,10 +528,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**42** commits, newest first).
+> Complete git history (**43** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 43 | 2026-12-10 | `741553e` | 3 | feat(spoken-english): add Modal Verbs Mastery & Anti-Umm Live Mic Fluency Lab |
 | 42 | 2026-12-10 | `795f395` | 3 | feat(spoken-english): scale to 5,079+ drills via 120-target linguistic matrix |
 | 41 | 2026-12-10 | `fc86a44` | 2 | refactor(spoken-english): replace repetitive templates with 100% unique distinct-logic items |
 | 40 | 2026-12-10 | `d1134a9` | 4 | feat(spoken-english): add 12 distinct real-life conversations & expand unique drill templates |
