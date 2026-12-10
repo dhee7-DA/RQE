@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-11 02:06:56 (+05:30) |
+| **Last Log Sync** | 2026-12-11 02:13:11 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `967f4e4` (2026-12-10T20:58:51+05:30) |
-| **Total Commits** | 48 |
-| **Total Files Indexed** | 145 (144 tracked, 1 new untracked) |
-| **Working Tree** | 2 pending change(s) |
+| **Branch / HEAD** | `main` @ `e73e842` (2026-12-11T02:07:07+05:30) |
+| **Total Commits** | 49 |
+| **Total Files Indexed** | 145 (145 tracked, 0 new untracked) |
+| **Working Tree** | 3 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-11 02:13:11 (+05:30)] Expanded Fluency & Grammar Drills: 20 Transformations, 10 Interview Qs, 14 Ear Pairs & 30 Modal Drills (DONE)
+- **Details:** Expanded grammarTransformData.ts (20 drills), spokenCoachData.ts (10 Interview Panel Qs, 14 Silent Letters, 14 Ear Pairs), and spokenModalsData.ts (30 Modal Drills); oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
+- **Files Touched (3):** `M src/data/grammarTransformData.ts`, `M src/data/spokenCoachData.ts`, `M src/data/spokenModalsData.ts`
+- **Git HEAD:** `main` @ `e73e842`
 
 ### [2026-12-11 02:06:56 (+05:30)] 64-Chunk Spoken Fluency Phrasebook & Muscle-Memory Builder (DONE)
 - **Details:** Added spokenFluencyPack.ts (64 ready-to-speak conversation chunks across Openers, Opinions, Reactions, Disagree, Clarify & Pause, Storytelling, Follow-Ups, Closings) and wired Phrasebook tab with category filter, audio playback & mastery tracking in SpokenEnglishView.tsx; oxlint 0 errors, vite build passed, smoke_check passed
@@ -336,7 +341,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 63.5 KB | 607 | `967f4e4` (2026-12-10) |
+| `PROJECT_LOG.md` | 64.3 KB | 614 | `e73e842` (2026-12-11) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -485,7 +490,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 74.3 KB | 1666 | `967f4e4` (2026-12-10) |
+| `src/components/Views/SpokenEnglishView.tsx` | 74.3 KB | 1666 | `e73e842` (2026-12-11) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
@@ -503,7 +508,7 @@
 | `src/data/englishChaptersFull.ts` | 43.0 KB | 963 | `97fbd40` (2026-12-03) |
 | `src/data/examProfiles.ts` | 2.7 KB | 97 | `c44697c` (2026-12-03) |
 | `src/data/grammarLabData.ts` | 25.3 KB | 631 | `562cc63` (2026-12-10) |
-| `src/data/grammarTransformData.ts` | 4.6 KB | 142 | `967f4e4` (2026-12-10) |
+| `src/data/grammarTransformData.ts` | 9.0 KB | 272 | `967f4e4` (2026-12-10) |
 | `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningChaptersFull.ts` | 69.7 KB | 1766 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningTopics.ts` | 23.9 KB | 520 | `97fbd40` (2026-12-03) |
@@ -512,12 +517,12 @@
 | `src/data/simpleExplanationsQuant.ts` | 48.6 KB | 1222 | `3748b7d` (2026-12-07) |
 | `src/data/simpleExplanationsReasoning.ts` | 51.2 KB | 1249 | `8312986` (2026-12-06) |
 | `src/data/splitPaneSets.ts` | 26.6 KB | 624 | `7f78b1f` (2026-12-07) |
-| `src/data/spokenCoachData.ts` | 4.1 KB | 134 | `967f4e4` (2026-12-10) |
+| `src/data/spokenCoachData.ts` | 7.0 KB | 218 | `967f4e4` (2026-12-10) |
 | `src/data/spokenConversationsExtra.ts` | 9.2 KB | 218 | `d1134a9` (2026-12-10) |
 | `src/data/spokenEnglishData.ts` | 40.8 KB | 1133 | `35c7fc3` (2026-12-10) |
-| `src/data/spokenFluencyPack.ts` | 13.4 KB | 111 | new (uncommitted) |
+| `src/data/spokenFluencyPack.ts` | 13.4 KB | 111 | `e73e842` (2026-12-11) |
 | `src/data/spokenLinguisticMatrix.ts` | 23.0 KB | 151 | `795f395` (2026-12-10) |
-| `src/data/spokenModalsData.ts` | 9.6 KB | 278 | `35c7fc3` (2026-12-10) |
+| `src/data/spokenModalsData.ts` | 12.6 KB | 358 | `35c7fc3` (2026-12-10) |
 | `src/data/spokenPracticeBank.ts` | 24.8 KB | 647 | `113d4d3` (2026-12-10) |
 
 ### `src/lib` (1 file)
@@ -558,10 +563,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**48** commits, newest first).
+> Complete git history (**49** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 49 | 2026-12-11 | `e73e842` | 3 | feat(spoken-english): add 64-chunk Fluency Phrasebook across 8 conversation stages |
 | 48 | 2026-12-10 | `967f4e4` | 8 | feat(fluency): add Mock Interview Simulator, Ear Trainer, Sentence Transformations & Exam Countdown |
 | 47 | 2026-12-10 | `35c7fc3` | 3 | feat(spoken-english): expand Speaking Prompts (15), Daily Vocab (24), Idioms (18) & Modal Drills (20) |
 | 46 | 2026-12-10 | `2a720ff` | 4 | feat(overview): add Daily 5-Minute Spoken & Grammar Workout card |
