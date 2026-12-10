@@ -22,6 +22,7 @@ import {
   SPEAKING_PROMPTS,
   SPOKEN_EXPRESSIONS,
 } from '../../data/spokenEnglishData';
+import { EXTRA_CONVERSATION_SCENARIOS } from '../../data/spokenConversationsExtra';
 import {
   getCaseStudyAt,
   getFillBlankAt,
@@ -38,6 +39,7 @@ import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
 
 const SPOKEN_MASTERED_KEY = 'rqe_spoken_mastered_v1';
+const ALL_CONVERSATIONS = [...CONVERSATION_SCENARIOS, ...EXTRA_CONVERSATION_SCENARIOS];
 
 type SpokenTab =
   | 'vocab'
@@ -146,7 +148,7 @@ export const SpokenEnglishView: React.FC = () => {
 
   const filteredConversations = useMemo(
     () =>
-      CONVERSATION_SCENARIOS.filter(
+      ALL_CONVERSATIONS.filter(
         (c) =>
           !q ||
           c.title.toLowerCase().includes(q) ||
@@ -227,7 +229,7 @@ export const SpokenEnglishView: React.FC = () => {
             value={tab}
             onChange={setTab}
             options={[
-              { id: 'conversations', label: 'Conversations', count: CONVERSATION_SCENARIOS.length },
+              { id: 'conversations', label: 'Conversations', count: ALL_CONVERSATIONS.length },
               { id: 'fill-blanks', label: 'Fill Blanks', count: TOTAL_FILL_BLANKS },
               { id: 'case-studies', label: 'Case Studies', count: TOTAL_CASE_STUDIES },
               { id: 'mcqs', label: 'Spoken MCQs', count: TOTAL_SPOKEN_MCQS },
