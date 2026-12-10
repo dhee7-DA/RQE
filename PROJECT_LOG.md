@@ -8,10 +8,10 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-08 21:05:28 (+05:30) |
+| **Last Log Sync** | 2026-12-10 12:14:25 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `ffffdc7` (2026-12-08T20:54:13+05:30) |
-| **Total Commits** | 30 |
+| **Branch / HEAD** | `main` @ `53915c1` (2026-12-08T21:05:36+05:30) |
+| **Total Commits** | 31 |
 | **Total Files Indexed** | 130 (130 tracked, 0 new untracked) |
 | **Working Tree** | 1 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 12:14:25 (+05:30)] Split-Pane RC/DI Lab Persistent Progress & Keyword Filter (DONE)
+- **Details:** Added localStorage persistence (rqe_split_pane_answers_v1) and live set keyword search with empty-set guard in SplitPaneSetsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (1):** `M src/components/Views/SplitPaneSetsView.tsx`
+- **Git HEAD:** `main` @ `53915c1`
 
 ### [2026-12-08 21:05:28 (+05:30)] ExamScratchpadDrawer Quick Solvers & Calculation History (DONE)
 - **Details:** Added Calc & Pad / Quick Solvers tab switcher (Successive % Change, Avg Speed 2uv/(u+v) & m/s, Clock Angle |30H-5.5M|) and clickable calculation history in ExamScratchpadDrawer.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -246,7 +251,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 49.6 KB | 485 | `ffffdc7` (2026-12-08) |
+| `PROJECT_LOG.md` | 50.2 KB | 491 | `53915c1` (2026-12-08) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -346,7 +351,7 @@
 | `src/components/Common/DailyChallengeModal.tsx` | 9.9 KB | 242 | `7b91c52` (2026-12-07) |
 | `src/components/Common/DailyFormulaCard.tsx` | 4.0 KB | 97 | `9fbe00b` (2026-12-07) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
-| `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `1e2c247` (2026-12-06) |
+| `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `53915c1` (2026-12-08) |
 | `src/components/Common/MobilePreviewModal.tsx` | 5.6 KB | 137 | `7a177ce` (2026-12-07) |
 | `src/components/Common/PillarMasteryCard.tsx` | 5.3 KB | 122 | `9fbe00b` (2026-12-07) |
 | `src/components/Common/ProgressVaultModal.tsx` | 9.5 KB | 224 | `4e1804e` (2026-12-07) |
@@ -391,7 +396,7 @@
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
-| `src/components/Views/SplitPaneSetsView.tsx` | 16.2 KB | 388 | `8aa4206` (2026-12-06) |
+| `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `8aa4206` (2026-12-06) |
 | `src/components/Views/SubjectWorkbench.tsx` | 60.8 KB | 1280 | `35951ad` (2026-12-07) |
 
 ### `src/context` (1 file)
@@ -453,10 +458,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**30** commits, newest first).
+> Complete git history (**31** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 31 | 2026-12-08 | `53915c1` | 2 | feat(tools): add Quick Solvers & calculation history to ExamScratchpadDrawer |
 | 30 | 2026-12-08 | `ffffdc7` | 2 | feat(games): add Syllogism Lab concept game & expand RQE puzzle sets |
 | 29 | 2026-12-08 | `bee42d9` | 3 | feat(games): add Game-Anything-inspired interactive RQE concept games |
 | 28 | 2026-12-08 | `e5b92b9` | 5 | feat(ui): add marked.dev-inspired FloatingCommandDock & specular surface craft |

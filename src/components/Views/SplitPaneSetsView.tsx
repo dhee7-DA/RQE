@@ -8,6 +8,7 @@ import {
   Highlighter,
   ArrowRight,
   Type,
+  Search,
 } from 'lucide-react';
 import { SPLIT_PANE_SETS } from '../../data/splitPaneSets';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
@@ -15,16 +16,30 @@ import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
 import { triggerCelebration } from '../../services/celebrationService';
 
+const SPLIT_ANSWERS_KEY = 'rqe_split_pane_answers_v1';
+
 export const SplitPaneSetsView: React.FC = () => {
   const [kindFilter, setKindFilter] = useState<'all' | 'rc-passage' | 'di-chart' | 'dilr-puzzle'>('all');
+  const [searchQuery, setSearchQuery] = useState('');
   const [selectedSetId, setSelectedSetId] = useState(SPLIT_PANE_SETS[0].id);
-  const [answers, setAnswers] = useState<Record<string, number>>({});
+  const [answers, setAnswers] = useState<Record<string, number>>(() => {
+    try {
+      const raw = localStorage.getItem(SPLIT_ANSWERS_KEY);
+      return raw ? (JSON.parse(raw) as Record<string, number>) : {};
+    } catch {
+      return {};
+    }
+  });
   const [highlightedParas, setHighlightedParas] = useState<Record<string, boolean>>({});
   const [textScale, setTextScale] = useState<'sm' | 'md' | 'lg'>('md');
   const [setElapsedSec, setSetElapsedSec] = useState(0);
 
-  const visibleSets =
-    kindFilter === 'all' ? SPLIT_PANE_SETS : SPLIT_PANE_SETS.filter((s) => s.kind === kindFilter);
+  const visibleSets = SPLIT_PANE_SETS.filter((s) => {
+    if (kindFilter !== 'all' && s.kind !== kindFilter) return false;
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return true;
+    return s.title.toLowerCase().includes(q) || s.examTag.toLowerCase().includes(q);
+  });
   const activeSet =
     visibleSets.find((s) => s.id === selectedSetId) || visibleSets[0] || SPLIT_PANE_SETS[0];
 
@@ -56,7 +71,15 @@ export const SplitPaneSetsView: React.FC = () => {
     exp: string
   ) => {
     if (answers[qId] !== undefined) return;
-    setAnswers((prev) => ({ ...prev, [qId]: optIdx }));
+    setAnswers((prev) => {
+      const next = { ...prev, [qId]: optIdx };
+      try {
+        localStorage.setItem(SPLIT_ANSWERS_KEY, JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
     const ok = optIdx === correctIdx;
     recordStudySession(1, 1, ok ? 1 : 0, ok ? 10 : 2);
     if (ok) {
@@ -79,6 +102,11 @@ export const SplitPaneSetsView: React.FC = () => {
     setAnswers((prev) => {
       const next = { ...prev };
       for (const q of activeSet.questions) delete next[q.id];
+      try {
+        localStorage.setItem(SPLIT_ANSWERS_KEY, JSON.stringify(next));
+      } catch {
+        // ignore
+      }
       return next;
     });
     setSetElapsedSec(0);
@@ -96,7 +124,10 @@ export const SplitPaneSetsView: React.FC = () => {
   };
 
   const activeSetIdx = visibleSets.findIndex((s) => s.id === activeSet.id);
-  const nextSet = visibleSets[(activeSetIdx + 1) % visibleSets.length];
+  const nextSet =
+    visibleSets.length > 0
+      ? visibleSets[(Math.max(0, activeSetIdx) + 1) % visibleSets.length]
+      : SPLIT_PANE_SETS[0];
 
   const maxBar = activeSet.chartBars
     ? Math.max(...activeSet.chartBars.map((b) => b.value), 1)
@@ -156,23 +187,36 @@ export const SplitPaneSetsView: React.FC = () => {
             ]}
           />
 
-          {/* Passage Reading Size */}
-          <div className="inline-flex items-center gap-1 p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
-            <Type className="w-3.5 h-3.5 text-[var(--text-muted)] ml-1.5" />
-            {(['sm', 'md', 'lg'] as const).map((sz) => (
-              <button
-                key={sz}
-                type="button"
-                onClick={() => setTextScale(sz)}
-                className={`px-2 py-1 rounded-lg text-[11px] font-mono uppercase cursor-pointer ${
-                  textScale === sz
-                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold'
-                    : 'text-[var(--text-secondary)]'
-                }`}
-              >
-                {sz}
-              </button>
-            ))}
+          {/* Passage Reading Size + Search */}
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="relative">
+              <Search className="w-3.5 h-3.5 text-[var(--text-muted)] absolute left-2.5 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Filter sets..."
+                className="pl-8 pr-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)] w-40"
+              />
+            </div>
+
+            <div className="inline-flex items-center gap-1 p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+              <Type className="w-3.5 h-3.5 text-[var(--text-muted)] ml-1.5" />
+              {(['sm', 'md', 'lg'] as const).map((sz) => (
+                <button
+                  key={sz}
+                  type="button"
+                  onClick={() => setTextScale(sz)}
+                  className={`px-2 py-1 rounded-lg text-[11px] font-mono uppercase cursor-pointer ${
+                    textScale === sz
+                      ? 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold'
+                      : 'text-[var(--text-secondary)]'
+                  }`}
+                >
+                  {sz}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
 
