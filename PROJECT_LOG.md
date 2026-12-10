@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 16:07:26 (+05:30) |
+| **Last Log Sync** | 2026-12-10 16:10:19 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `de82d85` (2026-12-10T16:03:15+05:30) |
-| **Total Commits** | 44 |
-| **Total Files Indexed** | 140 (140 tracked, 0 new untracked) |
-| **Working Tree** | 2 pending change(s) |
+| **Branch / HEAD** | `main` @ `562cc63` (2026-12-10T16:07:36+05:30) |
+| **Total Commits** | 45 |
+| **Total Files Indexed** | 141 (140 tracked, 1 new untracked) |
+| **Working Tree** | 3 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 16:10:19 (+05:30)] Overview Daily 5-Minute Speaking, Vocab & Grammar Workout Card (DONE)
+- **Details:** Added DailySpeakingWorkoutCard.tsx (date-seeded Word of the Day, Phrase of the Day, Daily Grammar Quick Check, audio playback & +25 XP daily tracker) to OverviewView.tsx and synced rqe_daily_spoken_workout_v1 in ProgressVaultModal.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
+- **Files Touched (3):** `M src/components/Common/ProgressVaultModal.tsx`, `M src/components/Views/OverviewView.tsx`, `?? src/components/Common/DailySpeakingWorkoutCard.tsx`
+- **Git HEAD:** `main` @ `562cc63`
 
 ### [2026-12-10 16:07:26 (+05:30)] Complete Grammar Lab: Question Tags, Gerunds/Infinitives, Comparatives, Voice & Micro-Fixes (DONE)
 - **Details:** Added 5 Core Rule cards (Question Tags, Gerunds vs Infinitives, Comparatives/Superlatives, Passive Voice & Reported Speech, Already/Yet/Too/Enough/Its), 6 Sentence Fixer drills (22 total) in grammarLabData.ts, and 5 more MCQ rules (35 total) in grammarPracticeGenerator.ts; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
@@ -304,7 +309,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **140** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **141** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -316,7 +321,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 60.1 KB | 579 | `de82d85` (2026-12-10) |
+| `PROJECT_LOG.md` | 60.8 KB | 585 | `562cc63` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -404,7 +409,7 @@
 | `src/index.css` | 25.8 KB | 934 | `e5b92b9` (2026-12-08) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
-### `src/components/Common` (18 files)
+### `src/components/Common` (19 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -415,11 +420,12 @@
 | `src/components/Common/CompetencyRadarSVG.tsx` | 3.7 KB | 106 | `bd9b325` (2026-12-06) |
 | `src/components/Common/DailyChallengeModal.tsx` | 9.9 KB | 242 | `7b91c52` (2026-12-07) |
 | `src/components/Common/DailyFormulaCard.tsx` | 4.0 KB | 97 | `9fbe00b` (2026-12-07) |
+| `src/components/Common/DailySpeakingWorkoutCard.tsx` | 9.3 KB | 221 | new (uncommitted) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `53915c1` (2026-12-08) |
 | `src/components/Common/MobilePreviewModal.tsx` | 5.6 KB | 137 | `7a177ce` (2026-12-07) |
 | `src/components/Common/PillarMasteryCard.tsx` | 5.4 KB | 126 | `7389783` (2026-12-10) |
-| `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 310 | `643c83c` (2026-12-10) |
+| `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 311 | `643c83c` (2026-12-10) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
 | `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `7b91c52` (2026-12-07) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
@@ -458,7 +464,7 @@
 | `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `8880b35` (2026-12-10) |
 | `src/components/Views/MistakeVaultView.tsx` | 21.5 KB | 489 | `7389783` (2026-12-10) |
 | `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
-| `src/components/Views/OverviewView.tsx` | 16.3 KB | 388 | `e5b92b9` (2026-12-08) |
+| `src/components/Views/OverviewView.tsx` | 16.6 KB | 394 | `e5b92b9` (2026-12-08) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
@@ -480,7 +486,7 @@
 | `src/data/chapterOverviews.ts` | 24.0 KB | 405 | `ebdc0ac` (2026-12-07) |
 | `src/data/englishChaptersFull.ts` | 43.0 KB | 963 | `97fbd40` (2026-12-03) |
 | `src/data/examProfiles.ts` | 2.7 KB | 97 | `c44697c` (2026-12-03) |
-| `src/data/grammarLabData.ts` | 25.3 KB | 631 | `de82d85` (2026-12-10) |
+| `src/data/grammarLabData.ts` | 25.3 KB | 631 | `562cc63` (2026-12-10) |
 | `src/data/quantChaptersFull.ts` | 53.5 KB | 1340 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningChaptersFull.ts` | 69.7 KB | 1766 | `97fbd40` (2026-12-03) |
 | `src/data/reasoningTopics.ts` | 23.9 KB | 520 | `97fbd40` (2026-12-03) |
@@ -509,7 +515,7 @@
 | `src/services/chapterProgressService.ts` | 1.6 KB | 59 | `7f78b1f` (2026-12-07) |
 | `src/services/dailyChallengeService.ts` | 2.6 KB | 80 | `4485a3c` (2026-12-07) |
 | `src/services/flaggedQuestionsService.ts` | 1.8 KB | 70 | `7389783` (2026-12-10) |
-| `src/services/grammarPracticeGenerator.ts` | 13.3 KB | 367 | `de82d85` (2026-12-10) |
+| `src/services/grammarPracticeGenerator.ts` | 13.3 KB | 367 | `562cc63` (2026-12-10) |
 | `src/services/mistakeVaultService.ts` | 1.6 KB | 67 | `0d0546e` (2026-12-06) |
 | `src/services/mockEngine.ts` | 7.6 KB | 215 | `7b91c52` (2026-12-07) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
@@ -533,10 +539,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**44** commits, newest first).
+> Complete git history (**45** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 45 | 2026-12-10 | `562cc63` | 3 | feat(grammar-lab): add Question Tags, Gerunds, Comparatives, Voice & Micro-Fixes |
 | 44 | 2026-12-10 | `de82d85` | 9 | feat(grammar-lab): add Practical Grammar Lab with all 12 tenses, Used To & 500 MCQs |
 | 43 | 2026-12-10 | `741553e` | 3 | feat(spoken-english): add Modal Verbs Mastery & Anti-Umm Live Mic Fluency Lab |
 | 42 | 2026-12-10 | `795f395` | 3 | feat(spoken-english): scale to 5,079+ drills via 120-target linguistic matrix |

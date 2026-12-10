@@ -31,6 +31,7 @@ import { CompetencyRadarSVG } from '../Common/CompetencyRadarSVG';
 import { StudyHeatmapCard } from '../Common/StudyHeatmapCard';
 import { PillarMasteryCard } from '../Common/PillarMasteryCard';
 import { DailyFormulaCard } from '../Common/DailyFormulaCard';
+import { DailySpeakingWorkoutCard } from '../Common/DailySpeakingWorkoutCard';
 import { getMistakes } from '../../services/mistakeVaultService';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
@@ -375,6 +376,11 @@ export const OverviewView: React.FC = () => {
       {/* Row 6: Quick Formula & Rule Spotlight */}
       <motion.section variants={staggerItemVariants}>
         <DailyFormulaCard />
+      </motion.section>
+
+      {/* Row 7: Daily 5-Minute Spoken & Grammar Routine */}
+      <motion.section variants={staggerItemVariants}>
+        <DailySpeakingWorkoutCard />
       </motion.section>
 
       <DailyChallengeModal
