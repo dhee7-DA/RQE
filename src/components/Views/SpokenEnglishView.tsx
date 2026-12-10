@@ -35,6 +35,11 @@ import {
   SILENT_LETTER_WORDS,
 } from '../../data/spokenCoachData';
 import {
+  FLUENCY_CATEGORIES,
+  FLUENCY_CHUNKS,
+  type FluencyCategory,
+} from '../../data/spokenFluencyPack';
+import {
   getCaseStudyAt,
   getFillBlankAt,
   getSpokenMcqAt,
@@ -59,6 +64,7 @@ type SpokenTab =
   | 'case-studies'
   | 'mcqs'
   | 'modals'
+  | 'phrasebook'
   | 'upgrades'
   | 'expressions'
   | 'shadow'
@@ -260,6 +266,23 @@ export const SpokenEnglishView: React.FC = () => {
     [q]
   );
 
+  // Phrasebook filter state
+  const [phraseCat, setPhraseCat] = useState<'ALL' | FluencyCategory>('ALL');
+
+  const filteredPhrasebook = useMemo(
+    () =>
+      FLUENCY_CHUNKS.filter((c) => {
+        if (phraseCat !== 'ALL' && c.category !== phraseCat) return false;
+        if (!q) return true;
+        return (
+          c.phrase.toLowerCase().includes(q) ||
+          c.whenToUse.toLowerCase().includes(q) ||
+          c.example.toLowerCase().includes(q)
+        );
+      }),
+    [phraseCat, q]
+  );
+
   // Sentence Upgrades reveal + pagination state
   const [revealedUpgrades, setRevealedUpgrades] = useState<Record<string, boolean>>({});
   const [upgradePage, setUpgradePage] = useState(0);
@@ -267,13 +290,18 @@ export const SpokenEnglishView: React.FC = () => {
   const totalUpgradePages = Math.ceil(TOTAL_UPGRADES / UPGRADES_PER_PAGE);
   const pagedUpgrades = getUpgradePage(upgradePage, UPGRADES_PER_PAGE);
 
-  const totalMasterable = DAILY_VOCAB_ITEMS.length + SPOKEN_EXPRESSIONS.length;
+  const totalMasterable =
+    DAILY_VOCAB_ITEMS.length + SPOKEN_EXPRESSIONS.length + FLUENCY_CHUNKS.length;
   const activePrompt = SPEAKING_PROMPTS[promptIdx % SPEAKING_PROMPTS.length];
   const activeFb = getFillBlankAt(fbIdx);
   const activeCs = getCaseStudyAt(csIdx);
   const activeMcq = getSpokenMcqAt(mcqIdx);
 
-  const showSearch = tab === 'vocab' || tab === 'conversations' || tab === 'expressions';
+  const showSearch =
+    tab === 'vocab' ||
+    tab === 'conversations' ||
+    tab === 'expressions' ||
+    tab === 'phrasebook';
 
   return (
     <div className="space-y-6">
@@ -324,6 +352,7 @@ export const SpokenEnglishView: React.FC = () => {
               { id: 'case-studies', label: 'Case Studies', count: TOTAL_CASE_STUDIES },
               { id: 'mcqs', label: 'Spoken MCQs', count: TOTAL_SPOKEN_MCQS },
               { id: 'modals', label: 'Can / Could / Would', count: MODAL_DRILLS.length },
+              { id: 'phrasebook', label: 'Phrasebook', count: FLUENCY_CHUNKS.length },
               { id: 'upgrades', label: 'Say Instead', count: TOTAL_UPGRADES },
               { id: 'vocab', label: 'Daily Vocab', count: DAILY_VOCAB_ITEMS.length },
               { id: 'expressions', label: 'Idioms', count: SPOKEN_EXPRESSIONS.length },
@@ -1544,6 +1573,90 @@ export const SpokenEnglishView: React.FC = () => {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* TAB: 64-CHUNK FLUENCY PHRASEBOOK */}
+      {tab === 'phrasebook' && (
+        <div className="space-y-4">
+          <div className="flex flex-wrap gap-1.5">
+            <button
+              type="button"
+              onClick={() => setPhraseCat('ALL')}
+              className={`px-3 py-1.5 rounded-xl border text-xs font-mono cursor-pointer ${
+                phraseCat === 'ALL'
+                  ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                  : 'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
+              }`}
+            >
+              All ({FLUENCY_CHUNKS.length})
+            </button>
+            {FLUENCY_CATEGORIES.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setPhraseCat(cat)}
+                className={`px-3 py-1.5 rounded-xl border text-xs font-mono cursor-pointer ${
+                  phraseCat === cat
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                    : 'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {filteredPhrasebook.map((item) => {
+              const mastered = masteredIds.includes(item.id);
+              return (
+                <div
+                  key={item.id}
+                  className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-2.5 flex flex-col justify-between"
+                >
+                  <div className="space-y-2">
+                    <div className="flex items-start justify-between gap-2">
+                      <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+                        {item.category}
+                      </span>
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => speakText(`${item.phrase} ${item.example}`)}
+                          aria-label={`Hear ${item.phrase}`}
+                          className="w-8 h-8 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--accent)] flex items-center justify-center text-[var(--accent)] cursor-pointer"
+                        >
+                          <Volume2 className="w-4 h-4" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => toggleMastered(item.id)}
+                          className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-[11px] font-mono cursor-pointer ${
+                            mastered
+                              ? 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold'
+                              : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
+                          }`}
+                        >
+                          <CheckCircle2 className="w-3.5 h-3.5" />
+                          <span>{mastered ? 'Used' : 'Say Aloud'}</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div className="text-base font-black text-[var(--text-primary)]">
+                      &ldquo;{item.phrase}&rdquo;
+                    </div>
+                    <p className="text-xs text-[var(--text-muted)]">{item.whenToUse}</p>
+                  </div>
+
+                  <div className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)]">
+                    &ldquo;{item.example}&rdquo;
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       )}
