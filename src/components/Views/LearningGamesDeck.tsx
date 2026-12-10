@@ -11,13 +11,15 @@ import {
   AlignLeft,
   XCircle,
   GitBranch,
+  Hash,
+  SearchCheck,
 } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
 
-type GameKind = 'seating' | 'fractions' | 'parajumble' | 'syllogism';
+type GameKind = 'seating' | 'syllogism' | 'fractions' | 'series' | 'parajumble' | 'grammar';
 
 /* ── Game 1: Circular Seating Puzzle Builder ─────────────────────────── */
 interface SeatingPuzzle {
@@ -245,6 +247,98 @@ const SYL_PUZZLES: SylPuzzle[] = [
   },
 ];
 
+/* ── Game 5: Number Series Pattern Decoder (Q) ──────────────────────── */
+interface SeriesPuzzle {
+  id: string;
+  tag: string;
+  terms: (number | string)[];
+  diffs: string[];
+  options: number[];
+  answer: number;
+  explanation: string;
+}
+
+const SERIES_PUZZLES: SeriesPuzzle[] = [
+  {
+    id: 'ser-1',
+    tag: '2nd-Order Difference',
+    terms: [7, 13, 25, 43, 67, '?'],
+    diffs: ['+6', '+12', '+18', '+24', '+30'],
+    options: [91, 95, 97, 101],
+    answer: 97,
+    explanation: 'Differences grow by +6 each step (+6, +12, +18, +24, +30). So 67 + 30 = 97.',
+  },
+  {
+    id: 'ser-2',
+    tag: '×2 ± Alternating',
+    terms: [5, 11, 21, 43, 85, '?'],
+    diffs: ['×2+1', '×2−1', '×2+1', '×2−1', '×2+1'],
+    options: [169, 170, 171, 173],
+    answer: 171,
+    explanation: 'Alternating rule: ×2+1, ×2−1. Next step: 85 × 2 + 1 = 171.',
+  },
+  {
+    id: 'ser-3',
+    tag: 'Prime Squares − 1',
+    terms: [3, 8, 24, 48, 120, '?'],
+    diffs: ['2²−1', '3²−1', '5²−1', '7²−1', '11²−1', '13²−1'],
+    options: [143, 168, 169, 195],
+    answer: 168,
+    explanation: 'Each term is (Prime)² − 1 for primes 2, 3, 5, 7, 11, 13. So 13² − 1 = 168.',
+  },
+];
+
+/* ── Game 6: Interactive Grammar Error Spotter (E) ──────────────────── */
+interface ErrorSpotPuzzle {
+  id: string;
+  tag: string;
+  segments: string[];
+  errorIdx: number; // 0..3 or 4 for No Error
+  explanation: string;
+}
+
+const ERROR_SPOT_PUZZLES: ErrorSpotPuzzle[] = [
+  {
+    id: 'err-1',
+    tag: 'Subject-Verb Agreement',
+    segments: [
+      'One of my closest friends',
+      'have decided to pursue',
+      'a career in constitutional law',
+      'after graduation.',
+    ],
+    errorIdx: 1,
+    explanation:
+      '"One of + Plural Noun" ALWAYS takes a Singular Verb: replace "have decided" with "has decided".',
+  },
+  {
+    id: 'err-2',
+    tag: 'Correlative Conjunction',
+    segments: [
+      'No sooner did the bell ring',
+      'when the students rushed out',
+      'of the examination hall',
+      'with relief.',
+    ],
+    errorIdx: 1,
+    explanation:
+      '"No sooner" is ALWAYS paired with "than" (never "when"): replace "when" with "than".',
+  },
+  {
+    id: 'err-3',
+    tag: 'Latin Comparative Trap',
+    segments: [
+      'The newly appointed analyst',
+      'is senior than all other',
+      'members on the quantitative',
+      'research desk.',
+    ],
+    errorIdx: 1,
+    explanation:
+      'Adjectives ending in -ior (senior, junior, superior, prior) take "to", never "than".',
+  },
+];
+
 export const LearningGamesDeck: React.FC = () => {
   const [game, setGame] = useState<GameKind>('seating');
 
@@ -269,10 +363,21 @@ export const LearningGamesDeck: React.FC = () => {
   const [sylIdx, setSylIdx] = useState(0);
   const [sylPick, setSylPick] = useState<SylPuzzle['verdict'] | null>(null);
 
+  // Series Decoder state
+  const [serIdx, setSerIdx] = useState(0);
+  const [serShowDiff, setSerShowDiff] = useState(false);
+  const [serPick, setSerPick] = useState<number | null>(null);
+
+  // Grammar Error Spotter state
+  const [errIdx, setErrIdx] = useState(0);
+  const [errPick, setErrPick] = useState<number | null>(null);
+
   const seatingPuzzle = SEATING_PUZZLES[seatIdx % SEATING_PUZZLES.length];
   const ratioRound = RATIO_ROUNDS[roundIdx % RATIO_ROUNDS.length];
   const pjPuzzle = PARA_PUZZLES[pjIdx % PARA_PUZZLES.length];
   const sylPuzzle = SYL_PUZZLES[sylIdx % SYL_PUZZLES.length];
+  const serPuzzle = SERIES_PUZZLES[serIdx % SERIES_PUZZLES.length];
+  const errPuzzle = ERROR_SPOT_PUZZLES[errIdx % ERROR_SPOT_PUZZLES.length];
 
   const handleSeatClick = (slotIndex: number) => {
     setSeatResult('idle');
@@ -398,10 +503,12 @@ export const LearningGamesDeck: React.FC = () => {
           value={game}
           onChange={setGame}
           options={[
-            { id: 'seating', label: 'Seat the Table (R)' },
-            { id: 'syllogism', label: 'Syllogism Lab (R)' },
+            { id: 'seating', label: 'Seat Table (R)' },
+            { id: 'syllogism', label: 'Syllogism (R)' },
             { id: 'fractions', label: 'Ratio Match (Q)' },
-            { id: 'parajumble', label: 'Para Architect (E)' },
+            { id: 'series', label: 'Series (Q)' },
+            { id: 'parajumble', label: 'Para-Jumble (E)' },
+            { id: 'grammar', label: 'Error Spot (E)' },
           ]}
         />
       </div>
@@ -873,6 +980,202 @@ export const LearningGamesDeck: React.FC = () => {
               </text>
             </svg>
           </div>
+        </div>
+      )}
+
+      {/* GAME 5: NUMBER SERIES PATTERN DECODER */}
+      {game === 'series' && (
+        <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
+                <Hash className="w-4 h-4" />
+                <span>Number Series Pattern Decoder · {serPuzzle.tag}</span>
+              </span>
+              <p className="text-xs text-[var(--text-muted)] mt-0.5">
+                Inspect the difference layer if needed, then pick the missing term.
+              </p>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setSerShowDiff((d) => !d)}
+                className={`px-3 py-1.5 rounded-xl border text-xs font-mono cursor-pointer ${
+                  serShowDiff
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                    : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
+                }`}
+              >
+                {serShowDiff ? 'Hide Δ Layer' : 'Reveal Δ Layer'}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setSerIdx((i) => (i + 1) % SERIES_PUZZLES.length);
+                  setSerPick(null);
+                  setSerShowDiff(false);
+                }}
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                <RefreshCw className="w-3.5 h-3.5" /> Next Series
+              </button>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2.5">
+            {serPuzzle.terms.map((t, i) => (
+              <div key={i} className="flex items-center gap-2">
+                <div
+                  className={`min-w-[54px] h-12 px-3 rounded-2xl border font-mono text-base font-black flex items-center justify-center ${
+                    t === '?'
+                      ? 'bg-[var(--badge-bg)] border-[var(--accent)] text-[var(--accent)]'
+                      : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)]'
+                  }`}
+                >
+                  {t === '?' && serPick !== null ? serPick : t}
+                </div>
+                {i < serPuzzle.terms.length - 1 && (
+                  <span className="text-[11px] font-mono text-[var(--text-muted)]">
+                    {serShowDiff ? serPuzzle.diffs[i] : '→'}
+                  </span>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 max-w-lg">
+            {serPuzzle.options.map((opt) => {
+              const picked = serPick === opt;
+              const isAns = opt === serPuzzle.answer;
+              let cls =
+                'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+              if (serPick !== null) {
+                if (isAns) {
+                  cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                } else if (picked) {
+                  cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                }
+              }
+              return (
+                <button
+                  key={opt}
+                  type="button"
+                  onClick={() => {
+                    if (serPick !== null) return;
+                    setSerPick(opt);
+                    if (opt === serPuzzle.answer) {
+                      recordStudySession(1, 1, 1, 20);
+                      triggerCelebration('🔢', 'Pattern Cracked!', '+20 XP earned');
+                    } else {
+                      recordStudySession(1, 1, 0, 4);
+                    }
+                  }}
+                  className={`py-2.5 rounded-xl border font-mono text-sm font-bold cursor-pointer transition-colors ${cls}`}
+                >
+                  {opt}
+                </button>
+              );
+            })}
+          </div>
+
+          {serPick !== null && (
+            <div
+              className={`p-3 rounded-xl border text-xs leading-relaxed flex items-start gap-2 ${
+                serPick === serPuzzle.answer
+                  ? 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)]'
+                  : 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]'
+              }`}
+            >
+              {serPick === serPuzzle.answer ? (
+                <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" />
+              ) : (
+                <XCircle className="w-4 h-4 shrink-0 mt-0.5" />
+              )}
+              <span>{serPuzzle.explanation}</span>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* GAME 6: INTERACTIVE GRAMMAR ERROR SPOTTER */}
+      {game === 'grammar' && (
+        <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
+                <SearchCheck className="w-4 h-4" />
+                <span>Interactive Error Spotter · {errPuzzle.tag}</span>
+              </span>
+              <p className="text-xs text-[var(--text-muted)] mt-0.5">
+                Click the exact flawed phrase directly inside the sentence below.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                setErrIdx((i) => (i + 1) % ERROR_SPOT_PUZZLES.length);
+                setErrPick(null);
+              }}
+              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+            >
+              <RefreshCw className="w-3.5 h-3.5" /> Next Sentence
+            </button>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            {errPuzzle.segments.map((seg, i) => {
+              const picked = errPick === i;
+              const isErr = i === errPuzzle.errorIdx;
+              let cls =
+                'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+              if (errPick !== null) {
+                if (isErr) {
+                  cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                } else if (picked) {
+                  cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                }
+              }
+              return (
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => {
+                    if (errPick !== null) return;
+                    setErrPick(i);
+                    if (i === errPuzzle.errorIdx) {
+                      recordStudySession(1, 1, 1, 20);
+                      triggerCelebration('✍️', 'Error Spotted!', '+20 XP earned');
+                    } else {
+                      recordStudySession(1, 1, 0, 4);
+                    }
+                  }}
+                  className={`p-3.5 rounded-2xl border text-left text-xs sm:text-sm flex items-start gap-2.5 cursor-pointer transition-colors ${cls}`}
+                >
+                  <span className="px-1.5 py-0.5 rounded bg-[var(--badge-bg)] border border-[var(--badge-border)] font-mono text-[10px] text-[var(--accent)] shrink-0">
+                    {String.fromCharCode(65 + i)}
+                  </span>
+                  <span>{seg}</span>
+                </button>
+              );
+            })}
+          </div>
+
+          {errPick !== null && (
+            <div
+              className={`p-3 rounded-xl border text-xs leading-relaxed flex items-start gap-2 ${
+                errPick === errPuzzle.errorIdx
+                  ? 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)]'
+                  : 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]'
+              }`}
+            >
+              {errPick === errPuzzle.errorIdx ? (
+                <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" />
+              ) : (
+                <XCircle className="w-4 h-4 shrink-0 mt-0.5" />
+              )}
+              <span>{errPuzzle.explanation}</span>
+            </div>
+          )}
         </div>
       )}
     </div>

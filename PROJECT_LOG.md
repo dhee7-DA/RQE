@@ -8,10 +8,10 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 12:14:25 (+05:30) |
+| **Last Log Sync** | 2026-12-10 12:33:22 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `53915c1` (2026-12-08T21:05:36+05:30) |
-| **Total Commits** | 31 |
+| **Branch / HEAD** | `main` @ `aa42c16` (2026-12-10T12:14:32+05:30) |
+| **Total Commits** | 32 |
 | **Total Files Indexed** | 130 (130 tracked, 0 new untracked) |
 | **Working Tree** | 1 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 12:33:22 (+05:30)] Number Series Pattern Decoder & Interactive Grammar Error Spotter Games (DONE)
+- **Details:** Added Game 5 (Series Decoder with Delta-layer reveal) and Game 6 (Interactive Grammar Error Spotter) to LearningGamesDeck.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
+- **Files Touched (1):** `M src/components/Views/LearningGamesDeck.tsx`
+- **Git HEAD:** `main` @ `aa42c16`
 
 ### [2026-12-10 12:14:25 (+05:30)] Split-Pane RC/DI Lab Persistent Progress & Keyword Filter (DONE)
 - **Details:** Added localStorage persistence (rqe_split_pane_answers_v1) and live set keyword search with empty-set guard in SplitPaneSetsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 10 routes
@@ -251,7 +256,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 50.2 KB | 491 | `53915c1` (2026-12-08) |
+| `PROJECT_LOG.md` | 50.7 KB | 497 | `aa42c16` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -389,14 +394,14 @@
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
-| `src/components/Views/LearningGamesDeck.tsx` | 35.9 KB | 881 | `ffffdc7` (2026-12-08) |
+| `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `ffffdc7` (2026-12-08) |
 | `src/components/Views/MistakeVaultView.tsx` | 15.9 KB | 381 | `7a177ce` (2026-12-07) |
 | `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
 | `src/components/Views/OverviewView.tsx` | 16.3 KB | 388 | `e5b92b9` (2026-12-08) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
-| `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `8aa4206` (2026-12-06) |
+| `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
 | `src/components/Views/SubjectWorkbench.tsx` | 60.8 KB | 1280 | `35951ad` (2026-12-07) |
 
 ### `src/context` (1 file)
@@ -458,10 +463,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**31** commits, newest first).
+> Complete git history (**32** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 32 | 2026-12-10 | `aa42c16` | 2 | feat(passages-di): persist split-pane answers & add live set search |
 | 31 | 2026-12-08 | `53915c1` | 2 | feat(tools): add Quick Solvers & calculation history to ExamScratchpadDrawer |
 | 30 | 2026-12-08 | `ffffdc7` | 2 | feat(games): add Syllogism Lab concept game & expand RQE puzzle sets |
 | 29 | 2026-12-08 | `bee42d9` | 3 | feat(games): add Game-Anything-inspired interactive RQE concept games |
