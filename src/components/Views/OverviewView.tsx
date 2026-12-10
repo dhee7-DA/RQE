@@ -32,6 +32,7 @@ import { StudyHeatmapCard } from '../Common/StudyHeatmapCard';
 import { PillarMasteryCard } from '../Common/PillarMasteryCard';
 import { DailyFormulaCard } from '../Common/DailyFormulaCard';
 import { DailySpeakingWorkoutCard } from '../Common/DailySpeakingWorkoutCard';
+import { ExamCountdownPill } from '../Common/ExamCountdownPill';
 import { getMistakes } from '../../services/mistakeVaultService';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
@@ -166,9 +167,12 @@ export const OverviewView: React.FC = () => {
         {/* Main Editorial Hero Card */}
         <div className="lg:col-span-8 p-6 sm:p-7 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular flex flex-col justify-between gap-5">
           <div className="space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[11px] font-mono text-[var(--accent)]">
-              <Sparkles className="w-3 h-3" />
-              <span>{profile.name}</span>
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[11px] font-mono text-[var(--accent)]">
+                <Sparkles className="w-3 h-3" />
+                <span>{profile.name}</span>
+              </div>
+              <ExamCountdownPill />
             </div>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
               Prelims (RQE) Workbench

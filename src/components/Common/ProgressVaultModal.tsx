@@ -25,6 +25,7 @@ const BACKUP_KEYS = [
   'rqe_split_pane_answers_v1',
   'rqe_spoken_mastered_v1',
   'rqe_daily_spoken_workout_v1',
+  'rqe_target_exam_date_v1',
   'rqe_scratchpad_note_v1',
 ] as const;
 

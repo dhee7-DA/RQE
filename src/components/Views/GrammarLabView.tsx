@@ -15,6 +15,7 @@ import {
   GRAMMAR_FIX_DRILLS,
   TENSE_GUIDE_CARDS,
 } from '../../data/grammarLabData';
+import { TRANSFORM_DRILLS } from '../../data/grammarTransformData';
 import {
   getGrammarCategoryCount,
   getGrammarMcqAt,
@@ -26,7 +27,7 @@ import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
 
-type GrammarTab = 'tenses' | 'rules' | 'mcqs' | 'fixer' | 'builder';
+type GrammarTab = 'tenses' | 'rules' | 'mcqs' | 'fixer' | 'transform' | 'builder';
 
 const BUILDER_SUBJECTS = [
   { id: 'I', label: 'I', isThirdSing: false, isFirstSing: true },
@@ -61,6 +62,10 @@ export const GrammarLabView: React.FC = () => {
   const [fixPick, setFixPick] = useState<number | null>(null);
   const [fixScore, setFixScore] = useState({ solved: 0, correct: 0 });
 
+  const [trIdx, setTrIdx] = useState(0);
+  const [trPick, setTrPick] = useState<number | null>(null);
+  const [trScore, setTrScore] = useState({ solved: 0, correct: 0 });
+
   // Sentence Builder state
   const [subIdx, setSubIdx] = useState(0);
   const [tenseIdx, setTenseIdx] = useState(0);
@@ -79,6 +84,7 @@ export const GrammarLabView: React.FC = () => {
   };
 
   const activeFix = GRAMMAR_FIX_DRILLS[fixIdx % GRAMMAR_FIX_DRILLS.length];
+  const activeTransform = TRANSFORM_DRILLS[trIdx % TRANSFORM_DRILLS.length];
   const activeMcq = getGrammarMcqAt(mcqIdx, mcqCat);
   const activeMcqTotal = getGrammarCategoryCount(mcqCat);
 
@@ -166,6 +172,7 @@ export const GrammarLabView: React.FC = () => {
             { id: 'rules', label: 'Core Rules', count: CORE_GRAMMAR_RULES.length },
             { id: 'mcqs', label: 'Grammar MCQs', count: TOTAL_GRAMMAR_MCQS },
             { id: 'fixer', label: 'Sentence Fixer', count: GRAMMAR_FIX_DRILLS.length },
+            { id: 'transform', label: 'Transformations', count: TRANSFORM_DRILLS.length },
             { id: 'builder', label: 'Sentence Builder' },
           ]}
         />
@@ -621,6 +628,93 @@ export const GrammarLabView: React.FC = () => {
               </div>
             )}
           </div>
+        </div>
+      )}
+
+      {/* TAB 6: SENTENCE TRANSFORMATION REFLEX DRILL */}
+      {tab === 'transform' && (
+        <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular max-w-2xl space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-xs font-mono font-bold text-[var(--accent)]">
+              Transformation Reflex {(trIdx % TRANSFORM_DRILLS.length) + 1}/{TRANSFORM_DRILLS.length} · Convert to{' '}
+              {activeTransform.targetType}
+            </span>
+            <span className="text-xs font-mono text-[var(--text-secondary)]">
+              Score: <strong>{trScore.correct}</strong>/{trScore.solved}
+            </span>
+          </div>
+
+          <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1">
+            <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">
+              Original Statement:
+            </div>
+            <div className="text-sm sm:text-base font-bold text-[var(--text-primary)]">
+              &ldquo;{activeTransform.source}&rdquo;
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            {activeTransform.options.map((opt, i) => {
+              const picked = trPick === i;
+              const isAns = i === activeTransform.correctIndex;
+              let cls =
+                'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+              if (trPick !== null) {
+                if (isAns) {
+                  cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                } else if (picked) {
+                  cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                }
+              }
+              return (
+                <button
+                  key={opt}
+                  type="button"
+                  onClick={() => {
+                    if (trPick !== null) return;
+                    setTrPick(i);
+                    const ok = i === activeTransform.correctIndex;
+                    setTrScore((s) => ({
+                      solved: s.solved + 1,
+                      correct: s.correct + (ok ? 1 : 0),
+                    }));
+                    recordStudySession(1, 1, ok ? 1 : 0, ok ? 10 : 2);
+                  }}
+                  className={`w-full p-3.5 rounded-2xl border text-left text-xs sm:text-sm flex items-center justify-between gap-2 cursor-pointer transition-colors ${cls}`}
+                >
+                  <span>{opt}</span>
+                  {trPick !== null && isAns && <CheckCircle2 className="w-4 h-4 shrink-0" />}
+                  {trPick !== null && picked && !isAns && <XCircle className="w-4 h-4 shrink-0" />}
+                </button>
+              );
+            })}
+          </div>
+
+          {trPick !== null && (
+            <div className="space-y-3">
+              <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs text-[var(--text-secondary)] flex items-start justify-between gap-2">
+                <span>{activeTransform.explanation}</span>
+                <button
+                  type="button"
+                  onClick={() => speak(activeTransform.options[activeTransform.correctIndex])}
+                  aria-label="Hear transformed sentence"
+                  className="text-[var(--accent)] shrink-0 cursor-pointer"
+                >
+                  <Volume2 className="w-4 h-4" />
+                </button>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setTrIdx((i) => (i + 1) % TRANSFORM_DRILLS.length);
+                  setTrPick(null);
+                }}
+                className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
+              >
+                Next Transformation →
+              </button>
+            </div>
+          )}
         </div>
       )}
     </div>

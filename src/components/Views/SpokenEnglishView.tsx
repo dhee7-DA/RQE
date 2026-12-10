@@ -30,6 +30,11 @@ import {
   ZERO_UMM_BRIDGES,
 } from '../../data/spokenModalsData';
 import {
+  EAR_TRAINER_PAIRS,
+  INTERVIEW_PANEL_QUESTIONS,
+  SILENT_LETTER_WORDS,
+} from '../../data/spokenCoachData';
+import {
   getCaseStudyAt,
   getFillBlankAt,
   getSpokenMcqAt,
@@ -56,7 +61,9 @@ type SpokenTab =
   | 'modals'
   | 'upgrades'
   | 'expressions'
-  | 'shadow';
+  | 'shadow'
+  | 'interview'
+  | 'pronunciation';
 
 interface SpeechRecLike {
   continuous: boolean;
@@ -111,6 +118,17 @@ export const SpokenEnglishView: React.FC = () => {
   const [modalIdx, setModalIdx] = useState(0);
   const [modalPick, setModalPick] = useState<number | null>(null);
   const [modalScore, setModalScore] = useState({ solved: 0, correct: 0 });
+
+  // Mock Interview Simulator state
+  const [ivIdx, setIvIdx] = useState(0);
+  const [ivDone, setIvDone] = useState(false);
+  const [ivStats, setIvStats] = useState<{ words: number; fillers: number }[]>([]);
+
+  // Pronunciation Ear Trainer state
+  const [earIdx, setEarIdx] = useState(0);
+  const [earTarget, setEarTarget] = useState<'A' | 'B'>('A');
+  const [earPick, setEarPick] = useState<'A' | 'B' | null>(null);
+  const [earScore, setEarScore] = useState({ solved: 0, correct: 0 });
 
   useEffect(() => {
     if (!timerRunning) return;
@@ -310,6 +328,8 @@ export const SpokenEnglishView: React.FC = () => {
               { id: 'vocab', label: 'Daily Vocab', count: DAILY_VOCAB_ITEMS.length },
               { id: 'expressions', label: 'Idioms', count: SPOKEN_EXPRESSIONS.length },
               { id: 'shadow', label: 'Speaking Lab' },
+              { id: 'interview', label: 'Mock Interview', count: INTERVIEW_PANEL_QUESTIONS.length },
+              { id: 'pronunciation', label: 'Ear Trainer', count: EAR_TRAINER_PAIRS.length },
             ]}
           />
 
@@ -1281,6 +1301,249 @@ export const SpokenEnglishView: React.FC = () => {
               </div>
             );
           })}
+          </div>
+        </div>
+      )}
+
+      {/* TAB: MOCK INTERVIEW SIMULATOR (5-QUESTION PANEL) */}
+      {tab === 'interview' && (
+        <div className="p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular max-w-2xl space-y-5">
+          {ivDone ? (
+            <div className="space-y-4">
+              <div className="text-xs font-mono font-bold uppercase text-[var(--accent)]">
+                5-Question Interview Panel Complete
+              </div>
+              <h2 className="text-xl font-black text-[var(--text-primary)]">
+                Fluency Scorecard
+              </h2>
+              <div className="grid grid-cols-3 gap-3">
+                <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+                  <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Questions</div>
+                  <div className="text-lg font-black font-mono text-[var(--text-primary)]">
+                    {INTERVIEW_PANEL_QUESTIONS.length}
+                  </div>
+                </div>
+                <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+                  <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Words Spoken</div>
+                  <div className="text-lg font-black font-mono text-[var(--accent)]">
+                    {ivStats.reduce((s, x) => s + x.words, 0)}
+                  </div>
+                </div>
+                <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
+                  <div className="text-[10px] font-mono uppercase text-[var(--text-muted)]">Um/Uh Fillers</div>
+                  <div className="text-lg font-black font-mono text-[var(--text-primary)]">
+                    {ivStats.reduce((s, x) => s + x.fillers, 0)}
+                  </div>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setIvIdx(0);
+                  setIvDone(false);
+                  setIvStats([]);
+                  setTranscript('');
+                }}
+                className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
+              >
+                Restart Panel
+              </button>
+            </div>
+          ) : (
+            (() => {
+              const qItem = INTERVIEW_PANEL_QUESTIONS[ivIdx];
+              return (
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-mono font-bold text-[var(--accent)]">
+                      Panel Question {ivIdx + 1} / {INTERVIEW_PANEL_QUESTIONS.length}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => speakText(qItem.question)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--accent)] cursor-pointer"
+                    >
+                      <Volume2 className="w-3.5 h-3.5" /> Ask Aloud
+                    </button>
+                  </div>
+
+                  <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-strong)] space-y-2">
+                    <div className="text-base sm:text-lg font-black text-[var(--text-primary)]">
+                      &ldquo;{qItem.question}&rdquo;
+                    </div>
+                    <div className="text-xs text-[var(--text-secondary)]">
+                      Structure: {qItem.tip}
+                    </div>
+                    <div className="text-xs font-mono text-[var(--accent)]">
+                      Starter: {qItem.sampleStarter}
+                    </div>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={toggleMicCheck}
+                      className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border text-xs font-mono font-bold cursor-pointer ${
+                        micActive
+                          ? 'bg-rose-500/15 border-rose-500/40 text-rose-400'
+                          : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)]'
+                      }`}
+                    >
+                      <Mic className="w-3.5 h-3.5" />
+                      <span>{micActive ? 'Stop Recording' : 'Record Answer (Mic)'}</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (micActive) toggleMicCheck();
+                        const nextStats = [...ivStats, { words: wordList.length, fillers: fillerCount }];
+                        setIvStats(nextStats);
+                        setTranscript('');
+                        if (ivIdx + 1 >= INTERVIEW_PANEL_QUESTIONS.length) {
+                          setIvDone(true);
+                          recordStudySession(4, 5, 5, 30);
+                          triggerCelebration('🎤', 'Mock Interview Done!', '+30 XP earned');
+                        } else {
+                          setIvIdx((i) => i + 1);
+                        }
+                      }}
+                      className="px-4 py-2.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
+                    >
+                      {ivIdx + 1 >= INTERVIEW_PANEL_QUESTIONS.length
+                        ? 'Finish & View Scorecard'
+                        : 'Save & Next Question →'}
+                    </button>
+                  </div>
+
+                  {(micActive || transcript) && (
+                    <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs space-y-1">
+                      <div className="font-mono text-[var(--text-muted)]">
+                        Words: <strong>{wordList.length}</strong> · Fillers: <strong>{fillerCount}</strong>
+                      </div>
+                      <p className="text-[var(--text-primary)]">{transcript}</p>
+                    </div>
+                  )}
+                </div>
+              );
+            })()
+          )}
+        </div>
+      )}
+
+      {/* TAB: PRONUNCIATION, SILENT LETTERS & EAR TRAINER */}
+      {tab === 'pronunciation' && (
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          {/* Listen & Pick Minimal Pair Ear Trainer */}
+          <div className="lg:col-span-6 p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-4">
+            {(() => {
+              const pair = EAR_TRAINER_PAIRS[earIdx % EAR_TRAINER_PAIRS.length];
+              const spokenWord = earTarget === 'A' ? pair.wordA : pair.wordB;
+              return (
+                <>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-mono font-bold text-[var(--accent)]">
+                      Listen &amp; Pick Ear Trainer · {pair.pairTitle}
+                    </span>
+                    <span className="text-xs font-mono text-[var(--text-secondary)]">
+                      Score: <strong>{earScore.correct}</strong>/{earScore.solved}
+                    </span>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => speakText(spokenWord)}
+                    className="w-full py-3 rounded-2xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold flex items-center justify-center gap-2 cursor-pointer btn-tactile"
+                  >
+                    <Volume2 className="w-4 h-4" />
+                    <span>Play Secret Word (Tap to Listen)</span>
+                  </button>
+
+                  <div className="grid grid-cols-2 gap-3">
+                    {(['A', 'B'] as const).map((side) => {
+                      const word = side === 'A' ? pair.wordA : pair.wordB;
+                      const meaning = side === 'A' ? pair.meaningA : pair.meaningB;
+                      const picked = earPick === side;
+                      const isAns = earTarget === side;
+                      let cls =
+                        'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+                      if (earPick !== null) {
+                        if (isAns) {
+                          cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)]';
+                        } else if (picked) {
+                          cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                        }
+                      }
+                      return (
+                        <button
+                          key={side}
+                          type="button"
+                          onClick={() => {
+                            if (earPick !== null) return;
+                            setEarPick(side);
+                            const ok = side === earTarget;
+                            setEarScore((s) => ({
+                              solved: s.solved + 1,
+                              correct: s.correct + (ok ? 1 : 0),
+                            }));
+                            recordStudySession(1, 1, ok ? 1 : 0, ok ? 10 : 2);
+                          }}
+                          className={`p-4 rounded-2xl border text-left space-y-1 cursor-pointer transition-colors ${cls}`}
+                        >
+                          <div className="text-base font-black capitalize">{word}</div>
+                          <div className="text-[11px] opacity-80">{meaning}</div>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {earPick !== null && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const nextIdx = (earIdx + 1) % EAR_TRAINER_PAIRS.length;
+                        setEarIdx(nextIdx);
+                        setEarTarget(nextIdx % 2 === 0 ? 'B' : 'A');
+                        setEarPick(null);
+                      }}
+                      className="px-4 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-strong)] text-xs font-bold text-[var(--text-primary)] cursor-pointer"
+                    >
+                      Next Sound Pair →
+                    </button>
+                  )}
+                </>
+              );
+            })()}
+          </div>
+
+          {/* Silent Letters Reference */}
+          <div className="lg:col-span-6 p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-3">
+            <div className="text-xs font-mono font-bold text-[var(--accent)] uppercase">
+              Silent-Letter Pronunciation Traps
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              {SILENT_LETTER_WORDS.map((s) => (
+                <div
+                  key={s.word}
+                  className="p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-1"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-sm font-black text-[var(--text-primary)]">{s.word}</span>
+                    <button
+                      type="button"
+                      onClick={() => speakText(`${s.word}. ${s.sentence}`)}
+                      aria-label={`Hear ${s.word}`}
+                      className="text-[var(--accent)] cursor-pointer"
+                    >
+                      <Volume2 className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                  <div className="text-[11px] font-mono text-[var(--text-muted)]">
+                    {s.phonetic} · Silent: <strong className="text-[var(--accent)]">{s.silent}</strong>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       )}
