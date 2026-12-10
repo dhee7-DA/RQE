@@ -1,20 +1,28 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
+  Briefcase,
   CheckCircle2,
+  Eye,
+  HelpCircle,
   MessageCircle,
   Mic,
   Pause,
   Play,
+  Puzzle,
   RotateCcw,
   Search,
   Sparkles,
   Volume2,
+  XCircle,
 } from 'lucide-react';
 import {
+  CASE_STUDIES,
   CONVERSATION_SCENARIOS,
   DAILY_VOCAB_ITEMS,
+  FILL_BLANK_DRILLS,
   SPEAKING_PROMPTS,
   SPOKEN_EXPRESSIONS,
+  SPOKEN_MCQS,
 } from '../../data/spokenEnglishData';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
@@ -23,10 +31,22 @@ import { showToast } from '../../services/toastService';
 
 const SPOKEN_MASTERED_KEY = 'rqe_spoken_mastered_v1';
 
+type SpokenTab =
+  | 'vocab'
+  | 'conversations'
+  | 'fill-blanks'
+  | 'case-studies'
+  | 'mcqs'
+  | 'expressions'
+  | 'shadow';
+
 export const SpokenEnglishView: React.FC = () => {
-  const [tab, setTab] = useState<'vocab' | 'conversations' | 'expressions' | 'shadow'>('vocab');
+  const [tab, setTab] = useState<SpokenTab>('conversations');
   const [query, setQuery] = useState('');
   const [slowPace, setSlowPace] = useState(false);
+  const [roleplayMask, setRoleplayMask] = useState(false);
+  const [revealedTurns, setRevealedTurns] = useState<Record<string, boolean>>({});
+
   const [masteredIds, setMasteredIds] = useState<string[]>(() => {
     try {
       const raw = localStorage.getItem(SPOKEN_MASTERED_KEY);
@@ -35,6 +55,20 @@ export const SpokenEnglishView: React.FC = () => {
       return [];
     }
   });
+
+  // Fill in the Blanks state
+  const [fbIdx, setFbIdx] = useState(0);
+  const [fbPick, setFbPick] = useState<number | null>(null);
+  const [fbScore, setFbScore] = useState({ solved: 0, correct: 0 });
+
+  // Case Studies state
+  const [csIdx, setCsIdx] = useState(0);
+  const [csPick, setCsPick] = useState<number | null>(null);
+
+  // Spoken MCQs state
+  const [mcqIdx, setMcqIdx] = useState(0);
+  const [mcqPick, setMcqPick] = useState<number | null>(null);
+  const [mcqScore, setMcqScore] = useState({ solved: 0, correct: 0 });
 
   // Speaking Shadow Lab timer
   const [promptIdx, setPromptIdx] = useState(0);
@@ -127,6 +161,11 @@ export const SpokenEnglishView: React.FC = () => {
 
   const totalMasterable = DAILY_VOCAB_ITEMS.length + SPOKEN_EXPRESSIONS.length;
   const activePrompt = SPEAKING_PROMPTS[promptIdx % SPEAKING_PROMPTS.length];
+  const activeFb = FILL_BLANK_DRILLS[fbIdx % FILL_BLANK_DRILLS.length];
+  const activeCs = CASE_STUDIES[csIdx % CASE_STUDIES.length];
+  const activeMcq = SPOKEN_MCQS[mcqIdx % SPOKEN_MCQS.length];
+
+  const showSearch = tab === 'vocab' || tab === 'conversations' || tab === 'expressions';
 
   return (
     <div className="space-y-6">
@@ -136,7 +175,7 @@ export const SpokenEnglishView: React.FC = () => {
           <div>
             <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
               <MessageCircle className="w-3.5 h-3.5" />
-              <span>Daily Vocabulary &amp; Speaking Fluency Lab</span>
+              <span>Daily Conversations, Speaking Games &amp; Case Studies</span>
             </div>
             <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
               Spoken &amp; Daily English
@@ -172,29 +211,456 @@ export const SpokenEnglishView: React.FC = () => {
             value={tab}
             onChange={setTab}
             options={[
-              { id: 'vocab', label: 'Daily Vocab', count: DAILY_VOCAB_ITEMS.length },
               { id: 'conversations', label: 'Conversations', count: CONVERSATION_SCENARIOS.length },
-              { id: 'expressions', label: 'Phrasal & Idioms', count: SPOKEN_EXPRESSIONS.length },
+              { id: 'fill-blanks', label: 'Fill Blanks', count: FILL_BLANK_DRILLS.length },
+              { id: 'case-studies', label: 'Case Studies', count: CASE_STUDIES.length },
+              { id: 'mcqs', label: 'Spoken MCQs', count: SPOKEN_MCQS.length },
+              { id: 'vocab', label: 'Daily Vocab', count: DAILY_VOCAB_ITEMS.length },
+              { id: 'expressions', label: 'Idioms', count: SPOKEN_EXPRESSIONS.length },
               { id: 'shadow', label: 'Speaking Lab' },
             ]}
           />
 
-          {tab !== 'shadow' && (
-            <div className="relative min-w-[200px] flex-1 max-w-xs">
-              <Search className="w-3.5 h-3.5 text-[var(--text-muted)] absolute left-3 top-1/2 -translate-y-1/2" />
-              <input
-                type="text"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search word, phrase, scenario..."
-                className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]"
-              />
-            </div>
-          )}
+          <div className="flex flex-wrap items-center gap-2">
+            {tab === 'conversations' && (
+              <button
+                type="button"
+                onClick={() => {
+                  setRoleplayMask((m) => !m);
+                  setRevealedTurns({});
+                }}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-mono cursor-pointer transition-colors ${
+                  roleplayMask
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                    : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
+                }`}
+              >
+                <Eye className="w-3.5 h-3.5" />
+                <span>{roleplayMask ? 'Roleplay Mask: ON' : 'Practice Your Turn'}</span>
+              </button>
+            )}
+
+            {showSearch && (
+              <div className="relative min-w-[200px] flex-1 max-w-xs">
+                <Search className="w-3.5 h-3.5 text-[var(--text-muted)] absolute left-3 top-1/2 -translate-y-1/2" />
+                <input
+                  type="text"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="Search word, phrase, scenario..."
+                  className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]"
+                />
+              </div>
+            )}
+          </div>
         </div>
       </div>
 
-      {/* TAB 1: DAILY VOCABULARY */}
+      {/* TAB 1: CONVERSATIONS & ROLEPLAY (12 SCENARIOS) */}
+      {tab === 'conversations' && (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          {filteredConversations.map((conv) => (
+            <div
+              key={conv.id}
+              className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-4"
+            >
+              <div className="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
+                    {conv.register}
+                  </span>
+                  <h2 className="text-base font-bold text-[var(--text-primary)] mt-2">
+                    {conv.title}
+                  </h2>
+                  <p className="text-xs text-[var(--text-muted)] mt-0.5">{conv.context}</p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => speakText(conv.dialogue.map((d) => d.line).join(' '))}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--accent)] text-xs font-mono text-[var(--accent)] cursor-pointer"
+                >
+                  <Volume2 className="w-3.5 h-3.5" /> Play Dialogue
+                </button>
+              </div>
+
+              <div className="space-y-2">
+                {conv.dialogue.map((turn, idx) => {
+                  const isUser = turn.speaker === 'You';
+                  const turnKey = `${conv.id}-${idx}`;
+                  const isMasked = roleplayMask && isUser && !revealedTurns[turnKey];
+                  return (
+                    <div
+                      key={idx}
+                      onClick={() =>
+                        isMasked && setRevealedTurns((prev) => ({ ...prev, [turnKey]: true }))
+                      }
+                      className={`p-3 rounded-2xl border text-xs leading-relaxed flex items-start justify-between gap-2 ${
+                        isUser
+                          ? 'bg-[var(--accent)]/8 border-[var(--accent)]/25 text-[var(--text-primary)]'
+                          : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
+                      } ${isMasked ? 'cursor-pointer hover:border-[var(--accent)]' : ''}`}
+                    >
+                      <div>
+                        <span className="font-mono font-bold text-[var(--accent)] mr-1.5">
+                          {turn.speaker}:
+                        </span>
+                        <span className={isMasked ? 'blur-[4px] select-none' : ''}>
+                          {turn.line}
+                        </span>
+                        {isMasked && (
+                          <span className="ml-2 text-[10px] font-mono text-[var(--accent)]">
+                            (Speak aloud, then tap to reveal)
+                          </span>
+                        )}
+                      </div>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          speakText(turn.line);
+                        }}
+                        aria-label="Speak dialogue line"
+                        className="text-[var(--text-muted)] hover:text-[var(--accent)] shrink-0 cursor-pointer"
+                      >
+                        <Volume2 className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="flex flex-wrap gap-1.5 pt-1">
+                {conv.keyPhrases.map((kp) => (
+                  <span
+                    key={kp}
+                    className="text-[10px] font-mono px-2 py-0.5 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-secondary)]"
+                  >
+                    {kp}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {/* TAB 2: FILL IN THE BLANKS CONVERSATION GAME */}
+      {tab === 'fill-blanks' && (
+        <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular max-w-2xl space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
+              <Puzzle className="w-4 h-4" />
+              <span>
+                Conversational Fill-in-the-Blanks · {(fbIdx % FILL_BLANK_DRILLS.length) + 1}/
+                {FILL_BLANK_DRILLS.length}
+              </span>
+            </span>
+            <div className="flex items-center gap-2 text-xs font-mono">
+              <span className="text-[var(--text-secondary)]">
+                Score: <strong className="text-[var(--text-primary)]">{fbScore.correct}</strong>/
+                {fbScore.solved}
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setFbIdx(0);
+                  setFbPick(null);
+                  setFbScore({ solved: 0, correct: 0 });
+                }}
+                className="px-2.5 py-1 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                Reset
+              </button>
+            </div>
+          </div>
+
+          <div className="text-[11px] font-mono text-[var(--text-muted)] uppercase">
+            Scenario: {activeFb.context}
+          </div>
+
+          <div className="space-y-2.5">
+            <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs sm:text-sm text-[var(--text-secondary)] flex items-start justify-between gap-2">
+              <div>
+                <strong className="font-mono text-[var(--accent)] mr-1.5">Partner:</strong>
+                {activeFb.speakerA}
+              </div>
+              <button
+                type="button"
+                onClick={() => speakText(activeFb.speakerA)}
+                aria-label="Hear partner line"
+                className="text-[var(--text-muted)] hover:text-[var(--accent)] cursor-pointer"
+              >
+                <Volume2 className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="p-4 rounded-2xl bg-[var(--accent)]/8 border border-[var(--accent)]/25 text-xs sm:text-sm text-[var(--text-primary)] flex items-start justify-between gap-2">
+              <div>
+                <strong className="font-mono text-[var(--accent)] mr-1.5">You:</strong>
+                {fbPick !== null
+                  ? activeFb.speakerBTemplate.replace('_____', activeFb.options[activeFb.correctIndex])
+                  : activeFb.speakerBTemplate}
+              </div>
+              {fbPick !== null && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    speakText(
+                      activeFb.speakerBTemplate.replace('_____', activeFb.options[activeFb.correctIndex])
+                    )
+                  }
+                  aria-label="Hear completed reply"
+                  className="text-[var(--accent)] shrink-0 cursor-pointer"
+                >
+                  <Volume2 className="w-4 h-4" />
+                </button>
+              )}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            {activeFb.options.map((opt, i) => {
+              const isPicked = fbPick === i;
+              const isAns = i === activeFb.correctIndex;
+              let cls =
+                'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+              if (fbPick !== null) {
+                if (isAns) {
+                  cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                } else if (isPicked) {
+                  cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                }
+              }
+              return (
+                <button
+                  key={opt}
+                  type="button"
+                  onClick={() => {
+                    if (fbPick !== null) return;
+                    setFbPick(i);
+                    const ok = i === activeFb.correctIndex;
+                    setFbScore((s) => ({
+                      solved: s.solved + 1,
+                      correct: s.correct + (ok ? 1 : 0),
+                    }));
+                    recordStudySession(1, 1, ok ? 1 : 0, ok ? 10 : 2);
+                    if (ok) triggerCelebration('💬', 'Natural Fit!', '+10 XP earned');
+                  }}
+                  className={`p-3 rounded-xl border text-xs sm:text-sm font-mono text-left cursor-pointer transition-colors ${cls}`}
+                >
+                  {opt}
+                </button>
+              );
+            })}
+          </div>
+
+          {fbPick !== null && (
+            <div className="space-y-3">
+              <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs text-[var(--text-secondary)]">
+                {activeFb.explanation}
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setFbIdx((i) => (i + 1) % FILL_BLANK_DRILLS.length);
+                  setFbPick(null);
+                }}
+                className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
+              >
+                Next Blank →
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* TAB 3: REAL-LIFE COMMUNICATION CASE STUDIES */}
+      {tab === 'case-studies' && (
+        <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular max-w-3xl space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
+              <Briefcase className="w-4 h-4" />
+              <span>
+                Communication Case Study · {(csIdx % CASE_STUDIES.length) + 1}/{CASE_STUDIES.length}
+              </span>
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                setCsIdx((i) => (i + 1) % CASE_STUDIES.length);
+                setCsPick(null);
+              }}
+              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+            >
+              <RotateCcw className="w-3.5 h-3.5" /> Next Case
+            </button>
+          </div>
+
+          <div className="space-y-2">
+            <h2 className="text-lg font-black text-[var(--text-primary)]">{activeCs.title}</h2>
+            <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+              {activeCs.situation}
+            </p>
+            <div className="text-xs font-mono font-bold text-[var(--accent)]">
+              Dilemma: {activeCs.dilemma}
+            </div>
+          </div>
+
+          <div className="space-y-2.5">
+            {activeCs.choices.map((ch, i) => {
+              const picked = csPick === i;
+              let cls =
+                'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+              if (csPick !== null) {
+                if (ch.isBest) {
+                  cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)]';
+                } else if (picked) {
+                  cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                }
+              }
+              return (
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => {
+                    if (csPick !== null) return;
+                    setCsPick(i);
+                    recordStudySession(1, 1, ch.isBest ? 1 : 0, ch.isBest ? 15 : 3);
+                    if (ch.isBest) triggerCelebration('🎯', 'Sharp Communication!', '+15 XP earned');
+                  }}
+                  className={`w-full p-4 rounded-2xl border text-left space-y-1.5 cursor-pointer transition-colors ${cls}`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs sm:text-sm font-medium">{ch.label}</span>
+                    {csPick !== null && (
+                      <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] shrink-0">
+                        {ch.tone}
+                      </span>
+                    )}
+                  </div>
+                  {csPick !== null && (picked || ch.isBest) && (
+                    <div className="text-[11px] opacity-90 pt-1">{ch.feedback}</div>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+
+          {csPick !== null && (
+            <div className="p-3.5 rounded-2xl bg-[var(--badge-bg)] border border-[var(--badge-border)] text-xs font-mono text-[var(--accent)]">
+              Pro Formula: {activeCs.proTip}
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* TAB 4: SPOKEN ENGLISH MCQS */}
+      {tab === 'mcqs' && (
+        <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular max-w-2xl space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-[var(--accent)]">
+              <HelpCircle className="w-4 h-4" />
+              <span>
+                Spoken MCQ {(mcqIdx % SPOKEN_MCQS.length) + 1}/{SPOKEN_MCQS.length} · {activeMcq.tag}
+              </span>
+            </span>
+            <div className="flex items-center gap-2 text-xs font-mono">
+              <span className="text-[var(--text-secondary)]">
+                Score: <strong className="text-[var(--text-primary)]">{mcqScore.correct}</strong>/
+                {mcqScore.solved}
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setMcqIdx(0);
+                  setMcqPick(null);
+                  setMcqScore({ solved: 0, correct: 0 });
+                }}
+                className="px-2.5 py-1 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer"
+              >
+                Reset
+              </button>
+            </div>
+          </div>
+
+          <div className="text-sm sm:text-base font-bold text-[var(--text-primary)] leading-relaxed">
+            {activeMcq.question}
+          </div>
+
+          <div className="space-y-2">
+            {activeMcq.options.map((opt, i) => {
+              const picked = mcqPick === i;
+              const isAns = i === activeMcq.correctIndex;
+              let cls =
+                'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]';
+              if (mcqPick !== null) {
+                if (isAns) {
+                  cls = 'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                } else if (picked) {
+                  cls = 'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                }
+              }
+              return (
+                <button
+                  key={opt}
+                  type="button"
+                  onClick={() => {
+                    if (mcqPick !== null) return;
+                    setMcqPick(i);
+                    const ok = i === activeMcq.correctIndex;
+                    setMcqScore((s) => ({
+                      solved: s.solved + 1,
+                      correct: s.correct + (ok ? 1 : 0),
+                    }));
+                    recordStudySession(1, 1, ok ? 1 : 0, ok ? 10 : 2);
+                  }}
+                  className={`w-full p-3.5 rounded-2xl border text-left text-xs sm:text-sm flex items-center justify-between gap-2 cursor-pointer transition-colors ${cls}`}
+                >
+                  <span>
+                    <strong className="font-mono mr-2">{String.fromCharCode(65 + i)})</strong>
+                    {opt}
+                  </span>
+                  {mcqPick !== null && isAns && (
+                    <CheckCircle2 className="w-4 h-4 shrink-0" />
+                  )}
+                  {mcqPick !== null && picked && !isAns && (
+                    <XCircle className="w-4 h-4 shrink-0" />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+
+          {mcqPick !== null && (
+            <div className="space-y-3">
+              <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs text-[var(--text-secondary)] flex items-start justify-between gap-2">
+                <span>{activeMcq.explanation}</span>
+                <button
+                  type="button"
+                  onClick={() => speakText(activeMcq.options[activeMcq.correctIndex])}
+                  title="Hear natural answer"
+                  aria-label="Hear natural answer"
+                  className="text-[var(--accent)] shrink-0 cursor-pointer"
+                >
+                  <Volume2 className="w-4 h-4" />
+                </button>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setMcqIdx((i) => (i + 1) % SPOKEN_MCQS.length);
+                  setMcqPick(null);
+                }}
+                className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer btn-tactile"
+              >
+                Next Question →
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* TAB 5: DAILY VOCABULARY */}
       {tab === 'vocab' && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {filteredVocab.map((item) => {
@@ -274,80 +740,7 @@ export const SpokenEnglishView: React.FC = () => {
         </div>
       )}
 
-      {/* TAB 2: CONVERSATIONS & ROLEPLAY */}
-      {tab === 'conversations' && (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          {filteredConversations.map((conv) => (
-            <div
-              key={conv.id}
-              className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-4"
-            >
-              <div className="flex flex-wrap items-start justify-between gap-2">
-                <div>
-                  <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
-                    {conv.register}
-                  </span>
-                  <h2 className="text-base font-bold text-[var(--text-primary)] mt-2">
-                    {conv.title}
-                  </h2>
-                  <p className="text-xs text-[var(--text-muted)] mt-0.5">{conv.context}</p>
-                </div>
-                <button
-                  type="button"
-                  onClick={() => speakText(conv.dialogue.map((d) => d.line).join(' '))}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--accent)] text-xs font-mono text-[var(--accent)] cursor-pointer"
-                >
-                  <Volume2 className="w-3.5 h-3.5" /> Play Dialogue
-                </button>
-              </div>
-
-              <div className="space-y-2">
-                {conv.dialogue.map((turn, idx) => {
-                  const isUser = turn.speaker === 'You';
-                  return (
-                    <div
-                      key={idx}
-                      className={`p-3 rounded-2xl border text-xs leading-relaxed flex items-start justify-between gap-2 ${
-                        isUser
-                          ? 'bg-[var(--accent)]/8 border-[var(--accent)]/25 text-[var(--text-primary)]'
-                          : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
-                      }`}
-                    >
-                      <div>
-                        <span className="font-mono font-bold text-[var(--accent)] mr-1.5">
-                          {turn.speaker}:
-                        </span>
-                        <span>{turn.line}</span>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => speakText(turn.line)}
-                        aria-label="Speak dialogue line"
-                        className="text-[var(--text-muted)] hover:text-[var(--accent)] shrink-0 cursor-pointer"
-                      >
-                        <Volume2 className="w-3.5 h-3.5" />
-                      </button>
-                    </div>
-                  );
-                })}
-              </div>
-
-              <div className="flex flex-wrap gap-1.5 pt-1">
-                {conv.keyPhrases.map((kp) => (
-                  <span
-                    key={kp}
-                    className="text-[10px] font-mono px-2 py-0.5 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[var(--text-secondary)]"
-                  >
-                    {kp}
-                  </span>
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
-      )}
-
-      {/* TAB 3: PHRASAL VERBS & SPOKEN IDIOMS */}
+      {/* TAB 6: PHRASAL VERBS & SPOKEN IDIOMS */}
       {tab === 'expressions' && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {filteredExpressions.map((exp) => {
@@ -399,7 +792,7 @@ export const SpokenEnglishView: React.FC = () => {
         </div>
       )}
 
-      {/* TAB 4: 45-SECOND SPEAKING SHADOW LAB */}
+      {/* TAB 7: 45-SECOND SPEAKING SHADOW LAB */}
       {tab === 'shadow' && (
         <div className="p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular max-w-2xl space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2">

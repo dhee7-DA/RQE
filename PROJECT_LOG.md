@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 13:08:38 (+05:30) |
+| **Last Log Sync** | 2026-12-10 13:36:01 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `7389783` (2026-12-10T12:56:51+05:30) |
-| **Total Commits** | 34 |
-| **Total Files Indexed** | 132 (130 tracked, 2 new untracked) |
-| **Working Tree** | 8 pending change(s) |
+| **Branch / HEAD** | `main` @ `643c83c` (2026-12-10T13:08:50+05:30) |
+| **Total Commits** | 35 |
+| **Total Files Indexed** | 132 (132 tracked, 0 new untracked) |
+| **Working Tree** | 2 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 13:36:01 (+05:30)] Spoken English Practice Suite: 12 Conversations, Fill-in-Blanks, Case Studies & MCQs (DONE)
+- **Details:** Expanded spokenEnglishData.ts & SpokenEnglishView.tsx with 12 roleplay conversations (+ Roleplay Mask), 10 Fill-in-the-Blanks drills, 4 Communication Case Studies, 8 Spoken MCQs, 18 Daily Vocab upgrades, 12 Idioms & 5 Speaking Lab prompts; oxlint 0 errors, vite build passed, smoke_check passed across 3 viewports and 11 routes
+- **Files Touched (2):** `M src/components/Views/SpokenEnglishView.tsx`, `M src/data/spokenEnglishData.ts`
+- **Git HEAD:** `main` @ `643c83c`
 
 ### [2026-12-10 13:08:38 (+05:30)] Spoken & Daily English Fluency Lab Section (DONE)
 - **Details:** Added spokenEnglishData.ts & SpokenEnglishView.tsx (Daily Vocab upgrades, Conversational Roleplays, Phrasal/Spoken Idioms, Web Speech API playback 0.8x/1.0x, 45s Speaking Fluency Lab), wired into Sidebar, Header, App, ProgressVaultModal & smoke_check.py (11 routes passed, 0px overflow)
@@ -266,7 +271,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 52.1 KB | 509 | `7389783` (2026-12-10) |
+| `PROJECT_LOG.md` | 53.1 KB | 517 | `643c83c` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -343,14 +348,14 @@
 | `scripts/generate_quant_packs.cjs` | 31.6 KB | 960 | `87c9717` (2026-12-06) |
 | `scripts/generate_reasoning_packs.cjs` | 36.2 KB | 999 | `87c9717` (2026-12-06) |
 | `scripts/generate_syllogisms_pack.cjs` | 13.7 KB | 329 | `87c9717` (2026-12-06) |
-| `scripts/smoke_check.py` | 4.6 KB | — | `7389783` (2026-12-10) |
+| `scripts/smoke_check.py` | 4.6 KB | — | `643c83c` (2026-12-10) |
 | `scripts/updateProjectLog.cjs` | 10.2 KB | 345 | `c44697c` (2026-12-03) |
 
 ### `src` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 5.4 KB | 158 | `e5b92b9` (2026-12-08) |
+| `src/App.tsx` | 5.4 KB | 158 | `643c83c` (2026-12-10) |
 | `src/index.css` | 25.8 KB | 934 | `e5b92b9` (2026-12-08) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
@@ -369,7 +374,7 @@
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `53915c1` (2026-12-08) |
 | `src/components/Common/MobilePreviewModal.tsx` | 5.6 KB | 137 | `7a177ce` (2026-12-07) |
 | `src/components/Common/PillarMasteryCard.tsx` | 5.4 KB | 126 | `7389783` (2026-12-10) |
-| `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 310 | `7389783` (2026-12-10) |
+| `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 310 | `643c83c` (2026-12-10) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
 | `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `7b91c52` (2026-12-07) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
@@ -382,10 +387,10 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Layout/FloatingCommandDock.tsx` | 3.8 KB | 88 | `e5b92b9` (2026-12-08) |
-| `src/components/Layout/Header.tsx` | 7.6 KB | 175 | `7a177ce` (2026-12-07) |
+| `src/components/Layout/Header.tsx` | 7.6 KB | 175 | `643c83c` (2026-12-10) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 6.0 KB | 140 | `4e1e757` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
-| `src/components/Layout/Sidebar.tsx` | 7.7 KB | 206 | `f647579` (2026-12-06) |
+| `src/components/Layout/Sidebar.tsx` | 7.7 KB | 206 | `643c83c` (2026-12-10) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
 ### `src/components/VectorDiagrams` (3 files)
@@ -412,7 +417,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 20.4 KB | 479 | new (uncommitted) |
+| `src/components/Views/SpokenEnglishView.tsx` | 37.5 KB | 872 | `643c83c` (2026-12-10) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
@@ -437,7 +442,7 @@
 | `src/data/simpleExplanationsQuant.ts` | 48.6 KB | 1222 | `3748b7d` (2026-12-07) |
 | `src/data/simpleExplanationsReasoning.ts` | 51.2 KB | 1249 | `8312986` (2026-12-06) |
 | `src/data/splitPaneSets.ts` | 26.6 KB | 624 | `7f78b1f` (2026-12-07) |
-| `src/data/spokenEnglishData.ts` | 11.2 KB | 347 | new (uncommitted) |
+| `src/data/spokenEnglishData.ts` | 34.2 KB | 949 | `643c83c` (2026-12-10) |
 
 ### `src/lib` (1 file)
 
@@ -466,7 +471,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/types/curriculum.ts` | 1.2 KB | 63 | `97fbd40` (2026-12-03) |
 | `src/types/reasoning.ts` | 1.2 KB | 59 | `97fbd40` (2026-12-03) |
-| `src/types/rqe.ts` | 1.4 KB | 86 | `97fbd40` (2026-12-03) |
+| `src/types/rqe.ts` | 1.4 KB | 86 | `643c83c` (2026-12-10) |
 
 <!-- AUTO:FILES:END -->
 
@@ -475,10 +480,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**34** commits, newest first).
+> Complete git history (**35** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 35 | 2026-12-10 | `643c83c` | 9 | feat(spoken-english): add Daily Vocabulary & Conversational Fluency Lab section |
 | 34 | 2026-12-10 | `7389783` | 7 | feat(vault-e2e): add Flagged Queue tab, Cross-Device Sync Token & functional E2E tests |
 | 33 | 2026-12-10 | `8880b35` | 2 | feat(games): add Number Series Decoder & Interactive Grammar Error Spotter |
 | 32 | 2026-12-10 | `aa42c16` | 2 | feat(passages-di): persist split-pane answers & add live set search |
