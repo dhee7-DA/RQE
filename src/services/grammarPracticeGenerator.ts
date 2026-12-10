@@ -285,6 +285,46 @@ const GRAMMAR_SEEDS: GrammarRuleSeed[] = [
     distractors: ['less', 'much', 'little'],
     explanation: 'Use "fewer" for countable plural nouns (mistakes) and "less" for uncountable nouns (time, water).',
   },
+  {
+    category: 'modals',
+    ruleTag: 'Question Tags',
+    makeQ: (n, obj) => `${n} reviewed ${obj} this morning, _____?`,
+    answer: 'didn’t they',
+    distractors: ['isn’t it', 'don’t they', 'wasn’t it'],
+    explanation: 'Simple Past positive statement ("reviewed") takes negative past tag ("didn’t...").',
+  },
+  {
+    category: 'prepositions',
+    ruleTag: 'Look Forward To + -ing',
+    makeQ: (n) => `We’re looking forward to _____ ${n} at the workshop.`,
+    answer: 'meeting',
+    distractors: ['meet', 'met', 'have meet'],
+    explanation: '"Look forward to" always takes Verb-ing ("meeting").',
+  },
+  {
+    category: 'tenses',
+    ruleTag: 'Already vs Yet',
+    makeQ: (n, obj) => `Has ${n} sent ${obj} _____?`,
+    answer: 'yet',
+    distractors: ['still', 'ever', 'ago'],
+    explanation: 'Use "yet" at the end of questions and negatives.',
+  },
+  {
+    category: 'agreement',
+    ruleTag: 'Said vs Told',
+    makeQ: (n, obj) => `${n} _____ me that ${obj} is ready for review.`,
+    answer: 'told',
+    distractors: ['said', 'spoke', 'explained'],
+    explanation: 'Because "me" follows the verb, use "told me that..." (never "said me").',
+  },
+  {
+    category: 'prepositions',
+    ruleTag: 'Adj + Enough Order',
+    makeQ: (_n, obj) => `Is the summary for ${obj} _____ to share with clients?`,
+    answer: 'clear enough',
+    distractors: ['enough clear', 'too enough clear', 'more clearer'],
+    explanation: '"Enough" always follows the adjective ("clear enough").',
+  },
 ];
 
 export const TOTAL_GRAMMAR_MCQS = 500;
