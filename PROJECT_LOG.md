@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-10 14:17:26 (+05:30) |
+| **Last Log Sync** | 2026-12-10 14:57:44 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `5516c69` (2026-12-10T14:10:35+05:30) |
-| **Total Commits** | 39 |
-| **Total Files Indexed** | 135 (134 tracked, 1 new untracked) |
-| **Working Tree** | 3 pending change(s) |
+| **Branch / HEAD** | `main` @ `d1134a9` (2026-12-10T14:17:40+05:30) |
+| **Total Commits** | 40 |
+| **Total Files Indexed** | 135 (135 tracked, 0 new untracked) |
+| **Working Tree** | 1 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-10 14:57:44 (+05:30)] Zero-Repetition Spoken English Suite (Distinct Logics Only) (DONE)
+- **Details:** Removed combinatorial repetition in spokenPracticeGenerator.ts and curated 100% unique, distinct-logic items: 24 Conversations, 46 Fill-Blanks, 36 Spoken MCQs, 12 Case Studies, 20 Say Instead Upgrades, 18 Daily Vocab & 12 Idioms; oxlint 0 errors, vite build passed, smoke_check passed
+- **Files Touched (1):** `M src/services/spokenPracticeGenerator.ts`
+- **Git HEAD:** `main` @ `d1134a9`
 
 ### [2026-12-10 14:17:26 (+05:30)] 24 Distinct Real-Life Conversations & Expanded Spoken Templates (DONE)
 - **Details:** Added spokenConversationsExtra.ts (12 distinct dialogues: Airport, Hotel, Doctor, Support, Salary, Restaurant, Store Return, Mentor, Reunion, Explain Simply, Apology, Hosting) bringing Conversations to 24, and expanded Fill-Blank (21) & MCQ (13) distinct scenario templates in spokenPracticeGenerator.ts; oxlint 0 errors, vite build passed, smoke_check passed
@@ -291,7 +296,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 55.9 KB | 543 | `5516c69` (2026-12-10) |
+| `PROJECT_LOG.md` | 56.8 KB | 550 | `d1134a9` (2026-12-10) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -437,7 +442,7 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 42.8 KB | 986 | `5516c69` (2026-12-10) |
+| `src/components/Views/SpokenEnglishView.tsx` | 42.8 KB | 986 | `d1134a9` (2026-12-10) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
@@ -462,7 +467,7 @@
 | `src/data/simpleExplanationsQuant.ts` | 48.6 KB | 1222 | `3748b7d` (2026-12-07) |
 | `src/data/simpleExplanationsReasoning.ts` | 51.2 KB | 1249 | `8312986` (2026-12-06) |
 | `src/data/splitPaneSets.ts` | 26.6 KB | 624 | `7f78b1f` (2026-12-07) |
-| `src/data/spokenConversationsExtra.ts` | 9.2 KB | 218 | new (uncommitted) |
+| `src/data/spokenConversationsExtra.ts` | 9.2 KB | 218 | `d1134a9` (2026-12-10) |
 | `src/data/spokenEnglishData.ts` | 34.2 KB | 949 | `978c330` (2026-12-10) |
 | `src/data/spokenPracticeBank.ts` | 24.8 KB | 647 | `113d4d3` (2026-12-10) |
 
@@ -484,7 +489,7 @@
 | `src/services/mockEngine.ts` | 7.6 KB | 215 | `7b91c52` (2026-12-07) |
 | `src/services/readinessService.ts` | 1.9 KB | 70 | `97fbd40` (2026-12-03) |
 | `src/services/speedDrillEngine.ts` | 11.9 KB | 236 | `a31d45b` (2026-12-06) |
-| `src/services/spokenPracticeGenerator.ts` | 20.9 KB | 494 | `5516c69` (2026-12-10) |
+| `src/services/spokenPracticeGenerator.ts` | 18.6 KB | 495 | `d1134a9` (2026-12-10) |
 | `src/services/studyActivityService.ts` | 4.5 KB | 149 | `c44697c` (2026-12-03) |
 | `src/services/toastService.ts` | 823 B | 27 | `3d2c1a7` (2026-12-06) |
 
@@ -503,10 +508,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**39** commits, newest first).
+> Complete git history (**40** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 40 | 2026-12-10 | `d1134a9` | 4 | feat(spoken-english): add 12 distinct real-life conversations & expand unique drill templates |
 | 39 | 2026-12-10 | `5516c69` | 3 | feat(spoken-english): scale 10x to 31,600 items with O(1) lazy getters |
 | 38 | 2026-12-10 | `90ce9a8` | 3 | feat(spoken-english): scale practice bank 40x to 3,160+ items via deterministic generator |
 | 37 | 2026-12-10 | `113d4d3` | 3 | feat(spoken-english): add 35 Fill-Ups, 24 MCQs, 8 Case Studies & Say Instead tab |

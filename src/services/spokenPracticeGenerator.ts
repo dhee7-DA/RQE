@@ -14,480 +14,481 @@ import {
   type SentenceUpgradeItem,
 } from '../data/spokenPracticeBank';
 
-export const TOTAL_FILL_BLANKS = 14000;
-export const TOTAL_SPOKEN_MCQS = 9600;
-export const TOTAL_CASE_STUDIES = 3200;
-export const TOTAL_UPGRADES = 4800;
-
-const BASE_FILL_BLANKS = [...FILL_BLANK_DRILLS, ...EXTRA_FILL_BLANKS];
-const BASE_SPOKEN_MCQS = [...SPOKEN_MCQS, ...EXTRA_SPOKEN_MCQS];
-const BASE_CASE_STUDIES = [...CASE_STUDIES, ...EXTRA_CASE_STUDIES];
-const BASE_UPGRADES = [...SENTENCE_UPGRADES];
-
-const NAMES = [
-  'Alex', 'Priya', 'Rohan', 'Maya', 'Jordan', 'Kabir', 'Neha', 'Sam', 'Ananya', 'Vikram',
-  'Isha', 'Dev', 'Tara', 'Arjun', 'Meera', 'Noah', 'Zara', 'Siddharth', 'Elena', 'Kiran',
-];
-
-const TOPICS = [
-  'the quarterly deck', 'the mock analysis', 'the budget sheet', 'the client pitch',
-  'the study plan', 'the project roadmap', 'the sprint notes', 'the reading list',
-  'the design draft', 'the summary memo', 'the onboarding guide', 'the sales forecast',
-  'the case brief', 'the interview prep sheet', 'the product spec', 'the research summary',
-  'the workshop agenda', 'the KPI tracker', 'the revision schedule', 'the audit checklist',
-];
-
-const TIMES = [
-  'this afternoon', 'tomorrow morning', 'at 4 PM', 'after lunch', 'before noon',
-  'on Friday', 'later today', 'first thing Monday', 'in ten minutes', 'next week',
-  'around 6 PM', 'before the weekend', 'early tomorrow', 'after the standup',
-  'by end of day', 'on Wednesday',
-];
-
-const SETTINGS = [
-  'standup', '1-on-1 call', 'group discussion', 'coffee chat', 'study sync',
-  'workshop', 'review session', 'client briefing', 'prep call', 'panel Q&A',
-];
-
-function seededShuffle<T>(arr: readonly T[], seed: number): T[] {
-  const out = [...arr];
-  let s = (seed + 1) * 2654435761;
-  for (let i = out.length - 1; i > 0; i--) {
-    s = (s * 1664525 + 1013904223) >>> 0;
-    const j = s % (i + 1);
-    const tmp = out[i];
-    out[i] = out[j];
-    out[j] = tmp;
-  }
-  return out;
-}
-
-interface FillSeedTemplate {
-  context: string;
-  makeA: (name: string, topic: string, time: string, setting: string) => string;
-  makeB: (topic: string, time: string) => string;
-  answer: string;
-  distractors: [string, string, string];
-  explanation: string;
-}
-
-const FILL_TEMPLATES: FillSeedTemplate[] = [
+const ADDITIONAL_UNIQUE_FILL_BLANKS: FillBlankItem[] = [
   {
-    context: 'Scheduling a quick sync',
-    makeA: (n, t, tm, st) => `Hey ${n}, do you have a minute during the ${st} to review ${t} ${tm}?`,
-    makeB: (_t, tm) => `I’m a bit _____ right now — could we touch base ${tm}?`,
-    answer: 'swamped',
-    distractors: ['concise', 'hesitant', 'spontaneous'],
-    explanation: '"Swamped" naturally communicates being very busy without sounding rude.',
+    id: 'fb-36',
+    context: 'Asking for a rough estimate',
+    speakerA: 'How long will the website migration take?',
+    speakerBTemplate: 'Just a _____ figure — probably three to four hours.',
+    options: ['ballpark', 'tactful', 'concise', 'hesitant'],
+    correctIndex: 0,
+    explanation: '"Ballpark figure" means a practical, rough estimate.',
   },
   {
-    context: 'Asking for deeper detail',
-    makeA: (_n, t, _tm, st) => `In today’s ${st}, my main takeaway from ${t} is better pacing.`,
-    makeB: () => `Interesting point — could you _____ on what you mean by pacing?`,
-    answer: 'elaborate',
-    distractors: ['reassure', 'wrap up', 'pass'],
-    explanation: '"Elaborate on" asks the speaker to expand with examples or detail.',
+    id: 'fb-37',
+    context: 'Finding a bright side in a setback',
+    speakerA: 'Our outdoor meetup got rained out at the last minute.',
+    speakerBTemplate: 'True, though the _____ is everyone moved inside and talked longer!',
+    options: ['silver lining', 'top of head', 'same page', 'cold shoulder'],
+    correctIndex: 0,
+    explanation: '"Silver lining" points to a positive outcome inside a disappointing situation.',
   },
   {
-    context: 'Confirming team alignment',
-    makeA: (_n, t) => `Wait — are we using the updated version of ${t}?`,
-    makeB: () => `Yes! Let’s do a 30-second recap so everyone is _____.`,
-    answer: 'on the same page',
-    distractors: ['off the hook', 'out of town', 'calling it a day'],
-    explanation: '"On the same page" means everyone shares the exact same understanding.',
+    id: 'fb-38',
+    context: 'Taking time before a big decision',
+    speakerA: 'Do you want to accept the relocation offer right now?',
+    speakerBTemplate: 'It’s a big move — let me _____ on it and call you tomorrow.',
+    options: ['sleep', 'wrap', 'cut', 'touch'],
+    correctIndex: 0,
+    explanation: '"Sleep on it" means thinking calmly overnight before deciding.',
   },
   {
-    context: 'Checking a detail politely',
-    makeA: (_n, t, tm) => `Please share ${t} with the coordinator ${tm}.`,
-    makeB: () => `Just to _____, should I send the PDF or the editable link?`,
-    answer: 'clarify',
-    distractors: ['resonate', 'mingle', 'hesitate'],
-    explanation: '"Just to clarify" is a natural opener for verifying a specific detail.',
+    id: 'fb-39',
+    context: 'Owning a small mistake without excuses',
+    speakerA: 'Hey, the report still has last month’s date in the header.',
+    speakerBTemplate: 'That’s _____ me — good catch! Updating it right now.',
+    options: ['on', 'for', 'over', 'about'],
+    correctIndex: 0,
+    explanation: '"That’s on me" takes clean, direct ownership of a small oversight.',
   },
   {
-    context: 'Phone / video audio drop',
-    makeA: (_n, t) => `The key deadline for ${t} is *static* ...`,
-    makeB: () => `Sorry, you _____ for a second there — could you repeat the date?`,
-    answer: 'broke up',
-    distractors: ['wrapped up', 'figured out', 'reached out'],
-    explanation: '"Broke up" describes choppy audio on a phone or video call.',
-  },
-  {
-    context: 'Handing over a speaking turn',
-    makeA: (_n, t, _tm, st) => `Thanks for summarizing ${t} in this ${st}.`,
-    makeB: () => `My pleasure! Now I’ll _____ to my teammate for the next section.`,
-    answer: 'hand it over',
-    distractors: ['break the ice', 'play it by ear', 'call it a day'],
-    explanation: '"Hand it over to..." smoothly passes the speaking turn.',
-  },
-  {
-    context: 'Softening a gentle correction',
-    makeA: (_n, t) => `I believe ${t} is due on Wednesday.`,
-    makeB: (_t, tm) => `Actually, if I’m not _____, the deadline was moved to ${tm}.`,
-    answer: 'mistaken',
-    distractors: ['swamped', 'tactful', 'overwhelmed'],
-    explanation: '"If I’m not mistaken" introduces a factual correction politely.',
-  },
-  {
-    context: 'Encouraging steady practice',
-    makeA: (_n, _t, _tm, st) => `I keep freezing during a fast ${st}.`,
-    makeB: () => `Don’t worry — practice aloud daily and you’ll _____ it fast.`,
-    answer: 'get the hang of',
-    distractors: ['cut to the chase', 'pass out of', 'break up'],
-    explanation: '"Get the hang of" means becoming comfortable and fluent through practice.',
-  },
-  {
-    context: 'Offering friendly support',
-    makeA: (_n, t) => `I’m still not sure how to structure ${t}.`,
-    makeB: (_t, tm) => `Feel free to _____ out ${tm} if you want a second pair of eyes!`,
-    answer: 'reach',
-    distractors: ['wrap', 'cut', 'call'],
-    explanation: '"Reach out" means contacting someone for help or collaboration.',
-  },
-  {
-    context: 'Wrapping up a productive session',
-    makeA: (_n, t) => `We’ve finished reviewing ${t} and answered every question.`,
-    makeB: () => `Awesome work today — let’s _____ and recharge for tomorrow.`,
-    answer: 'call it a day',
-    distractors: ['break the ice', 'pull that up', 'keep in the loop'],
-    explanation: '"Call it a day" wraps up work after hitting a milestone.',
-  },
-  {
-    context: 'Asking for an estimate',
-    makeA: (_n, t) => `How much time will ${t} take to finalize?`,
-    makeB: () => `Just a _____ figure — probably three to four hours.`,
-    answer: 'ballpark',
-    distractors: ['tactful', 'concise', 'hesitant'],
-    explanation: '"Ballpark figure" means a rough, practical estimate.',
-  },
-  {
-    context: 'Finding a positive angle',
-    makeA: () => `Our outdoor event got rained out at the last minute.`,
-    makeB: () => `True, though the _____ is everyone moved indoors and chatted longer!`,
-    answer: 'silver lining',
-    distractors: ['top of head', 'same page', 'cold shoulder'],
-    explanation: '"Silver lining" highlights a bright side inside a setback.',
-  },
-  {
-    context: 'Thinking before deciding',
-    makeA: (_n, t) => `Do you want to commit to ${t} right now?`,
-    makeB: (_t, tm) => `It’s a big call — let me _____ on it and reply ${tm}.`,
-    answer: 'sleep',
-    distractors: ['wrap', 'cut', 'touch'],
-    explanation: '"Sleep on it" means taking a night to think calmly before deciding.',
-  },
-  {
-    context: 'Owning a small mistake cleanly',
-    makeA: (_n, t) => `Wait, ${t} still has yesterday’s header date.`,
-    makeB: () => `That’s _____ me — good catch! Updating it right now.`,
-    answer: 'on',
-    distractors: ['for', 'over', 'about'],
-    explanation: '"That’s on me" is concise, mature ownership of a minor slip.',
-  },
-  {
-    context: 'Getting a delayed task moving again',
-    makeA: (_n, t) => `We fell two days behind on ${t} after the server outage.`,
-    makeB: (_t, tm) => `No problem — if we pair up ${tm}, we’ll be right back on _____.`,
-    answer: 'track',
-    distractors: ['loop', 'board', 'station'],
+    id: 'fb-40',
+    context: 'Getting a delayed plan moving again',
+    speakerA: 'We fell two days behind after the server outage.',
+    speakerBTemplate: 'No worries — if we pair up today, we’ll be right back on _____.',
+    options: ['track', 'loop', 'board', 'station'],
+    correctIndex: 0,
     explanation: '"Back on track" means returning to normal schedule and momentum.',
   },
   {
-    context: 'Ordering politely at a restaurant',
-    makeA: () => `Any preferences for how your salad is served?`,
-    makeB: () => `Could I get the dressing on the _____, please?`,
-    answer: 'side',
-    distractors: ['loop', 'edge', 'chase'],
-    explanation: '"On the side" asks for sauce or dressing in a separate small bowl.',
+    id: 'fb-41',
+    context: 'Restaurant dietary preference',
+    speakerA: 'Would you like the spicy dressing mixed into your bowl?',
+    speakerBTemplate: 'Could I actually get it on the _____, please?',
+    options: ['side', 'loop', 'edge', 'chase'],
+    correctIndex: 0,
+    explanation: '"On the side" asks for sauce or dressing served separately.',
   },
   {
-    context: 'Confirming travel / hotel details',
-    makeA: () => `We have a room open on the fifth floor facing the courtyard.`,
-    makeB: () => `That sounds peaceful — I’ll _____ it, thank you!`,
-    answer: 'take',
-    distractors: ['elaborate', 'resonate', 'clarify'],
-    explanation: '"I’ll take it" cleanly accepts an offered room, seat, or option.',
+    id: 'fb-42',
+    context: 'Reacting to an unexpected opportunity',
+    speakerA: 'The conference organizers just invited you to host a panel!',
+    speakerBTemplate: 'Whoa, that came completely out of the _____!',
+    options: ['blue', 'loop', 'track', 'chase'],
+    correctIndex: 0,
+    explanation: '"Out of the blue" means completely unexpected.',
   },
   {
-    context: 'Handling an unexpected call',
-    makeA: (n) => `Hey! ${n} reached out about a guest speaker slot.`,
-    makeB: () => `Whoa, that came completely out of the _____!`,
-    answer: 'blue',
-    distractors: ['loop', 'track', 'chase'],
-    explanation: '"Out of the blue" means completely unexpected or without warning.',
+    id: 'fb-43',
+    context: 'Agreeing with an exact diagnosis',
+    speakerA: 'Our bottleneck isn’t effort — it’s unclear ownership.',
+    speakerBTemplate: 'You hit the _____ on the head!',
+    options: ['nail', 'hang', 'weight', 'ballpark'],
+    correctIndex: 0,
+    explanation: '"Hit the nail on the head" means stating the exact root truth.',
   },
   {
-    context: 'Spotting the exact core point',
-    makeA: (_n, t) => `Our bottleneck in ${t} isn’t effort — it’s unclear ownership.`,
-    makeB: () => `You hit the _____ on the head!`,
-    answer: 'nail',
-    distractors: ['hang', 'weight', 'ballpark'],
-    explanation: '"Hit the nail on the head" means identifying the exact truth.',
+    id: 'fb-44',
+    context: 'Understanding a tricky topic',
+    speakerA: 'Conditional probability felt confusing at first.',
+    speakerBTemplate: 'Yeah, it takes a minute to _____ your head around it, then it clicks.',
+    options: ['wrap', 'break', 'cut', 'call'],
+    correctIndex: 0,
+    explanation: '"Wrap your head around" means finally grasping a complex idea.',
   },
   {
-    context: 'Explaining a complex system simply',
-    makeA: (_n, t) => `I’m still trying to understand how ${t} fits together.`,
-    makeB: () => `It takes a minute to _____ your head around it — let’s draw it out.`,
-    answer: 'wrap',
-    distractors: ['break', 'cut', 'call'],
-    explanation: '"Wrap your head around" means finally understanding something complex.',
+    id: 'fb-45',
+    context: 'Testing an idea from the opposite angle',
+    speakerA: 'Everyone is sure this new pricing tier will double signups.',
+    speakerBTemplate: 'Just to play _____’s advocate, what if existing users downgrade?',
+    options: ['devil', 'angel', 'mentor', 'judge'],
+    correctIndex: 0,
+    explanation: '"Play devil’s advocate" tests an idea by raising a constructive counter-argument.',
   },
   {
-    context: 'Testing an argument from the opposite side',
-    makeA: (_n, t) => `Everyone seems convinced ${t} will double our speed.`,
-    makeB: () => `Just to play _____’s advocate, what happens if the inputs double too?`,
-    answer: 'devil',
-    distractors: ['angel', 'mentor', 'judge'],
-    explanation: '"Play devil’s advocate" explores counter-arguments constructively.',
+    id: 'fb-46',
+    context: 'Accepting an offered seat or room',
+    speakerA: 'We have a quiet window table ready right now.',
+    speakerBTemplate: 'That looks great — we’ll _____ it, thank you!',
+    options: ['take', 'elaborate', 'resonate', 'clarify'],
+    correctIndex: 0,
+    explanation: '"We’ll take it" cleanly accepts an offered table, seat, or room.',
   },
 ];
+
+const ADDITIONAL_UNIQUE_MCQS: SpokenMcqItem[] = [
+  {
+    id: 'sm-25',
+    tag: 'Indirect Questions',
+    question: 'Which phrasing is smoother and more polite when asking a stranger for the time or gate?',
+    options: [
+      'Tell me where is Gate 12?',
+      'Do you happen to know where Gate 12 is?',
+      'Where Gate 12 is located?',
+      'Show me Gate 12 immediately.',
+    ],
+    correctIndex: 1,
+    explanation: 'Indirect questions keep normal statement word order ("where Gate 12 is", not "where is Gate 12").',
+  },
+  {
+    id: 'sm-26',
+    tag: 'Hotel & Service',
+    question: 'The Wi-Fi in your hotel room isn’t connecting. Best way to ask reception?',
+    options: [
+      'Your Wi-Fi is useless, fix now.',
+      'I hate to bother you, but the Wi-Fi isn’t connecting in 304 — could someone take a look?',
+      'Why is internet dead in this building?',
+      'Give me free data because Wi-Fi broke.',
+    ],
+    correctIndex: 1,
+    explanation: '"I hate to bother you, but..." stays polite while clearly stating the room number and ask.',
+  },
+  {
+    id: 'sm-27',
+    tag: 'Explaining Simply',
+    question: 'A non-technical client looks confused by jargon. What is the best spoken bridge?',
+    options: [
+      'Think of it like an index in a book — in plain English, it lets us jump straight to the page.',
+      'You need to read the engineering manual first.',
+      'Never mind, it’s too complicated to explain.',
+      'Let me repeat the exact same technical terms louder.',
+    ],
+    correctIndex: 0,
+    explanation: 'Everyday analogies ("Think of it like...") + "In plain English..." make ideas click instantly.',
+  },
+  {
+    id: 'sm-28',
+    tag: 'Graceful Event Exit',
+    question: 'You have chatted with someone for 10 minutes at a meetup and want to mingle. Best exit?',
+    options: [
+      'Okay, I’m bored now, bye.',
+      'Look, someone more important just arrived.',
+      'Really enjoyed chatting! I’m going to grab some water and mingle a bit — let’s stay in touch.',
+      '*Walk away silently without saying goodbye*',
+    ],
+    correctIndex: 2,
+    explanation: 'Appreciating the chat + giving a simple physical reason ("grab some water") ends warmly.',
+  },
+  {
+    id: 'sm-29',
+    tag: 'Salary Talk',
+    question: 'How should you answer "What are your salary expectations?" in an interview?',
+    options: [
+      'Give me whatever maximum budget you have.',
+      'I need double my current pay no matter what.',
+      'Based on the role’s scope and market benchmarks, I’m targeting X–Y, and I’m open to the full package.',
+      'Money doesn’t matter at all.',
+    ],
+    correctIndex: 2,
+    explanation: 'Anchoring to role scope + market benchmarks sounds prepared and professional.',
+  },
+  {
+    id: 'sm-30',
+    tag: 'Delivery of Bad News',
+    question: 'You need to tell a teammate their proposal wasn’t selected. Most tactful delivery?',
+    options: [
+      'They hated your idea and threw it out.',
+      'The committee went with a simpler option for Q1, though they liked your retention metrics — let’s refine that piece for Q2.',
+      'Your slides were too weak.',
+      'Better luck next year.',
+    ],
+    correctIndex: 1,
+    explanation: 'State the decision neutrally, highlight what worked, and point to a next step.',
+  },
+  {
+    id: 'sm-31',
+    tag: 'Exam / Action Verbs',
+    question: 'Which spoken sentence uses the right verb collocation for sitting an exam?',
+    options: [
+      'I am giving my final exam tomorrow.',
+      'I am taking my final exam tomorrow.',
+      'I am throwing my final exam tomorrow.',
+      'I am doing an exam paper tomorrow.',
+    ],
+    correctIndex: 1,
+    explanation: 'Students "take" an exam; teachers/invigilators "give" an exam.',
+  },
+  {
+    id: 'sm-32',
+    tag: 'Tone Calibration',
+    question: 'Which email/message opener sounds collaborative rather than accusatory?',
+    options: [
+      'Why haven’t you replied to my message yet?',
+      'As I already told you twice before...',
+      'Just checking in on this whenever you get a moment — happy to hop on a quick call if easier.',
+      'You forgot to send the attachment again.',
+    ],
+    correctIndex: 2,
+    explanation: '"Just checking in whenever you get a moment" avoids putting the reader on the defensive.',
+  },
+  {
+    id: 'sm-33',
+    tag: 'Restaurant & Ordering',
+    question: 'Which is the clearest way to ask to split a restaurant bill?',
+    options: [
+      'Divide this paper into three parts.',
+      'Could we split the bill evenly across three cards, please?',
+      'Make separate money for all of us.',
+      'Each person will pay separately, do it fast.',
+    ],
+    correctIndex: 1,
+    explanation: '"Could we split the bill evenly..." is crisp and polite.',
+  },
+  {
+    id: 'sm-34',
+    tag: 'Doctor Consultation',
+    question: 'How do you describe symptom duration clearly to a doctor?',
+    options: [
+      'Since three days my throat is paining.',
+      'I’ve had a sore throat for the past three days, and it gets worse at night.',
+      'My throat has pain from three days back.',
+      'Throat is bad since Monday onwards.',
+    ],
+    correctIndex: 1,
+    explanation: 'Use present perfect ("I’ve had X for three days") for symptoms that started in the past and continue now.',
+  },
+  {
+    id: 'sm-35',
+    tag: 'Transitions in Speech',
+    question: 'Which phrase smoothly pivots to a contrasting point in a presentation?',
+    options: [
+      'That brings us to the flip side — while speed rose, error rates ticked up slightly.',
+      'Now forget what I said and hear opposite.',
+      'Contradicting myself now...',
+      'Wait, another random thing is...',
+    ],
+    correctIndex: 0,
+    explanation: '"That brings us to the flip side..." guides listeners clearly across a contrast.',
+  },
+  {
+    id: 'sm-36',
+    tag: 'Idioms in Conversation',
+    question: 'What does "read between the lines" mean?',
+    options: [
+      'Use a ruler while reading a textbook.',
+      'Understand the implied meaning that wasn’t explicitly spoken.',
+      'Skip every alternate line in a passage.',
+      'Read aloud very slowly.',
+    ],
+    correctIndex: 1,
+    explanation: '"Read between the lines" means picking up unstated nuance or intention.',
+  },
+];
+
+const ADDITIONAL_UNIQUE_CASE_STUDIES: CaseStudyItem[] = [
+  {
+    id: 'cs-9',
+    title: 'Case 9: Negotiating an Unrealistic Deadline',
+    situation: 'A stakeholder asks you to deliver a 5-day research report by tomorrow morning.',
+    dilemma: 'How do you push back realistically without sounding unwilling to work?',
+    choices: [
+      {
+        label: 'Say "Yes, no problem" and pull an all-nighter, turning in sloppy work.',
+        tone: 'Over-promising',
+        isBest: false,
+        feedback: 'Burnout + low quality hurts both you and the project.',
+      },
+      {
+        label: '"To give you accurate numbers, the full report needs until Thursday. If you need key takeaways tomorrow, I can send a 1-page executive brief by noon and the full deck Thursday."',
+        tone: 'Constructive & Option-Based',
+        isBest: true,
+        feedback: 'Protects quality, explains why, and offers an immediate useful milestone.',
+      },
+      {
+        label: '"That’s impossible, do it yourself."',
+        tone: 'Hostile',
+        isBest: false,
+        feedback: 'Creates unnecessary friction.',
+      },
+    ],
+    proTip: 'Pair every "no to the full scope" with a "yes to a smaller milestone".',
+  },
+  {
+    id: 'cs-10',
+    title: 'Case 10: Handling Public Criticism Calmly',
+    situation: 'During a Q&A, someone sharply criticizes your recommendation in front of the group.',
+    dilemma: 'How do you respond without getting defensive?',
+    choices: [
+      {
+        label: 'Snap back and point out flaws in their own project.',
+        tone: 'Defensive',
+        isBest: false,
+        feedback: 'Turns a technical Q&A into an ego battle.',
+      },
+      {
+        label: '"That’s a fair challenge — the risk you mentioned is real. Here’s the safeguard we included, and I’d love to compare notes after if you have a better benchmark."',
+        tone: 'Composed & Open',
+        isBest: true,
+        feedback: 'Disarms tension, answers with facts, and shows confidence.',
+      },
+      {
+        label: 'Agree with everything even though their premise is wrong.',
+        tone: 'Over-apologetic',
+        isBest: false,
+        feedback: 'Undermines sound analysis.',
+      },
+    ],
+    proTip: 'Validating the valid part of a critique ("That’s a fair challenge") instantly lowers the room’s temperature.',
+  },
+  {
+    id: 'cs-11',
+    title: 'Case 11: Stepping Into a Heated Debate',
+    situation: 'Two teammates are arguing in circles over two tools and eating up the entire meeting.',
+    dilemma: 'How do you steer the conversation back to a decision?',
+    choices: [
+      {
+        label: 'Pick one friend’s side loudly.',
+        tone: 'Partisan',
+        isBest: false,
+        feedback: 'Escalates the standoff.',
+      },
+      {
+        label: '"Both options solve speed differently. Can we list our top two decision criteria — cost and setup time — and score both in two minutes?"',
+        tone: 'Facilitative Leadership',
+        isBest: true,
+        feedback: 'Shifts focus from personalities to objective criteria.',
+      },
+      {
+        label: 'Wait silently until the meeting runs out of time.',
+        tone: 'Passive',
+        isBest: false,
+        feedback: 'Leaves the team stuck without a decision.',
+      },
+    ],
+    proTip: 'When a debate stalls, introduce a 2-criterion scorecard and a 2-minute timebox.',
+  },
+  {
+    id: 'cs-12',
+    title: 'Case 12: Following Up After Radio Silence',
+    situation: 'You emailed a recruiter or professor a week ago and haven’t heard back.',
+    dilemma: 'How do you nudge them politely without sounding annoyed?',
+    choices: [
+      {
+        label: '"Why haven’t you replied to my email?"',
+        tone: 'Demanding',
+        isBest: false,
+        feedback: 'Sounds impatient and entitled.',
+      },
+      {
+        label: '"Hi [Name], bumping this to the top of your inbox in case it got buried — still very excited about [Topic] and happy to work around your schedule!"',
+        tone: 'Warm & Low-Pressure',
+        isBest: true,
+        feedback: 'Assumes they’re busy ("in case it got buried") and makes replying effortless.',
+      },
+      {
+        label: 'Send 5 messages across email, WhatsApp, and LinkedIn in one hour.',
+        tone: 'Spammy',
+        isBest: false,
+        feedback: 'Overwhelms the recipient.',
+      },
+    ],
+    proTip: '"In case this got buried" gives busy people a face-saving reason to reply.',
+  },
+];
+
+const ADDITIONAL_UNIQUE_UPGRADES: SentenceUpgradeItem[] = [
+  {
+    id: 'up-13',
+    tag: 'Polite Questions',
+    awkward: 'What is your good name?',
+    natural: 'May I ask your name? / I’m [Name], and you are?',
+    why: '"Good name" is a literal translation; "May I ask your name?" sounds natural globally.',
+  },
+  {
+    id: 'up-14',
+    tag: 'Everyday Appliances',
+    awkward: 'Please open the light / close the fan.',
+    natural: 'Could you turn on the light / turn off the fan?',
+    why: 'Use "turn on / turn off" (or "switch on / off") for lights, fans, and electronics.',
+  },
+  {
+    id: 'up-15',
+    tag: 'Academic & Exams',
+    awkward: 'I am giving my exam next week.',
+    natural: 'I’m taking my exam next week.',
+    why: 'Candidates "take" exams; examiners or teachers "give" them.',
+  },
+  {
+    id: 'up-16',
+    tag: 'Health',
+    awkward: 'I am having a headache since morning.',
+    natural: 'I’ve had a headache since this morning.',
+    why: 'Use "I’ve had" (not "I am having") for ongoing symptoms or ailments.',
+  },
+  {
+    id: 'up-17',
+    tag: 'Suggestions',
+    awkward: 'Do one thing — send the file now.',
+    natural: 'Here’s what we can do — could you send the file now?',
+    why: '"Do one thing" can sound abrupt; "Here’s a quick idea / Here’s what we can do" sounds collaborative.',
+  },
+  {
+    id: 'up-18',
+    tag: 'Time Phrases',
+    awkward: 'Three years back, I moved here.',
+    natural: 'Three years ago, I moved here.',
+    why: '"Years ago" is crisper and preferred over "years back" in formal and casual speech.',
+  },
+  {
+    id: 'up-19',
+    tag: 'Notifications',
+    awkward: 'Kindly intimate me once it is done.',
+    natural: 'Please let me know once it’s done.',
+    why: '"Intimate" as a verb sounds archaic and awkward; "let me know" or "keep me posted" is modern.',
+  },
+  {
+    id: 'up-20',
+    tag: 'Filler Clean-Up',
+    awkward: 'Actually speaking, I prefer morning study.',
+    natural: 'Honestly, I prefer studying in the morning.',
+    why: '"Actually speaking" is non-standard; use "Honestly", "To be fair", or "In fact".',
+  },
+];
+
+const UNIQUE_FILL_BLANKS: FillBlankItem[] = [
+  ...FILL_BLANK_DRILLS,
+  ...EXTRA_FILL_BLANKS,
+  ...ADDITIONAL_UNIQUE_FILL_BLANKS,
+];
+
+const UNIQUE_SPOKEN_MCQS: SpokenMcqItem[] = [
+  ...SPOKEN_MCQS,
+  ...EXTRA_SPOKEN_MCQS,
+  ...ADDITIONAL_UNIQUE_MCQS,
+];
+
+const UNIQUE_CASE_STUDIES: CaseStudyItem[] = [
+  ...CASE_STUDIES,
+  ...EXTRA_CASE_STUDIES,
+  ...ADDITIONAL_UNIQUE_CASE_STUDIES,
+];
+
+const UNIQUE_UPGRADES: SentenceUpgradeItem[] = [
+  ...SENTENCE_UPGRADES,
+  ...ADDITIONAL_UNIQUE_UPGRADES,
+];
+
+export const TOTAL_FILL_BLANKS = UNIQUE_FILL_BLANKS.length;
+export const TOTAL_SPOKEN_MCQS = UNIQUE_SPOKEN_MCQS.length;
+export const TOTAL_CASE_STUDIES = UNIQUE_CASE_STUDIES.length;
+export const TOTAL_UPGRADES = UNIQUE_UPGRADES.length;
 
 export function getFillBlankAt(rawIndex: number): FillBlankItem {
   const index = ((rawIndex % TOTAL_FILL_BLANKS) + TOTAL_FILL_BLANKS) % TOTAL_FILL_BLANKS;
-  if (index < BASE_FILL_BLANKS.length) return BASE_FILL_BLANKS[index];
-
-  const genIdx = index - BASE_FILL_BLANKS.length;
-  const tpl = FILL_TEMPLATES[genIdx % FILL_TEMPLATES.length];
-  const name = NAMES[(genIdx * 3) % NAMES.length];
-  const topic = TOPICS[(genIdx * 7) % TOPICS.length];
-  const time = TIMES[(genIdx * 5) % TIMES.length];
-  const setting = SETTINGS[(genIdx * 11) % SETTINGS.length];
-
-  const opts = seededShuffle([tpl.answer, ...tpl.distractors], genIdx);
-  return {
-    id: `fb-gen-${index + 1}`,
-    context: `${tpl.context} · Drill #${index + 1}`,
-    speakerA: tpl.makeA(name, topic, time, setting),
-    speakerBTemplate: tpl.makeB(topic, time),
-    options: opts as [string, string, string, string],
-    correctIndex: opts.indexOf(tpl.answer),
-    explanation: tpl.explanation,
-  };
+  return UNIQUE_FILL_BLANKS[index];
 }
-
-interface McqSeedTemplate {
-  tag: string;
-  makeQ: (name: string, topic: string, time: string, setting: string) => string;
-  makeAnswer: (name: string, topic: string, time: string) => string;
-  makeDistractors: (name: string, topic: string, time: string) => [string, string, string];
-  explanation: string;
-}
-
-const MCQ_TEMPLATES: McqSeedTemplate[] = [
-  {
-    tag: 'Polite Availability',
-    makeQ: (n, t, tm, st) => `During a ${st}, you want to check if ${n} can review ${t} ${tm}. Best phrasing?`,
-    makeAnswer: (_n, t, tm) => `Would you have a few minutes ${tm} to look over ${t}?`,
-    makeDistractors: (_n, t, tm) => [
-      `You must check ${t} ${tm} without fail.`,
-      `Tell me your free slot for ${t} immediately.`,
-      `Kindly do the needful for ${t} ${tm}.`,
-    ],
-    explanation: '"Would you have a few minutes..." is courteous, clear, and collaborative.',
-  },
-  {
-    tag: 'Global Redundancy Fix',
-    makeQ: (_n, t) => `Which sentence about ${t} avoids common spoken redundancies?`,
-    makeAnswer: (_n, t) => `Let’s discuss ${t} and get back to everyone tonight.`,
-    makeDistractors: (_n, t) => [
-      `Let’s discuss about ${t} and revert back tonight.`,
-      `Let’s repeat ${t} again for everybody.`,
-      `Myself will explain ${t} to you all.`,
-    ],
-    explanation: 'Avoid "discuss about", "revert back", "repeat again", and "Myself [verb]".',
-  },
-  {
-    tag: 'Active Listening',
-    makeQ: (_n, t, _tm, st) => `After someone explains ${t} rapidly in a ${st}, how do you confirm understanding?`,
-    makeAnswer: (_n, t) =>
-      `Just to make sure I’m on the same page, the main takeaway from ${t} is X, right?`,
-    makeDistractors: (_n, t) => [
-      `You spoke too fast about ${t}, repeat again.`,
-      `I am having a doubt in ${t}.`,
-      `No idea what you meant in ${t}.`,
-    ],
-    explanation: 'Paraphrasing back with "Just to make sure I’m on the same page..." builds clarity.',
-  },
-  {
-    tag: 'Polite Disagreement',
-    makeQ: (n, t) => `${n} proposes skipping the review of ${t}. How do you disagree tactfully?`,
-    makeAnswer: (_n, t) =>
-      `I see where you’re coming from, though a quick check of ${t} could prevent errors.`,
-    makeDistractors: (_n, t) => [
-      `That is completely wrong about ${t}.`,
-      `Nobody agrees with skipping ${t}.`,
-      `Stop talking, let me fix ${t}.`,
-    ],
-    explanation: 'Validating the other view first ("I see where you’re coming from") keeps tone constructive.',
-  },
-  {
-    tag: 'Buying Time Naturally',
-    makeQ: (_n, t, _tm, st) => `In a ${st}, someone asks a tough question about ${t}. What replaces "uhhh..."?`,
-    makeAnswer: (_n, t) =>
-      `That’s a great question — let me take a second to structure my thoughts on ${t}.`,
-    makeDistractors: (_n, t) => [
-      `My mind is blank right now.`,
-      `Why are you asking me about ${t}?`,
-      `Wait, do not speak for a minute.`,
-    ],
-    explanation: 'A deliberate pause phrase sounds confident and poised.',
-  },
-  {
-    tag: 'GD Entry',
-    makeQ: (n, t) => `You want to build on ${n}’s point about ${t} in a fast Group Discussion:`,
-    makeAnswer: (n, t) =>
-      `Building on ${n}’s point about ${t}, another angle worth considering is...`,
-    makeDistractors: (n, t) => [
-      `Hold on, ${n} missed the real issue in ${t}.`,
-      `Listen to my point about ${t} now.`,
-      `Actually ${n} is incorrect on ${t}.`,
-    ],
-    explanation: 'Crediting the previous speaker ("Building on...") earns leadership points in GDs.',
-  },
-  {
-    tag: 'Owning a Mistake',
-    makeQ: (_n, t) => `You sent the wrong version of ${t}. What is the cleanest apology?`,
-    makeAnswer: (_n, t) => `That’s on me — I’ve just sent the corrected ${t} and added a quick check so it won’t recur.`,
-    makeDistractors: (_n, t) => [
-      `Not my fault, nobody reminded me about ${t}.`,
-      `Sorry, sorry, I am terrible with ${t}.`,
-      `Ignore the old ${t}, read this instead.`,
-    ],
-    explanation: 'Own it briefly ("That’s on me"), share the fix, and state the prevention step.',
-  },
-  {
-    tag: 'Restaurant & Travel',
-    makeQ: () => `Which request sounds warm and natural when asking a server about ingredients?`,
-    makeAnswer: () => `Quick question — does this dish contain peanuts, and could I get the sauce on the side?`,
-    makeDistractors: () => [
-      `Tell me every ingredient in this food fast.`,
-      `Do not put sauce inside, put outside.`,
-      `I demand to know if peanuts are here.`,
-    ],
-    explanation: '"Quick question — does this dish contain..." and "on the side" are natural everyday phrasing.',
-  },
-  {
-    tag: 'Hotel & Support',
-    makeQ: () => `The AC in your hotel room isn’t cooling. How do you ask for a room switch politely?`,
-    makeAnswer: () => `I hate to bother you, but the AC isn’t cooling — would it be possible to switch to another room?`,
-    makeDistractors: () => [
-      `Your hotel AC is broken, change my room immediately.`,
-      `Room is hot, give new key now.`,
-      `Why did you give me a faulty room?`,
-    ],
-    explanation: '"I hate to bother you, but... would it be possible to..." gets fast help without hostility.',
-  },
-  {
-    tag: 'Explaining Simply',
-    makeQ: (_n, t) => `A non-technical teammate looks confused about ${t}. Best way to bridge the gap?`,
-    makeAnswer: (_n, t) => `Think of ${t} like an index in a book — in plain English, it helps us jump straight to the answer.`,
-    makeDistractors: (_n, t) => [
-      `You wouldn’t understand ${t} without a CS degree.`,
-      `Just memorize ${t} as it is.`,
-      `Why don’t you read the manual for ${t}?`,
-    ],
-    explanation: 'Using "Think of it like..." + "In plain English..." makes technical topics effortless.',
-  },
-  {
-    tag: 'Graceful Exit',
-    makeQ: (n) => `You’ve chatted with ${n} at a meetup for 10 minutes and want to mingle. Best exit?`,
-    makeAnswer: (n) => `Really enjoyed chatting, ${n}! I’m going to grab some water and say hi to a few folks — let’s stay in touch.`,
-    makeDistractors: (n) => [
-      `Okay ${n}, I’m bored now, bye.`,
-      `Look, someone more important just walked in.`,
-      `*Walk away silently while ${n} checks their phone*`,
-    ],
-    explanation: 'Appreciating the chat + stating a simple next step ("grab some water") ends warmly.',
-  },
-  {
-    tag: 'Everyday Idioms',
-    makeQ: (_n, t) => `What does "hit the nail on the head" mean when reviewing ${t}?`,
-    makeAnswer: () => `You identified the exact root cause or truth of the issue.`,
-    makeDistractors: () => [
-      `You made a loud noise during the meeting.`,
-      `You missed the deadline by a narrow margin.`,
-      `You decided to postpone the work until tomorrow.`,
-    ],
-    explanation: '"Hit the nail on the head" praises someone for being 100% accurate.',
-  },
-  {
-    tag: 'Salary & Offer Talk',
-    makeQ: () => `How do you answer "What are your salary expectations?" professionally?`,
-    makeAnswer: () => `Based on the role’s scope and market benchmarks, I’m targeting a range around X–Y, and I’m open to the total package.`,
-    makeDistractors: () => [
-      `Pay me whatever maximum budget you have.`,
-      `I need double my current pay no matter what.`,
-      `Money doesn’t matter, I’ll work for anything.`,
-    ],
-    explanation: 'Citing scope + market range keeps compensation talks grounded and confident.',
-  },
-];
 
 export function getSpokenMcqAt(rawIndex: number): SpokenMcqItem {
   const index = ((rawIndex % TOTAL_SPOKEN_MCQS) + TOTAL_SPOKEN_MCQS) % TOTAL_SPOKEN_MCQS;
-  if (index < BASE_SPOKEN_MCQS.length) return BASE_SPOKEN_MCQS[index];
-
-  const genIdx = index - BASE_SPOKEN_MCQS.length;
-  const tpl = MCQ_TEMPLATES[genIdx % MCQ_TEMPLATES.length];
-  const name = NAMES[(genIdx * 5) % NAMES.length];
-  const topic = TOPICS[(genIdx * 3) % TOPICS.length];
-  const time = TIMES[(genIdx * 7) % TIMES.length];
-  const setting = SETTINGS[(genIdx * 13) % SETTINGS.length];
-
-  const question = tpl.makeQ(name, topic, time, setting);
-  const answer = tpl.makeAnswer(name, topic, time);
-  const distractors = tpl.makeDistractors(name, topic, time);
-  const opts = seededShuffle([answer, ...distractors], genIdx);
-  return {
-    id: `sm-gen-${index + 1}`,
-    tag: `${tpl.tag} · #${index + 1}`,
-    question,
-    options: opts as [string, string, string, string],
-    correctIndex: opts.indexOf(answer),
-    explanation: tpl.explanation,
-  };
+  return UNIQUE_SPOKEN_MCQS[index];
 }
 
 export function getCaseStudyAt(rawIndex: number): CaseStudyItem {
   const index = ((rawIndex % TOTAL_CASE_STUDIES) + TOTAL_CASE_STUDIES) % TOTAL_CASE_STUDIES;
-  if (index < BASE_CASE_STUDIES.length) return BASE_CASE_STUDIES[index];
-
-  const genIdx = index - BASE_CASE_STUDIES.length;
-  const src = BASE_CASE_STUDIES[genIdx % BASE_CASE_STUDIES.length];
-  const name = NAMES[(genIdx * 3) % NAMES.length];
-  const topic = TOPICS[(genIdx * 5) % TOPICS.length];
-  const setting = SETTINGS[(genIdx * 7) % SETTINGS.length];
-
-  return {
-    id: `cs-gen-${index + 1}`,
-    title: `${src.title} (#${index + 1})`,
-    situation: `${src.situation} (Setting: ${setting} on ${topic} with ${name}.)`,
-    dilemma: src.dilemma,
-    choices: seededShuffle(src.choices, genIdx),
-    proTip: src.proTip,
-  };
+  return UNIQUE_CASE_STUDIES[index];
 }
 
 export function getUpgradePage(page: number, pageSize: number): SentenceUpgradeItem[] {
   const start = page * pageSize;
-  const out: SentenceUpgradeItem[] = [];
-  for (let i = 0; i < pageSize; i++) {
-    const index = start + i;
-    if (index >= TOTAL_UPGRADES) break;
-    if (index < BASE_UPGRADES.length) {
-      out.push(BASE_UPGRADES[index]);
-    } else {
-      const genIdx = index - BASE_UPGRADES.length;
-      const src = BASE_UPGRADES[genIdx % BASE_UPGRADES.length];
-      const name = NAMES[(genIdx * 7) % NAMES.length];
-      const setting = SETTINGS[(genIdx * 3) % SETTINGS.length];
-      out.push({
-        ...src,
-        id: `up-gen-${index + 1}`,
-        tag: `${src.tag} #${index + 1}`,
-        awkward: `${name} (${setting}): "${src.awkward}"`,
-      });
-    }
-  }
-  return out;
+  return UNIQUE_UPGRADES.slice(start, start + pageSize);
 }
