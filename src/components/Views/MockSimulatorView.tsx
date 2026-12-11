@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   Timer,
   Play,
@@ -35,6 +36,8 @@ import {
   type MockSectionBlueprint,
 } from '../../services/mockEngine';
 import { DynamicQuestionSVG } from '../VectorDiagrams/DynamicQuestionSVG';
+import { ChronometerPulseSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { springs } from '../../lib/motionTokens';
 
 type ReviewFilter = 'all' | 'wrong' | 'skipped' | 'marked' | 'correct';
 
@@ -230,13 +233,16 @@ export const MockSimulatorView: React.FC = () => {
             <span>Section-Locked Multi-Exam Engine · All 38 Chapters (29,000 MCQs)</span>
           </div>
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
-                Prelims (RQE) Mock Engine
-              </h1>
-              <p className="text-xs sm:text-sm text-[var(--text-secondary)] max-w-2xl leading-relaxed mt-1.5">
-                Choose an authentic Exam Blueprint or pick specific weak chapters across all 38 chapters.
-              </p>
+            <div className="flex items-center gap-3.5">
+              <ChronometerPulseSVG className="w-12 h-12 shrink-0 hidden sm:block" />
+              <div>
+                <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
+                  Prelims (RQE) Mock Engine
+                </h1>
+                <p className="text-xs sm:text-sm text-[var(--text-secondary)] max-w-2xl leading-relaxed mt-1.5">
+                  Choose an authentic Exam Blueprint or pick specific weak chapters across all 38 chapters.
+                </p>
+              </div>
             </div>
 
             <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono">
@@ -864,8 +870,16 @@ export const MockSimulatorView: React.FC = () => {
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
         <div className="lg:col-span-8 p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4">
-          {q && (
-            <>
+          <AnimatePresence mode="wait">
+            {q && (
+              <motion.div
+                key={q.id}
+                initial={{ opacity: 0, y: 6 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -4 }}
+                transition={springs.snappy}
+                className="space-y-4"
+              >
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-[var(--text-muted)]">
                 <span className="uppercase">
                   {activeSecBp?.label} · {q.chapterTitle} · {q.difficulty} · {q.examTag}
@@ -910,7 +924,7 @@ export const MockSimulatorView: React.FC = () => {
                       key={idx}
                       type="button"
                       onClick={() => setAnswers((a) => ({ ...a, [q.id]: idx }))}
-                      className={`w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm flex items-center justify-between cursor-pointer ${
+                      className={`w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm flex items-center justify-between cursor-pointer btn-tactile ${
                         selected
                           ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
                           : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--border-strong)]'
@@ -968,13 +982,14 @@ export const MockSimulatorView: React.FC = () => {
                       setActiveSectionIdx(questions[nextIdx].sectionIndex);
                     }
                   }}
-                  className="px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold disabled:opacity-40 cursor-pointer"
+                  className="px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold disabled:opacity-40 cursor-pointer btn-tactile"
                 >
                   Next →
                 </button>
               </div>
-            </>
-          )}
+              </motion.div>
+            )}
+          </AnimatePresence>
         </div>
 
         {/* Section Question Palette */}

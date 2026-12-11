@@ -6,6 +6,7 @@ import { getGrammarMcqAt } from '../../services/grammarPracticeGenerator';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
+import { AcousticWaveSVG } from '../VectorDiagrams/EditorialAccentSVGs';
 
 const WORKOUT_DONE_KEY = 'rqe_daily_spoken_workout_v1';
 
@@ -74,21 +75,24 @@ export const DailySpeakingWorkoutCard: React.FC = () => {
   return (
     <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)] flex items-center gap-1.5">
-            <Flame className="w-3.5 h-3.5" />
-            <span>Today&apos;s 5-Minute English Workout ({todayKey})</span>
-          </span>
-          <h3 className="text-base sm:text-lg font-black text-[var(--text-primary)] mt-1">
-            Daily Speaking, Vocab &amp; Grammar Routine
-          </h3>
+        <div className="flex items-center gap-3">
+          <AcousticWaveSVG className="w-10 h-10 shrink-0 hidden sm:block" />
+          <div>
+            <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)] flex items-center gap-1.5">
+              <Flame className="w-3.5 h-3.5" />
+              <span>Today&apos;s 5-Minute English Workout ({todayKey})</span>
+            </span>
+            <h3 className="text-base sm:text-lg font-black text-[var(--text-primary)] mt-1">
+              Daily Speaking, Vocab &amp; Grammar Routine
+            </h3>
+          </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
             onClick={() => setActiveTab('spoken-english')}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer btn-tactile"
           >
             <MessageCircle className="w-3.5 h-3.5 text-[var(--accent)]" />
             <span>Spoken Lab</span>

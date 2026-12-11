@@ -1,4 +1,5 @@
 import React, { useMemo } from 'react';
+import { motion } from 'motion/react';
 import { ArrowRight, Flag, Layers, ShieldAlert } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { REASONING_FULL_CHAPTERS } from '../../data/reasoningChaptersFull';
@@ -67,7 +68,7 @@ export const PillarMasteryCard: React.FC = () => {
             key={row.id}
             type="button"
             onClick={() => setActiveTab(row.id)}
-            className="w-full p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-left space-y-2 transition-colors cursor-pointer"
+            className="w-full p-3 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-left space-y-2 transition-colors cursor-pointer btn-tactile"
           >
             <div className="flex items-center justify-between gap-2 text-xs">
               <span className="font-bold text-[var(--text-primary)]">{row.label}</span>
@@ -76,9 +77,11 @@ export const PillarMasteryCard: React.FC = () => {
               </span>
             </div>
             <div className="w-full h-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] overflow-hidden">
-              <div
-                className="h-full bg-[var(--accent)] transition-all duration-300"
-                style={{ width: `${row.coveragePct}%` }}
+              <motion.div
+                className="h-full bg-[var(--accent)]"
+                initial={{ width: 0 }}
+                animate={{ width: `${row.coveragePct}%` }}
+                transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
               />
             </div>
           </button>

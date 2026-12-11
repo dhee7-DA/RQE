@@ -51,6 +51,7 @@ import {
   TOTAL_UPGRADES,
 } from '../../services/spokenPracticeGenerator';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { AcousticWaveSVG } from '../VectorDiagrams/EditorialAccentSVGs';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
@@ -310,21 +311,24 @@ export const SpokenEnglishView: React.FC = () => {
       {/* Header */}
       <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
-              <MessageCircle className="w-3.5 h-3.5" />
-              <span>Daily Conversations, Speaking Games &amp; Case Studies</span>
+          <div className="flex items-center gap-3.5">
+            <AcousticWaveSVG className="w-12 h-12 shrink-0 hidden sm:block" />
+            <div>
+              <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
+                <MessageCircle className="w-3.5 h-3.5" />
+                <span>Daily Conversations, Speaking Games &amp; Case Studies</span>
+              </div>
+              <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
+                Spoken &amp; Daily English
+              </h1>
             </div>
-            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-              Spoken &amp; Daily English
-            </h1>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
               onClick={() => setSlowPace((s) => !s)}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-mono cursor-pointer transition-colors ${
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-mono cursor-pointer transition-colors btn-tactile ${
                 slowPace
                   ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
                   : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)]'

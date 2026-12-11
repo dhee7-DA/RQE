@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   Zap,
   CheckCircle2,
@@ -12,6 +13,8 @@ import {
 } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { LearningGamesDeck } from './LearningGamesDeck';
+import { VelocityGaugeSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import {
@@ -192,14 +195,17 @@ export const SpeedArcadeView: React.FC = () => {
       {/* Header & Mode Selector */}
       <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
-              <Zap className="w-3.5 h-3.5" />
-              <span>Reflex &amp; Mental Math Drills</span>
+          <div className="flex items-center gap-3.5">
+            <VelocityGaugeSVG className="w-12 h-12 shrink-0 hidden sm:block" />
+            <div>
+              <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
+                <Zap className="w-3.5 h-3.5" />
+                <span>Reflex &amp; Mental Math Drills</span>
+              </div>
+              <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
+                RQE Speed Arcade
+              </h1>
             </div>
-            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-              RQE Speed Arcade
-            </h1>
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5 text-xs font-mono">
@@ -280,9 +286,17 @@ export const SpeedArcadeView: React.FC = () => {
         )}
       </div>
 
-      {arenaMode === 'games' ? (
-        <LearningGamesDeck />
-      ) : (
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={arenaMode}
+          variants={viewTransitionVariants}
+          initial="initial"
+          animate="animate"
+          exit="exit"
+        >
+          {arenaMode === 'games' ? (
+            <LearningGamesDeck />
+          ) : (
         <>
           {/* Phase 1: Ready Card */}
           {phase === 'ready' && (
@@ -404,7 +418,7 @@ export const SpeedArcadeView: React.FC = () => {
               <button
                 type="button"
                 onClick={advanceQuestion}
-                className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer shrink-0"
+                className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold cursor-pointer shrink-0 btn-tactile"
               >
                 Next →
               </button>
@@ -491,6 +505,8 @@ export const SpeedArcadeView: React.FC = () => {
       )}
         </>
       )}
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 };

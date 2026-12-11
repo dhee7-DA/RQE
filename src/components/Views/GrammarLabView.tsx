@@ -24,6 +24,7 @@ import {
 } from '../../services/grammarPracticeGenerator';
 import { AnimatePresence, motion } from 'motion/react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { SyntaxTreeSVG } from '../VectorDiagrams/EditorialAccentSVGs';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
@@ -150,14 +151,17 @@ export const GrammarLabView: React.FC = () => {
       {/* Header */}
       <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
-              <BookCheck className="w-3.5 h-3.5" />
-              <span>Zero-Jargon Tenses, Prepositions &amp; Sentence Building</span>
+          <div className="flex items-center gap-3.5">
+            <SyntaxTreeSVG className="w-12 h-12 shrink-0 hidden sm:block" />
+            <div>
+              <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
+                <BookCheck className="w-3.5 h-3.5" />
+                <span>Zero-Jargon Tenses, Prepositions &amp; Sentence Building</span>
+              </div>
+              <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
+                Practical Grammar Lab
+              </h1>
             </div>
-            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-              Practical Grammar Lab
-            </h1>
           </div>
 
           <span className="px-3 py-1.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-secondary)]">

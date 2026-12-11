@@ -1,7 +1,10 @@
 import React, { useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import { FileSpreadsheet, Printer, Download, Search, Eye, EyeOff } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
+import { BlueprintCompassSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { viewTransitionVariants } from '../../lib/motionTokens';
 import { showToast } from '../../services/toastService';
 
 const CHEATSHEET_MARKDOWN = `# PRELIMS (RQE) Master Cheatsheets
@@ -81,14 +84,17 @@ export const CheatsheetsView: React.FC = () => {
     <div className="space-y-6">
       <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="flex items-center gap-2 text-[11px] font-mono uppercase text-[var(--accent)]">
-              <FileSpreadsheet className="w-3.5 h-3.5" />
-              <span>High-Yield Reference &amp; Visual Blueprints</span>
+          <div className="flex items-center gap-3.5">
+            <BlueprintCompassSVG className="w-12 h-12 shrink-0 hidden sm:block" />
+            <div>
+              <div className="flex items-center gap-2 text-[11px] font-mono uppercase text-[var(--accent)]">
+                <FileSpreadsheet className="w-3.5 h-3.5" />
+                <span>High-Yield Reference &amp; Visual Blueprints</span>
+              </div>
+              <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)] mt-1">
+                RQE Master Cheatsheets
+              </h1>
             </div>
-            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)] mt-1">
-              RQE Master Cheatsheets
-            </h1>
           </div>
 
           <div className="flex flex-wrap items-center gap-2 print:hidden">
@@ -98,7 +104,7 @@ export const CheatsheetsView: React.FC = () => {
                 setSelfTest((s) => !s);
                 setRevealedKeys({});
               }}
-              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-mono cursor-pointer transition-colors ${
+              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-mono cursor-pointer transition-colors btn-tactile ${
                 selfTest
                   ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
                   : 'bg-[var(--bg-base)] border-[var(--border-subtle)] text-[var(--text-secondary)] hover:border-[var(--border-strong)]'
@@ -110,7 +116,7 @@ export const CheatsheetsView: React.FC = () => {
             <button
               type="button"
               onClick={exportMarkdown}
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-primary)] cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-primary)] cursor-pointer btn-tactile"
             >
               <Download className="w-3.5 h-3.5" />
               <span>Export .md</span>
@@ -151,8 +157,16 @@ export const CheatsheetsView: React.FC = () => {
         </div>
       </div>
 
-      {tab === 'quant' && (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={tab}
+          variants={viewTransitionVariants}
+          initial="initial"
+          animate="animate"
+          exit="exit"
+        >
+          {tab === 'quant' && (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {quantVisible.fractions && (
             <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
               <h2 className="text-base font-bold text-[var(--text-primary)]">
@@ -445,6 +459,8 @@ export const CheatsheetsView: React.FC = () => {
           )}
         </div>
       )}
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 };

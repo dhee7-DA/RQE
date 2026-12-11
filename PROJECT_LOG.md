@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-11 11:53:27 (+05:30) |
+| **Last Log Sync** | 2026-12-11 12:00:22 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `f95b052` (2026-12-11T02:13:15+05:30) |
-| **Total Commits** | 50 |
-| **Total Files Indexed** | 145 (145 tracked, 0 new untracked) |
-| **Working Tree** | 6 pending change(s) |
+| **Branch / HEAD** | `main` @ `90c6aa8` (2026-12-11T11:53:42+05:30) |
+| **Total Commits** | 51 |
+| **Total Files Indexed** | 146 (145 tracked, 1 new untracked) |
+| **Working Tree** | 9 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-11 12:00:22 (+05:30)] Animated Editorial SVGs & Microanimations Everywhere (DONE)
+- **Details:** Created EditorialAccentSVGs.tsx (BlueprintCompassSVG, VaultShieldSVG, ChronometerPulseSVG, VelocityGaugeSVG, AcousticWaveSVG, SyntaxTreeSVG); added AnimatePresence, spring transitions & tactile microanimations to CheatsheetsView, MistakeVaultView, MockSimulatorView, SpeedArcadeView, SpokenEnglishView, GrammarLabView, DailySpeakingWorkoutCard, and PillarMasteryCard; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
+- **Files Touched (9):** `M src/components/Common/DailySpeakingWorkoutCard.tsx`, `M src/components/Common/PillarMasteryCard.tsx`, `M src/components/Views/CheatsheetsView.tsx`, `M src/components/Views/GrammarLabView.tsx`, `M src/components/Views/MistakeVaultView.tsx`, `M src/components/Views/MockSimulatorView.tsx`, `M src/components/Views/SpeedArcadeView.tsx`, `M src/components/Views/SpokenEnglishView.tsx`, `?? src/components/VectorDiagrams/EditorialAccentSVGs.tsx`
+- **Git HEAD:** `main` @ `90c6aa8`
 
 ### [2026-12-11 11:53:27 (+05:30)] Tactile Microanimations Across Dock, Overview, Spoken English & Grammar Lab (DONE)
 - **Details:** Upgraded .btn-tactile/.card-interactive in index.css, added layoutId pill & spring entrance in FloatingCommandDock.tsx, AnimatePresence transitions in DailyFormulaCard.tsx, SpokenEnglishView.tsx & GrammarLabView.tsx, animated progress fill in StudyHeatmapCard.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
@@ -334,7 +339,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **145** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **146** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -346,7 +351,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 64.9 KB | 620 | `f95b052` (2026-12-11) |
+| `PROJECT_LOG.md` | 65.8 KB | 626 | `90c6aa8` (2026-12-11) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -431,7 +436,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/App.tsx` | 5.6 KB | 162 | `de82d85` (2026-12-10) |
-| `src/index.css` | 26.3 KB | 953 | `e5b92b9` (2026-12-08) |
+| `src/index.css` | 26.3 KB | 953 | `90c6aa8` (2026-12-11) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Common` (20 files)
@@ -444,37 +449,38 @@
 | `src/components/Common/CelebrationPopup.tsx` | 3.1 KB | 79 | `bd9b325` (2026-12-06) |
 | `src/components/Common/CompetencyRadarSVG.tsx` | 3.7 KB | 106 | `bd9b325` (2026-12-06) |
 | `src/components/Common/DailyChallengeModal.tsx` | 9.9 KB | 242 | `7b91c52` (2026-12-07) |
-| `src/components/Common/DailyFormulaCard.tsx` | 4.5 KB | 109 | `9fbe00b` (2026-12-07) |
-| `src/components/Common/DailySpeakingWorkoutCard.tsx` | 9.3 KB | 221 | `2a720ff` (2026-12-10) |
+| `src/components/Common/DailyFormulaCard.tsx` | 4.5 KB | 109 | `90c6aa8` (2026-12-11) |
+| `src/components/Common/DailySpeakingWorkoutCard.tsx` | 9.6 KB | 225 | `2a720ff` (2026-12-10) |
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamCountdownPill.tsx` | 2.7 KB | 86 | `967f4e4` (2026-12-10) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `53915c1` (2026-12-08) |
 | `src/components/Common/MobilePreviewModal.tsx` | 5.6 KB | 137 | `7a177ce` (2026-12-07) |
-| `src/components/Common/PillarMasteryCard.tsx` | 5.4 KB | 126 | `7389783` (2026-12-10) |
+| `src/components/Common/PillarMasteryCard.tsx` | 5.6 KB | 129 | `7389783` (2026-12-10) |
 | `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 312 | `967f4e4` (2026-12-10) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
 | `src/components/Common/SearchModal.tsx` | 7.7 KB | 174 | `7b91c52` (2026-12-07) |
 | `src/components/Common/ShortcutsModal.tsx` | 4.8 KB | 133 | `4e1e757` (2026-12-06) |
 | `src/components/Common/SkeletonCard.tsx` | 954 B | 25 | `1e2c247` (2026-12-06) |
-| `src/components/Common/StudyHeatmapCard.tsx` | 6.2 KB | 160 | `9fbe00b` (2026-12-07) |
+| `src/components/Common/StudyHeatmapCard.tsx` | 6.2 KB | 160 | `90c6aa8` (2026-12-11) |
 | `src/components/Common/ToastHost.tsx` | 2.4 KB | 60 | `8aa4206` (2026-12-06) |
 
 ### `src/components/Layout` (6 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Layout/FloatingCommandDock.tsx` | 4.5 KB | 108 | `e5b92b9` (2026-12-08) |
+| `src/components/Layout/FloatingCommandDock.tsx` | 4.5 KB | 108 | `90c6aa8` (2026-12-11) |
 | `src/components/Layout/Header.tsx` | 7.7 KB | 176 | `de82d85` (2026-12-10) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 6.0 KB | 140 | `4e1e757` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
 | `src/components/Layout/Sidebar.tsx` | 7.8 KB | 208 | `de82d85` (2026-12-10) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
-### `src/components/VectorDiagrams` (3 files)
+### `src/components/VectorDiagrams` (4 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `87c9717` (2026-12-06) |
+| `src/components/VectorDiagrams/EditorialAccentSVGs.tsx` | 7.8 KB | 313 | new (uncommitted) |
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 29.8 KB | 438 | `0743c86` (2026-12-07) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
 
@@ -482,20 +488,20 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 23.1 KB | 451 | `35951ad` (2026-12-07) |
+| `src/components/Views/CheatsheetsView.tsx` | 23.8 KB | 467 | `35951ad` (2026-12-07) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
-| `src/components/Views/GrammarLabView.tsx` | 32.1 KB | 736 | `967f4e4` (2026-12-10) |
+| `src/components/Views/GrammarLabView.tsx` | 32.4 KB | 740 | `90c6aa8` (2026-12-11) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
 | `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `8880b35` (2026-12-10) |
-| `src/components/Views/MistakeVaultView.tsx` | 21.5 KB | 489 | `7389783` (2026-12-10) |
-| `src/components/Views/MockSimulatorView.tsx` | 44.4 KB | 1017 | `7b91c52` (2026-12-07) |
+| `src/components/Views/MistakeVaultView.tsx` | 22.1 KB | 506 | `7389783` (2026-12-10) |
+| `src/components/Views/MockSimulatorView.tsx` | 45.2 KB | 1032 | `7b91c52` (2026-12-07) |
 | `src/components/Views/OverviewView.tsx` | 16.8 KB | 398 | `967f4e4` (2026-12-10) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SpeedArcadeView.tsx` | 19.9 KB | 497 | `bee42d9` (2026-12-08) |
+| `src/components/Views/SpeedArcadeView.tsx` | 20.6 KB | 513 | `bee42d9` (2026-12-08) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 74.7 KB | 1679 | `e73e842` (2026-12-11) |
+| `src/components/Views/SpokenEnglishView.tsx` | 74.9 KB | 1683 | `90c6aa8` (2026-12-11) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.4 KB | 1290 | `7389783` (2026-12-10) |
 
 ### `src/context` (1 file)
@@ -568,10 +574,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**50** commits, newest first).
+> Complete git history (**51** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 51 | 2026-12-11 | `90c6aa8` | 7 | feat(ui): add spring microanimations across Dock, Overview, Spoken & Grammar Labs |
 | 50 | 2026-12-11 | `f95b052` | 4 | feat(practice): expand Transformations (20), Interview Qs (10), Ear Pairs (14) & Modals (30) |
 | 49 | 2026-12-11 | `e73e842` | 3 | feat(spoken-english): add 64-chunk Fluency Phrasebook across 8 conversation stages |
 | 48 | 2026-12-10 | `967f4e4` | 8 | feat(fluency): add Mock Interview Simulator, Ear Trainer, Sentence Transformations & Exam Countdown |

@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   ShieldAlert,
   Check,
@@ -29,6 +30,8 @@ import {
 import { recordStudySession } from '../../services/studyActivityService';
 import { showToast } from '../../services/toastService';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { VaultShieldSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { viewTransitionVariants } from '../../lib/motionTokens';
 
 export const MistakeVaultView: React.FC = () => {
   const [vaultTab, setVaultTab] = useState<'mistakes' | 'flagged'>('mistakes');
@@ -118,14 +121,17 @@ export const MistakeVaultView: React.FC = () => {
     <div className="space-y-6">
       <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
-              <ShieldAlert className="w-3.5 h-3.5" />
-              <span>Auto-Captured Error Log &amp; Targeted Re-Practice</span>
+          <div className="flex items-center gap-3.5">
+            <VaultShieldSVG className="w-12 h-12 shrink-0 hidden sm:block" />
+            <div>
+              <div className="text-[11px] font-mono uppercase text-[var(--accent)] flex items-center gap-1.5">
+                <ShieldAlert className="w-3.5 h-3.5" />
+                <span>Auto-Captured Error Log &amp; Targeted Re-Practice</span>
+              </div>
+              <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
+                Mistake Vault ({items.length})
+              </h1>
             </div>
-            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-              Mistake Vault ({items.length})
-            </h1>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
@@ -160,7 +166,7 @@ export const MistakeVaultView: React.FC = () => {
               <button
                 type="button"
                 onClick={handleExportMarkdown}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer btn-tactile"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Export .md</span>
@@ -170,7 +176,7 @@ export const MistakeVaultView: React.FC = () => {
               <button
                 type="button"
                 onClick={handleClear}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--error-border)] text-xs font-mono text-[var(--error-text)] cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--error-border)] text-xs font-mono text-[var(--error-text)] cursor-pointer btn-tactile"
               >
                 <Trash2 className="w-3.5 h-3.5" /> Clear All
               </button>
@@ -266,7 +272,16 @@ export const MistakeVaultView: React.FC = () => {
       </div>
 
       {/* Empty State */}
-      {vaultTab === 'flagged' ? (
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={vaultTab}
+          variants={viewTransitionVariants}
+          initial="initial"
+          animate="animate"
+          exit="exit"
+          className="space-y-6"
+        >
+          {vaultTab === 'flagged' ? (
         <div className="space-y-3">
           {flaggedIds.length === 0 ? (
             <div className="p-10 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-center space-y-2">
@@ -483,6 +498,8 @@ export const MistakeVaultView: React.FC = () => {
           ))}
         </div>
       )}
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 };
