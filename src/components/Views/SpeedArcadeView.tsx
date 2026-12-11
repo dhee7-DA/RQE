@@ -14,6 +14,12 @@ import {
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { LearningGamesDeck } from './LearningGamesDeck';
 import { VelocityGaugeSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import {
+  InteractiveCompassSVG,
+  InteractivePrepositionSpatialSVG,
+  InteractiveSyllogismVennSVG,
+  InteractiveTenseTimelineSVG,
+} from '../VectorDiagrams/InteractiveSvgDrills';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
@@ -36,7 +42,7 @@ interface MissedEntry {
 }
 
 export const SpeedArcadeView: React.FC = () => {
-  const [arenaMode, setArenaMode] = useState<'sprint' | 'games'>('sprint');
+  const [arenaMode, setArenaMode] = useState<'sprint' | 'games' | 'svg-drills'>('sprint');
   const [mode, setMode] = useState<ArcadeMode>('math');
   const [sprintSec, setSprintSec] = useState<SprintDuration>(60);
   const [phase, setPhase] = useState<'ready' | 'playing' | 'summary'>('ready');
@@ -216,6 +222,7 @@ export const SpeedArcadeView: React.FC = () => {
               options={[
                 { id: 'sprint', label: 'Quiz Sprint' },
                 { id: 'games', label: 'Concept Games' },
+                { id: 'svg-drills', label: 'Interactive SVGs', count: 4 },
               ]}
             />
             {arenaMode === 'sprint' && currentPB && (
@@ -296,6 +303,13 @@ export const SpeedArcadeView: React.FC = () => {
         >
           {arenaMode === 'games' ? (
             <LearningGamesDeck />
+          ) : arenaMode === 'svg-drills' ? (
+            <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+              <InteractiveSyllogismVennSVG />
+              <InteractiveCompassSVG />
+              <InteractiveTenseTimelineSVG />
+              <InteractivePrepositionSpatialSVG />
+            </div>
           ) : (
         <>
           {/* Phase 1: Ready Card */}

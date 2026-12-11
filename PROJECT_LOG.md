@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-11 12:41:37 (+05:30) |
+| **Last Log Sync** | 2026-12-11 12:55:31 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `2dc8efb` (2026-12-11T12:35:18+05:30) |
-| **Total Commits** | 54 |
-| **Total Files Indexed** | 149 (149 tracked, 0 new untracked) |
-| **Working Tree** | 1 pending change(s) |
+| **Branch / HEAD** | `main` @ `9d70563` (2026-12-11T12:41:44+05:30) |
+| **Total Commits** | 55 |
+| **Total Files Indexed** | 150 (149 tracked, 1 new untracked) |
+| **Working Tree** | 3 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-11 12:55:31 (+05:30)] Interactive Clickable SVG Drills Across Grammar Lab & Speed Arcade (DONE)
+- **Details:** Created InteractiveSvgDrills.tsx (InteractiveTenseTimelineSVG, InteractivePrepositionSpatialSVG, InteractiveSyllogismVennSVG, InteractiveCompassSVG) with direct SVG region/node clicking, spring feedback, XP/session tracking & celebration; wired into GrammarLabView (Visual Tenses & Core Rules) and SpeedArcadeView (Interactive SVGs tab); oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
+- **Files Touched (3):** `M src/components/Views/GrammarLabView.tsx`, `M src/components/Views/SpeedArcadeView.tsx`, `?? src/components/VectorDiagrams/InteractiveSvgDrills.tsx`
+- **Git HEAD:** `main` @ `9d70563`
 
 ### [2026-12-11 12:41:37 (+05:30)] Fix Mobile Chapter Card Text Wrapping & Truncation in SubjectWorkbench (DONE)
 - **Details:** Switched chapter list cards in SubjectWorkbench.tsx to flex-col sm:flex-row so titles, badges (whitespace-nowrap), and metadata take full width on 375px/390px mobile viewports instead of squeezing beside Open Chapter ->; removed truncation on question-type labels; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
@@ -354,7 +359,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **149** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **150** project files across **16** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -366,7 +371,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 69.5 KB | 648 | `2dc8efb` (2026-12-11) |
+| `PROJECT_LOG.md` | 70.2 KB | 654 | `9d70563` (2026-12-11) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -490,13 +495,14 @@
 | `src/components/Layout/Sidebar.tsx` | 7.8 KB | 208 | `de82d85` (2026-12-10) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
-### `src/components/VectorDiagrams` (6 files)
+### `src/components/VectorDiagrams` (7 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `87c9717` (2026-12-06) |
 | `src/components/VectorDiagrams/EditorialAccentSVGs.tsx` | 7.8 KB | 313 | `01f8787` (2026-12-11) |
 | `src/components/VectorDiagrams/ExplainerSvgRenderer.tsx` | 19.6 KB | 514 | `2dc8efb` (2026-12-11) |
+| `src/components/VectorDiagrams/InteractiveSvgDrills.tsx` | 25.3 KB | 627 | new (uncommitted) |
 | `src/components/VectorDiagrams/LanguageExplainerSVGs.tsx` | 10.2 KB | 194 | `422fe25` (2026-12-11) |
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 43.6 KB | 636 | `422fe25` (2026-12-11) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
@@ -508,7 +514,7 @@
 | `src/components/Views/CheatsheetsView.tsx` | 24.6 KB | 478 | `2dc8efb` (2026-12-11) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
-| `src/components/Views/GrammarLabView.tsx` | 32.9 KB | 750 | `2dc8efb` (2026-12-11) |
+| `src/components/Views/GrammarLabView.tsx` | 33.1 KB | 756 | `2dc8efb` (2026-12-11) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
 | `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `8880b35` (2026-12-10) |
 | `src/components/Views/MistakeVaultView.tsx` | 22.1 KB | 506 | `01f8787` (2026-12-11) |
@@ -516,10 +522,10 @@
 | `src/components/Views/OverviewView.tsx` | 16.8 KB | 398 | `967f4e4` (2026-12-10) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SpeedArcadeView.tsx` | 20.6 KB | 513 | `01f8787` (2026-12-11) |
+| `src/components/Views/SpeedArcadeView.tsx` | 21.1 KB | 527 | `01f8787` (2026-12-11) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
 | `src/components/Views/SpokenEnglishView.tsx` | 75.4 KB | 1693 | `2dc8efb` (2026-12-11) |
-| `src/components/Views/SubjectWorkbench.tsx` | 61.9 KB | 1297 | `2dc8efb` (2026-12-11) |
+| `src/components/Views/SubjectWorkbench.tsx` | 61.9 KB | 1297 | `9d70563` (2026-12-11) |
 
 ### `src/context` (1 file)
 
@@ -592,10 +598,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**54** commits, newest first).
+> Complete git history (**55** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 55 | 2026-12-11 | `9d70563` | 2 | fix(ui): prevent mobile chapter card text squeeze and truncation |
 | 54 | 2026-12-11 | `2dc8efb` | 7 | feat(ui): add 200 explainer SVGs across all 38 chapters, Grammar, Spoken & Visual Atlas |
 | 53 | 2026-12-11 | `422fe25` | 6 | feat(ui): add 18 topic-specific explainer SVGs across RQE, Grammar & Spoken Labs |
 | 52 | 2026-12-11 | `01f8787` | 10 | feat(ui): add animated editorial SVGs and microanimations across all views |

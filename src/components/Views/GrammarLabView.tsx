@@ -27,6 +27,10 @@ import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { SyntaxTreeSVG } from '../VectorDiagrams/EditorialAccentSVGs';
 import { PrepositionSpatialSVG, TenseTimelineExplainerSVG } from '../VectorDiagrams/LanguageExplainerSVGs';
 import { TopicExplainerDeck } from '../VectorDiagrams/ExplainerSvgRenderer';
+import {
+  InteractivePrepositionSpatialSVG,
+  InteractiveTenseTimelineSVG,
+} from '../VectorDiagrams/InteractiveSvgDrills';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
@@ -199,6 +203,7 @@ export const GrammarLabView: React.FC = () => {
       {tab === 'tenses' && (
         <div className="space-y-4">
           <TenseTimelineExplainerSVG />
+          <InteractiveTenseTimelineSVG />
           <TopicExplainerDeck topicId="grammar-tenses" heading="All Tense Explainers" />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {TENSE_GUIDE_CARDS.map((card) => (
@@ -263,6 +268,7 @@ export const GrammarLabView: React.FC = () => {
       {tab === 'rules' && (
         <div className="space-y-4">
           <PrepositionSpatialSVG />
+          <InteractivePrepositionSpatialSVG />
           <TopicExplainerDeck topicId="grammar-rules" heading="Core Grammar Rule Explainers" />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {CORE_GRAMMAR_RULES.map((rule) => (
