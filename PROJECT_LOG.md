@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-11 13:27:11 (+05:30) |
+| **Last Log Sync** | 2026-12-11 21:02:56 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `320e094` (2026-12-11T12:55:47+05:30) |
-| **Total Commits** | 56 |
+| **Branch / HEAD** | `main` @ `2ffed51` (2026-12-11T13:27:25+05:30) |
+| **Total Commits** | 57 |
 | **Total Files Indexed** | 150 (150 tracked, 0 new untracked) |
-| **Working Tree** | 3 pending change(s) |
+| **Working Tree** | 6 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-11 21:02:56 (+05:30)] Global Smoothness, Scroll Progress Bar, Header Pill & Modal Spring Animations (DONE)
+- **Details:** Mounted ScrollProgressBar & smooth scroll-to-top on route change in App.tsx; added GPU will-change & scroll-behavior in index.css; animated Header route pill & search tactile state; added AnimatePresence to LearningGamesDeck, SplitPaneSetsView & MobilePreviewModal; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
+- **Files Touched (6):** `M src/App.tsx`, `M src/components/Common/MobilePreviewModal.tsx`, `M src/components/Layout/Header.tsx`, `M src/components/Views/LearningGamesDeck.tsx`, `M src/components/Views/SplitPaneSetsView.tsx`, `M src/index.css`
+- **Git HEAD:** `main` @ `2ffed51`
 
 ### [2026-12-11 13:27:11 (+05:30)] 10 Interactive Clickable SVG Drills Across Reasoning, Quant, Grammar & Spoken (DONE)
 - **Details:** Added 6 more interactive clickable SVG drills in InteractiveSvgDrills.tsx (ClockAngle, CubePainted, InequalityLadder, QuantGeometry, FractionLadder, ModalPoliteness) bringing total to 10; wired ModalPoliteness into SpokenEnglishView and filterable 10-drill Interactive SVGs arena into SpeedArcadeView; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
@@ -376,7 +381,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 71.1 KB | 661 | `320e094` (2026-12-11) |
+| `PROJECT_LOG.md` | 71.9 KB | 667 | `2ffed51` (2026-12-11) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -460,8 +465,8 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/App.tsx` | 5.6 KB | 162 | `de82d85` (2026-12-10) |
-| `src/index.css` | 26.3 KB | 953 | `90c6aa8` (2026-12-11) |
+| `src/App.tsx` | 5.8 KB | 169 | `de82d85` (2026-12-10) |
+| `src/index.css` | 26.4 KB | 959 | `90c6aa8` (2026-12-11) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Common` (20 files)
@@ -479,7 +484,7 @@
 | `src/components/Common/EditorialMotionCards.tsx` | 16.9 KB | 458 | `c44697c` (2026-12-03) |
 | `src/components/Common/ExamCountdownPill.tsx` | 2.7 KB | 86 | `967f4e4` (2026-12-10) |
 | `src/components/Common/ExamScratchpadDrawer.tsx` | 17.2 KB | 416 | `53915c1` (2026-12-08) |
-| `src/components/Common/MobilePreviewModal.tsx` | 5.6 KB | 137 | `7a177ce` (2026-12-07) |
+| `src/components/Common/MobilePreviewModal.tsx` | 6.1 KB | 149 | `7a177ce` (2026-12-07) |
 | `src/components/Common/PillarMasteryCard.tsx` | 5.6 KB | 129 | `01f8787` (2026-12-11) |
 | `src/components/Common/ProgressVaultModal.tsx` | 13.0 KB | 312 | `967f4e4` (2026-12-10) |
 | `src/components/Common/ScrollProgressBar.tsx` | 473 B | 19 | `26ecce5` (2026-12-06) |
@@ -494,7 +499,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Layout/FloatingCommandDock.tsx` | 4.5 KB | 108 | `90c6aa8` (2026-12-11) |
-| `src/components/Layout/Header.tsx` | 7.7 KB | 176 | `de82d85` (2026-12-10) |
+| `src/components/Layout/Header.tsx` | 8.1 KB | 186 | `de82d85` (2026-12-10) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 6.0 KB | 140 | `4e1e757` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
 | `src/components/Layout/Sidebar.tsx` | 7.8 KB | 208 | `de82d85` (2026-12-10) |
@@ -507,7 +512,7 @@
 | `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `87c9717` (2026-12-06) |
 | `src/components/VectorDiagrams/EditorialAccentSVGs.tsx` | 7.8 KB | 313 | `01f8787` (2026-12-11) |
 | `src/components/VectorDiagrams/ExplainerSvgRenderer.tsx` | 19.6 KB | 514 | `2dc8efb` (2026-12-11) |
-| `src/components/VectorDiagrams/InteractiveSvgDrills.tsx` | 56.4 KB | 1345 | `320e094` (2026-12-11) |
+| `src/components/VectorDiagrams/InteractiveSvgDrills.tsx` | 56.4 KB | 1345 | `2ffed51` (2026-12-11) |
 | `src/components/VectorDiagrams/LanguageExplainerSVGs.tsx` | 10.2 KB | 194 | `422fe25` (2026-12-11) |
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 43.6 KB | 636 | `422fe25` (2026-12-11) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
@@ -521,15 +526,15 @@
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
 | `src/components/Views/GrammarLabView.tsx` | 33.1 KB | 756 | `320e094` (2026-12-11) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
-| `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `8880b35` (2026-12-10) |
+| `src/components/Views/LearningGamesDeck.tsx` | 48.4 KB | 1196 | `8880b35` (2026-12-10) |
 | `src/components/Views/MistakeVaultView.tsx` | 22.1 KB | 506 | `01f8787` (2026-12-11) |
 | `src/components/Views/MockSimulatorView.tsx` | 45.2 KB | 1032 | `01f8787` (2026-12-11) |
 | `src/components/Views/OverviewView.tsx` | 16.8 KB | 398 | `967f4e4` (2026-12-10) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
-| `src/components/Views/SpeedArcadeView.tsx` | 23.3 KB | 577 | `320e094` (2026-12-11) |
-| `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 75.5 KB | 1695 | `2dc8efb` (2026-12-11) |
+| `src/components/Views/SpeedArcadeView.tsx` | 23.3 KB | 577 | `2ffed51` (2026-12-11) |
+| `src/components/Views/SplitPaneSetsView.tsx` | 18.2 KB | 443 | `aa42c16` (2026-12-10) |
+| `src/components/Views/SpokenEnglishView.tsx` | 75.5 KB | 1695 | `2ffed51` (2026-12-11) |
 | `src/components/Views/SubjectWorkbench.tsx` | 61.9 KB | 1297 | `9d70563` (2026-12-11) |
 
 ### `src/context` (1 file)
@@ -603,10 +608,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**56** commits, newest first).
+> Complete git history (**57** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 57 | 2026-12-11 | `2ffed51` | 4 | feat(ui): expand interactive clickable SVGs to 10 drills across RQE, Grammar & Spoken |
 | 56 | 2026-12-11 | `320e094` | 4 | feat(ui): add 4 interactive clickable SVG drills in Grammar Lab & Speed Arcade |
 | 55 | 2026-12-11 | `9d70563` | 2 | fix(ui): prevent mobile chapter card text squeeze and truncation |
 | 54 | 2026-12-11 | `2dc8efb` | 7 | feat(ui): add 200 explainer SVGs across all 38 chapters, Grammar, Spoken & Visual Atlas |

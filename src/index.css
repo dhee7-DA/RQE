@@ -924,18 +924,24 @@ html {
 }
 
 /* Tactile Micro-Animations */
+html {
+  scroll-behavior: smooth;
+}
+
 .btn-tactile {
-  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 160ms ease, filter 160ms ease;
+  will-change: transform;
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 180ms ease, filter 180ms ease;
 }
 .btn-tactile:hover {
-  transform: translateY(-1px);
+  transform: translateY(-1.5px);
 }
 .btn-tactile:active {
-  transform: scale(0.965);
+  transform: scale(0.96);
 }
 
 .card-interactive {
-  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms ease, box-shadow 180ms ease;
+  will-change: transform;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms ease, box-shadow 200ms ease;
 }
 .card-interactive:hover {
   transform: translateY(-2px);

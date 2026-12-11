@@ -1,4 +1,5 @@
 import React from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import { Menu, Search, Database, ChevronDown, Calculator, Smartphone } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { ThemeSelector } from './ThemeSelector';
@@ -69,9 +70,18 @@ export const Header: React.FC<HeaderProps> = ({
               <span className="text-sm font-extrabold tracking-tight text-[var(--text-primary)] truncate">
                 PRELIMS (RQE)
               </span>
-              <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]">
-                {TAB_LABELS[activeTab]}
-              </span>
+              <AnimatePresence mode="wait">
+                <motion.span
+                  key={activeTab}
+                  initial={{ opacity: 0, y: -4 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 4 }}
+                  transition={{ duration: 0.16 }}
+                  className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)]"
+                >
+                  {TAB_LABELS[activeTab]}
+                </motion.span>
+              </AnimatePresence>
             </div>
             <div className="text-[10px] font-mono text-[var(--text-muted)] truncate">
               38 Chapters · 29,000 Unique MCQs
@@ -85,7 +95,7 @@ export const Header: React.FC<HeaderProps> = ({
         <button
           type="button"
           onClick={() => setSearchOpen(true)}
-          className="w-full h-9 px-3.5 rounded-xl bg-[var(--bg-surface)]/90 hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-between gap-3 text-xs text-[var(--text-muted)] transition-colors cursor-pointer"
+          className="w-full h-9 px-3.5 rounded-xl bg-[var(--bg-surface)]/90 hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] flex items-center justify-between gap-3 text-xs text-[var(--text-muted)] transition-colors btn-tactile cursor-pointer"
         >
           <span className="flex items-center gap-2 truncate">
             <Search className="w-3.5 h-3.5 text-[var(--text-secondary)] shrink-0" />

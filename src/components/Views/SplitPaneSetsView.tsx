@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   Columns2,
   CheckCircle2,
@@ -12,6 +13,7 @@ import {
 } from 'lucide-react';
 import { SPLIT_PANE_SETS } from '../../data/splitPaneSets';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
 import { triggerCelebration } from '../../services/celebrationService';
@@ -246,7 +248,15 @@ export const SplitPaneSetsView: React.FC = () => {
       </div>
 
       {/* Split Pane: Sticky Left Stimulus + Right Linked Questions */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={activeSet.id}
+          variants={viewTransitionVariants}
+          initial="initial"
+          animate="animate"
+          exit="exit"
+          className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start"
+        >
         {/* Left Stimulus Pane */}
         <div className="lg:col-span-6 lg:sticky lg:top-20 p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4">
           <div className="flex items-center justify-between gap-2">
@@ -425,7 +435,8 @@ export const SplitPaneSetsView: React.FC = () => {
             );
           })}
         </div>
-      </div>
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 };

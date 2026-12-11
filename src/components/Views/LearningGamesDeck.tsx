@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   ArrowDown,
   ArrowUp,
@@ -15,6 +16,7 @@ import {
   SearchCheck,
 } from 'lucide-react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
@@ -513,7 +515,15 @@ export const LearningGamesDeck: React.FC = () => {
         />
       </div>
 
-      {/* GAME 1: CIRCULAR SEATING */}
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={game}
+          variants={viewTransitionVariants}
+          initial="initial"
+          animate="animate"
+          exit="exit"
+        >
+          {/* GAME 1: CIRCULAR SEATING */}
       {game === 'seating' && (
         <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-6 space-y-4">
@@ -1178,6 +1188,8 @@ export const LearningGamesDeck: React.FC = () => {
           )}
         </div>
       )}
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 };

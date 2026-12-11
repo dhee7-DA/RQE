@@ -26,6 +26,7 @@ import { BackToTopButton } from './components/Common/BackToTopButton';
 import { ExamScratchpadDrawer } from './components/Common/ExamScratchpadDrawer';
 import { MobilePreviewModal } from './components/Common/MobilePreviewModal';
 import { ShortcutsModal } from './components/Common/ShortcutsModal';
+import { ScrollProgressBar } from './components/Common/ScrollProgressBar';
 import { viewTransitionVariants } from './lib/motionTokens';
 import type { ActiveViewTab } from './types/rqe';
 
@@ -59,6 +60,11 @@ const WorkspaceShell: React.FC = () => {
       window.setTimeout(() => setActiveTab(tabParam), 0);
     }
   }, [setActiveTab]);
+
+  useEffect(() => {
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+  }, [activeTab]);
 
   const renderView = () => {
     switch (activeTab) {
@@ -110,6 +116,7 @@ const WorkspaceShell: React.FC = () => {
 
   return (
     <div className="min-h-screen flex flex-col bg-[var(--bg-base)] workspace-ambient-bg text-[var(--text-primary)]">
+      <ScrollProgressBar />
       <Header
         onReturnHome={() => setShowLanding(true)}
         onOpenCalc={() => setCalcOpen(true)}

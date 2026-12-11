@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import { ExternalLink, RotateCw, Smartphone, X } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
+import { springs } from '../../lib/motionTokens';
 
 interface MobilePreviewModalProps {
   open: boolean;
@@ -27,24 +29,32 @@ export const MobilePreviewModal: React.FC<MobilePreviewModalProps> = ({ open, on
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
 
-  if (!open) return null;
-
   const previewUrl = `${window.location.origin}${window.location.pathname}?preview=mobile&tab=${encodeURIComponent(
     activeTab
   )}&_r=${reloadNonce}`;
 
   return (
-    <div
-      className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6"
-      onClick={onClose}
-      role="dialog"
-      aria-modal="true"
-      aria-label="Mobile Preview"
-    >
-      <div
-        className="w-full max-w-2xl rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-strong)] shadow-2xl p-4 sm:p-5 flex flex-col items-center gap-4 max-h-[95vh]"
-        onClick={(e) => e.stopPropagation()}
-      >
+    <AnimatePresence>
+      {open && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.18 }}
+          className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6"
+          onClick={onClose}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Mobile Preview"
+        >
+          <motion.div
+            initial={{ opacity: 0, scale: 0.94, y: 14 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.96, y: 8 }}
+            transition={springs.snappy}
+            className="w-full max-w-2xl rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-strong)] shadow-2xl p-4 sm:p-5 flex flex-col items-center gap-4 max-h-[95vh]"
+            onClick={(e) => e.stopPropagation()}
+          >
         {/* Top Controls Bar */}
         <div className="w-full flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
@@ -130,7 +140,9 @@ export const MobilePreviewModal: React.FC<MobilePreviewModalProps> = ({ open, on
             <div className="w-24 h-1 rounded-full bg-[var(--border-strong)]" />
           </div>
         </div>
-      </div>
-    </div>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 };
