@@ -1177,44 +1177,44 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
               key={ch.id}
               className="rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]"
             >
-              <div className="p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+              <div className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                 <button
                   type="button"
                   onClick={() =>
                     setExpandedChapters((prev) => ({ ...prev, [ch.id]: !prev[ch.id] }))
                   }
-                  className="flex items-center gap-3 text-left flex-1 min-w-0 cursor-pointer"
+                  className="flex items-start sm:items-center gap-3 text-left w-full sm:flex-1 min-w-0 cursor-pointer"
                 >
-                  <span className="w-8 h-8 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-center font-mono text-xs font-black text-[var(--accent)] shrink-0">
+                  <span className="w-8 h-8 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-center font-mono text-xs font-black text-[var(--accent)] shrink-0 mt-0.5 sm:mt-0">
                     {String(ch.number).padStart(2, '0')}
                   </span>
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="text-sm sm:text-base font-bold text-[var(--text-primary)] truncate">
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                      <span className="text-sm sm:text-base font-bold text-[var(--text-primary)] leading-snug">
                         {ch.title}
                       </span>
-                      <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--success-bg)] border border-[var(--success-border)] text-[var(--success-text)]">
+                      <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--success-bg)] border border-[var(--success-border)] text-[var(--success-text)] whitespace-nowrap">
                         {totalMcqs} MCQs + SVGs
                       </span>
                       {st && st.solved > 0 && (
-                        <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)] font-bold">
+                        <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[var(--accent)] font-bold whitespace-nowrap">
                           {st.solved}/{totalMcqs} done · {chAcc}% acc
                         </span>
                       )}
                     </div>
-                    <div className="text-[11px] font-mono text-[var(--text-muted)] mt-0.5">
+                    <div className="text-[11px] font-mono text-[var(--text-muted)] mt-1 leading-relaxed">
                       {ch.category} · {ch.questionTypesList.length} Question Types · Weightage:{' '}
                       {ch.weightage}
                     </div>
                   </div>
                 </button>
 
-                <div className="flex items-center gap-2 shrink-0">
+                <div className="flex items-center justify-between sm:justify-end gap-2 w-full sm:w-auto shrink-0 pt-1 sm:pt-0 border-t sm:border-t-0 border-[var(--border-subtle)]/50">
                   <button
                     type="button"
                     onClick={() => toggleBookmark(ch.id)}
                     aria-label="Bookmark chapter"
-                    className={`w-8 h-8 rounded-xl border flex items-center justify-center cursor-pointer ${
+                    className={`w-8 h-8 rounded-xl border flex items-center justify-center cursor-pointer shrink-0 ${
                       isSaved
                         ? 'border-[var(--accent)] bg-[var(--accent)]/15 text-[var(--accent)]'
                         : 'border-[var(--border-subtle)] bg-[var(--bg-base)] text-[var(--text-muted)]'
@@ -1226,7 +1226,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                   <button
                     type="button"
                     onClick={() => handleOpenChapter(ch)}
-                    className="px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold btn-tactile cursor-pointer"
+                    className="flex-1 sm:flex-initial px-3.5 py-2 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold text-center btn-tactile cursor-pointer whitespace-nowrap"
                   >
                     Open Chapter →
                   </button>
@@ -1275,7 +1275,7 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
                               <span className="font-mono text-[var(--accent)] font-bold shrink-0">
                                 T{i + 1}
                               </span>
-                              <span className="truncate">{qt}</span>
+                              <span className="leading-snug">{qt}</span>
                             </span>
                             <ChevronRight className="w-3.5 h-3.5 text-[var(--text-muted)] shrink-0" />
                           </button>

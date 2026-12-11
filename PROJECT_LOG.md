@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-11 12:35:07 (+05:30) |
+| **Last Log Sync** | 2026-12-11 12:41:37 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `422fe25` (2026-12-11T12:25:49+05:30) |
-| **Total Commits** | 53 |
-| **Total Files Indexed** | 149 (147 tracked, 2 new untracked) |
-| **Working Tree** | 6 pending change(s) |
+| **Branch / HEAD** | `main` @ `2dc8efb` (2026-12-11T12:35:18+05:30) |
+| **Total Commits** | 54 |
+| **Total Files Indexed** | 149 (149 tracked, 0 new untracked) |
+| **Working Tree** | 1 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-11 12:41:37 (+05:30)] Fix Mobile Chapter Card Text Wrapping & Truncation in SubjectWorkbench (DONE)
+- **Details:** Switched chapter list cards in SubjectWorkbench.tsx to flex-col sm:flex-row so titles, badges (whitespace-nowrap), and metadata take full width on 375px/390px mobile viewports instead of squeezing beside Open Chapter ->; removed truncation on question-type labels; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
+- **Files Touched (1):** `M src/components/Views/SubjectWorkbench.tsx`
+- **Git HEAD:** `main` @ `2dc8efb`
 
 ### [2026-12-11 12:35:07 (+05:30)] 200-Diagram SVG Explainer Atlas Across All 38 Chapters, Grammar & Spoken Labs (DONE)
 - **Details:** Created svgExplainerCatalog.ts (200 topic-specific explainer SVGs: 70 Reasoning, 70 Quant, 30 English, 15 Grammar, 15 Spoken) and ExplainerSvgRenderer.tsx (8 visual archetypes: flow, compare, ladder, cycle, timeline, venn, grid, bars + TopicExplainerDeck + searchable VisualSvgAtlasPanel); wired into SubjectWorkbench (all 38 chapters), GrammarLabView, SpokenEnglishView, and CheatsheetsView Atlas tab; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
@@ -361,7 +366,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 68.3 KB | 640 | `422fe25` (2026-12-11) |
+| `PROJECT_LOG.md` | 69.5 KB | 648 | `2dc8efb` (2026-12-11) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -491,7 +496,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/components/VectorDiagrams/DynamicQuestionSVG.tsx` | 26.4 KB | 478 | `87c9717` (2026-12-06) |
 | `src/components/VectorDiagrams/EditorialAccentSVGs.tsx` | 7.8 KB | 313 | `01f8787` (2026-12-11) |
-| `src/components/VectorDiagrams/ExplainerSvgRenderer.tsx` | 19.6 KB | 514 | new (uncommitted) |
+| `src/components/VectorDiagrams/ExplainerSvgRenderer.tsx` | 19.6 KB | 514 | `2dc8efb` (2026-12-11) |
 | `src/components/VectorDiagrams/LanguageExplainerSVGs.tsx` | 10.2 KB | 194 | `422fe25` (2026-12-11) |
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 43.6 KB | 636 | `422fe25` (2026-12-11) |
 | `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
@@ -500,10 +505,10 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 24.6 KB | 478 | `422fe25` (2026-12-11) |
+| `src/components/Views/CheatsheetsView.tsx` | 24.6 KB | 478 | `2dc8efb` (2026-12-11) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.7 KB | 510 | `83f6bfe` (2026-12-07) |
-| `src/components/Views/GrammarLabView.tsx` | 32.9 KB | 750 | `422fe25` (2026-12-11) |
+| `src/components/Views/GrammarLabView.tsx` | 32.9 KB | 750 | `2dc8efb` (2026-12-11) |
 | `src/components/Views/LandingPageView.tsx` | 28.8 KB | 647 | `bd9b325` (2026-12-06) |
 | `src/components/Views/LearningGamesDeck.tsx` | 48.0 KB | 1184 | `8880b35` (2026-12-10) |
 | `src/components/Views/MistakeVaultView.tsx` | 22.1 KB | 506 | `01f8787` (2026-12-11) |
@@ -513,8 +518,8 @@
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 20.6 KB | 513 | `01f8787` (2026-12-11) |
 | `src/components/Views/SplitPaneSetsView.tsx` | 17.8 KB | 432 | `aa42c16` (2026-12-10) |
-| `src/components/Views/SpokenEnglishView.tsx` | 75.4 KB | 1693 | `422fe25` (2026-12-11) |
-| `src/components/Views/SubjectWorkbench.tsx` | 61.6 KB | 1297 | `7389783` (2026-12-10) |
+| `src/components/Views/SpokenEnglishView.tsx` | 75.4 KB | 1693 | `2dc8efb` (2026-12-11) |
+| `src/components/Views/SubjectWorkbench.tsx` | 61.9 KB | 1297 | `2dc8efb` (2026-12-11) |
 
 ### `src/context` (1 file)
 
@@ -547,7 +552,7 @@
 | `src/data/spokenLinguisticMatrix.ts` | 23.0 KB | 151 | `795f395` (2026-12-10) |
 | `src/data/spokenModalsData.ts` | 12.6 KB | 358 | `f95b052` (2026-12-11) |
 | `src/data/spokenPracticeBank.ts` | 24.8 KB | 647 | `113d4d3` (2026-12-10) |
-| `src/data/svgExplainerCatalog.ts` | 60.1 KB | 338 | new (uncommitted) |
+| `src/data/svgExplainerCatalog.ts` | 60.1 KB | 338 | `2dc8efb` (2026-12-11) |
 
 ### `src/lib` (1 file)
 
@@ -587,10 +592,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**53** commits, newest first).
+> Complete git history (**54** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 54 | 2026-12-11 | `2dc8efb` | 7 | feat(ui): add 200 explainer SVGs across all 38 chapters, Grammar, Spoken & Visual Atlas |
 | 53 | 2026-12-11 | `422fe25` | 6 | feat(ui): add 18 topic-specific explainer SVGs across RQE, Grammar & Spoken Labs |
 | 52 | 2026-12-11 | `01f8787` | 10 | feat(ui): add animated editorial SVGs and microanimations across all views |
 | 51 | 2026-12-11 | `90c6aa8` | 7 | feat(ui): add spring microanimations across Dock, Overview, Spoken & Grammar Labs |
