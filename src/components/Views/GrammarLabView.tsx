@@ -22,7 +22,9 @@ import {
   TOTAL_GRAMMAR_MCQS,
   type GrammarCategory,
 } from '../../services/grammarPracticeGenerator';
+import { AnimatePresence, motion } from 'motion/react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
@@ -178,7 +180,16 @@ export const GrammarLabView: React.FC = () => {
         />
       </div>
 
-      {/* TAB 1: VISUAL 6-TENSE TIMELINE */}
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={tab}
+          variants={viewTransitionVariants}
+          initial="initial"
+          animate="animate"
+          exit="exit"
+          className="space-y-6"
+        >
+          {/* TAB 1: VISUAL 6-TENSE TIMELINE */}
       {tab === 'tenses' && (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {TENSE_GUIDE_CARDS.map((card) => (
@@ -717,6 +728,8 @@ export const GrammarLabView: React.FC = () => {
           )}
         </div>
       )}
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 };

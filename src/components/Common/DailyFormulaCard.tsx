@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import { ArrowRight, Eye, EyeOff, RefreshCw, Sparkles } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 
@@ -53,14 +54,25 @@ export const DailyFormulaCard: React.FC = () => {
           <span className="text-[10px] font-mono text-[var(--text-muted)]">{item.pillar}</span>
         </div>
 
-        <div className="text-sm font-bold text-[var(--text-primary)]">{item.cue}</div>
-        <p
-          className={`text-xs font-mono leading-relaxed transition-all ${
-            masked ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-secondary)]'
-          }`}
-        >
-          {item.rule}
-        </p>
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={idx}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.18 }}
+            className="space-y-1"
+          >
+            <div className="text-sm font-bold text-[var(--text-primary)]">{item.cue}</div>
+            <p
+              className={`text-xs font-mono leading-relaxed transition-all ${
+                masked ? 'blur-[4px] select-none text-[var(--text-muted)]' : 'text-[var(--text-secondary)]'
+              }`}
+            >
+              {item.rule}
+            </p>
+          </motion.div>
+        </AnimatePresence>
       </div>
 
       <div className="flex flex-wrap items-center gap-2 shrink-0">

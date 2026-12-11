@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { motion } from 'motion/react';
 import { Flame, Target } from 'lucide-react';
 import { loadStoredActivity } from '../../services/studyActivityService';
 
@@ -145,9 +146,11 @@ export const StudyHeatmapCard: React.FC = () => {
         </div>
 
         <div className="w-full h-2 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] overflow-hidden">
-          <div
-            className="h-full bg-[var(--accent)] transition-all duration-300"
-            style={{ width: `${goalPct}%` }}
+          <motion.div
+            className="h-full bg-[var(--accent)]"
+            initial={{ width: 0 }}
+            animate={{ width: `${goalPct}%` }}
+            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
           />
         </div>
       </div>

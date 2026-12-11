@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   Briefcase,
   CheckCircle2,
@@ -50,6 +51,7 @@ import {
   TOTAL_UPGRADES,
 } from '../../services/spokenPracticeGenerator';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
 import { showToast } from '../../services/toastService';
@@ -397,6 +399,15 @@ export const SpokenEnglishView: React.FC = () => {
         </div>
       </div>
 
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={tab}
+          variants={viewTransitionVariants}
+          initial="initial"
+          animate="animate"
+          exit="exit"
+          className="space-y-6"
+        >
       {/* TAB 1: CONVERSATIONS & ROLEPLAY (12 SCENARIOS) */}
       {tab === 'conversations' && (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
@@ -1660,6 +1671,8 @@ export const SpokenEnglishView: React.FC = () => {
           </div>
         </div>
       )}
+        </motion.div>
+      </AnimatePresence>
     </div>
   );
 };
