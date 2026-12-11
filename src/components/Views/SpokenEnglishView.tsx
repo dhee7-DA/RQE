@@ -57,6 +57,7 @@ import {
   ZeroUmmFluencyFlowSVG,
 } from '../VectorDiagrams/LanguageExplainerSVGs';
 import { TopicExplainerDeck } from '../VectorDiagrams/ExplainerSvgRenderer';
+import { InteractiveModalPolitenessSVG } from '../VectorDiagrams/InteractiveSvgDrills';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
@@ -1137,6 +1138,7 @@ export const SpokenEnglishView: React.FC = () => {
             <ModalPolitenessScaleSVG />
             <ZeroUmmFluencyFlowSVG />
           </div>
+          <InteractiveModalPolitenessSVG />
           <TopicExplainerDeck topicId="spoken-fluency" heading="Zero-Umm & Fluency Explainers" />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
             {MODAL_RULE_CARDS.map((card) => (

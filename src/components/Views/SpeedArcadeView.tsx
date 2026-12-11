@@ -15,8 +15,14 @@ import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { LearningGamesDeck } from './LearningGamesDeck';
 import { VelocityGaugeSVG } from '../VectorDiagrams/EditorialAccentSVGs';
 import {
+  InteractiveClockAngleSVG,
   InteractiveCompassSVG,
+  InteractiveCubePaintedSVG,
+  InteractiveFractionLadderSVG,
+  InteractiveInequalityLadderSVG,
+  InteractiveModalPolitenessSVG,
   InteractivePrepositionSpatialSVG,
+  InteractiveQuantGeometrySVG,
   InteractiveSyllogismVennSVG,
   InteractiveTenseTimelineSVG,
 } from '../VectorDiagrams/InteractiveSvgDrills';
@@ -43,6 +49,7 @@ interface MissedEntry {
 
 export const SpeedArcadeView: React.FC = () => {
   const [arenaMode, setArenaMode] = useState<'sprint' | 'games' | 'svg-drills'>('sprint');
+  const [svgFilter, setSvgFilter] = useState<'all' | 'reasoning' | 'quant' | 'language'>('all');
   const [mode, setMode] = useState<ArcadeMode>('math');
   const [sprintSec, setSprintSec] = useState<SprintDuration>(60);
   const [phase, setPhase] = useState<'ready' | 'playing' | 'summary'>('ready');
@@ -222,7 +229,7 @@ export const SpeedArcadeView: React.FC = () => {
               options={[
                 { id: 'sprint', label: 'Quiz Sprint' },
                 { id: 'games', label: 'Concept Games' },
-                { id: 'svg-drills', label: 'Interactive SVGs', count: 4 },
+                { id: 'svg-drills', label: 'Interactive SVGs', count: 10 },
               ]}
             />
             {arenaMode === 'sprint' && currentPB && (
@@ -304,11 +311,54 @@ export const SpeedArcadeView: React.FC = () => {
           {arenaMode === 'games' ? (
             <LearningGamesDeck />
           ) : arenaMode === 'svg-drills' ? (
-            <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
-              <InteractiveSyllogismVennSVG />
-              <InteractiveCompassSVG />
-              <InteractiveTenseTimelineSVG />
-              <InteractivePrepositionSpatialSVG />
+            <div className="space-y-4">
+              <div className="flex flex-wrap items-center gap-2">
+                {(
+                  [
+                    { id: 'all', label: 'All Drills (10)' },
+                    { id: 'reasoning', label: 'Reasoning (5)' },
+                    { id: 'quant', label: 'Quant (2)' },
+                    { id: 'language', label: 'Grammar & Spoken (3)' },
+                  ] as const
+                ).map((f) => (
+                  <button
+                    key={f.id}
+                    type="button"
+                    onClick={() => setSvgFilter(f.id)}
+                    className={`px-3 py-1.5 rounded-xl text-xs font-mono border cursor-pointer btn-tactile ${
+                      svgFilter === f.id
+                        ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)] font-bold'
+                        : 'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-secondary)]'
+                    }`}
+                  >
+                    {f.label}
+                  </button>
+                ))}
+              </div>
+              <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+                {(svgFilter === 'all' || svgFilter === 'reasoning') && (
+                  <>
+                    <InteractiveSyllogismVennSVG />
+                    <InteractiveCompassSVG />
+                    <InteractiveClockAngleSVG />
+                    <InteractiveCubePaintedSVG />
+                    <InteractiveInequalityLadderSVG />
+                  </>
+                )}
+                {(svgFilter === 'all' || svgFilter === 'quant') && (
+                  <>
+                    <InteractiveQuantGeometrySVG />
+                    <InteractiveFractionLadderSVG />
+                  </>
+                )}
+                {(svgFilter === 'all' || svgFilter === 'language') && (
+                  <>
+                    <InteractiveTenseTimelineSVG />
+                    <InteractivePrepositionSpatialSVG />
+                    <InteractiveModalPolitenessSVG />
+                  </>
+                )}
+              </div>
             </div>
           ) : (
         <>
