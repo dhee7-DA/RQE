@@ -4,6 +4,7 @@ import { motion } from 'motion/react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
+import { WaveText } from '../MotionBrew/wave-text';
 import { showToast } from '../../services/toastService';
 
 interface SRSCard {
@@ -249,9 +250,12 @@ export const FlashcardsView: React.FC = () => {
               <Layers className="w-3.5 h-3.5" />
               <span>5-Box Leitner Spaced Repetition</span>
             </div>
-            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-              RQE Flashcards ({allCards.length} Cards)
-            </h1>
+            <WaveText
+              text={`RQE Flashcards (${allCards.length} Cards)`}
+              as="h1"
+              strength={22}
+              className="text-2xl font-black tracking-tight text-[var(--text-primary)]"
+            />
           </div>
           <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-[var(--text-secondary)] tabular-nums">
             <span>

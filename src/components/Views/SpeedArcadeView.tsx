@@ -14,6 +14,7 @@ import {
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { LearningGamesDeck } from './LearningGamesDeck';
 import { VelocityGaugeSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { GradientText } from '../MotionBrew/gradient-text';
 import {
   InteractiveClockAngleSVG,
   InteractiveCompassSVG,
@@ -215,9 +216,12 @@ export const SpeedArcadeView: React.FC = () => {
                 <Zap className="w-3.5 h-3.5" />
                 <span>Reflex &amp; Mental Math Drills</span>
               </div>
-              <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-                RQE Speed Arcade
-              </h1>
+              <GradientText
+                text="RQE Speed Arcade"
+                as="h1"
+                colors={['var(--accent)', 'var(--emerald)', '#f59e0b']}
+                className="text-2xl font-black tracking-tight"
+              />
             </div>
           </div>
 

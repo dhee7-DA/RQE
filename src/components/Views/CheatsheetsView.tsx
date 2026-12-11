@@ -5,6 +5,7 @@ import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { BlueprintCompassSVG } from '../VectorDiagrams/EditorialAccentSVGs';
 import { VisualSvgAtlasPanel } from '../VectorDiagrams/ExplainerSvgRenderer';
+import { BinaryText } from '../MotionBrew/binary-text';
 import { TOTAL_EXPLAINER_SVGS } from '../../data/svgExplainerCatalog';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { showToast } from '../../services/toastService';
@@ -93,9 +94,11 @@ export const CheatsheetsView: React.FC = () => {
                 <FileSpreadsheet className="w-3.5 h-3.5" />
                 <span>High-Yield Reference &amp; Visual Blueprints</span>
               </div>
-              <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)] mt-1">
-                RQE Master Cheatsheets
-              </h1>
+              <BinaryText
+                text="RQE Master Cheatsheets"
+                as="h1"
+                className="text-2xl font-black tracking-tight text-[var(--text-primary)] mt-1"
+              />
             </div>
           </div>
 

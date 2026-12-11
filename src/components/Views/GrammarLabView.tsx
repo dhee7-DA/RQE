@@ -25,6 +25,8 @@ import {
 import { AnimatePresence, motion } from 'motion/react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { SyntaxTreeSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { AnnotationText } from '../MotionBrew/annotation-text';
+import { BlurText } from '../MotionBrew/blur-text';
 import { PrepositionSpatialSVG, TenseTimelineExplainerSVG } from '../VectorDiagrams/LanguageExplainerSVGs';
 import { TopicExplainerDeck } from '../VectorDiagrams/ExplainerSvgRenderer';
 import {
@@ -165,8 +167,21 @@ export const GrammarLabView: React.FC = () => {
                 <span>Zero-Jargon Tenses, Prepositions &amp; Sentence Building</span>
               </div>
               <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-                Practical Grammar Lab
+                Practical{' '}
+                <AnnotationText type="underline" color="var(--accent)" strokeWidth={2.5} delay={0.2}>
+                  Grammar
+                </AnnotationText>{' '}
+                Lab
               </h1>
+              <BlurText
+                text="Master tenses, prepositions & spoken accuracy without memorizing dry textbook jargon."
+                as="p"
+                trigger="mount"
+                stagger={0.035}
+                duration={0.45}
+                blur={8}
+                className="text-xs text-[var(--text-muted)] mt-0.5"
+              />
             </div>
           </div>
 

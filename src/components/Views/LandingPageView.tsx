@@ -23,6 +23,10 @@ import { ThemeSelector } from '../Layout/ThemeSelector';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { EditorialHoverCard } from '../Common/EditorialMotionCards';
 import { ScrollProgressBar } from '../Common/ScrollProgressBar';
+import { FlipWords } from '../MotionBrew/flip-words';
+import { MagneticButton } from '../MotionBrew/magnetic-button';
+import { HighlightText } from '../MotionBrew/highlight-text';
+import { RotatingText } from '../MotionBrew/rotating-text';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 import type { ActiveViewTab, ExamTrackId } from '../../types/rqe';
 
@@ -209,26 +213,32 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-[3.4rem] font-black tracking-tight leading-[1.08] text-[var(--text-primary)]">
-                Master Reasoning, Quant &amp; English — Under One Roof.
+                <FlipWords
+                  before="Master"
+                  words={['Reasoning,', 'Quant,', 'English,', 'Fluency,']}
+                  after="Under One Roof."
+                  wordClassName="text-[var(--accent)]"
+                  interval={2200}
+                />
               </h1>
 
-              <p className="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed max-w-2xl">
-                An engineering-grade aptitude workbench built for{' '}
-                <strong className="text-[var(--text-primary)]">
-                  CAT, CLAT, CUET, IBPS/SBI, SSC, UPSC CSAT &amp; Judiciary
-                </strong>
-                . Every chapter ships with visual SVG blueprints, worked examples, and 250 unique-parameter MCQs per type.
-              </p>
+              <HighlightText
+                text="An engineering-grade aptitude workbench built for CAT, CLAT, CUET, IBPS/SBI, SSC, UPSC CSAT & Judiciary. Every chapter ships with visual SVG blueprints, worked examples, and 250 unique-parameter MCQs per type."
+                highlights={['visual SVG blueprints', 'worked examples', '250 unique-parameter MCQs']}
+                color="color-mix(in srgb, var(--accent) 26%, transparent)"
+                className="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed max-w-2xl"
+              />
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
-                <button
-                  type="button"
+                <MagneticButton
+                  size="lg"
+                  strength={0.28}
                   onClick={() => onEnterWorkbench('overview')}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-bold shadow-md btn-tactile cursor-pointer"
+                  className="rounded-2xl bg-[var(--accent)] text-[var(--accent-contrast)] text-sm font-bold shadow-md cursor-pointer"
                 >
                   <span>Enter Workbench</span>
                   <ArrowRight className="w-4 h-4" />
-                </button>
+                </MagneticButton>
                 <button
                   type="button"
                   onClick={() => onEnterWorkbench('mock-engine')}
@@ -236,6 +246,19 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
                 >
                   <Timer className="w-4 h-4 text-[var(--accent)]" />
                   <span>Try Section-Locked Mock</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onEnterWorkbench('cheatsheets')}
+                  aria-label="Explore 200 Visual SVGs"
+                  className="hidden sm:inline-flex cursor-pointer"
+                >
+                  <RotatingText
+                    text="29,000 MCQS • 200 SVGS • 38 CHAPTERS • "
+                    size={76}
+                    duration={16}
+                    className="text-[var(--accent)]"
+                  />
                 </button>
               </div>
 

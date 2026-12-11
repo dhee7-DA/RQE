@@ -57,6 +57,8 @@ import {
   ZeroUmmFluencyFlowSVG,
 } from '../VectorDiagrams/LanguageExplainerSVGs';
 import { TopicExplainerDeck } from '../VectorDiagrams/ExplainerSvgRenderer';
+import { ShimmerText } from '../MotionBrew/shimmer-text';
+import { BackspaceText } from '../MotionBrew/backspace-text';
 import { InteractiveModalPolitenessSVG } from '../VectorDiagrams/InteractiveSvgDrills';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
@@ -347,6 +349,12 @@ export const SpokenEnglishView: React.FC = () => {
               <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
                 Spoken &amp; Daily English
               </h1>
+              <BackspaceText
+                before="Master"
+                words={['daily conversations.', 'zero-umm fluency.', 'workplace confidence.', 'interview answers.']}
+                wordClassName="text-[var(--accent)] font-bold"
+                className="text-xs text-[var(--text-muted)] mt-0.5"
+              />
             </div>
           </div>
 
@@ -1120,7 +1128,7 @@ export const SpokenEnglishView: React.FC = () => {
               <div className="p-4 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
                   <span className="text-[var(--accent)] font-bold">
-                    {micActive ? '● Listening...' : 'Session Transcript'}
+                    {micActive ? <ShimmerText text="● Listening..." /> : 'Session Transcript'}
                   </span>
                   <div className="flex items-center gap-3 text-[var(--text-secondary)]">
                     <span>Words: <strong>{wordList.length}</strong></span>

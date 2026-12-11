@@ -31,6 +31,7 @@ import { recordStudySession } from '../../services/studyActivityService';
 import { showToast } from '../../services/toastService';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { VaultShieldSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { HoldToConfirm } from '../MotionBrew/hold-to-confirm';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 
 export const MistakeVaultView: React.FC = () => {
@@ -173,13 +174,14 @@ export const MistakeVaultView: React.FC = () => {
               </button>
             )}
             {vaultTab === 'mistakes' && items.length > 0 && (
-              <button
-                type="button"
-                onClick={handleClear}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--error-border)] text-xs font-mono text-[var(--error-text)] cursor-pointer btn-tactile"
+              <HoldToConfirm
+                duration={1000}
+                onConfirm={handleClear}
+                confirmedLabel="Cleared"
+                className="h-8 px-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] hover:border-[var(--error-border)] text-xs font-mono text-[var(--error-text)]"
               >
-                <Trash2 className="w-3.5 h-3.5" /> Clear All
-              </button>
+                Hold to Clear
+              </HoldToConfirm>
             )}
           </div>
         </div>

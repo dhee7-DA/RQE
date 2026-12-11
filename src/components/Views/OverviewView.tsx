@@ -35,6 +35,7 @@ import { DailySpeakingWorkoutCard } from '../Common/DailySpeakingWorkoutCard';
 import { ExamCountdownPill } from '../Common/ExamCountdownPill';
 import { getMistakes } from '../../services/mistakeVaultService';
 import { getChapterStatsMap } from '../../services/chapterProgressService';
+import { TiltCard } from '../MotionBrew/tilt-card';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
 export const OverviewView: React.FC = () => {
@@ -305,11 +306,17 @@ export const OverviewView: React.FC = () => {
       {/* Row 2: 3 Core RQE Pillars */}
       <motion.section variants={staggerItemVariants} className="grid grid-cols-1 md:grid-cols-3 gap-4">
         {pillars.map((pil) => (
-          <EditorialHoverCard
+          <TiltCard
             key={pil.id}
-            onClick={() => setActiveTab(pil.id)}
-            className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular flex flex-col justify-between"
+            maxTilt={6}
+            hoverScale={1.015}
+            glareOpacity={0.14}
+            className="rounded-3xl bg-transparent border-0 shadow-none p-0 h-full"
           >
+            <EditorialHoverCard
+              onClick={() => setActiveTab(pil.id)}
+              className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] surface-specular flex flex-col justify-between h-full"
+            >
             <div>
               <div className="flex items-start justify-between gap-2">
                 <div className="w-10 h-10 rounded-2xl bg-[var(--accent)]/12 border border-[var(--accent)]/25 flex items-center justify-center text-[var(--accent)] shrink-0">
@@ -330,7 +337,8 @@ export const OverviewView: React.FC = () => {
               <span>{pil.cta}</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </div>
-          </EditorialHoverCard>
+            </EditorialHoverCard>
+          </TiltCard>
         ))}
       </motion.section>
 
