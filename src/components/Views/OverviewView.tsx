@@ -34,6 +34,7 @@ import { DailyFormulaCard } from '../Common/DailyFormulaCard';
 import { DailySpeakingWorkoutCard } from '../Common/DailySpeakingWorkoutCard';
 import { ExamCountdownPill } from '../Common/ExamCountdownPill';
 import { getMistakes } from '../../services/mistakeVaultService';
+import { getChapterStatsMap } from '../../services/chapterProgressService';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
 export const OverviewView: React.FC = () => {
@@ -43,10 +44,25 @@ export const OverviewView: React.FC = () => {
   const readiness = getReadinessIndex();
   const mockHistory = getMockHistory();
   const mistakes = getMistakes();
+  const chapterStats = getChapterStatsMap();
   const [dailyOpen, setDailyOpen] = React.useState(false);
   const [dailyDone, setDailyDone] = React.useState<DailyCompletionRecord | null>(() =>
     getDailyCompletion()
   );
+
+  // Find lowest-accuracy chapter (min 3 attempts) for Smart Weak-Area targeting
+  const weakestChapterEntry = React.useMemo(() => {
+    let worst: { id: string; acc: number; solved: number } | null = null;
+    for (const [id, st] of Object.entries(chapterStats)) {
+      if (st.solved >= 3) {
+        const acc = Math.round((st.correct / st.solved) * 100);
+        if (acc < 80 && (!worst || acc < worst.acc)) {
+          worst = { id, acc, solved: st.solved };
+        }
+      }
+    }
+    return worst;
+  }, [chapterStats]);
 
   // Build weak-area recommendation from Mistake Vault if user has recorded mistakes
   const topWeakMistake = mistakes[0];
@@ -95,6 +111,26 @@ export const OverviewView: React.FC = () => {
       title: 'Reading Comprehension Inference & Verbal Lab',
       ctaLabel: 'Open English',
       onStart: () => setActiveTab('english'),
+    },
+    ...(weakestChapterEntry
+      ? [
+          {
+            id: `weak-ch-${weakestChapterEntry.id}`,
+            tag: 'Smart Accuracy Boost',
+            subtitle: `${weakestChapterEntry.acc}% accuracy across ${weakestChapterEntry.solved} Qs`,
+            title: `Practice Weak Chapter: ${weakestChapterEntry.id.replace(/-/g, ' ')}`,
+            ctaLabel: 'Practice Now',
+            onStart: () => setActiveTab('quant'),
+          },
+        ]
+      : []),
+    {
+      id: 'rqe-visual-svg-lab',
+      tag: 'Visual SVG Lab',
+      subtitle: '10 Interactive Clickable Diagrams',
+      title: 'Click Venn, Compass, Clock, Tenses & Fractions',
+      ctaLabel: 'Open SVG Lab',
+      onStart: () => setActiveTab('speed-arcade'),
     },
   ];
 

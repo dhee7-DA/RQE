@@ -127,6 +127,7 @@ export const SpokenEnglishView: React.FC = () => {
   const [timerRunning, setTimerRunning] = useState(false);
   const [micActive, setMicActive] = useState(false);
   const [transcript, setTranscript] = useState('');
+  const [voiceAccent, setVoiceAccent] = useState<'en-US' | 'en-GB' | 'en-IN'>('en-US');
   const recognitionRef = React.useRef<SpeechRecLike | null>(null);
 
   // Modals & Grammar Quick-Drill state
@@ -182,7 +183,7 @@ export const SpokenEnglishView: React.FC = () => {
     const rec = new Ctor();
     rec.continuous = true;
     rec.interimResults = true;
-    rec.lang = 'en-US';
+    rec.lang = voiceAccent;
     rec.onresult = (ev) => {
       let full = '';
       for (let i = 0; i < ev.results.length; i++) {
@@ -201,12 +202,31 @@ export const SpokenEnglishView: React.FC = () => {
     setMicActive(true);
   };
 
+  const isFillerWord = (w: string) =>
+    /^(um+|uh+|uhh+|er+|hmm+|like|basically|actually)$/i.test(w.replace(/[.,!?]/g, ''));
+
   const wordList = transcript.trim() ? transcript.trim().split(/\s+/) : [];
-  const fillerCount = wordList.filter((w) =>
-    /^(um+|uh+|uhh+|hmm+|like)$/i.test(w.replace(/[.,!?]/g, ''))
-  ).length;
+  const fillerCount = wordList.filter(isFillerWord).length;
   const elapsedSpeakingSec = Math.max(1, 45 - timerSec);
   const liveWpm = wordList.length > 0 ? Math.round((wordList.length / elapsedSpeakingSec) * 60) : 0;
+
+  const renderHighlightedTranscript = () => {
+    if (!transcript.trim()) {
+      return 'Start speaking clearly at a calm pace...';
+    }
+    return wordList.map((word, idx) =>
+      isFillerWord(word) ? (
+        <span
+          key={`${idx}-${word}`}
+          className="inline-block px-1.5 py-0.5 mx-0.5 rounded bg-[var(--warning-bg)] border border-[var(--warning-border)] text-[var(--warning-text)] font-mono font-bold"
+        >
+          {word}
+        </span>
+      ) : (
+        <React.Fragment key={`${idx}-${word}`}>{word} </React.Fragment>
+      )
+    );
+  };
 
   const activeModalDrill = MODAL_DRILLS[modalIdx % MODAL_DRILLS.length];
 
@@ -217,7 +237,7 @@ export const SpokenEnglishView: React.FC = () => {
     }
     window.speechSynthesis.cancel();
     const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = 'en-US';
+    utter.lang = voiceAccent;
     utter.rate = slowPace ? 0.8 : 1.0;
     window.speechSynthesis.speak(utter);
   };
@@ -331,6 +351,29 @@ export const SpokenEnglishView: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <div className="inline-flex p-0.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[11px] font-mono">
+              {(
+                [
+                  { id: 'en-US', label: 'US' },
+                  { id: 'en-GB', label: 'UK' },
+                  { id: 'en-IN', label: 'IN' },
+                ] as const
+              ).map((acc) => (
+                <button
+                  key={acc.id}
+                  type="button"
+                  onClick={() => setVoiceAccent(acc.id)}
+                  className={`px-2 py-1 rounded-lg cursor-pointer transition-colors ${
+                    voiceAccent === acc.id
+                      ? 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold'
+                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                  }`}
+                >
+                  {acc.label}
+                </button>
+              ))}
+            </div>
+
             <button
               type="button"
               onClick={() => setSlowPace((s) => !s)}
@@ -1088,7 +1131,7 @@ export const SpokenEnglishView: React.FC = () => {
                   </div>
                 </div>
                 <p className="text-xs text-[var(--text-primary)] leading-relaxed min-h-[36px]">
-                  {transcript || 'Start speaking clearly at a calm pace...'}
+                  {renderHighlightedTranscript()}
                 </p>
               </div>
             )}
@@ -1477,7 +1520,9 @@ export const SpokenEnglishView: React.FC = () => {
                       <div className="font-mono text-[var(--text-muted)]">
                         Words: <strong>{wordList.length}</strong> · Fillers: <strong>{fillerCount}</strong>
                       </div>
-                      <p className="text-[var(--text-primary)]">{transcript}</p>
+                      <p className="text-[var(--text-primary)] leading-relaxed">
+                        {renderHighlightedTranscript()}
+                      </p>
                     </div>
                   )}
                 </div>
