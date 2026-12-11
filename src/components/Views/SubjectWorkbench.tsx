@@ -22,6 +22,7 @@ import { useTheme } from '../../context/ThemeContext';
 import type { ChapterMeta, ChapterPack, CurriculumMCQ } from '../../types/curriculum';
 import { SlidingSegmentedControl, EditorialHoverCard } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
+import { TopicExplainerDeck } from '../VectorDiagrams/ExplainerSvgRenderer';
 import { ScrollProgressBar } from '../Common/ScrollProgressBar';
 import { SkeletonCard } from '../Common/SkeletonCard';
 import { recordStudySession } from '../../services/studyActivityService';
@@ -359,6 +360,12 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
             );
           })()}
         </div>
+
+        {/* Multi-Diagram Topic Explainer SVGs */}
+        <TopicExplainerDeck
+          topicId={selectedChapter.id}
+          heading={`${selectedChapter.title} · Visual Explainers`}
+        />
 
         {/* Question Type Switcher */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">

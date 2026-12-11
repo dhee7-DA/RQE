@@ -4,6 +4,8 @@ import { FileSpreadsheet, Printer, Download, Search, Eye, EyeOff } from 'lucide-
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { BlueprintCompassSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { VisualSvgAtlasPanel } from '../VectorDiagrams/ExplainerSvgRenderer';
+import { TOTAL_EXPLAINER_SVGS } from '../../data/svgExplainerCatalog';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { showToast } from '../../services/toastService';
 
@@ -43,7 +45,7 @@ const CHEATSHEET_MARKDOWN = `# PRELIMS (RQE) Master Cheatsheets
 `;
 
 export const CheatsheetsView: React.FC = () => {
-  const [tab, setTab] = useState<'reasoning' | 'quant' | 'english'>('quant');
+  const [tab, setTab] = useState<'reasoning' | 'quant' | 'english' | 'atlas'>('quant');
   const [search, setSearch] = useState('');
   const [selfTest, setSelfTest] = useState(false);
   const [revealedKeys, setRevealedKeys] = useState<Record<string, boolean>>({});
@@ -141,6 +143,7 @@ export const CheatsheetsView: React.FC = () => {
               { id: 'reasoning', label: 'Reasoning (R)' },
               { id: 'quant', label: 'Quantitative (Q)' },
               { id: 'english', label: 'English (E)' },
+              { id: 'atlas', label: 'Visual SVG Atlas', count: TOTAL_EXPLAINER_SVGS },
             ]}
           />
 
@@ -465,6 +468,8 @@ export const CheatsheetsView: React.FC = () => {
           )}
         </div>
       )}
+
+      {tab === 'atlas' && <VisualSvgAtlasPanel />}
         </motion.div>
       </AnimatePresence>
     </div>
