@@ -28,34 +28,52 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
         <span className="text-[var(--accent)]">Concept Diagram</span>
       </div>
 
-      {/* REASONING: Seating Arrangement (Linear & Circular) */}
-      {(svgKind === 'seating-linear' || svgKind === 'seating-circular') && (
-        <svg viewBox="0 0 460 170" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Seating Arrangement Blueprint">
-          <text x="115" y="16" textAnchor="middle" fill="var(--text-muted)" fontSize="9.5" fontFamily="var(--font-code)">Linear (Facing North)</text>
-          {[0, 1, 2, 3, 4].map((i) => {
-            const x = 28 + i * 36;
+      {/* REASONING: Linear Seating Arrangement */}
+      {svgKind === 'seating-linear' && (
+        <svg viewBox="0 0 460 165" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Linear Seating Arrangement Blueprint">
+          <text x="230" y="18" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">
+            LINEAR ROW — NORTH FACING vs SOUTH FACING
+          </text>
+          {[0, 1, 2, 3, 4, 5].map((i) => {
+            const x = 44 + i * 64;
+            const isSouth = i >= 3;
             return (
               <g key={i} className="vector-node">
-                <rect x={x} y="50" width="28" height="28" rx="6" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
-                <text x={x + 14} y="68" textAnchor="middle" fill="var(--text-primary)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">
+                <rect x={x} y="56" width="40" height="32" rx="7" fill={isSouth ? 'var(--bg-surface)' : 'var(--accent-subtle)'} stroke={isSouth ? 'var(--crimson)' : 'var(--accent)'} strokeWidth="1.5" />
+                <text x={x + 20} y="76" textAnchor="middle" fill="var(--text-primary)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">
                   P{i + 1}
                 </text>
-                <line x1={x + 14} y1="50" x2={x + 14} y2="36" stroke="var(--emerald)" strokeWidth="1.5" />
-                <polygon points={`${x + 11},38 ${x + 14},31 ${x + 17},38`} fill="var(--emerald)" />
+                {isSouth ? (
+                  <>
+                    <line x1={x + 20} y1="88" x2={x + 20} y2="104" stroke="var(--crimson)" strokeWidth="1.6" />
+                    <polygon points={`${x + 17},102 ${x + 20},109 ${x + 23},102`} fill="var(--crimson)" />
+                  </>
+                ) : (
+                  <>
+                    <line x1={x + 20} y1="56" x2={x + 20} y2="40" stroke="var(--emerald)" strokeWidth="1.6" />
+                    <polygon points={`${x + 17},42 ${x + 20},35 ${x + 23},42`} fill="var(--emerald)" />
+                  </>
+                )}
               </g>
             );
           })}
-          <text x="48" y="96" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">← Left</text>
-          <text x="172" y="96" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">Right →</text>
+          <text x="128" y="128" textAnchor="middle" fill="var(--emerald)" fontSize="8.8" fontFamily="var(--font-code)">North: Left ← | → Right</text>
+          <text x="332" y="128" textAnchor="middle" fill="var(--error-text)" fontSize="8.8" fontFamily="var(--font-code)">South: Right ← | → Left</text>
+          <text x="230" y="150" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Anchor Extreme Ends &amp; &quot;Immediate Neighbor&quot; clues first
+          </text>
+        </svg>
+      )}
 
-          <line x1="230" y1="18" x2="230" y2="136" stroke="var(--border-subtle)" strokeDasharray="3 3" />
-
-          <text x="345" y="16" textAnchor="middle" fill="var(--text-muted)" fontSize="9.5" fontFamily="var(--font-code)">Circular (Inward)</text>
-          <circle cx="345" cy="78" r="42" fill="var(--accent-subtle)" stroke="var(--border-strong)" strokeWidth="1.5" />
+      {/* REASONING: Circular Seating Arrangement */}
+      {svgKind === 'seating-circular' && (
+        <svg viewBox="0 0 460 170" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Circular Seating Arrangement Blueprint">
+          <text x="120" y="18" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">FACING CENTER (INWARD)</text>
+          <circle cx="120" cy="82" r="44" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.6" />
           {[0, 60, 120, 180, 240, 300].map((deg, idx) => {
             const rad = (deg * Math.PI) / 180;
-            const cx = 345 + Math.cos(rad) * 42;
-            const cy = 78 + Math.sin(rad) * 42;
+            const cx = 120 + Math.cos(rad) * 44;
+            const cy = 82 + Math.sin(rad) * 44;
             return (
               <g key={idx} className="vector-node">
                 <circle cx={cx} cy={cy} r="10.5" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.5" />
@@ -65,9 +83,30 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
               </g>
             );
           })}
-          <text x="345" y="81" textAnchor="middle" fill="var(--emerald)" fontSize="8.5" fontFamily="var(--font-code)">CW = Left</text>
+          <text x="120" y="80" textAnchor="middle" fill="var(--emerald)" fontSize="8.5" fontFamily="var(--font-code)" fontWeight="700">Right = CCW</text>
+          <text x="120" y="92" textAnchor="middle" fill="var(--text-muted)" fontSize="8" fontFamily="var(--font-code)">Left = CW</text>
+
+          <line x1="230" y1="20" x2="230" y2="140" stroke="var(--border-subtle)" strokeDasharray="3 3" />
+
+          <text x="340" y="18" textAnchor="middle" fill="var(--crimson)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">FACING OUTSIDE</text>
+          <circle cx="340" cy="82" r="44" fill="var(--bg-surface)" stroke="var(--crimson)" strokeWidth="1.6" strokeDasharray="4 3" />
+          {[0, 90, 180, 270].map((deg, idx) => {
+            const rad = (deg * Math.PI) / 180;
+            const cx = 340 + Math.cos(rad) * 44;
+            const cy = 82 + Math.sin(rad) * 44;
+            return (
+              <g key={idx} className="vector-node">
+                <circle cx={cx} cy={cy} r="11" fill="var(--bg-base)" stroke="var(--crimson)" strokeWidth="1.5" />
+                <text x={cx} y={cy + 3.5} textAnchor="middle" fill="var(--text-primary)" fontSize="8.5" fontFamily="var(--font-code)" fontWeight="700">
+                  P{idx + 1}
+                </text>
+              </g>
+            );
+          })}
+          <text x="340" y="80" textAnchor="middle" fill="var(--error-text)" fontSize="8.5" fontFamily="var(--font-code)" fontWeight="700">Right = CW</text>
+          <text x="340" y="92" textAnchor="middle" fill="var(--text-muted)" fontSize="8" fontFamily="var(--font-code)">Left = CCW</text>
           <text x="230" y="156" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
-            Center: Right = CCW  |  Outside: Right = CW
+            Opposite pair in N-person circle = N/2 seats apart
           </text>
         </svg>
       )}
@@ -99,27 +138,58 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
         </svg>
       )}
 
-      {/* REASONING: Coding-Decoding & Series */}
-      {(svgKind === 'coding-shift' || svgKind === 'series-diff') && (
-        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Coding Shift and Series Difference Diagram">
-          {['A(1)', 'C(3)', 'F(6)', 'J(10)', 'O(15)'].map((lbl, i) => {
+      {/* REASONING: Coding-Decoding */}
+      {svgKind === 'coding-shift' && (
+        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Coding Shift and EJOTY Blueprint">
+          {['E(5)', 'J(10)', 'O(15)', 'T(20)', 'Y(25)'].map((lbl, i) => {
             const x = 34 + i * 86;
             return (
               <g key={lbl} className="vector-node">
-                <rect x={x} y="38" width="52" height="32" rx="8" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
-                <text x={x + 26} y="58" textAnchor="middle" fill="var(--text-primary)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">{lbl}</text>
+                <rect x={x} y="32" width="52" height="32" rx="8" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
+                <text x={x + 26} y="52" textAnchor="middle" fill="var(--text-primary)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">{lbl}</text>
                 {i < 4 && (
                   <>
-                    <path d={`M ${x + 52} 54 Q ${x + 69} 28 ${x + 86} 54`} fill="none" stroke="var(--emerald)" strokeWidth="1.5" />
-                    <text x={x + 69} y="28" textAnchor="middle" fill="var(--emerald)" fontSize="9" fontFamily="var(--font-code)" fontWeight="700">+{i + 2}</text>
+                    <path d={`M ${x + 52} 48 Q ${x + 69} 22 ${x + 86} 48`} fill="none" stroke="var(--emerald)" strokeWidth="1.5" />
+                    <text x={x + 69} y="24" textAnchor="middle" fill="var(--emerald)" fontSize="9" fontFamily="var(--font-code)" fontWeight="700">+5</text>
                   </>
                 )}
               </g>
             );
           })}
-          <rect x="24" y="94" width="412" height="34" rx="9" fill="var(--bg-surface)" stroke="var(--border-subtle)" />
-          <text x="230" y="115" textAnchor="middle" fill="var(--text-secondary)" fontSize="9.5" fontFamily="var(--font-code)">
-            EJOTY = 5·10·15·20·25  |  Opposite Sum = 27 (A↔Z)
+          <rect x="24" y="88" width="412" height="42" rx="9" fill="var(--bg-surface)" stroke="var(--border-subtle)" />
+          <text x="230" y="106" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">
+            Opposite Pair Sum = 27 (A↔Z, B↔Y, C↔X, M↔N)
+          </text>
+          <text x="230" y="121" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">
+            Check: Forward Shift · Reverse Order · Cross-Swap · Vowel/Consonant
+          </text>
+        </svg>
+      )}
+
+      {/* REASONING: Number & Letter Series */}
+      {svgKind === 'series-diff' && (
+        <svg viewBox="0 0 460 155" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Series Difference Pyramid Diagram">
+          {['4', '10', '22', '46', '94'].map((num, i) => {
+            const x = 34 + i * 86;
+            const diffs = ['+6', '+12', '+24', '+48'];
+            return (
+              <g key={num} className="vector-node">
+                <rect x={x} y="24" width="52" height="30" rx="8" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.5" />
+                <text x={x + 26} y="43" textAnchor="middle" fill="var(--text-primary)" fontSize="11" fontFamily="var(--font-code)" fontWeight="700">{num}</text>
+                {i < 4 && (
+                  <>
+                    <path d={`M ${x + 26} 54 L ${x + 69} 78 L ${x + 112} 54`} fill="none" stroke="var(--emerald)" strokeWidth="1.4" />
+                    <text x={x + 69} y="92" textAnchor="middle" fill="var(--emerald)" fontSize="9" fontFamily="var(--font-code)" fontWeight="700">{diffs[i]}</text>
+                  </>
+                )}
+              </g>
+            );
+          })}
+          <text x="230" y="114" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">
+            2nd Layer Ratio: ×2 (×2+2, n²±n, n³±n, Alternating)
+          </text>
+          <text x="230" y="135" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="var(--font-code)">
+            Slow jump ⇒ Difference Pyramid  |  Fast jump ⇒ ×k ± c or Squares/Cubes
           </text>
         </svg>
       )}
@@ -142,45 +212,97 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
         </svg>
       )}
 
-      {/* REASONING: Order, Ranking & Inequalities */}
-      {(svgKind === 'order-line' || svgKind === 'inequality-chain') && (
-        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Order Ranking and Inequality Number Line">
-          <line x1="40" y1="60" x2="420" y2="60" stroke="var(--border-strong)" strokeWidth="2" />
-          <circle cx="230" cy="60" r="8" fill="var(--accent)" />
-          <text x="230" y="42" textAnchor="middle" fill="var(--accent)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">Target (X)</text>
-          <line x1="40" y1="80" x2="230" y2="80" stroke="var(--emerald)" strokeWidth="2" />
-          <text x="135" y="96" textAnchor="middle" fill="var(--emerald)" fontSize="9.5" fontFamily="var(--font-code)">Left Rank (L)</text>
-          <line x1="230" y1="104" x2="420" y2="104" stroke="var(--crimson)" strokeWidth="2" />
-          <text x="325" y="120" textAnchor="middle" fill="var(--error-text)" fontSize="9.5" fontFamily="var(--font-code)">Right Rank (R)</text>
-          <text x="230" y="142" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
-            Total = L + R − 1  |  Priority: &gt; beats ≥ beats =
+      {/* REASONING: Order & Ranking */}
+      {svgKind === 'order-line' && (
+        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Order and Ranking Line Diagram">
+          <line x1="40" y1="54" x2="420" y2="54" stroke="var(--border-strong)" strokeWidth="2" />
+          <circle cx="230" cy="54" r="8" fill="var(--accent)" />
+          <text x="230" y="36" textAnchor="middle" fill="var(--accent)" fontSize="10" fontFamily="var(--font-code)" fontWeight="700">Target (X)</text>
+          <line x1="40" y1="74" x2="230" y2="74" stroke="var(--emerald)" strokeWidth="2" />
+          <text x="135" y="90" textAnchor="middle" fill="var(--emerald)" fontSize="9.5" fontFamily="var(--font-code)">Left Rank (L)</text>
+          <line x1="230" y1="98" x2="420" y2="98" stroke="var(--crimson)" strokeWidth="2" />
+          <text x="325" y="114" textAnchor="middle" fill="var(--error-text)" fontSize="9.5" fontFamily="var(--font-code)">Right Rank (R)</text>
+          <text x="230" y="138" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Total = L + R − 1  |  Overlap Minimum = L + R − Mid − 2
           </text>
         </svg>
       )}
 
-      {/* REASONING: Puzzles & Critical Reasoning */}
-      {(svgKind === 'puzzle-grid' || svgKind === 'critical-bridge') && (
-        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Analytical Logic Blueprint">
+      {/* REASONING: Coded Inequalities */}
+      {svgKind === 'inequality-chain' && (
+        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Inequality Sign Priority Ladder">
+          {[
+            { sym: '>', title: 'Priority 1 (Strict)', sub: 'Open Gate', x: 24, bg: 'var(--accent-subtle)', stroke: 'var(--accent)' },
+            { sym: '≥', title: 'Priority 2 (Semi)', sub: 'Needs > to beat', x: 171, bg: 'var(--bg-surface)', stroke: 'var(--border-strong)' },
+            { sym: '=', title: 'Priority 3 (Equal)', sub: 'Neutral Bridge', x: 318, bg: 'var(--bg-surface)', stroke: 'var(--border-subtle)' },
+          ].map((b) => (
+            <g key={b.sym}>
+              <rect x={b.x} y="20" width="118" height="62" rx="10" fill={b.bg} stroke={b.stroke} strokeWidth="1.6" />
+              <text x={b.x + 59} y="46" textAnchor="middle" fill="var(--accent)" fontSize="18" fontFamily="var(--font-code)" fontWeight="800">{b.sym}</text>
+              <text x={b.x + 59} y="63" textAnchor="middle" fill="var(--text-primary)" fontSize="8.5" fontFamily="var(--font-code)" fontWeight="700">{b.title}</text>
+              <text x={b.x + 59} y="75" textAnchor="middle" fill="var(--text-muted)" fontSize="8" fontFamily="var(--font-code)">{b.sub}</text>
+            </g>
+          ))}
+          <rect x="24" y="96" width="412" height="36" rx="9" fill="var(--error-bg)" stroke="var(--error-border)" />
+          <text x="230" y="118" textAnchor="middle" fill="var(--error-text)" fontSize="9.2" fontFamily="var(--font-code)" fontWeight="700">
+            Opposite Signs (&gt; ... &lt;) = Chain Broken ⇒ Either-Or needs all 3 (&gt;, &lt;, =)
+          </text>
+        </svg>
+      )}
+
+      {/* REASONING: Floor, Box & Scheduling Puzzles */}
+      {svgKind === 'puzzle-grid' && (
+        <svg viewBox="0 0 460 155" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Puzzle Floor and Scheduling Matrix">
+          <rect x="28" y="20" width="180" height="96" rx="8" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.5" />
+          <line x1="76" y1="20" x2="76" y2="116" stroke="var(--border-strong)" strokeWidth="1.2" />
+          <line x1="142" y1="20" x2="142" y2="116" stroke="var(--border-strong)" strokeWidth="1.2" />
+          <line x1="28" y1="52" x2="208" y2="52" stroke="var(--border-subtle)" />
+          <line x1="28" y1="84" x2="208" y2="84" stroke="var(--border-subtle)" />
+          {[
+            ['F3', 'Case 1', 'Case 2', 39],
+            ['F2', 'A / —', '— / A', 71],
+            ['F1', 'Fixed', 'Fixed', 103],
+          ].map(([fl, c1, c2, y]) => (
+            <g key={String(fl)}>
+              <text x="52" y={Number(y)} textAnchor="middle" fill="var(--accent)" fontSize="9" fontFamily="var(--font-code)" fontWeight="700">{fl}</text>
+              <text x="109" y={Number(y)} textAnchor="middle" fill="var(--text-primary)" fontSize="9" fontFamily="var(--font-code)">{c1}</text>
+              <text x="175" y={Number(y)} textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">{c2}</text>
+            </g>
+          ))}
+          <rect x="230" y="20" width="206" height="96" rx="10" fill="var(--accent-subtle)" stroke="var(--border-strong)" />
+          <text x="333" y="44" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">2-PROJECTION RULE</text>
+          <text x="333" y="64" textAnchor="middle" fill="var(--text-primary)" fontSize="8.8" fontFamily="var(--font-code)">1. Lock definite floor/month</text>
+          <text x="333" y="80" textAnchor="middle" fill="var(--text-primary)" fontSize="8.8" fontFamily="var(--font-code)">2. Split Case 1 vs Case 2</text>
+          <text x="333" y="96" textAnchor="middle" fill="var(--emerald)" fontSize="8.8" fontFamily="var(--font-code)">3. Cancel impossible branch</text>
+          <text x="230" y="138" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            &quot;2 floors above&quot; = gap of 1 floor (F1 → F3)
+          </text>
+        </svg>
+      )}
+
+      {/* REASONING: Critical & Statement Logic */}
+      {svgKind === 'critical-bridge' && (
+        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Critical Reasoning Assumption Bridge">
           <rect x="24" y="24" width="118" height="50" rx="10" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.6" />
-          <text x="83" y="46" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">PREMISE / CLUES</text>
-          <text x="83" y="61" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">Anchor Fixed Facts</text>
+          <text x="83" y="46" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">PREMISE</text>
+          <text x="83" y="61" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">Given Evidence</text>
 
           <line x1="142" y1="49" x2="164" y2="49" stroke="var(--accent)" strokeWidth="1.6" />
           <polygon points="164,45 171,49 164,53" fill="var(--accent)" />
 
           <rect x="171" y="24" width="118" height="50" rx="10" fill="var(--accent-subtle)" stroke="var(--border-strong)" strokeWidth="1.5" />
-          <text x="230" y="46" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">BRIDGE / TEST</text>
-          <text x="230" y="61" textAnchor="middle" fill="var(--text-secondary)" fontSize="8.5" fontFamily="var(--font-code)">Negate / Case Split</text>
+          <text x="230" y="46" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">ASSUMPTION</text>
+          <text x="230" y="61" textAnchor="middle" fill="var(--text-secondary)" fontSize="8.5" fontFamily="var(--font-code)">Negation Test</text>
 
           <line x1="289" y1="49" x2="311" y2="49" stroke="var(--emerald)" strokeWidth="1.6" />
           <polygon points="311,45 318,49 311,53" fill="var(--emerald)" />
 
           <rect x="318" y="24" width="118" height="50" rx="10" fill="var(--success-bg)" stroke="var(--success-border)" strokeWidth="1.6" />
-          <text x="377" y="46" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">DEDUCTION</text>
-          <text x="377" y="61" textAnchor="middle" fill="var(--success-text)" fontSize="8.5" fontFamily="var(--font-code)">100% Certain</text>
+          <text x="377" y="46" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">CONCLUSION</text>
+          <text x="377" y="61" textAnchor="middle" fill="var(--success-text)" fontSize="8.5" fontFamily="var(--font-code)">Must Follow</text>
 
           <text x="230" y="112" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
-            Eliminate outside assumptions &amp; extreme absolutes
+            If negating an option destroys the conclusion ⇒ Valid Assumption
           </text>
         </svg>
       )}
@@ -347,21 +469,57 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
         </svg>
       )}
 
-      {/* QUANT: Geometry, Mensuration, Number System, DI */}
-      {(svgKind === 'quant-geo' ||
-        svgKind === 'quant-number' ||
-        svgKind === 'quant-di') && (
-        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Geometry Number System and DI Blueprint">
-          <polygon points="50,115 160,115 105,28" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.8" />
-          <circle cx="105" cy="84" r="22" fill="none" stroke="var(--emerald)" strokeWidth="1.5" strokeDasharray="3 3" />
-          <text x="105" y="135" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">Area = ½bh | Cone = ⅓πr²h</text>
+      {/* QUANT: Geometry & Mensuration */}
+      {svgKind === 'quant-geo' && (
+        <svg viewBox="0 0 460 155" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Geometry and Mensuration Blueprint">
+          <polygon points="44,112 164,112 104,24" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.8" />
+          <circle cx="104" cy="82" r="22" fill="none" stroke="var(--emerald)" strokeWidth="1.5" strokeDasharray="3 3" />
+          <line x1="104" y1="24" x2="104" y2="112" stroke="var(--border-strong)" strokeDasharray="3 2" />
+          <text x="104" y="136" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="var(--font-code)">Area = ½bh · Equi = (√3/4)a²</text>
 
-          {[36, 62, 48, 80].map((h, i) => (
+          <ellipse cx="325" cy="36" rx="46" ry="12" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
+          <line x1="279" y1="36" x2="279" y2="100" stroke="var(--accent)" strokeWidth="1.5" />
+          <line x1="371" y1="36" x2="371" y2="100" stroke="var(--accent)" strokeWidth="1.5" />
+          <ellipse cx="325" cy="100" rx="46" ry="12" fill="none" stroke="var(--accent)" strokeWidth="1.5" />
+          <text x="325" y="72" textAnchor="middle" fill="var(--text-primary)" fontSize="9" fontFamily="var(--font-code)" fontWeight="700">πr²h</text>
+          <text x="325" y="136" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="var(--font-code)">Cone = ⅓πr²h · Sphere = ⁴⁄₃πr³</text>
+        </svg>
+      )}
+
+      {/* QUANT: Number System & Cyclicity */}
+      {svgKind === 'quant-number' && (
+        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Number System Unit Digit and HCF LCM Blueprint">
+          {[
+            { d: '2, 3, 7, 8', cyc: 'Cycle = 4', x: 24 },
+            { d: '4, 9', cyc: 'Odd/Even = 2', x: 171 },
+            { d: '0, 1, 5, 6', cyc: 'Same = 1', x: 318 },
+          ].map((c) => (
+            <g key={c.d}>
+              <rect x={c.x} y="20" width="118" height="54" rx="10" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.5" />
+              <text x={c.x + 59} y="43" textAnchor="middle" fill="var(--accent)" fontSize="10.5" fontFamily="var(--font-code)" fontWeight="700">{c.d}</text>
+              <text x={c.x + 59} y="61" textAnchor="middle" fill="var(--text-secondary)" fontSize="8.8" fontFamily="var(--font-code)">{c.cyc}</text>
+            </g>
+          ))}
+          <rect x="24" y="90" width="412" height="40" rx="9" fill="var(--accent-subtle)" stroke="var(--border-strong)" />
+          <text x="230" y="114" textAnchor="middle" fill="var(--text-primary)" fontSize="9.2" fontFamily="var(--font-code)" fontWeight="700">
+            First × Second = HCF × LCM  |  Sum of Divisors &amp; Remainder Theorem
+          </text>
+        </svg>
+      )}
+
+      {/* QUANT: Data Interpretation (Bar + Pie) */}
+      {svgKind === 'quant-di' && (
+        <svg viewBox="0 0 460 150" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Data Interpretation Pie and Bar Blueprint">
+          <circle cx="96" cy="70" r="42" fill="var(--bg-surface)" stroke="var(--accent)" strokeWidth="1.8" />
+          <path d="M96 70 L96 28 A42 42 0 0 1 134 88 Z" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.4" />
+          <text x="96" y="132" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="var(--font-code)">360° = 100% (1% = 3.6°)</text>
+
+          {[36, 62, 48, 82].map((h, i) => (
             <rect
               key={i}
-              x={245 + i * 40}
-              y={115 - h}
-              width="24"
+              x={235 + i * 42}
+              y={112 - h}
+              width="26"
               height={h}
               rx="4"
               fill={i === 3 ? 'var(--accent)' : 'var(--accent-subtle)'}
@@ -369,8 +527,8 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
               strokeWidth="1.2"
             />
           ))}
-          <line x1="230" y1="115" x2="410" y2="115" stroke="var(--border-strong)" strokeWidth="1.5" />
-          <text x="320" y="135" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">360° = 100% Pie · First×Sec = HCF×LCM</text>
+          <line x1="220" y1="112" x2="408" y2="112" stroke="var(--border-strong)" strokeWidth="1.5" />
+          <text x="314" y="132" textAnchor="middle" fill="var(--text-muted)" fontSize="8.8" fontFamily="var(--font-code)">% Growth = (New − Old) / Old × 100</text>
         </svg>
       )}
 
@@ -391,31 +549,71 @@ export const SubjectConceptSVG: React.FC<SubjectSVGProps> = ({ svgKind, title, s
         </svg>
       )}
 
-      {/* ENGLISH: RC, Para-Jumbles, Vocabulary */}
-      {(svgKind === 'english-rc' ||
-        svgKind === 'english-pj' ||
-        svgKind === 'english-vocab') && (
-        <svg viewBox="0 0 460 140" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="English Verbal Structure Blueprint">
-          <rect x="24" y="24" width="118" height="48" rx="10" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
-          <text x="83" y="45" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">ANCHOR / ROOT</text>
-          <text x="83" y="60" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">Subject / Main Idea</text>
+      {/* ENGLISH: Reading Comprehension Funnel */}
+      {svgKind === 'english-rc' && (
+        <svg viewBox="0 0 460 145" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Reading Comprehension Structure Funnel">
+          <rect x="24" y="22" width="118" height="50" rx="10" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.5" />
+          <text x="83" y="44" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">MAIN IDEA</text>
+          <text x="83" y="59" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">1st &amp; Last Para</text>
 
-          <line x1="142" y1="48" x2="164" y2="48" stroke="var(--emerald)" strokeWidth="1.6" />
-          <polygon points="164,44 171,48 164,52" fill="var(--emerald)" />
+          <line x1="142" y1="47" x2="164" y2="47" stroke="var(--emerald)" strokeWidth="1.6" />
+          <polygon points="164,43 171,47 164,51" fill="var(--emerald)" />
 
-          <rect x="171" y="24" width="118" height="48" rx="10" fill="var(--bg-surface)" stroke="var(--border-strong)" strokeWidth="1.5" />
-          <text x="230" y="45" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">CONNECTOR</text>
-          <text x="230" y="60" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">Pronoun / Contrast</text>
+          <rect x="171" y="22" width="118" height="50" rx="10" fill="var(--bg-surface)" stroke="var(--border-strong)" strokeWidth="1.5" />
+          <text x="230" y="44" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">AUTHOR TONE</text>
+          <text x="230" y="59" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">Critical / Neutral</text>
 
-          <line x1="289" y1="48" x2="311" y2="48" stroke="var(--accent)" strokeWidth="1.6" />
-          <polygon points="311,44 318,48 311,52" fill="var(--accent)" />
+          <line x1="289" y1="47" x2="311" y2="47" stroke="var(--accent)" strokeWidth="1.6" />
+          <polygon points="311,43 318,47 311,51" fill="var(--accent)" />
 
-          <rect x="318" y="24" width="118" height="48" rx="10" fill="var(--success-bg)" stroke="var(--success-border)" strokeWidth="1.5" />
-          <text x="377" y="45" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">TONE / FIT</text>
-          <text x="377" y="60" textAnchor="middle" fill="var(--success-text)" fontSize="8.5" fontFamily="var(--font-code)">Verify Context</text>
+          <rect x="318" y="22" width="118" height="50" rx="10" fill="var(--success-bg)" stroke="var(--success-border)" strokeWidth="1.5" />
+          <text x="377" y="44" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">INFERENCE</text>
+          <text x="377" y="59" textAnchor="middle" fill="var(--success-text)" fontSize="8.5" fontFamily="var(--font-code)">No Extreme Words</text>
 
           <text x="230" y="108" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
-            Noun → Pronoun Pairs  |  Contrast Shifts (However / Yet)
+            Avoid &quot;Always / Never / Only&quot; traps · Stay inside passage scope
+          </text>
+        </svg>
+      )}
+
+      {/* ENGLISH: Para-Jumbles & Sentence Connectors */}
+      {svgKind === 'english-pj' && (
+        <svg viewBox="0 0 460 145" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Para-Jumble Opener Pair Closer Chain">
+          {[
+            { t: 'OPENER', s: 'Full Noun / Intro', x: 24, c: 'var(--accent)' },
+            { t: 'PAIR', s: 'Noun → Pronoun', x: 171, c: 'var(--emerald)' },
+            { t: 'CLOSER', s: 'Thus / Hence', x: 318, c: 'var(--text-primary)' },
+          ].map((n, i) => (
+            <g key={n.t}>
+              <rect x={n.x} y="24" width="118" height="50" rx="10" fill="var(--bg-surface)" stroke={n.c} strokeWidth="1.6" />
+              <text x={n.x + 59} y="46" textAnchor="middle" fill={n.c} fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">{n.t}</text>
+              <text x={n.x + 59} y="61" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">{n.s}</text>
+              {i < 2 && <line x1={n.x + 118} y1="49" x2={n.x + 147} y2="49" stroke="var(--accent)" strokeWidth="1.6" />}
+            </g>
+          ))}
+          <text x="230" y="108" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Acronym Rule: Full Name first → Acronym next  |  Chronology: Past → Present
+          </text>
+        </svg>
+      )}
+
+      {/* ENGLISH: Vocabulary Morphology & Context */}
+      {svgKind === 'english-vocab' && (
+        <svg viewBox="0 0 460 145" className="w-full max-w-[440px] mx-auto h-auto" role="img" aria-label="Vocabulary Root Prefix Suffix Morphology">
+          <rect x="34" y="24" width="110" height="46" rx="10" fill="var(--bg-surface)" stroke="var(--border-strong)" />
+          <text x="89" y="45" textAnchor="middle" fill="var(--text-primary)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">PREFIX</text>
+          <text x="89" y="60" textAnchor="middle" fill="var(--text-muted)" fontSize="8.5" fontFamily="var(--font-code)">Bene / Mal / Anti</text>
+
+          <rect x="175" y="24" width="110" height="46" rx="10" fill="var(--accent-subtle)" stroke="var(--accent)" strokeWidth="1.6" />
+          <text x="230" y="45" textAnchor="middle" fill="var(--accent)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">ROOT</text>
+          <text x="230" y="60" textAnchor="middle" fill="var(--text-secondary)" fontSize="8.5" fontFamily="var(--font-code)">Chron / Loq / Duc</text>
+
+          <rect x="316" y="24" width="110" height="46" rx="10" fill="var(--success-bg)" stroke="var(--success-border)" />
+          <text x="371" y="45" textAnchor="middle" fill="var(--success-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">SUFFIX</text>
+          <text x="371" y="60" textAnchor="middle" fill="var(--success-text)" fontSize="8.5" fontFamily="var(--font-code)">-tion / -ous / -ize</text>
+
+          <text x="230" y="108" textAnchor="middle" fill="var(--text-muted)" fontSize="9" fontFamily="var(--font-code)">
+            Check +/- tone polarity &amp; contrast clues (&quot;despite / although&quot;)
           </text>
         </svg>
       )}

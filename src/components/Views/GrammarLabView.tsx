@@ -25,6 +25,7 @@ import {
 import { AnimatePresence, motion } from 'motion/react';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { SyntaxTreeSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { PrepositionSpatialSVG, TenseTimelineExplainerSVG } from '../VectorDiagrams/LanguageExplainerSVGs';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
@@ -195,7 +196,9 @@ export const GrammarLabView: React.FC = () => {
         >
           {/* TAB 1: VISUAL 6-TENSE TIMELINE */}
       {tab === 'tenses' && (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div className="space-y-4">
+          <TenseTimelineExplainerSVG />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {TENSE_GUIDE_CARDS.map((card) => (
             <div
               key={card.id}
@@ -250,12 +253,15 @@ export const GrammarLabView: React.FC = () => {
               </div>
             </div>
           ))}
+          </div>
         </div>
       )}
 
       {/* TAB 2: CORE GRAMMAR RULES */}
       {tab === 'rules' && (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div className="space-y-4">
+          <PrepositionSpatialSVG />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {CORE_GRAMMAR_RULES.map((rule) => (
             <div
               key={rule.id}
@@ -305,6 +311,7 @@ export const GrammarLabView: React.FC = () => {
               </div>
             </div>
           ))}
+          </div>
         </div>
       )}
 

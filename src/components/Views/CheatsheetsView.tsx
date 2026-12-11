@@ -288,9 +288,11 @@ export const CheatsheetsView: React.FC = () => {
           {quantVisible.visual && (
             <div className="p-5 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-3">
               <h2 className="text-base font-bold text-[var(--text-primary)]">
-                Geometry &amp; DI Quick Visual
+                Geometry, Number System &amp; DI Quick Visuals
               </h2>
-              <SubjectConceptSVG svgKind="quant-geo" title="Geometry & DI Quick Reference" />
+              <SubjectConceptSVG svgKind="quant-geo" title="Geometry & Mensuration Blueprint" />
+              <SubjectConceptSVG svgKind="quant-di" title="Data Interpretation Pie & Bar" />
+              <SubjectConceptSVG svgKind="quant-number" title="Unit Digit Cyclicity & HCF/LCM" />
             </div>
           )}
         </div>
@@ -373,6 +375,8 @@ export const CheatsheetsView: React.FC = () => {
             <>
               <SubjectConceptSVG svgKind="syl-type-4" title="Only a Few & Only Blueprint" />
               <SubjectConceptSVG svgKind="seating-circular" title="Seating & Circular Rules" />
+              <SubjectConceptSVG svgKind="inequality-chain" title="Inequality Sign Priority Ladder" />
+              <SubjectConceptSVG svgKind="series-diff" title="Series Difference Pyramid" />
             </>
           )}
         </div>
@@ -455,6 +459,8 @@ export const CheatsheetsView: React.FC = () => {
                 })}
               </div>
               <SubjectConceptSVG svgKind="english-pj" title="Para-Jumble & RC Structure" />
+              <SubjectConceptSVG svgKind="english-rc" title="Reading Comprehension Funnel" />
+              <SubjectConceptSVG svgKind="english-vocab" title="Vocabulary Root Morphology" />
             </div>
           )}
         </div>

@@ -52,6 +52,10 @@ import {
 } from '../../services/spokenPracticeGenerator';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { AcousticWaveSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import {
+  ModalPolitenessScaleSVG,
+  ZeroUmmFluencyFlowSVG,
+} from '../VectorDiagrams/LanguageExplainerSVGs';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { triggerCelebration } from '../../services/celebrationService';
@@ -1128,6 +1132,10 @@ export const SpokenEnglishView: React.FC = () => {
       {/* TAB: CAN / COULD / WOULD / SHOULD MODAL MASTERY */}
       {tab === 'modals' && (
         <div className="space-y-6">
+          <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+            <ModalPolitenessScaleSVG />
+            <ZeroUmmFluencyFlowSVG />
+          </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
             {MODAL_RULE_CARDS.map((card) => (
               <div
