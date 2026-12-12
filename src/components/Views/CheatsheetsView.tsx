@@ -6,6 +6,7 @@ import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { BlueprintCompassSVG } from '../VectorDiagrams/EditorialAccentSVGs';
 import { VisualSvgAtlasPanel } from '../VectorDiagrams/ExplainerSvgRenderer';
 import { BinaryText } from '../MotionBrew/binary-text';
+import { ContourLines } from '../MotionBrew/contour-lines';
 import { TOTAL_EXPLAINER_SVGS } from '../../data/svgExplainerCatalog';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { showToast } from '../../services/toastService';
@@ -85,7 +86,12 @@ export const CheatsheetsView: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      <div className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid surface-specular space-y-4">
+      <ContourLines
+        color="var(--border-strong)"
+        lines={12}
+        speed={0.8}
+        className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4"
+      >
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3.5">
             <BlueprintCompassSVG className="w-12 h-12 shrink-0 hidden sm:block" />
@@ -161,7 +167,7 @@ export const CheatsheetsView: React.FC = () => {
             />
           </div>
         </div>
-      </div>
+      </ContourLines>
 
       <AnimatePresence mode="wait">
         <motion.div

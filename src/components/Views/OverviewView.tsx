@@ -39,6 +39,7 @@ import { TiltCard } from '../MotionBrew/tilt-card';
 import { GradientText } from '../MotionBrew/gradient-text';
 import { MagneticButton } from '../MotionBrew/magnetic-button';
 import { BlurAccordion } from '../MotionBrew/blur-accordion';
+import { GravityTagPile } from '../MotionBrew/gravity-tag-pile';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
 export const OverviewView: React.FC = () => {
@@ -463,6 +464,48 @@ export const OverviewView: React.FC = () => {
                 'Switch between US / UK / IN accents in Spoken English, use the Shadow Lab mic to spot highlighted filler words (um, uh, like, basically), and drill Tenses & Modals in Grammar Lab.',
             },
           ]}
+        />
+      </motion.section>
+
+      {/* Row 9: Interactive 2D Physics Topic Pile (Motion Brew GravityTagPile) */}
+      <motion.section variants={staggerItemVariants}>
+        <GravityTagPile
+          title="Interactive Topic Explorer"
+          description="Drag, toss, or click any topic pill to jump straight into practice."
+          showReset
+          className="w-full h-72 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-primary)]"
+          titleClassName="text-[var(--text-primary)]"
+          descriptionClassName="text-[var(--text-muted)]"
+          tags={[
+            'Syllogisms',
+            'Seating Puzzles',
+            'Profit & Loss',
+            'Time & Work',
+            'Percentages',
+            'Data Interpretation',
+            'Para-Jumbles',
+            'Zero-Umm Fluency',
+            'Tenses & Modals',
+            '200 Explainer SVGs',
+            'Interactive SVGs',
+            '60s Speed Sprint',
+          ]}
+          onTagClick={(tag) => {
+            const label = typeof tag === 'string' ? tag : tag.label;
+            if (label === 'Syllogisms' || label === 'Seating Puzzles') setActiveTab('reasoning');
+            else if (
+              label === 'Profit & Loss' ||
+              label === 'Time & Work' ||
+              label === 'Percentages' ||
+              label === 'Data Interpretation'
+            )
+              setActiveTab('quant');
+            else if (label === 'Para-Jumbles') setActiveTab('english');
+            else if (label === 'Zero-Umm Fluency') setActiveTab('spoken-english');
+            else if (label === 'Tenses & Modals') setActiveTab('grammar-lab');
+            else if (label === '200 Explainer SVGs') setActiveTab('cheatsheets');
+            else setActiveTab('speed-arcade');
+          }}
         />
       </motion.section>
 

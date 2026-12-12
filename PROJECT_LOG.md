@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-12 11:56:37 (+05:30) |
+| **Last Log Sync** | 2026-12-12 12:03:40 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `0c310cb` (2026-12-12T01:09:44+05:30) |
-| **Total Commits** | 60 |
-| **Total Files Indexed** | 164 (163 tracked, 1 new untracked) |
-| **Working Tree** | 6 pending change(s) |
+| **Branch / HEAD** | `main` @ `6ef6798` (2026-12-12T11:56:47+05:30) |
+| **Total Commits** | 61 |
+| **Total Files Indexed** | 166 (164 tracked, 2 new untracked) |
+| **Working Tree** | 4 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-12 12:03:40 (+05:30)] Interactive 2D Physics Topic Pile & Live Topographic Contour Lines (DONE)
+- **Details:** Added Motion Brew GravityTagPile (gravity-tag-pile.tsx) interactive 2D-physics topic launcher to OverviewView.tsx and ContourLines (contour-lines.tsx) live interactive topographic background to CheatsheetsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
+- **Files Touched (4):** `M src/components/Views/CheatsheetsView.tsx`, `M src/components/Views/OverviewView.tsx`, `?? src/components/MotionBrew/contour-lines.tsx`, `?? src/components/MotionBrew/gravity-tag-pile.tsx`
+- **Git HEAD:** `main` @ `6ef6798`
 
 ### [2026-12-12 11:56:37 (+05:30)] Bring Motion Brew Animations & BlurAccordion to All Interior Pages (DONE)
 - **Details:** Added BlurAccordion (blur-accordion.tsx) and wired GradientText, BlurText, MagneticButton, and BlurAccordion into OverviewView, SubjectWorkbench (Reasoning/Quant/English), MockSimulatorView, SplitPaneSetsView, and MistakeVaultView; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
@@ -384,7 +389,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **164** project files across **17** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **166** project files across **17** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -396,7 +401,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 75.8 KB | 703 | `0c310cb` (2026-12-12) |
+| `PROJECT_LOG.md` | 76.8 KB | 710 | `6ef6798` (2026-12-12) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -520,17 +525,19 @@
 | `src/components/Layout/Sidebar.tsx` | 7.8 KB | 208 | `de82d85` (2026-12-10) |
 | `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
 
-### `src/components/MotionBrew` (14 files)
+### `src/components/MotionBrew` (16 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/MotionBrew/annotation-text.tsx` | 4.3 KB | 133 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/backspace-text.tsx` | 3.8 KB | 120 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/binary-text.tsx` | 3.1 KB | 100 | `0c310cb` (2026-12-12) |
-| `src/components/MotionBrew/blur-accordion.tsx` | 9.4 KB | 273 | new (uncommitted) |
+| `src/components/MotionBrew/blur-accordion.tsx` | 9.4 KB | 273 | `6ef6798` (2026-12-12) |
 | `src/components/MotionBrew/blur-text.tsx` | 3.4 KB | 102 | `0c310cb` (2026-12-12) |
+| `src/components/MotionBrew/contour-lines.tsx` | 12.4 KB | 424 | new (uncommitted) |
 | `src/components/MotionBrew/flip-words.tsx` | 3.7 KB | 110 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/gradient-text.tsx` | 2.1 KB | 68 | `0c310cb` (2026-12-12) |
+| `src/components/MotionBrew/gravity-tag-pile.tsx` | 32.2 KB | 996 | new (uncommitted) |
 | `src/components/MotionBrew/highlight-text.tsx` | 3.4 KB | 98 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/hold-to-confirm.tsx` | 8.5 KB | 266 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/magnetic-button.tsx` | 6.3 KB | 205 | `0c310cb` (2026-12-12) |
@@ -555,21 +562,21 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 24.7 KB | 481 | `0c310cb` (2026-12-12) |
+| `src/components/Views/CheatsheetsView.tsx` | 24.9 KB | 487 | `0c310cb` (2026-12-12) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.8 KB | 514 | `0c310cb` (2026-12-12) |
 | `src/components/Views/GrammarLabView.tsx` | 33.8 KB | 771 | `0c310cb` (2026-12-12) |
 | `src/components/Views/LandingPageView.tsx` | 29.8 KB | 670 | `0c310cb` (2026-12-12) |
 | `src/components/Views/LearningGamesDeck.tsx` | 48.4 KB | 1196 | `e642069` (2026-12-11) |
-| `src/components/Views/MistakeVaultView.tsx` | 22.7 KB | 522 | `0c310cb` (2026-12-12) |
-| `src/components/Views/MockSimulatorView.tsx` | 45.6 KB | 1043 | `01f8787` (2026-12-11) |
-| `src/components/Views/OverviewView.tsx` | 20.1 KB | 477 | `0c310cb` (2026-12-12) |
+| `src/components/Views/MistakeVaultView.tsx` | 22.7 KB | 522 | `6ef6798` (2026-12-12) |
+| `src/components/Views/MockSimulatorView.tsx` | 45.6 KB | 1043 | `6ef6798` (2026-12-12) |
+| `src/components/Views/OverviewView.tsx` | 21.9 KB | 520 | `6ef6798` (2026-12-12) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 23.4 KB | 581 | `0c310cb` (2026-12-12) |
-| `src/components/Views/SplitPaneSetsView.tsx` | 18.7 KB | 457 | `e642069` (2026-12-11) |
+| `src/components/Views/SplitPaneSetsView.tsx` | 18.7 KB | 457 | `6ef6798` (2026-12-12) |
 | `src/components/Views/SpokenEnglishView.tsx` | 77.7 KB | 1748 | `0c310cb` (2026-12-12) |
-| `src/components/Views/SubjectWorkbench.tsx` | 63.1 KB | 1325 | `9d70563` (2026-12-11) |
+| `src/components/Views/SubjectWorkbench.tsx` | 63.1 KB | 1325 | `6ef6798` (2026-12-12) |
 
 ### `src/context` (1 file)
 
@@ -642,10 +649,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**60** commits, newest first).
+> Complete git history (**61** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 61 | 2026-12-12 | `6ef6798` | 7 | feat(ui): bring Motion Brew animations & BlurAccordion to all interior views |
 | 60 | 2026-12-12 | `0c310cb` | 22 | feat(ui): integrate 13 Motion Brew animations across all views |
 | 59 | 2026-12-11 | `ff3c933` | 3 | feat(ui): add US/UK/IN accent selector, filler highlighter & smart weak-area queue |
 | 58 | 2026-12-11 | `e642069` | 7 | feat(ui): add scroll progress bar, spring modal & smooth transitions across app |
