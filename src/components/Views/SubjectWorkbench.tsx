@@ -23,6 +23,9 @@ import type { ChapterMeta, ChapterPack, CurriculumMCQ } from '../../types/curric
 import { SlidingSegmentedControl, EditorialHoverCard } from '../Common/EditorialMotionCards';
 import { SubjectConceptSVG } from '../VectorDiagrams/SubjectConceptSVG';
 import { TopicExplainerDeck } from '../VectorDiagrams/ExplainerSvgRenderer';
+import { GradientText } from '../MotionBrew/gradient-text';
+import { BlurText } from '../MotionBrew/blur-text';
+import { BlurAccordion } from '../MotionBrew/blur-accordion';
 import { ScrollProgressBar } from '../Common/ScrollProgressBar';
 import { SkeletonCard } from '../Common/SkeletonCard';
 import { recordStudySession } from '../../services/studyActivityService';
@@ -1019,9 +1022,21 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
             <div className="text-[11px] font-mono uppercase text-[var(--accent)]">
               {pillarLabel}
             </div>
-            <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
-              {heading}
-            </h1>
+            <GradientText
+              text={heading}
+              as="h1"
+              colors={['var(--text-primary)', 'var(--accent)', 'var(--emerald)']}
+              className="text-2xl sm:text-3xl font-black tracking-tight"
+            />
+            <BlurText
+              text={`Visual SVG blueprints, worked examples & 250 unique-parameter MCQs per type.`}
+              as="p"
+              trigger="mount"
+              stagger={0.03}
+              duration={0.4}
+              blur={6}
+              className="text-xs text-[var(--text-muted)] mt-0.5"
+            />
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
@@ -1117,6 +1132,19 @@ export const SubjectWorkbench: React.FC<SubjectWorkbenchProps> = ({
           </div>
         </div>
       </div>
+
+      <BlurAccordion
+        className="w-full rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] p-2"
+        defaultOpen={[]}
+        items={[
+          {
+            id: `strat-${pillarLabel}`,
+            title: `${heading} — Exam Speed Strategy & Visual Guide`,
+            content:
+              'Start each chapter by reviewing its 3–5 Visual Explainer SVGs, then solve the 3 Worked Examples before running the 250-MCQ drills. Flag tricky items to review them later in Mistake Vault.',
+          },
+        ]}
+      />
 
       {viewMode === 'path' ? (
         /* Skill-Tree Connected Path View */

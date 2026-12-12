@@ -13,6 +13,8 @@ import {
 } from 'lucide-react';
 import { SPLIT_PANE_SETS } from '../../data/splitPaneSets';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
+import { GradientText } from '../MotionBrew/gradient-text';
+import { BlurText } from '../MotionBrew/blur-text';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 import { recordStudySession } from '../../services/studyActivityService';
 import { recordMistake } from '../../services/mistakeVaultService';
@@ -151,9 +153,21 @@ export const SplitPaneSetsView: React.FC = () => {
               <Columns2 className="w-3.5 h-3.5" />
               <span>CAT · CLAT · IBPS Split-Screen Lab</span>
             </div>
-            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-              RC Passages, DI Charts &amp; DILR Sets
-            </h1>
+            <GradientText
+              text="RC Passages, DI Charts & DILR Sets"
+              as="h1"
+              colors={['var(--text-primary)', 'var(--accent)', 'var(--emerald)']}
+              className="text-2xl font-black tracking-tight"
+            />
+            <BlurText
+              text="Sticky split-pane stimulus with paragraph highlighting, live timer & instant explanations."
+              as="p"
+              trigger="mount"
+              stagger={0.03}
+              duration={0.45}
+              blur={6}
+              className="text-xs text-[var(--text-muted)] mt-0.5"
+            />
           </div>
 
           <div className="flex flex-wrap items-center gap-2">

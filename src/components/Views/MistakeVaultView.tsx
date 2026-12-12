@@ -32,6 +32,8 @@ import { showToast } from '../../services/toastService';
 import { SlidingSegmentedControl } from '../Common/EditorialMotionCards';
 import { VaultShieldSVG } from '../VectorDiagrams/EditorialAccentSVGs';
 import { HoldToConfirm } from '../MotionBrew/hold-to-confirm';
+import { GradientText } from '../MotionBrew/gradient-text';
+import { BlurText } from '../MotionBrew/blur-text';
 import { viewTransitionVariants } from '../../lib/motionTokens';
 
 export const MistakeVaultView: React.FC = () => {
@@ -129,9 +131,21 @@ export const MistakeVaultView: React.FC = () => {
                 <ShieldAlert className="w-3.5 h-3.5" />
                 <span>Auto-Captured Error Log &amp; Targeted Re-Practice</span>
               </div>
-              <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
-                Mistake Vault ({items.length})
-              </h1>
+              <GradientText
+                text={`Mistake Vault (${items.length})`}
+                as="h1"
+                colors={['var(--text-primary)', 'var(--accent)', 'var(--emerald)']}
+                className="text-2xl font-black tracking-tight"
+              />
+              <BlurText
+                text="Every wrong answer is captured here for spaced re-practice and personal takeaways."
+                as="p"
+                trigger="mount"
+                stagger={0.03}
+                duration={0.4}
+                blur={6}
+                className="text-xs text-[var(--text-muted)] mt-0.5"
+              />
             </div>
           </div>
 

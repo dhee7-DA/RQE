@@ -37,6 +37,8 @@ import {
 } from '../../services/mockEngine';
 import { DynamicQuestionSVG } from '../VectorDiagrams/DynamicQuestionSVG';
 import { ChronometerPulseSVG } from '../VectorDiagrams/EditorialAccentSVGs';
+import { GradientText } from '../MotionBrew/gradient-text';
+import { BlurText } from '../MotionBrew/blur-text';
 import { springs } from '../../lib/motionTokens';
 
 type ReviewFilter = 'all' | 'wrong' | 'skipped' | 'marked' | 'correct';
@@ -236,12 +238,21 @@ export const MockSimulatorView: React.FC = () => {
             <div className="flex items-center gap-3.5">
               <ChronometerPulseSVG className="w-12 h-12 shrink-0 hidden sm:block" />
               <div>
-                <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
-                  Prelims (RQE) Mock Engine
-                </h1>
-                <p className="text-xs sm:text-sm text-[var(--text-secondary)] max-w-2xl leading-relaxed mt-1.5">
-                  Choose an authentic Exam Blueprint or pick specific weak chapters across all 38 chapters.
-                </p>
+                <GradientText
+                  text="Prelims (RQE) Mock Engine"
+                  as="h1"
+                  colors={['var(--text-primary)', 'var(--accent)', 'var(--emerald)']}
+                  className="text-2xl sm:text-3xl font-black tracking-tight"
+                />
+                <BlurText
+                  text="Choose an authentic Exam Blueprint or pick specific weak chapters across all 38 chapters."
+                  as="p"
+                  trigger="mount"
+                  stagger={0.03}
+                  duration={0.45}
+                  blur={6}
+                  className="text-xs sm:text-sm text-[var(--text-secondary)] max-w-2xl leading-relaxed mt-1.5"
+                />
               </div>
             </div>
 

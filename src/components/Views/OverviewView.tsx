@@ -36,6 +36,9 @@ import { ExamCountdownPill } from '../Common/ExamCountdownPill';
 import { getMistakes } from '../../services/mistakeVaultService';
 import { getChapterStatsMap } from '../../services/chapterProgressService';
 import { TiltCard } from '../MotionBrew/tilt-card';
+import { GradientText } from '../MotionBrew/gradient-text';
+import { MagneticButton } from '../MotionBrew/magnetic-button';
+import { BlurAccordion } from '../MotionBrew/blur-accordion';
 import { staggerContainerVariants, staggerItemVariants } from '../../lib/motionTokens';
 
 export const OverviewView: React.FC = () => {
@@ -211,9 +214,12 @@ export const OverviewView: React.FC = () => {
               </div>
               <ExamCountdownPill />
             </div>
-            <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-[var(--text-primary)]">
-              Prelims (RQE) Workbench
-            </h1>
+            <GradientText
+              text="Prelims (RQE) Workbench"
+              as="h1"
+              colors={['var(--text-primary)', 'var(--accent)', 'var(--emerald)']}
+              className="text-2xl sm:text-3xl font-black tracking-tight"
+            />
             <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed max-w-2xl">
               {profile.description} Marking:{' '}
               <span className="font-mono font-bold text-[var(--text-primary)]">
@@ -224,14 +230,15 @@ export const OverviewView: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5 pt-1">
-            <button
-              type="button"
+            <MagneticButton
+              size="sm"
+              strength={0.22}
               onClick={() => setActiveTab('mock-engine')}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold shadow-sm btn-tactile cursor-pointer"
+              className="h-9 px-4 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-bold shadow-sm cursor-pointer"
             >
               <Timer className="w-4 h-4" />
               <span>Launch {profile.shortName} Mock</span>
-            </button>
+            </MagneticButton>
             <button
               type="button"
               onClick={() => setActiveTab('speed-arcade')}
@@ -429,6 +436,34 @@ export const OverviewView: React.FC = () => {
       {/* Row 7: Daily 5-Minute Spoken & Grammar Routine */}
       <motion.section variants={staggerItemVariants}>
         <DailySpeakingWorkoutCard />
+      </motion.section>
+
+      {/* Row 8: Quick Mastery Playbook (Motion Brew BlurAccordion) */}
+      <motion.section variants={staggerItemVariants}>
+        <BlurAccordion
+          className="w-full rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] p-2.5"
+          defaultOpen={[]}
+          items={[
+            {
+              id: 'daily-loop',
+              title: 'Recommended 30-Minute Daily Mastery Loop',
+              content:
+                '1) Complete Today’s 5-Min English Workout above → 2) Solve 15 questions in your weakest chapter → 3) Clear 5 items in Mistake Vault → 4) Run one 60s Speed Arcade sprint or Interactive SVG drill.',
+            },
+            {
+              id: 'svg-learning',
+              title: 'How to Use the 200+ Explainer & Interactive SVGs',
+              content:
+                'Every chapter includes 3–5 topic-specific visual diagrams right inside the chapter view, plus 10 clickable SVG drills in Speed Arcade and Grammar Lab to lock formulas and grammar rules visually.',
+            },
+            {
+              id: 'spoken-fluency',
+              title: 'Zero-Umm Spoken English & Grammar Routine',
+              content:
+                'Switch between US / UK / IN accents in Spoken English, use the Shadow Lab mic to spot highlighted filler words (um, uh, like, basically), and drill Tenses & Modals in Grammar Lab.',
+            },
+          ]}
+        />
       </motion.section>
 
       <DailyChallengeModal
