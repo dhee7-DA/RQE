@@ -29,8 +29,9 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setTheme] = useState<ThemeMode>(() => {
     try {
-      if (localStorage.getItem('rqe_theme_migrated_pond') !== '1') {
-        localStorage.setItem('rqe_theme_migrated_pond', '1');
+      if (localStorage.getItem('rqe_theme_migrated_pond_v2') !== '1') {
+        localStorage.setItem('rqe_theme_migrated_pond_v2', '1');
+        localStorage.setItem('rqe_theme', 'pond');
         return 'pond';
       }
       return (localStorage.getItem('rqe_theme') as ThemeMode) || 'pond';

@@ -169,7 +169,16 @@ function ContourField({
       }
     };
 
+    const resolveStrokeColor = () => {
+      if (!color.startsWith('var(')) return color;
+      const match = color.match(/var\((--[^,)]+)/);
+      if (!match) return '#52525b';
+      const val = getComputedStyle(document.documentElement).getPropertyValue(match[1]).trim();
+      return val || '#52525b';
+    };
+
     const draw = () => {
+      const resolvedColor = resolveStrokeColor();
       ctx.clearRect(0, 0, w, h);
       const start = reveal.current;
       const pr = still
@@ -264,7 +273,7 @@ function ContourField({
         ctx.clip();
       }
       ctx.lineCap = "round";
-      ctx.strokeStyle = color;
+      ctx.strokeStyle = resolvedColor;
       ctx.globalAlpha = 0.16;
       ctx.lineWidth = 1;
       ctx.stroke(path);
@@ -281,7 +290,7 @@ function ContourField({
           glow.y,
           150,
         );
-        g.addColorStop(0, color);
+        g.addColorStop(0, resolvedColor);
         g.addColorStop(1, "transparent");
         ctx.strokeStyle = g;
         ctx.globalAlpha = 0.6 * glow.a;

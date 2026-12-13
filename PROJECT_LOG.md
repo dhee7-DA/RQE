@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-13 17:00:48 (+05:30) |
+| **Last Log Sync** | 2026-12-13 18:13:57 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `dc545e9` (2026-12-12T12:03:49+05:30) |
-| **Total Commits** | 62 |
+| **Branch / HEAD** | `main` @ `c63f972` (2026-12-13T17:00:57+05:30) |
+| **Total Commits** | 63 |
 | **Total Files Indexed** | 166 (166 tracked, 0 new untracked) |
-| **Working Tree** | 7 pending change(s) |
+| **Working Tree** | 8 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-13 18:13:57 (+05:30)] Landing Page Butterfly Pond Overhaul, Bento Showcase, Aspirant Inspirations & Visual QA Fixes (DONE)
+- **Details:** Added ContourLines hero stage (fixed CanvasGradient CSS var resolution in contour-lines.tsx), playable InteractiveCompassSVG + Obsidian Spoken Fluency Bento cards, Aspirant Inspirations switcher, strict-mode-safe Butterfly Pond theme default, Palette icon in ThemeSelector, BackToTopButton desktop footer clearance, SyllogismVennDiagram callout separation, and 390px mobile responsive polish; verified visually in Chromium + oxlint 0 errors + vite build + smoke_check passed across 12 routes
+- **Files Touched (8):** `M src/components/Common/BackToTopButton.tsx`, `M src/components/Layout/ThemeSelector.tsx`, `M src/components/MotionBrew/contour-lines.tsx`, `M src/components/VectorDiagrams/SyllogismVennDiagram.tsx`, `M src/components/Views/CheatsheetsView.tsx`, `M src/components/Views/LandingPageView.tsx`, `M src/context/ThemeContext.tsx`, `M src/index.css`
+- **Git HEAD:** `main` @ `c63f972`
 
 ### [2026-12-13 17:00:48 (+05:30)] Butterfly Pond Design System Transformation (Pond Theme, Obsidian Rail & Blueprint Portals) (DONE)
 - **Details:** Applied Butterfly Pond aesthetic (#E1EBF7 pale ice blue canvas, Newsreader editorial serif headings, obsidian dark utility cards & left rail, Acid Lime #C6F432 / Lavender #C9BAEC / Amber #F7C948 / Coral #F59CA9 highlights) across index.css, ThemeContext, ThemeSelector, Sidebar, Header, and LandingPageView (staggered title blocks, 4-column isometric wireframe cards, interactive A-D system overview); oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
@@ -406,7 +411,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 77.7 KB | 718 | `dc545e9` (2026-12-12) |
+| `PROJECT_LOG.md` | 78.8 KB | 724 | `c63f972` (2026-12-13) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -491,7 +496,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/App.tsx` | 5.8 KB | 169 | `e642069` (2026-12-11) |
-| `src/index.css` | 28.4 KB | 1034 | `e642069` (2026-12-11) |
+| `src/index.css` | 28.5 KB | 1036 | `c63f972` (2026-12-13) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Common` (20 files)
@@ -524,11 +529,11 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Layout/FloatingCommandDock.tsx` | 4.5 KB | 108 | `90c6aa8` (2026-12-11) |
-| `src/components/Layout/Header.tsx` | 8.3 KB | 194 | `e642069` (2026-12-11) |
+| `src/components/Layout/Header.tsx` | 8.3 KB | 194 | `c63f972` (2026-12-13) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 6.0 KB | 140 | `4e1e757` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
-| `src/components/Layout/Sidebar.tsx` | 8.8 KB | 234 | `de82d85` (2026-12-10) |
-| `src/components/Layout/ThemeSelector.tsx` | 13.7 KB | 330 | `c44697c` (2026-12-03) |
+| `src/components/Layout/Sidebar.tsx` | 8.8 KB | 234 | `c63f972` (2026-12-13) |
+| `src/components/Layout/ThemeSelector.tsx` | 13.7 KB | 331 | `c63f972` (2026-12-13) |
 
 ### `src/components/MotionBrew` (16 files)
 
@@ -539,7 +544,7 @@
 | `src/components/MotionBrew/binary-text.tsx` | 3.1 KB | 100 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/blur-accordion.tsx` | 9.4 KB | 273 | `6ef6798` (2026-12-12) |
 | `src/components/MotionBrew/blur-text.tsx` | 3.4 KB | 102 | `0c310cb` (2026-12-12) |
-| `src/components/MotionBrew/contour-lines.tsx` | 12.4 KB | 424 | `dc545e9` (2026-12-12) |
+| `src/components/MotionBrew/contour-lines.tsx` | 12.7 KB | 433 | `dc545e9` (2026-12-12) |
 | `src/components/MotionBrew/flip-words.tsx` | 3.7 KB | 110 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/gradient-text.tsx` | 2.1 KB | 68 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/gravity-tag-pile.tsx` | 32.2 KB | 996 | `dc545e9` (2026-12-12) |
@@ -561,7 +566,7 @@
 | `src/components/VectorDiagrams/InteractiveSvgDrills.tsx` | 56.4 KB | 1345 | `2ffed51` (2026-12-11) |
 | `src/components/VectorDiagrams/LanguageExplainerSVGs.tsx` | 10.2 KB | 194 | `422fe25` (2026-12-11) |
 | `src/components/VectorDiagrams/SubjectConceptSVG.tsx` | 43.6 KB | 636 | `422fe25` (2026-12-11) |
-| `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.5 KB | 356 | `87c9717` (2026-12-06) |
+| `src/components/VectorDiagrams/SyllogismVennDiagram.tsx` | 20.8 KB | 359 | `87c9717` (2026-12-06) |
 
 ### `src/components/Views` (15 files)
 
@@ -571,7 +576,7 @@
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.8 KB | 514 | `0c310cb` (2026-12-12) |
 | `src/components/Views/GrammarLabView.tsx` | 33.8 KB | 771 | `0c310cb` (2026-12-12) |
-| `src/components/Views/LandingPageView.tsx` | 40.8 KB | 892 | `0c310cb` (2026-12-12) |
+| `src/components/Views/LandingPageView.tsx` | 52.2 KB | 1139 | `c63f972` (2026-12-13) |
 | `src/components/Views/LearningGamesDeck.tsx` | 48.4 KB | 1196 | `e642069` (2026-12-11) |
 | `src/components/Views/MistakeVaultView.tsx` | 22.7 KB | 522 | `6ef6798` (2026-12-12) |
 | `src/components/Views/MockSimulatorView.tsx` | 45.6 KB | 1043 | `6ef6798` (2026-12-12) |
@@ -587,7 +592,7 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/context/ThemeContext.tsx` | 4.4 KB | 167 | `7b91c52` (2026-12-07) |
+| `src/context/ThemeContext.tsx` | 4.4 KB | 168 | `c63f972` (2026-12-13) |
 
 ### `src/data` (22 files)
 
@@ -645,7 +650,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/types/curriculum.ts` | 1.2 KB | 63 | `97fbd40` (2026-12-03) |
 | `src/types/reasoning.ts` | 1.2 KB | 59 | `97fbd40` (2026-12-03) |
-| `src/types/rqe.ts` | 1.5 KB | 88 | `de82d85` (2026-12-10) |
+| `src/types/rqe.ts` | 1.5 KB | 88 | `c63f972` (2026-12-13) |
 
 <!-- AUTO:FILES:END -->
 
@@ -654,10 +659,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**62** commits, newest first).
+> Complete git history (**63** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 63 | 2026-12-13 | `c63f972` | 8 | feat(ui): apply Butterfly Pond design system across app shell and landing page |
 | 62 | 2026-12-12 | `dc545e9` | 5 | feat(ui): add 2D physics GravityTagPile on Overview & ContourLines on Cheatsheets |
 | 61 | 2026-12-12 | `6ef6798` | 7 | feat(ui): bring Motion Brew animations & BlurAccordion to all interior views |
 | 60 | 2026-12-12 | `0c310cb` | 22 | feat(ui): integrate 13 Motion Brew animations across all views |

@@ -119,11 +119,14 @@ export const SyllogismConceptSVG: React.FC<ConceptDiagramProps> = ({ typeId }) =
           <circle cx="135" cy="88" r="42" fill="var(--bg-surface-elevated)" fillOpacity="0.6" stroke="var(--border-strong)" strokeWidth="1.6" />
           <text x="58" y="92" textAnchor="middle" fill="var(--text-primary)" fontSize="11" fontFamily="var(--font-code)" fontWeight="700">A</text>
           <text x="155" y="92" textAnchor="middle" fill="var(--text-primary)" fontSize="11" fontFamily="var(--font-code)" fontWeight="700">B</text>
-          {/* Twin markers */}
-          <circle cx="106" cy="88" r="4" fill="var(--emerald)" />
-          <text x="106" y="106" textAnchor="middle" fill="var(--emerald)" fontSize="9" fontFamily="var(--font-code)">Some ✓</text>
-          <circle cx="52" cy="70" r="4" fill="var(--crimson)" />
-          <text x="58" y="58" textAnchor="middle" fill="var(--error-text)" fontSize="9" fontFamily="var(--font-code)">Not ✗</text>
+          {/* Twin markers with clean outside-circle callouts */}
+          <circle cx="108" cy="88" r="4" fill="var(--emerald)" />
+          <line x1="108" y1="92" x2="122" y2="144" stroke="var(--emerald)" strokeWidth="1" strokeDasharray="2 2" />
+          <text x="128" y="156" textAnchor="middle" fill="var(--emerald)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">Some ✓</text>
+
+          <circle cx="62" cy="68" r="4" fill="var(--crimson)" />
+          <line x1="62" y1="72" x2="54" y2="144" stroke="var(--crimson)" strokeWidth="1" strokeDasharray="2 2" />
+          <text x="54" y="156" textAnchor="middle" fill="var(--error-text)" fontSize="9.5" fontFamily="var(--font-code)" fontWeight="700">Not ✗</text>
 
           <line x1="210" y1="22" x2="210" y2="152" stroke="var(--border-subtle)" strokeWidth="1" strokeDasharray="3 3" />
 
