@@ -11,8 +11,8 @@ export const motionTokens = {
     fast: 0.18,
     normal: 0.24,
     slow: 0.36,
-    page: 0.20,
-    exit: 0.13
+    page: 0.18,
+    exit: 0.08
   },
   ease: {
     out: [0.16, 1, 0.3, 1] as const,

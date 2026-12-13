@@ -26,17 +26,28 @@ interface ThemeContextType {
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
+const VALID_THEMES: ThemeMode[] = [
+  'monochrome',
+  'ink',
+  'pink',
+  'carbon',
+  'amber',
+  'violet',
+  'cobalt',
+  'slate',
+  'paper',
+  'chalk',
+  'sage',
+  'rose',
+];
+
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setTheme] = useState<ThemeMode>(() => {
     try {
-      if (localStorage.getItem('rqe_theme_migrated_pond_v2') !== '1') {
-        localStorage.setItem('rqe_theme_migrated_pond_v2', '1');
-        localStorage.setItem('rqe_theme', 'pond');
-        return 'pond';
-      }
-      return (localStorage.getItem('rqe_theme') as ThemeMode) || 'pond';
+      const saved = localStorage.getItem('rqe_theme') as ThemeMode | null;
+      return saved && VALID_THEMES.includes(saved) ? saved : 'monochrome';
     } catch {
-      return 'pond';
+      return 'monochrome';
     }
   });
 

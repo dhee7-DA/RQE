@@ -1,5 +1,4 @@
 export type ThemeMode =
-  | 'pond'
   | 'monochrome'
   | 'ink'
   | 'pink'

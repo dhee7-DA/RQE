@@ -7,14 +7,6 @@ import { popoverPanelVariants, springs } from '../../lib/motionTokens';
 
 const THEMES: { id: ThemeMode; name: string; icon: React.ReactNode; desc: string; sampleColor: string; mode: 'Dark' | 'Light' }[] = [
   {
-    id: 'pond',
-    name: 'Butterfly Pond',
-    icon: <Sparkles className="w-3.5 h-3.5" />,
-    desc: 'Pale ice #E1EBF7, Newsreader serif & obsidian OS cards',
-    sampleColor: '#C6F432',
-    mode: 'Light'
-  },
-  {
     id: 'monochrome',
     name: 'Monochrome',
     icon: <Moon className="w-3.5 h-3.5" />,
@@ -160,15 +152,14 @@ export const ThemeSelector: React.FC = () => {
         onClick={() => setIsOpen((prev) => !prev)}
         title={`Theme & Display: ${currentTheme.name} (${currentFont.label})`}
         aria-label="Theme and typography selector"
-        className={`h-9 px-2.5 rounded-xl flex items-center gap-1.5 transition-[transform,background-color,border-color,box-shadow] duration-150 border btn-tactile shrink-0 cursor-pointer ${
+        className={`w-10 h-10 rounded-xl flex items-center justify-center transition-[transform,background-color,border-color,box-shadow] duration-150 border btn-tactile shrink-0 cursor-pointer ${
           isOpen
             ? 'bg-[var(--bg-surface-elevated)] border-[var(--accent)] shadow-md ring-2 ring-[var(--accent)]/25'
             : 'bg-[var(--bg-surface)] hover:bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)]'
         }`}
       >
-        <Palette className="w-3.5 h-3.5 text-[var(--text-secondary)]" />
         <span
-          className="w-2.5 h-2.5 rounded-full ring-1 ring-black/25 dark:ring-white/30"
+          className="w-3.5 h-3.5 rounded-full ring-2 ring-black/40 dark:ring-white/25 transition-transform hover:scale-110"
           style={{ backgroundColor: currentTheme.sampleColor }}
         />
       </button>

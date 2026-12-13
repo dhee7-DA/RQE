@@ -87,7 +87,7 @@ export const CheatsheetsView: React.FC = () => {
   return (
     <div className="space-y-6">
       <ContourLines
-        color="#7f9bc0"
+        color="var(--border-strong)"
         lines={12}
         speed={0.8}
         className="p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4"
