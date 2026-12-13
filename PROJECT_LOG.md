@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-12-12 12:03:40 (+05:30) |
+| **Last Log Sync** | 2026-12-13 17:00:48 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/RQE.git |
-| **Branch / HEAD** | `main` @ `6ef6798` (2026-12-12T11:56:47+05:30) |
-| **Total Commits** | 61 |
-| **Total Files Indexed** | 166 (164 tracked, 2 new untracked) |
-| **Working Tree** | 4 pending change(s) |
+| **Branch / HEAD** | `main` @ `dc545e9` (2026-12-12T12:03:49+05:30) |
+| **Total Commits** | 62 |
+| **Total Files Indexed** | 166 (166 tracked, 0 new untracked) |
+| **Working Tree** | 7 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-12-13 17:00:48 (+05:30)] Butterfly Pond Design System Transformation (Pond Theme, Obsidian Rail & Blueprint Portals) (DONE)
+- **Details:** Applied Butterfly Pond aesthetic (#E1EBF7 pale ice blue canvas, Newsreader editorial serif headings, obsidian dark utility cards & left rail, Acid Lime #C6F432 / Lavender #C9BAEC / Amber #F7C948 / Coral #F59CA9 highlights) across index.css, ThemeContext, ThemeSelector, Sidebar, Header, and LandingPageView (staggered title blocks, 4-column isometric wireframe cards, interactive A-D system overview); oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
+- **Files Touched (7):** `M src/components/Layout/Header.tsx`, `M src/components/Layout/Sidebar.tsx`, `M src/components/Layout/ThemeSelector.tsx`, `M src/components/Views/LandingPageView.tsx`, `M src/context/ThemeContext.tsx`, `M src/index.css`, `M src/types/rqe.ts`
+- **Git HEAD:** `main` @ `dc545e9`
 
 ### [2026-12-12 12:03:40 (+05:30)] Interactive 2D Physics Topic Pile & Live Topographic Contour Lines (DONE)
 - **Details:** Added Motion Brew GravityTagPile (gravity-tag-pile.tsx) interactive 2D-physics topic launcher to OverviewView.tsx and ContourLines (contour-lines.tsx) live interactive topographic background to CheatsheetsView.tsx; oxlint 0 errors, vite build passed, smoke_check passed across 12 routes
@@ -401,7 +406,7 @@
 | `index.html` | 1.7 KB | 23 | `c44697c` (2026-12-03) |
 | `package-lock.json` | 64.2 KB | 2270 | `c44697c` (2026-12-03) |
 | `package.json` | 811 B | 34 | `c44697c` (2026-12-03) |
-| `PROJECT_LOG.md` | 76.8 KB | 710 | `6ef6798` (2026-12-12) |
+| `PROJECT_LOG.md` | 77.7 KB | 718 | `dc545e9` (2026-12-12) |
 | `tsconfig.app.json` | 616 B | 25 | `c44697c` (2026-12-03) |
 | `tsconfig.json` | 119 B | 8 | `c44697c` (2026-12-03) |
 | `tsconfig.node.json` | 517 B | 22 | `c44697c` (2026-12-03) |
@@ -486,7 +491,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/App.tsx` | 5.8 KB | 169 | `e642069` (2026-12-11) |
-| `src/index.css` | 26.4 KB | 959 | `e642069` (2026-12-11) |
+| `src/index.css` | 28.4 KB | 1034 | `e642069` (2026-12-11) |
 | `src/main.tsx` | 479 B | 19 | `97fbd40` (2026-12-03) |
 
 ### `src/components/Common` (20 files)
@@ -519,11 +524,11 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/components/Layout/FloatingCommandDock.tsx` | 4.5 KB | 108 | `90c6aa8` (2026-12-11) |
-| `src/components/Layout/Header.tsx` | 8.1 KB | 186 | `e642069` (2026-12-11) |
+| `src/components/Layout/Header.tsx` | 8.3 KB | 194 | `e642069` (2026-12-11) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 6.0 KB | 140 | `4e1e757` (2026-12-06) |
 | `src/components/Layout/MobileBottomDock.tsx` | 2.0 KB | 50 | `3d2c1a7` (2026-12-06) |
-| `src/components/Layout/Sidebar.tsx` | 7.8 KB | 208 | `de82d85` (2026-12-10) |
-| `src/components/Layout/ThemeSelector.tsx` | 13.5 KB | 322 | `c44697c` (2026-12-03) |
+| `src/components/Layout/Sidebar.tsx` | 8.8 KB | 234 | `de82d85` (2026-12-10) |
+| `src/components/Layout/ThemeSelector.tsx` | 13.7 KB | 330 | `c44697c` (2026-12-03) |
 
 ### `src/components/MotionBrew` (16 files)
 
@@ -534,10 +539,10 @@
 | `src/components/MotionBrew/binary-text.tsx` | 3.1 KB | 100 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/blur-accordion.tsx` | 9.4 KB | 273 | `6ef6798` (2026-12-12) |
 | `src/components/MotionBrew/blur-text.tsx` | 3.4 KB | 102 | `0c310cb` (2026-12-12) |
-| `src/components/MotionBrew/contour-lines.tsx` | 12.4 KB | 424 | new (uncommitted) |
+| `src/components/MotionBrew/contour-lines.tsx` | 12.4 KB | 424 | `dc545e9` (2026-12-12) |
 | `src/components/MotionBrew/flip-words.tsx` | 3.7 KB | 110 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/gradient-text.tsx` | 2.1 KB | 68 | `0c310cb` (2026-12-12) |
-| `src/components/MotionBrew/gravity-tag-pile.tsx` | 32.2 KB | 996 | new (uncommitted) |
+| `src/components/MotionBrew/gravity-tag-pile.tsx` | 32.2 KB | 996 | `dc545e9` (2026-12-12) |
 | `src/components/MotionBrew/highlight-text.tsx` | 3.4 KB | 98 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/hold-to-confirm.tsx` | 8.5 KB | 266 | `0c310cb` (2026-12-12) |
 | `src/components/MotionBrew/magnetic-button.tsx` | 6.3 KB | 205 | `0c310cb` (2026-12-12) |
@@ -562,15 +567,15 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/components/Views/CheatsheetsView.tsx` | 24.9 KB | 487 | `0c310cb` (2026-12-12) |
+| `src/components/Views/CheatsheetsView.tsx` | 24.9 KB | 487 | `dc545e9` (2026-12-12) |
 | `src/components/Views/EnglishView.tsx` | 625 B | 19 | `97fbd40` (2026-12-03) |
 | `src/components/Views/FlashcardsView.tsx` | 22.8 KB | 514 | `0c310cb` (2026-12-12) |
 | `src/components/Views/GrammarLabView.tsx` | 33.8 KB | 771 | `0c310cb` (2026-12-12) |
-| `src/components/Views/LandingPageView.tsx` | 29.8 KB | 670 | `0c310cb` (2026-12-12) |
+| `src/components/Views/LandingPageView.tsx` | 40.8 KB | 892 | `0c310cb` (2026-12-12) |
 | `src/components/Views/LearningGamesDeck.tsx` | 48.4 KB | 1196 | `e642069` (2026-12-11) |
 | `src/components/Views/MistakeVaultView.tsx` | 22.7 KB | 522 | `6ef6798` (2026-12-12) |
 | `src/components/Views/MockSimulatorView.tsx` | 45.6 KB | 1043 | `6ef6798` (2026-12-12) |
-| `src/components/Views/OverviewView.tsx` | 21.9 KB | 520 | `6ef6798` (2026-12-12) |
+| `src/components/Views/OverviewView.tsx` | 21.9 KB | 520 | `dc545e9` (2026-12-12) |
 | `src/components/Views/QuantView.tsx` | 723 B | 21 | `97fbd40` (2026-12-03) |
 | `src/components/Views/ReasoningView.tsx` | 684 B | 20 | `97fbd40` (2026-12-03) |
 | `src/components/Views/SpeedArcadeView.tsx` | 23.4 KB | 581 | `0c310cb` (2026-12-12) |
@@ -582,7 +587,7 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/context/ThemeContext.tsx` | 4.2 KB | 163 | `7b91c52` (2026-12-07) |
+| `src/context/ThemeContext.tsx` | 4.4 KB | 167 | `7b91c52` (2026-12-07) |
 
 ### `src/data` (22 files)
 
@@ -640,7 +645,7 @@
 | :--- | ---: | ---: | :--- |
 | `src/types/curriculum.ts` | 1.2 KB | 63 | `97fbd40` (2026-12-03) |
 | `src/types/reasoning.ts` | 1.2 KB | 59 | `97fbd40` (2026-12-03) |
-| `src/types/rqe.ts` | 1.4 KB | 87 | `de82d85` (2026-12-10) |
+| `src/types/rqe.ts` | 1.5 KB | 88 | `de82d85` (2026-12-10) |
 
 <!-- AUTO:FILES:END -->
 
@@ -649,10 +654,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**61** commits, newest first).
+> Complete git history (**62** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 62 | 2026-12-12 | `dc545e9` | 5 | feat(ui): add 2D physics GravityTagPile on Overview & ContourLines on Cheatsheets |
 | 61 | 2026-12-12 | `6ef6798` | 7 | feat(ui): bring Motion Brew animations & BlurAccordion to all interior views |
 | 60 | 2026-12-12 | `0c310cb` | 22 | feat(ui): integrate 13 Motion Brew animations across all views |
 | 59 | 2026-12-11 | `ff3c933` | 3 | feat(ui): add US/UK/IN accent selector, filler highlighter & smart weak-area queue |

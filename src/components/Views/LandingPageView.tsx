@@ -82,9 +82,11 @@ const HERO_DEMOS: Record<
 };
 
 export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkbench }) => {
-  const { examTrack, setExamTrack } = useTheme();
+  const { theme, examTrack, setExamTrack } = useTheme();
+  const isPond = theme === 'pond';
   const [demoPillar, setDemoPillar] = useState<DemoPillar>('reasoning');
   const [demoAnswers, setDemoAnswers] = useState<Partial<Record<DemoPillar, number>>>({});
+  const [pondLayer, setPondLayer] = useState<'A' | 'B' | 'C' | 'D'>('B');
 
   const activeDemo = HERO_DEMOS[demoPillar];
   const demoChoice = demoAnswers[demoPillar];
@@ -151,16 +153,34 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
       {/* Top Floating Landing Navbar */}
       <header className="sticky top-0 z-30 h-16 px-4 sm:px-8 border-b border-[var(--border-subtle)] glass-header flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="w-8 h-8 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] font-mono font-black text-xs flex items-center justify-center shrink-0 shadow-sm">
+          <div
+            className={`w-9 h-9 font-black text-xs flex items-center justify-center shrink-0 shadow-sm ${
+              isPond
+                ? 'rounded-sm bg-[#c6f432] text-[#0d0f12] font-editorial italic border border-[#0d0f12]/25'
+                : 'rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] font-mono'
+            }`}
+          >
             RQE
           </div>
-          <div className="min-w-0">
-            <div className="text-sm font-black tracking-tight text-[var(--text-primary)] truncate">
-              PRELIMS (RQE)
+          <div className="min-w-0 flex items-center gap-2">
+            <div className="min-w-0">
+              <div className="text-sm font-black tracking-tight text-[var(--text-primary)] truncate">
+                PRELIMS (RQE)
+              </div>
+              <div className="text-[10px] font-mono text-[var(--text-muted)] hidden sm:block">
+                Reasoning · Quantitative · English
+              </div>
             </div>
-            <div className="text-[10px] font-mono text-[var(--text-muted)] hidden sm:block">
-              Reasoning · Quantitative · English
-            </div>
+            {isPond && (
+              <div className="hidden lg:flex items-center gap-1.5 pl-2">
+                <span className="px-2 py-0.5 text-[10px] font-mono font-bold bg-[#c9baec] text-[#0d0f12] rounded-sm">
+                  [A] Aptitude OS
+                </span>
+                <span className="px-2 py-0.5 text-[10px] font-mono font-bold bg-[#c6f432] text-[#0d0f12] rounded-sm">
+                  Pond Edition
+                </span>
+              </div>
+            )}
           </div>
         </div>
 
@@ -207,9 +227,18 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
               className="pointer-events-none absolute -top-16 right-8 w-72 h-72 rounded-full bg-[var(--accent)]/10 blur-3xl -z-10"
             />
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[11px] font-mono text-[var(--accent)]">
-                <Sparkles className="w-3.5 h-3.5" />
-                <span>29,000 Unique MCQs · 38 Chapters · Parametric SVGs</span>
+              <div className="flex flex-wrap items-center gap-2">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--badge-bg)] border border-[var(--badge-border)] text-[11px] font-mono text-[var(--accent)]">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>29,000 Unique MCQs · 38 Chapters · 200+ SVGs</span>
+                </div>
+                {isPond && (
+                  <div className="inline-flex items-center gap-1 text-[11px] font-mono font-bold">
+                    <span className="px-2 py-1 bg-[#f7c948] text-[#0d0f12]">Early</span>
+                    <span className="px-2 py-1 bg-[#f59ca9] text-[#0d0f12]">Mastery</span>
+                    <span className="px-2 py-1 bg-[#c6f432] text-[#0d0f12]">OS</span>
+                  </div>
+                )}
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-[3.4rem] font-black tracking-tight leading-[1.08] text-[var(--text-primary)]">
@@ -217,7 +246,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
                   before="Master"
                   words={['Reasoning,', 'Quant,', 'English,', 'Fluency,']}
                   after="Under One Roof."
-                  wordClassName="text-[var(--accent)]"
+                  wordClassName={isPond ? 'px-2 bg-[#c9baec] text-[#0d0f12] rounded-sm' : 'text-[var(--accent)]'}
                   interval={2200}
                 />
               </h1>
@@ -285,13 +314,29 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
               </div>
             </div>
 
-            {/* Interactive Playable Hero Demo + Live SVG */}
-            <div className="lg:col-span-5 p-5 sm:p-6 rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid border-gradient-hairline space-y-3.5">
+            {/* Interactive Playable Hero Demo + Live SVG (Butterfly Pond Obsidian Dialog Frame) */}
+            <div
+              className={`lg:col-span-5 p-5 sm:p-6 space-y-3.5 ${
+                isPond
+                  ? 'rounded-2xl bg-[#0d0f12] border border-[#272b36] text-[#f8fafc] shadow-xl'
+                  : 'rounded-3xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] bg-editorial-grid border-gradient-hairline'
+              }`}
+            >
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--accent)]">
+                <span
+                  className={`text-[10px] font-mono font-bold uppercase tracking-wider ${
+                    isPond ? 'text-[#c6f432]' : 'text-[var(--accent)]'
+                  }`}
+                >
                   Try a Live Question
                 </span>
-                <div className="inline-flex p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] text-[10px] font-mono">
+                <div
+                  className={`inline-flex p-1 rounded-xl text-[10px] font-mono ${
+                    isPond
+                      ? 'bg-[#171a21] border border-[#2d323e]'
+                      : 'bg-[var(--bg-base)] border border-[var(--border-subtle)]'
+                  }`}
+                >
                   {(['reasoning', 'quant', 'english'] as const).map((p) => (
                     <button
                       key={p}
@@ -299,7 +344,11 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
                       onClick={() => setDemoPillar(p)}
                       className={`px-2.5 py-1 rounded-lg cursor-pointer transition-colors ${
                         demoPillar === p
-                          ? 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold'
+                          ? isPond
+                            ? 'bg-[#c6f432] text-[#0d0f12] font-bold'
+                            : 'bg-[var(--accent)] text-[var(--accent-contrast)] font-bold'
+                          : isPond
+                          ? 'text-zinc-300'
                           : 'text-[var(--text-secondary)]'
                       }`}
                     >
@@ -309,8 +358,18 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
                 </div>
               </div>
 
-              <div className="p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2.5">
-                <div className="text-xs font-mono text-[var(--text-primary)] leading-relaxed">
+              <div
+                className={`p-3.5 rounded-2xl space-y-2.5 ${
+                  isPond
+                    ? 'bg-[#14171e] border border-[#272b36]'
+                    : 'bg-[var(--bg-base)] border border-[var(--border-subtle)]'
+                }`}
+              >
+                <div
+                  className={`text-xs font-mono leading-relaxed ${
+                    isPond ? 'text-zinc-100' : 'text-[var(--text-primary)]'
+                  }`}
+                >
                   {activeDemo.stem}
                 </div>
                 <div className="space-y-1.5">
@@ -318,15 +377,16 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
                     const isAnswered = demoChoice !== undefined;
                     const isRight = idx === activeDemo.correctIndex;
                     const isPicked = demoChoice === idx;
-                    let cls =
-                      'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]';
+                    let cls = isPond
+                      ? 'bg-[#1b1f28] border-[#2d323e] text-zinc-200 hover:border-[#c6f432]/60 hover:text-white'
+                      : 'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]';
                     if (isAnswered) {
                       if (isRight)
                         cls =
-                          'bg-[var(--success-bg)] border-[var(--success-border)] text-[var(--success-text)] font-bold';
+                          'bg-[#c6f432]/20 border-[#c6f432] text-[#d9f99d] font-bold';
                       else if (isPicked)
                         cls =
-                          'bg-[var(--error-bg)] border-[var(--error-border)] text-[var(--error-text)]';
+                          'bg-rose-500/20 border-rose-500 text-rose-200';
                     }
                     return (
                       <button
@@ -348,7 +408,11 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
                   })}
                 </div>
                 {demoChoice !== undefined && (
-                  <div className="flex items-center justify-between gap-2 pt-1 text-[11px] text-[var(--text-secondary)]">
+                  <div
+                    className={`flex items-center justify-between gap-2 pt-1 text-[11px] ${
+                      isPond ? 'text-zinc-300' : 'text-[var(--text-secondary)]'
+                    }`}
+                  >
                     <span>{activeDemo.explanation}</span>
                     <button
                       type="button"
@@ -359,7 +423,9 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
                           return copy;
                         })
                       }
-                      className="inline-flex items-center gap-1 text-[10px] font-mono text-[var(--accent)] shrink-0 cursor-pointer"
+                      className={`inline-flex items-center gap-1 text-[10px] font-mono shrink-0 cursor-pointer ${
+                        isPond ? 'text-[#c6f432]' : 'text-[var(--accent)]'
+                      }`}
                     >
                       <RotateCcw className="w-3 h-3" /> Reset
                     </button>
@@ -367,8 +433,164 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({ onEnterWorkben
                 )}
               </div>
 
-              <div className="rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] p-2.5">
+              <div className="rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] p-2.5 text-[var(--text-primary)]">
                 <SubjectConceptSVG svgKind={activeDemo.svgKind} title="Concept Blueprint" />
+              </div>
+            </div>
+          </motion.section>
+
+          {/* BUTTERFLY POND 4-COLUMN FRAMED ISOMETRIC PORTAL CARDS */}
+          <motion.section
+            initial={{ opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            className="pt-8 border-t border-dashed border-[var(--border-strong)] space-y-6"
+          >
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                {
+                  num: '1.',
+                  title: 'Reasoning',
+                  sub: '14 Chapters · Syllogism & Seating',
+                  accent: '#c9baec',
+                  tab: 'reasoning' as const,
+                },
+                {
+                  num: '2.',
+                  title: 'Quantitative',
+                  sub: '14 Chapters · Speed Math & DI',
+                  accent: '#c6f432',
+                  tab: 'quant' as const,
+                },
+                {
+                  num: '3.',
+                  title: 'English',
+                  sub: '10 Chapters · RC & Para-Jumbles',
+                  accent: '#f7c948',
+                  tab: 'english' as const,
+                },
+                {
+                  num: '4.',
+                  title: 'Spoken & Lab',
+                  sub: 'Tenses · Zero-Umm · 200 SVGs',
+                  accent: '#f59ca9',
+                  tab: 'spoken-english' as const,
+                },
+              ].map((card, i) => (
+                <button
+                  key={card.title}
+                  type="button"
+                  onClick={() => onEnterWorkbench(card.tab)}
+                  className="group text-left p-5 bg-[var(--bg-card)] border border-[var(--border-subtle)] hover:border-[var(--accent)] transition-all card-interactive cursor-pointer flex flex-col justify-between gap-4 rounded-sm"
+                >
+                  <div className="flex items-baseline justify-between gap-2">
+                    <span className="font-editorial text-xl font-semibold text-[var(--text-primary)]">
+                      {card.num} {card.title}
+                    </span>
+                    <ArrowRight className="w-3.5 h-3.5 text-[var(--text-muted)] group-hover:translate-x-1 transition-transform" />
+                  </div>
+                  {/* Isometric Pond Blueprint Wireframe Mini SVG */}
+                  <svg viewBox="0 0 180 76" className="w-full h-auto" aria-hidden="true">
+                    <rect x="12" y="10" width="156" height="56" rx="2" fill="var(--bg-base)" stroke="var(--border-strong)" strokeDasharray="3 2" />
+                    <polygon points="48,26 106,18 134,32 76,40" fill={card.accent} fillOpacity="0.9" stroke="#0d0f12" strokeWidth="1.2" />
+                    <polygon points="48,44 106,36 134,50 76,58" fill="#ffffff" stroke="#0d0f12" strokeWidth="1.2" />
+                    <circle cx="30" cy="38" r="7" fill="#0d0f12" />
+                    <text x="30" y="41" textAnchor="middle" fill={card.accent} fontSize="8" fontFamily="monospace" fontWeight="bold">
+                      {String.fromCharCode(65 + i)}
+                    </text>
+                  </svg>
+                  <div className="text-[11px] font-mono text-[var(--text-muted)]">
+                    {card.sub}
+                  </div>
+                </button>
+              ))}
+            </div>
+
+            {/* POND INTERACTIVE A-D SYSTEM OVERVIEW */}
+            <div className="p-5 sm:p-6 bg-[var(--bg-surface)] border border-[var(--border-subtle)] rounded-xl grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div className="lg:col-span-6 space-y-3">
+                <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-muted)]">
+                  System Overview
+                </div>
+                <h2 className="font-editorial text-2xl sm:text-3xl font-semibold text-[var(--text-primary)]">
+                  Four layers built for rapid recall
+                </h2>
+                <div className="space-y-2 pt-1">
+                  {(
+                    [
+                      { k: 'A', label: 'Visual Blueprints', desc: '200 topic-specific explainer SVGs + 10 interactive clickable drills.' },
+                      { k: 'B', label: 'Relevance (29k MCQs)', desc: '250 unique-parameter questions per type filtered to your exam.' },
+                      { k: 'C', label: 'Flexibility (Mock OS)', desc: 'Section-locked timers for CAT, CLAT, CUET, IBPS, SSC & CSAT.' },
+                      { k: 'D', label: 'Spoken & Grammar', desc: 'US/UK/IN voice coaching, filler highlighter & 6-Tense visuals.' },
+                    ] as const
+                  ).map((row) => {
+                    const active = pondLayer === row.k;
+                    return (
+                      <button
+                        key={row.k}
+                        type="button"
+                        onClick={() => setPondLayer(row.k)}
+                        className={`w-full text-left p-2.5 rounded-xl border flex items-center gap-3 transition-colors cursor-pointer ${
+                          active
+                            ? 'bg-[#c9baec]/35 border-[var(--accent)] text-[var(--text-primary)]'
+                            : 'bg-[var(--bg-card)]/60 border-[var(--border-subtle)] text-[var(--text-secondary)]'
+                        }`}
+                      >
+                        <span
+                          className={`w-6 h-6 rounded-full text-xs font-mono font-bold flex items-center justify-center shrink-0 ${
+                            active ? 'bg-[#0d0f12] text-[#c6f432]' : 'bg-[var(--bg-base)] border border-[var(--border-strong)]'
+                          }`}
+                        >
+                          {row.k}
+                        </span>
+                        <div className="min-w-0">
+                          <div className="text-xs font-bold">{row.label}</div>
+                          <div className="text-[11px] text-[var(--text-muted)]">{row.desc}</div>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <div className="lg:col-span-6 p-5 rounded-xl bg-[#0d0f12] text-[#f8fafc] border border-[#272b36] space-y-3">
+                <div className="flex items-center justify-between text-[10px] font-mono text-zinc-400">
+                  <span>SYSTEM LAYER [{pondLayer}]</span>
+                  <span className="px-2 py-0.5 bg-[#c6f432] text-[#0d0f12] font-bold rounded-sm">ACTIVE PREVIEW</span>
+                </div>
+                <svg viewBox="0 0 360 150" className="w-full h-auto" aria-label="Butterfly Pond Isometric Layer Preview">
+                  <rect x="18" y="14" width="324" height="122" rx="8" fill="#141820" stroke="#2d3340" strokeDasharray="4 3" />
+                  <polygon
+                    points="80,62 180,34 280,62 180,90"
+                    fill={pondLayer === 'A' ? '#c6f432' : pondLayer === 'B' ? '#c9baec' : pondLayer === 'C' ? '#f7c948' : '#f59ca9'}
+                    stroke="#0d0f12"
+                    strokeWidth="1.5"
+                  />
+                  <polygon points="80,88 180,60 280,88 180,116" fill="#232834" stroke="#475569" strokeWidth="1.2" />
+                  <text x="180" y="66" textAnchor="middle" fill="#0d0f12" fontSize="11" fontFamily="monospace" fontWeight="bold">
+                    {pondLayer === 'A' ? '200 EXPLAINER SVGS' : pondLayer === 'B' ? '29,000 UNIQUE MCQS' : pondLayer === 'C' ? '7 EXAM SIMULATOR' : 'SPOKEN & GRAMMAR LAB'}
+                  </text>
+                </svg>
+                <div className="flex items-center justify-between text-xs font-mono">
+                  <span className="text-zinc-300">Instant local response · 0ms latency</span>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      onEnterWorkbench(
+                        pondLayer === 'A'
+                          ? 'cheatsheets'
+                          : pondLayer === 'B'
+                          ? 'reasoning'
+                          : pondLayer === 'C'
+                          ? 'mock-engine'
+                          : 'spoken-english'
+                      )
+                    }
+                    className="px-3 py-1.5 rounded-lg bg-[#c6f432] text-[#0d0f12] font-bold cursor-pointer btn-tactile"
+                  >
+                    Open Layer →
+                  </button>
+                </div>
               </div>
             </div>
           </motion.section>

@@ -60,6 +60,7 @@ const NAV_GROUPS: { heading: string; items: NavItem[] }[] = [
 
 export const Sidebar: React.FC = () => {
   const {
+    theme,
     activeTab,
     setActiveTab,
     sidebarCollapsed,
@@ -67,6 +68,7 @@ export const Sidebar: React.FC = () => {
     mobileMenuOpen,
     setMobileMenuOpen,
   } = useTheme();
+  const isPond = theme === 'pond';
 
   const handleSelect = (id: ActiveViewTab) => {
     setActiveTab(id);
@@ -98,7 +100,11 @@ export const Sidebar: React.FC = () => {
         {NAV_GROUPS.map((group) => (
           <div key={group.heading} className="space-y-1.5">
             {(!sidebarCollapsed || isMobile) && (
-              <div className="px-2.5 text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--text-muted)]">
+              <div
+                className={`px-2.5 text-[10px] font-mono font-bold uppercase tracking-wider ${
+                  isPond ? 'text-zinc-400' : 'text-[var(--text-muted)]'
+                }`}
+              >
                 {group.heading}
               </div>
             )}
@@ -113,7 +119,11 @@ export const Sidebar: React.FC = () => {
                     title={sidebarCollapsed && !isMobile ? item.label : undefined}
                     className={`relative w-full flex items-center justify-between gap-2.5 px-2.5 py-2.5 rounded-xl text-xs font-medium transition-colors btn-tactile cursor-pointer ${
                       isActive
-                        ? 'text-[var(--accent-contrast)] font-bold'
+                        ? isPond
+                          ? 'text-[#0d0f12] font-bold'
+                          : 'text-[var(--accent-contrast)] font-bold'
+                        : isPond
+                        ? 'text-zinc-300 hover:text-white hover:bg-white/10'
                         : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface-elevated)]'
                     }`}
                   >
@@ -121,7 +131,9 @@ export const Sidebar: React.FC = () => {
                       <motion.div
                         layoutId={isMobile ? 'sidebar-pill-mobile' : 'sidebar-pill-desktop'}
                         transition={springs.snappy}
-                        className="absolute inset-0 rounded-xl bg-[var(--accent)] shadow-sm -z-0"
+                        className={`absolute inset-0 rounded-xl shadow-sm -z-0 ${
+                          isPond ? 'bg-[#c6f432]' : 'bg-[var(--accent)]'
+                        }`}
                       />
                     )}
                     <div className="relative z-10 flex items-center gap-2.5 min-w-0">
@@ -134,7 +146,11 @@ export const Sidebar: React.FC = () => {
                       <span
                         className={`relative z-10 text-[9px] font-mono px-1.5 py-0.5 rounded-md shrink-0 ${
                           isActive
-                            ? 'bg-black/20 text-[var(--accent-contrast)]'
+                            ? isPond
+                              ? 'bg-[#0d0f12]/15 text-[#0d0f12]'
+                              : 'bg-black/20 text-[var(--accent-contrast)]'
+                            : isPond
+                            ? 'bg-white/10 text-zinc-300 border border-white/15'
                             : 'bg-[var(--badge-bg)] text-[var(--text-muted)] border border-[var(--badge-border)]'
                         }`}
                       >
@@ -153,7 +169,11 @@ export const Sidebar: React.FC = () => {
         <button
           type="button"
           onClick={() => setSidebarCollapsed((prev) => !prev)}
-          className="w-full flex items-center justify-center gap-2 py-2.5 px-2.5 rounded-xl bg-[var(--bg-surface-elevated)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] btn-tactile cursor-pointer"
+          className={`w-full flex items-center justify-center gap-2 py-2.5 px-2.5 rounded-xl border text-xs font-mono btn-tactile cursor-pointer ${
+            isPond
+              ? 'bg-white/10 border-white/15 text-zinc-200 hover:bg-white/15'
+              : 'bg-[var(--bg-surface-elevated)] border-[var(--border-subtle)] hover:border-[var(--border-strong)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+          }`}
         >
           {sidebarCollapsed ? (
             <PanelLeftOpen className="w-4 h-4" />
@@ -172,9 +192,11 @@ export const Sidebar: React.FC = () => {
     <>
       {/* Desktop Sidebar */}
       <aside
-        className={`hidden lg:block shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] transition-[width] duration-200 ${
-          sidebarCollapsed ? 'w-16' : 'w-64'
-        }`}
+        className={`hidden lg:block shrink-0 border-r transition-[width] duration-200 ${
+          isPond
+            ? 'bg-[#0d0f12] border-[#232730] text-[#f4f6f8]'
+            : 'border-[var(--border-subtle)] bg-[var(--bg-surface)]'
+        } ${sidebarCollapsed ? 'w-16' : 'w-64'}`}
       >
         {renderNavContent(false)}
       </aside>
@@ -195,7 +217,11 @@ export const Sidebar: React.FC = () => {
               animate={{ x: 0 }}
               exit={{ x: '-100%' }}
               transition={springs.snappy}
-              className="relative w-72 max-w-[85vw] h-full bg-[var(--bg-surface)] border-r border-[var(--border-strong)] shadow-2xl z-10"
+              className={`relative w-72 max-w-[85vw] h-full border-r shadow-2xl z-10 ${
+                isPond
+                  ? 'bg-[#0d0f12] border-[#232730] text-[#f4f6f8]'
+                  : 'bg-[var(--bg-surface)] border-[var(--border-strong)]'
+              }`}
             >
               {renderNavContent(true)}
             </motion.aside>

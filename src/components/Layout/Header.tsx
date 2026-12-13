@@ -34,6 +34,7 @@ export const Header: React.FC<HeaderProps> = ({
   onOpenMobilePreview,
 }) => {
   const {
+    theme,
     activeTab,
     setActiveTab,
     examTrack,
@@ -42,6 +43,7 @@ export const Header: React.FC<HeaderProps> = ({
     setSearchOpen,
     setVaultModalOpen,
   } = useTheme();
+  const isPond = theme === 'pond';
 
   return (
     <header className="sticky top-0 z-30 h-16 px-3 sm:px-6 border-b border-[var(--border-subtle)] glass-header flex items-center justify-between gap-3">
@@ -62,7 +64,13 @@ export const Header: React.FC<HeaderProps> = ({
           title="Back to Landing Page"
           className="flex items-center gap-2.5 min-w-0 text-left cursor-pointer group"
         >
-          <div className="w-8 h-8 rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] font-mono font-black text-xs flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+          <div
+            className={`w-8 h-8 font-black text-xs flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform ${
+              isPond
+                ? 'rounded-sm bg-[#c6f432] text-[#0d0f12] font-editorial italic border border-[#0d0f12]/20'
+                : 'rounded-xl bg-[var(--accent)] text-[var(--accent-contrast)] font-mono'
+            }`}
+          >
             RQE
           </div>
           <div className="min-w-0 hidden sm:block">
